@@ -25,6 +25,10 @@ The pages workflow does the same on every push and publishes the portal under `/
 | `lei/perguntar.html` | Questions in plain Portuguese: through the reader's own assistant (MCP), or, when the service below has a model, in a box on the page. |
 | `lei/data/` | The JSON the pages and the service read: `search.json`, `codes.json`, `units/<code>.json`, `a/<code>/<article>.json`. |
 
+Every page says in its footer which day its text is from, and carries `noindex`: until the
+snapshot is refreshed daily the text ages, and search engines should not keep copies of it.
+`make portal PORTAL_ARGS=--index` lifts that.
+
 Nothing on the pages is typed by hand except the copy. No language model is used to build
 them; the only model anywhere is the optional one behind the question box.
 

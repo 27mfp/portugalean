@@ -19,6 +19,7 @@ from ptlaw.analysis.pipeline import (
     _ARTICLE_THEN,
     _BARE_ARTICLE_LABEL,
     _BUDGET_YEAR,
+    _spent_budget,
     _CALLED_REPEALED,
     _EMERGENCY_DECREE,
     _REVIVES,
@@ -399,6 +400,26 @@ class NotTodaysText(unittest.TestCase):
         ):
             self.assertEqual(_BUDGET_YEAR.search(name).group(1), year)
         self.assertIsNone(_BUDGET_YEAR.search("Lei de Enquadramento Orçamental"))
+
+    def test_budget_citing_what_was_repealed_during_its_year(self):
+        def budget(name, published, as_of="2026-12-10"):
+            return {"name": name, "publication_date": published, "as_of": as_of}
+
+        # Lei n.º 2/2020, art. 299.º, alínea i): "Artigo 33.º do Decreto-Lei n.º 38/2013", which
+        # Decreto-Lei n.º 12/2020 repealed a week after the budget was published.
+        self.assertIn("its year is over", _spent_budget(budget("Orçamento do Estado para 2020", "2020-03-31"), "2020-04-07", True))
+        # Lei n.º 55-A/2010, art. 164.º: Decreto-Lei n.º 252/92, repealed in November 2011.
+        self.assertTrue(_spent_budget(budget("Orçamento do Estado para 2011", "2010-12-31"), "2011-11-30", True))
+        # What outlived the year, as before.
+        self.assertIn("stayed in force until", _spent_budget(budget("Orçamento do Estado para 2011", "2010-12-31"), "2014-01-01", True))
+        # Lei n.º 83-C/2013, art. 38.º: repealed on 1 December 2013, before the budget for 2014
+        # was published. Still a candidate.
+        self.assertEqual(_spent_budget(budget("Orçamento do Estado para 2014", "2013-12-31"), "2013-12-01", True), "")
+        # The year has not ended on the day of the snapshot. Still a candidate.
+        self.assertEqual(_spent_budget(budget("Orçamento do Estado para 2026", "2025-12-31"), "2026-09-10", True), "")
+        # Not a budget, or no date to compare.
+        self.assertEqual(_spent_budget(budget("Lei de Enquadramento Orçamental", "2015-09-11"), "2020-01-01", True), "")
+        self.assertEqual(_spent_budget(budget("Orçamento do Estado para 2020", "2020-03-31"), "", False), "")
 
     def test_name_followed_by_the_act_that_approved_it(self):
         # Decreto-Lei n.º 187/2014, artigo 2.º, in the wording of Decreto-Lei n.º 19/2022.

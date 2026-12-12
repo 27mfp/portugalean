@@ -90,8 +90,11 @@ Rules that keep false positives out, each found by reading real cases:
   another act's provision that stayed in force past the end of that year is `historical`:
   `suspendendo-se, durante o período referido no n.º 1, o disposto no n.º 9 do artigo 55.º da
   Lei n.º 12-A/2008, de 27 de Fevereiro` (Lei n.º 55-A/2010, art. 26.º; the provision was
-  repealed in 2014). A provision already repealed during the year, or missing, stays a
-  candidate. The same holds for a decree that regulates one declaration or renewal of a
+  repealed in 2014). Once the year is over, so is a citation of a provision repealed after
+  the budget was published: `Artigo 33.º do Decreto-Lei n.º 38/2013` (Lei n.º 2/2020,
+  art. 299.º, published on 31 March 2020), which Decreto-Lei n.º 12/2020 repealed a week
+  later. A provision already repealed when the budget was published, a missing one, and any
+  citation in a budget whose year has not ended stay candidates. The same holds for a decree that regulates one declaration or renewal of a
   state of emergency (`Regulamenta o estado de emergência decretado pelo Presidente da
   República`), which lasts as long as that period, at most fifteen days (Lei n.º 44/86,
   art. 5.º, n.º 1): what it cites and was repealed more than thirty days after the decree

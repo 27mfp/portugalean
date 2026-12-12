@@ -764,14 +764,10 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
         # n.º 195-C/2015, art. 22.º, whose n.º 7 was repealed later), and so does a citation of
         # something that is not there ("a lista referida no número anterior").
         return "a clause on when this act's provisions take effect, written before the one it cites was repealed"
-    budget = _BUDGET_YEAR.search(ctx.inst["name"] or "")
-    if budget and target.status == M.RESOLVED_REVOKED and target.instrument != ctx.inst["id"]:
-        # Only what outlived the year. "O disposto nos n.os 8 a 10 do artigo 32.º da Lei
-        # n.º 53/2006" (Lei n.º 83-C/2013, art. 38.º, the budget for 2014) cites what was
-        # repealed on 1 December 2013, and stays a candidate.
-        until, dated = ctx.corpus.in_force_until(target.target_id)
-        if until > f"{budget.group(1)}-12-31":
-            return f"the budget of {budget.group(1)}, citing what " + (f"stayed in force until {until}" if dated else f"no act changed before {until}")
+    if target.status == M.RESOLVED_REVOKED and target.instrument != ctx.inst["id"]:
+        why = _spent_budget(ctx.inst, *ctx.corpus.in_force_until(target.target_id))
+        if why:
+            return why
     if target.status == M.RESOLVED_REVOKED and target.instrument != ctx.inst["id"]:
         until, dated = ctx.corpus.in_force_until(target.target_id)
         if _EMERGENCY_DECREE.search(ctx.inst["sumario"] or "") and until and ctx.inst["publication_date"]:
@@ -798,6 +794,32 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
             if ctx.corpus.repealed_by.get(cited) == ctx.inst["original_url"]:
                 return "cited by the act that repeals it: a rule of transition, or a statement of what the act does"
             cited = ctx.corpus.prov[cited]["parent_id"]
+    return ""
+
+
+def _spent_budget(inst: dict, until: str, dated: bool) -> str:
+    """Why a budget citing a provision repealed since is not a defect ("" if it may be).
+
+    The budget is for one year. Once the year is over, a provision that was in force when the
+    budget was published was cited rightly, even if it was repealed before the year ended:
+    "Artigo 33.º do Decreto-Lei n.º 38/2013" (Lei n.º 2/2020, art. 299.º, alínea i), the budget
+    for 2020, published on 31 March 2020), which Decreto-Lei n.º 12/2020 repealed a week later;
+    "alínea e) do n.º 1 do artigo 4.º-A do Decreto-Lei n.º 252/92" (Lei n.º 55-A/2010, art. 164.º,
+    "Durante o ano de 2011"), which Decreto-Lei n.º 114/2011 repealed in November 2011.
+    A provision repealed before the budget was published stays a candidate: "O disposto nos
+    n.os 8 a 10 do artigo 32.º da Lei n.º 53/2006" (Lei n.º 83-C/2013, art. 38.º, the budget for
+    2014, of 31 December 2013) cites what was repealed on 1 December 2013. So does any citation
+    in a budget whose year has not ended. An undated `until` is a day before which the provision
+    was not repealed, so it is compared the same way."""
+    budget = _BUDGET_YEAR.search(inst["name"] or "")
+    if not budget or not until:
+        return ""
+    year_end = f"{budget.group(1)}-12-31"
+    if until > year_end:
+        return f"the budget of {budget.group(1)}, citing what " + (f"stayed in force until {until}" if dated else f"no act changed before {until}")
+    published = inst["publication_date"] or ""
+    if published and until > published and (inst["as_of"] or "") > year_end:
+        return f"the budget of {budget.group(1)}, published on {published}, citing what " + (f"was repealed on {until}" if dated else f"no act changed before {until}") + ", and its year is over"
     return ""
 
 

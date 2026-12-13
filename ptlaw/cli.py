@@ -114,15 +114,22 @@ def cmd_report(args) -> None:
 
 
 def cmd_export(args) -> None:
+    from pathlib import Path
+
     from ptlaw.ingestion.export import export_snapshot
 
-    export_snapshot(args.as_of)
+    export_snapshot(args.as_of, out_dir=Path(args.dir) if args.dir else None)
 
 
 def cmd_import(args) -> None:
-    from ptlaw.ingestion.export import import_snapshot
+    from pathlib import Path
 
-    import_snapshot(args.as_of)
+    from ptlaw.ingestion.export import download_snapshot, import_snapshot
+
+    in_dir = Path(args.dir) if args.dir else None
+    if args.url:
+        in_dir = download_snapshot(args.url, in_dir or paths.DATA_DIR / "snapshots" / args.as_of, as_of=args.as_of)
+    import_snapshot(args.as_of, in_dir=in_dir)
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -149,8 +156,11 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--limit", type=int, help="stop after this many new headers")
     p = add("normalize", cmd_normalize, "raw snapshots -> provisions in build/ptlaw.sqlite", as_of=True, only=True)
     p.add_argument("--all", action="store_true", help="every diploma in the raw cache, not only the corpus")
-    add("export", cmd_export, "write the normalized dataset to datasets/snapshots/<as-of>", as_of=True)
-    add("import", cmd_import, "load datasets/snapshots/<as-of> into build/ptlaw.sqlite (no network)", as_of=True)
+    p = add("export", cmd_export, "write the normalized dataset to datasets/snapshots/<as-of>", as_of=True)
+    p.add_argument("--dir", metavar="DIR", help="write the snapshot here instead of datasets/snapshots/<as-of>")
+    p = add("import", cmd_import, "load datasets/snapshots/<as-of> into build/ptlaw.sqlite (no network)", as_of=True)
+    p.add_argument("--dir", metavar="DIR", help="read (or cache, with --url) the snapshot here instead of datasets/snapshots/<as-of>")
+    p.add_argument("--url", metavar="BASE_URL", help="download MANIFEST.json and table files from this base URL before importing")
     add("references", cmd_references, "extract and resolve references")
     add("analyze", cmd_analyze, "classify references into findings")
     add("lean", cmd_lean, "generate the Lean data and theorems")

@@ -347,6 +347,7 @@ class Corpus:
         # DRE's newest note on each article, and the day the first act that changed it took effect.
         self.newest_note = {row["provision_id"]: row for row in conn.execute("SELECT provision_id, action, amending_url, amending_title, effective_date FROM amendment WHERE seq = 0")}
         self.first_changed = {row[0]: row[1] for row in conn.execute("SELECT provision_id, min(effective_date) FROM amendment GROUP BY provision_id HAVING count(*) = count(effective_date)")}
+        self.added_on = {row[0]: row[1] for row in conn.execute("SELECT provision_id, min(effective_date) FROM amendment WHERE action = 'aditado' AND effective_date IS NOT NULL GROUP BY provision_id")}
         self._repealed_whole: dict[str, str] = {}
         for row in conn.execute("SELECT provision_id, amending_url FROM amendment WHERE action = 'revogado' ORDER BY provision_id, seq DESC"):
             self.redirected[row["provision_id"]] = redirecting.get(row["amending_url"], "")  # the newest note is the first
@@ -765,7 +766,7 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
         # something that is not there ("a lista referida no número anterior").
         return "a clause on when this act's provisions take effect, written before the one it cites was repealed"
     if target.status == M.RESOLVED_REVOKED and target.instrument != ctx.inst["id"]:
-        why = _spent_budget(ctx.inst, *ctx.corpus.in_force_until(target.target_id))
+        why = _spent_budget(ctx.inst, *ctx.corpus.in_force_until(target.target_id), added_on=ctx.corpus.added_on.get(ctx.article["id"], ""))
         if why:
             return why
     if target.status == M.RESOLVED_REVOKED and target.instrument != ctx.inst["id"]:
@@ -797,7 +798,7 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
     return ""
 
 
-def _spent_budget(inst: dict, until: str, dated: bool) -> str:
+def _spent_budget(inst: dict, until: str, dated: bool, *, added_on: str = "") -> str:
     """Why a budget citing a provision repealed since is not a defect ("" if it may be).
 
     The budget is for one year. Once the year is over, a provision that was in force when the
@@ -806,13 +807,17 @@ def _spent_budget(inst: dict, until: str, dated: bool) -> str:
     for 2020, published on 31 March 2020), which Decreto-Lei n.º 12/2020 repealed a week later;
     "alínea e) do n.º 1 do artigo 4.º-A do Decreto-Lei n.º 252/92" (Lei n.º 55-A/2010, art. 164.º,
     "Durante o ano de 2011"), which Decreto-Lei n.º 114/2011 repealed in November 2011.
-    A provision repealed before the budget was published stays a candidate: "O disposto nos
+    A provision repealed before the citing article existed stays a candidate: "O disposto nos
     n.os 8 a 10 do artigo 32.º da Lei n.º 53/2006" (Lei n.º 83-C/2013, art. 38.º, the budget for
-    2014, of 31 December 2013) cites what was repealed on 1 December 2013. So does any citation
-    in a budget whose year has not ended. An undated `until` is a day before which the provision
-    was not repealed, so it is compared the same way."""
+    2014, of 31 December 2013) cites what was repealed on 1 December 2013; and "n.º 7 do artigo
+    16.º da Lei n.º 63-A/2008" (Lei n.º 82-B/2014, art. 259.º-A, added by Lei n.º 159-E/2015
+    with effect from 31 December 2015) cites what Lei n.º 23-A/2015 had already repealed on
+    31 March 2015. So does any citation in a budget whose year has not ended. An undated `until`
+    is a day before which the provision was not repealed, so it is compared the same way."""
     budget = _BUDGET_YEAR.search(inst["name"] or "")
     if not budget or not until:
+        return ""
+    if added_on and until <= added_on:
         return ""
     year_end = f"{budget.group(1)}-12-31"
     if until > year_end:

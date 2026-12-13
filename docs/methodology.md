@@ -93,8 +93,9 @@ Rules that keep false positives out, each found by reading real cases:
   repealed in 2014). Once the year is over, so is a citation of a provision repealed after
   the budget was published: `Artigo 33.º do Decreto-Lei n.º 38/2013` (Lei n.º 2/2020,
   art. 299.º, published on 31 March 2020), which Decreto-Lei n.º 12/2020 repealed a week
-  later. A provision already repealed when the budget was published, a missing one, and any
-  citation in a budget whose year has not ended stay candidates. The same holds for a decree that regulates one declaration or renewal of a
+  later. A provision already repealed when the budget was published or when a later-added
+  article took effect, a missing one, and any citation in a budget whose year has not ended
+  stay candidates. The same holds for a decree that regulates one declaration or renewal of a
   state of emergency (`Regulamenta o estado de emergência decretado pelo Presidente da
   República`), which lasts as long as that period, at most fifteen days (Lei n.º 44/86,
   art. 5.º, n.º 1): what it cites and was repealed more than thirty days after the decree

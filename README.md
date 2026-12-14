@@ -127,10 +127,12 @@ make enter-container      # open a shell in the container
 make stop-dependencies    # stop and remove the container
 ```
 
-When the container is not running, all targets run on the host as before. Set `USE_CONTAINER=0`
-to force host execution or `USE_CONTAINER=1` to require the container. Set
+When the container is not running, all targets run on the host as before. The container runs as
+the invoking user (`uid:gid`) and forwards `PTLAW_*` and `PORTAL_SITE_URL` environment variables.
+Set `USE_CONTAINER=0` to force host execution or `USE_CONTAINER=1` to require the container. Set
 `CONTAINER_ENGINE=docker` or `CONTAINER_ENGINE=apple` to choose the engine. Copy `.env.example`
-to `.env` only if you want to override `PROJECT_NAME`, `PORT`, or `PYTHON_VERSION`.
+to `.env` only if you want to override `PROJECT_NAME`, `PORT`, `PYTHON_VERSION`, or
+`CONTAINER_USER` (set `CONTAINER_USER=0:0` on rootless Podman).
 
 Looking around:
 

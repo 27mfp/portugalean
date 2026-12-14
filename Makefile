@@ -12,13 +12,27 @@ FULL_SNAPSHOT ?= data/snapshots/$(AS_OF)-all
 SNAPSHOT_URL  ?=
 
 # Execution mode for pipeline and test targets:
-#   auto (default)  run inside the dev container when it is running, else run on the host
-#   1               require the dev container (fail if it is not running)
-#   0               always run on the host (used inside the container itself)
-USE_CONTAINER ?= auto
+#   auto (default outside CI)  run inside the dev container when it is running, else on the host
+#   1                          require the dev container (fail if it is not running)
+#   0 (default in CI)          always run on the host (also set inside the container image)
+USE_CONTAINER ?= $(if $(CI),0,auto)
+
+ifeq ($(filter $(USE_CONTAINER),auto 1 0),)
+$(error Unsupported USE_CONTAINER=$(USE_CONTAINER). Use auto, 1, or 0)
+endif
+
+ifdef CONTAINER_ENGINE
+ifeq ($(filter $(CONTAINER_ENGINE),docker apple),)
+$(error Unsupported CONTAINER_ENGINE=$(CONTAINER_ENGINE). Use docker or apple)
+endif
+endif
 
 # Reads a key from an optional .env file, stripping CRLF, inline comments, and surrounding quotes.
+ifneq ($(wildcard .env),)
 READ_ENV = $(shell sed -n 's/^$(1)=//p' .env 2>/dev/null | head -1 | tr -d '\r' | sed 's/[[:space:]]*\#.*//; s/^[[:space:]]*//; s/[[:space:]]*$$//; s/^"\(.*\)"$$/\1/; s/^'\''\(.*\)'\''$$/\1/')
+else
+READ_ENV =
+endif
 
 # Optional container development settings. Values may also come from .env (see .env.example).
 ifndef PROJECT_NAME
@@ -30,24 +44,40 @@ endif
 ifndef PYTHON_VERSION
 PYTHON_VERSION := $(or $(call READ_ENV,PYTHON_VERSION),3.12)
 endif
+ifndef CONTAINER_USER
+CONTAINER_USER := $(call READ_ENV,CONTAINER_USER)
+endif
 
 # Container engine: docker or apple (Apple's `container` CLI on macOS).
-# Every container target works the same way on both. With docker, the Makefile uses
-# docker/docker-compose.yml. Apple's CLI has no Compose, so the Makefile runs the
-# same container with the same settings. Override from your environment or per call:
-#
-#   export CONTAINER_ENGINE=apple
-#   make start-dependencies CONTAINER_ENGINE=docker
+# Probe runtimes at most once, and skip probing for bare `make`, `make help`, and USE_CONTAINER=0
+# (unless a container lifecycle target is explicitly requested).
+_CONTAINER_GOALS := list-containers start-dependencies _start-dev stop-dependencies rebuild-dev enter-container show-container-logs
+_NEEDS_PROBE := $(or \
+	$(filter $(_CONTAINER_GOALS),$(MAKECMDGOALS)), \
+	$(and $(filter-out 0,$(USE_CONTAINER)),$(filter-out help,$(MAKECMDGOALS))))
+
+ifneq ($(strip $(_NEEDS_PROBE)),)
+_PROBE := $(shell \
+	if [ "$(CONTAINER_ENGINE)" = "apple" ]; then \
+		container ls -q 2>/dev/null | grep -Fqx '$(PROJECT_NAME)' && echo "apple:1" || echo "apple:0"; \
+	elif [ "$(CONTAINER_ENGINE)" = "docker" ]; then \
+		docker ps --format '{{.Names}}' 2>/dev/null | grep -Fqx '$(PROJECT_NAME)' && echo "docker:1" || echo "docker:0"; \
+	elif out=$$(docker ps --format '{{.Names}}' 2>/dev/null); then \
+		printf '%s\n' "$$out" | grep -Fqx '$(PROJECT_NAME)' && echo "docker:1" || echo "docker:0"; \
+	elif command -v container >/dev/null 2>&1; then \
+		container ls -q 2>/dev/null | grep -Fqx '$(PROJECT_NAME)' && echo "apple:1" || echo "apple:0"; \
+	else \
+		echo "docker:0"; \
+	fi)
 ifndef CONTAINER_ENGINE
-ifeq ($(USE_CONTAINER),0)
-CONTAINER_ENGINE := docker
-else ifeq ($(shell docker info >/dev/null 2>&1 && echo yes),yes)
-CONTAINER_ENGINE := docker
-else ifeq ($(shell command -v container >/dev/null 2>&1 && echo yes),yes)
-CONTAINER_ENGINE := apple
+CONTAINER_ENGINE := $(firstword $(subst :, ,$(_PROBE)))
+endif
+_CONTAINER_IS_UP := $(lastword $(subst :, ,$(_PROBE)))
 else
+ifndef CONTAINER_ENGINE
 CONTAINER_ENGINE := docker
 endif
+_CONTAINER_IS_UP := 0
 endif
 
 ifeq ($(CONTAINER_ENGINE),apple)
@@ -56,17 +86,18 @@ CONTAINER_CLI := container
 LIST_RUNNING := container ls -q
 # Lean 4 compilation needs more than Apple container CLI's 1 GiB default.
 CONTAINER_MEMORY ?= 4G
-else ifeq ($(CONTAINER_ENGINE),docker)
+else
 CONTAINER_CLI := docker
 LIST_RUNNING := docker ps --format '{{.Names}}'
-else
-$(error Unsupported CONTAINER_ENGINE=$(CONTAINER_ENGINE). Use docker or apple)
 endif
+
+# Run inside the container as the invoking host user (override with CONTAINER_USER=0:0 on rootless Podman).
+_EXEC_USER = $(if $(CONTAINER_USER),$(CONTAINER_USER),$$(id -u):$$(id -g))
 
 # Development image and port, as docker/docker-compose.yml names them.
 DEV_IMAGE := $(PROJECT_NAME)-dev:latest
 APP_PORT  := 8000
-COMPOSE   := PROJECT_NAME=$(PROJECT_NAME) PORT=$(PORT) PYTHON_VERSION=$(PYTHON_VERSION) docker compose -p $(PROJECT_NAME) -f docker/docker-compose.yml
+COMPOSE   := CONTAINER_USER="$(_EXEC_USER)" PROJECT_NAME="$(PROJECT_NAME)" PORT="$(PORT)" PYTHON_VERSION="$(PYTHON_VERSION)" docker compose -p "$(PROJECT_NAME)" -f docker/docker-compose.yml
 
 define ANNOUNCEMENT
 	@printf '\n \033[92m*** %s ***\033[0m\n\n' '$1'
@@ -112,7 +143,7 @@ endef
 
 # Exact container name match: a prefix match would also catch other projects' containers.
 define CONTAINER_RUNNING
-$(LIST_RUNNING) 2>/dev/null | grep -qx '$(PROJECT_NAME)'
+$(LIST_RUNNING) 2>/dev/null | grep -Fqx '$(PROJECT_NAME)'
 endef
 
 # Fails with a clear message when the development container is not running.
@@ -122,43 +153,67 @@ define REQUIRE_UP
 		echo "$(PROJECT_NAME) is not running. Run: make start-dependencies"; exit 1; }
 endef
 
-# Allocates a TTY only when both stdin and stdout are terminals, and forwards PORTAL_SITE_URL if set.
+# Allocates a TTY only when both stdin and stdout are terminals, runs as the invoking user,
+# and forwards all non-empty PTLAW_* and PORTAL_SITE_URL environment variables.
 define _EXEC_CMD
 set --; \
 [ -t 0 ] && [ -t 1 ] && set -- "$$@" -it || set -- "$$@" -i; \
-[ -n "$$PORTAL_SITE_URL" ] && set -- "$$@" -e "PORTAL_SITE_URL=$$PORTAL_SITE_URL"; \
+set -- "$$@" --user "$(_EXEC_USER)"; \
+for _v in $$(env | awk -F= '/^(PTLAW_[A-Za-z0-9_]*|PORTAL_SITE_URL)=/ {print $$1}'); do \
+	eval "_val=\$$$$_v"; \
+	[ -n "$$_val" ] && set -- "$$@" -e "$$_v=$$_val"; \
+done; \
 $(CONTAINER_CLI) exec "$$@" $1 $2
 endef
 
 define CONTAINER_EXEC
+	@printf '%s\n' '$(subst ','\'',$2)'
 	@$(call _EXEC_CMD,$1,bash -c '$(subst ','\'',$2)')
 endef
 
-# Runs a command inside the development container when opted in, else directly on the host.
+# Runs a command inside the development container when opted in, else directly on the host
+# (preserving Make's normal command echoing when running on the host).
+_LIFECYCLE_IN_GOALS := $(filter start-dependencies _start-dev stop-dependencies,$(MAKECMDGOALS))
 ifeq ($(USE_CONTAINER),0)
 define RUN
 	$1
 endef
 else ifeq ($(USE_CONTAINER),1)
+ifeq ($(and $(filter 1,$(_CONTAINER_IS_UP)),$(if $(_LIFECYCLE_IN_GOALS),,1)),1)
+define RUN
+	$(call CONTAINER_EXEC,$(PROJECT_NAME),$1)
+endef
+else
 define RUN
 	$(REQUIRE_UP)
 	$(call CONTAINER_EXEC,$(PROJECT_NAME),$1)
 endef
-else ifeq ($(USE_CONTAINER),auto)
+endif
+else ifneq ($(_LIFECYCLE_IN_GOALS),)
 define RUN
 	@if $(CONTAINER_RUNNING); then \
+		printf '%s\n' '$(subst ','\'',$1)'; \
 		$(call _EXEC_CMD,$(PROJECT_NAME),bash -c '$(subst ','\'',$1)'); \
 	else \
+		printf '%s\n' '$(subst ','\'',$1)'; \
 		$1; \
 	fi
 endef
+else ifeq ($(_CONTAINER_IS_UP),1)
+define RUN
+	$(call CONTAINER_EXEC,$(PROJECT_NAME),$1)
+endef
 else
-$(error Unsupported USE_CONTAINER=$(USE_CONTAINER). Use auto, 1, or 0)
+define RUN
+	$1
+endef
 endif
 
 help: ### Prints the available commands. A command needs a comment with three cardinals after its name.
 	@awk -F ':.*###' '$$0 ~ FS {printf "%22s%s\n", $$1 ":", $$2;}' \
 		$(MAKEFILE_LIST) | grep -v '@awk' | sort -b
+	@echo ""
+	@echo "AS_OF=YYYY-MM-DD selects the snapshot date (default $(AS_OF))."
 
 list-containers: ### Lists the project containers that are running
 	$(call VALIDATE_CONTAINER_ENGINE)
@@ -189,6 +244,7 @@ else
 	@$(CONTAINER_CLI) rm -f $(PROJECT_NAME) >/dev/null 2>&1 || true
 	@$(CONTAINER_CLI) run -d \
 		--name $(PROJECT_NAME) \
+		--user "$(_EXEC_USER)" \
 		-v "$(CURDIR):/usr/src/app" \
 		-w /usr/src/app \
 		-p 127.0.0.1:$(PORT):$(APP_PORT) \

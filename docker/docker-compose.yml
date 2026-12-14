@@ -8,6 +8,7 @@ services:
         PYTHON_VERSION: ${PYTHON_VERSION:-3.12}
     image: ${PROJECT_NAME:-portugalean}-dev:latest
     container_name: ${PROJECT_NAME:-portugalean}
+    user: "${CONTAINER_USER:-1000:1000}"
     init: true
     ports:
       # Local preview server (`python3 -m http.server -d build/site --bind 0.0.0.0 8000`).

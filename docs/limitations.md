@@ -67,7 +67,7 @@ What the results do not show, and what a reader should check before relying on t
   chapters, sections and annexes are not resolved.
 - **2,138 references are `unsupported`**: 1,566 sit inside quoted amending text and 572 are
   open sets or plural relative forms. They are not analysed.
-- **807 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
+- **811 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
   defects.
 - **A reference that resolves is not thereby correct.** A citation of artigo 12.º where
   artigo 13.º was meant passes. Structural analysis cannot see that.

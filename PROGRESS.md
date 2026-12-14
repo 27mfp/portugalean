@@ -25,9 +25,9 @@ From `reports/2026-12-10/report.json`.
 |---|---:|
 | Instruments / provisions / articles | 9 / 28,467 / 6,065 |
 | References | 12,812 |
-| resolved | 9,406 |
+| resolved | 9,402 |
 | unsupported | 2,138 |
-| ambiguous | 807 |
+| ambiguous | 811 |
 | external_named / not_ingested / eu | 235 / 88 / 18 |
 | historical | 86 |
 | resolved_revoked | 25 |
@@ -51,10 +51,10 @@ candidates are those of the nine codes.
 |---|---:|
 | Instruments / provisions / articles | 6,068 / 1,094,953 / 187,457 |
 | References | 404,730 |
-| resolved | 224,918 |
+| resolved | 224,914 |
 | unsupported | 70,164 |
 | historical | 48,407 |
-| ambiguous | 32,579 |
+| ambiguous | 32,583 |
 | external_named / not_ingested / eu | 13,238 / 6,921 / 5,139 |
 | resolved_revoked | 1,837 |
 | target_missing | 792 |
@@ -197,6 +197,12 @@ the neighbouring-reference query.
   were `ambiguous`, cited by a budget and repealed by an act that says how references to it
   are read, are now `historical`. The contributor read the references the rule moved, and
   so did the project. The nine codes did not change.
+- "Na parte em que remete para" no longer ends a list of articles. In "nos artigos 262.º,
+  264.º, na parte em que remete para o artigo 262.º, e 267.º, na parte em que remete para os
+  artigos 262.º e 264.º do Código Penal" (Código de Processo Penal, art. 187.º, n.º 2,
+  alínea e)) the first members were read as the CPP's own articles and linked there; they are
+  now `ambiguous`, as in any list that ends in a named act. The portal's author found it
+  (0xNuno, #3). Over the whole corpus these four references are the only ones that moved.
 - The whole-act rule follows DRE's date for the repeal. Decreto-Lei n.º 166/2026 and Portaria
   n.º 394/2026/1 say their effects begin on 31 December 2026, and DRE dates the repeals they
   make in August. The citing acts are on their way out either way; the note on the

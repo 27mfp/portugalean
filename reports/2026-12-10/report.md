@@ -13,10 +13,10 @@ Source: Diário da República Eletrónico (diariodarepublica.pt), Legislação C
 | Provisions (articles, números, alíneas, subalíneas, containers) | 28,467 |
 | Articles | 6,065 |
 | References extracted | 12,812 |
-| Resolved to a provision in force | 9,406 |
+| Resolved to a provision in force | 9,402 |
 | Resolved to a repealed provision | 25 |
 | Target does not exist | 8 |
-| Ambiguous | 807 |
+| Ambiguous | 811 |
 | Unresolved (other instruments, EU law, unsupported patterns) | 2,480 |
 | Historical (the citing article is itself repealed, the clause amends or repeals what it cites, or it cites a wording in time) | 86 |
 | Defect candidates | 33 |
@@ -30,7 +30,7 @@ Findings by classification:
 | Classification | Count |
 |---|---:|
 | unsupported pattern | 2,138 |
-| ambiguous reference | 807 |
+| ambiguous reference | 811 |
 | external reference | 253 |
 | missing source data | 89 |
 | valid historical reference | 86 |
@@ -47,7 +47,7 @@ Findings by classification:
 | [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675) | 167 | 1,471 | 1,697 | 894 | 1,423 |
 | [Código Penal - CP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675) | 445 | 2,281 | 1,012 | 880 | 2,178 |
 | [Código de Processo Civil - CPC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575) | 1,155 | 5,145 | 1,615 | 1,465 | 4,924 |
-| [Código de Processo Penal - CPP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075) | 581 | 3,299 | 1,270 | 1,124 | 3,181 |
+| [Código de Processo Penal - CPP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075) | 581 | 3,299 | 1,270 | 1,120 | 3,181 |
 | [Constituição da República Portuguesa - CRP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-aprovacao-constituicao/1976-34520775) | 296 | 1,565 | 217 | 191 | 1,514 |
 | [Código do Trabalho - CT](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475) | 615 | 4,157 | 1,916 | 1,670 | 4,005 |
 
@@ -493,7 +493,7 @@ Data anomalies in the source (not defects of the law):
 
 Circular references: 90 pairs of articles cite each other and the largest strongly connected component of the article graph has 92 articles. Mutual citation is ordinary drafting; these are measurements, not defects.
 
-References affected by amendments: 1,559 resolved references point at an article whose current wording is newer than the citing article's. Most are harmless; they are the place to look for citations that still resolve but no longer mean what they did.
+References affected by amendments: 1,558 resolved references point at an article whose current wording is newer than the citing article's. Most are harmless; they are the place to look for citations that still resolve but no longer mean what they did.
 
 Repeals already published: 0 resolved references point at a provision that is in force on 2026-12-10 and whose repeal takes effect later. They are right today and will cite a repealed provision from that day on.
 

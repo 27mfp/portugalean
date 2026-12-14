@@ -247,7 +247,7 @@ Other analyses in the report:
 - **Circular references**: strongly connected components of the article graph. Reported as
   measurements; mutual citation is ordinary drafting.
 - **References affected by amendments**: resolved references whose target article has a
-  newer wording than the citing article (1,559 in the current run). A review queue, not a
+  newer wording than the citing article (1,558 in the current run). A review queue, not a
   list of defects.
 
 ## 4. Cross-check against the acts as published

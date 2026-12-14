@@ -446,6 +446,10 @@ _COMMA = re.compile(r"\s*,\s*")
 # Strictly "da": "n.º 1, na alínea a) do n.º 2" is a número followed by a new chain.
 _ITEM_OF = re.compile(r"\s+d[ao]\s+(?:(?:presente|mesm[oa]|referid[oa]|citad[oa])\s+)?|\s+(?:desta|dessa|daquela)\s+", re.IGNORECASE)
 _PART = re.compile(r"\b(?:primeira|segunda|terceira|última)\s+parte\s+d[oa]s?\b", re.IGNORECASE)
+# "nos artigos 262.º, 264.º, na parte em que remete para o artigo 262.º, e 267.º, na parte em que
+# remete para os artigos 262.º e 264.º do Código Penal" (Código de Processo Penal, art. 187.º,
+# n.º 2, alínea e)): the qualifier does not end the list, and the act named at its end may own it all.
+_INSOFAR = re.compile(r"\bna\s+parte\s+em\s+que\s+remetem?\s+para\b", re.IGNORECASE)
 # What can own a provision: an instrument word, an acronym ("do RERE", "da LGT"), or a name
 # ("n.º 5 do artigo 3.º da Orgânica da AIMA, I. P.", Decreto Regulamentar n.º 84/2007, art. 51.º;
 # "regra n.º 10 do Regulamento Internacional para Evitar Abalroamentos no Mar", Decreto-Lei
@@ -604,7 +608,7 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
     # directly joined to a following chain that goes further up, may share its head.
     for current, following in zip(citations, citations[1:]):
         # "... e na segunda parte da alínea d) ...": the qualifier does not break the list.
-        between = _PART.sub(" ", text[current.end : following.start])
+        between = _INSOFAR.sub(" ", _PART.sub(" ", text[current.end : following.start]))
         if len(between) <= 24 and _COORD.fullmatch(between):
             current.coordinated_with_next = True
             goes_higher = LEVELS.get(following.highest(), 3) > LEVELS.get(current.highest(), 3)

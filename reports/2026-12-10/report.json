@@ -7,16 +7,16 @@
   "provisions": 28467,
   "articles": 6065,
   "references": 12812,
-  "resolved": 9406,
+  "resolved": 9402,
   "resolved_to_a_repealed_or_suspended_provision": 25,
   "target_missing": 8,
-  "ambiguous": 807,
+  "ambiguous": 811,
   "unresolved": 2480,
   "historical": 86,
   "by_status": {
-   "resolved": 9406,
+   "resolved": 9402,
    "unsupported": 2138,
-   "ambiguous": 807,
+   "ambiguous": 811,
    "external_named": 235,
    "not_ingested": 88,
    "historical": 86,
@@ -27,7 +27,7 @@
   },
   "findings_by_classification": {
    "unsupported_pattern": 2138,
-   "ambiguous_reference": 807,
+   "ambiguous_reference": 811,
    "external_reference": 253,
    "missing_source_data": 89,
    "valid_historical_reference": 86,
@@ -52,7 +52,7 @@
   },
   "verified_structural_defects": 23,
   "mechanically_verified_findings": 32,
-  "resolved_references_whose_target_article_changed_after_the_citing_article": 1559,
+  "resolved_references_whose_target_article_changed_after_the_citing_article": 1558,
   "resolved_references_to_a_provision_whose_repeal_is_published": 0
  },
  "coverage": {
@@ -206,11 +206,11 @@
     "articles": 581,
     "articles_in_force": 564,
     "references": 1270,
-    "resolved": 1124,
+    "resolved": 1120,
     "lean": {
      "namespace": "PtLaw.Data.Cpp",
      "provisions_encoded": 3181,
-     "references_checked": 1098,
+     "references_checked": 1094,
      "theorems": 10
     }
    },
@@ -281,7 +281,7 @@
     "uid": "e8237bdedc"
    }
   ],
-  "manifest_sha256": "6361b71615a44446d52bb456b21dfc87bf74afa31b468705a91f7ec234712a1d"
+  "manifest_sha256": "7bf4ebd89aa421d7ad28194b1d0505d6320c9bb03700f46a8faba822c9102279"
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",
@@ -318,7 +318,7 @@
  },
  "graph": {
   "articles_with_outgoing_references": 1995,
-  "article_to_article_edges": 3998,
+  "article_to_article_edges": 3995,
   "mutual_pairs": 90,
   "mutual_pairs_sample": [
    [

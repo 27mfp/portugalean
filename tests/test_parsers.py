@@ -108,6 +108,14 @@ class Citations(unittest.TestCase):
         self.assertEqual([shape(c) for c in citations], [{"numero": ["2"], "alinea": ["e"]}, {"artigo": ["1097"], "numero": ["3"]}])
         self.assertTrue(citations[0].shares_head_with_next)
 
+    def test_qualifier_does_not_end_a_list(self):
+        # Código de Processo Penal, art. 187.º, n.º 2, alínea e): the list goes on past "na parte
+        # em que remete para", and the Código Penal named at its end may own every member.
+        text = "prevista nos artigos 262.º, 264.º, na parte em que remete para o artigo 262.º, e 267.º, na parte em que remete para os artigos 262.º e 264.º do Código Penal, bem como"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual([c.coordinated_with_next for c in citations], [True, True, False])
+        self.assertEqual([c.inst is not None for c in citations], [False, False, True])
+
     def test_owner_named_after_the_citation(self):
         def tails(text):
             return [citation.tail for citation in build_citations(text, tokenize(text))]

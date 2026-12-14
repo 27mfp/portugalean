@@ -27,8 +27,8 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Instruments | 9 (Constituição, Código Civil, Código Penal, Código do Trabalho, CPC, CPP, CIRS, CIRC, CIVA) |
 | Provisions | 28,467 |
 | References extracted | 12,812 |
-| Resolved to a provision in force | 9,406 |
-| Ambiguous | 807 |
+| Resolved to a provision in force | 9,402 |
+| Ambiguous | 811 |
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 33 |
@@ -63,7 +63,7 @@ this output; an AI agent read three samples of it. It is published so that it ca
 | Instruments | 6,068 |
 | Provisions | 1,094,953 |
 | References extracted | 404,730 |
-| Resolved to a provision in force | 224,918 |
+| Resolved to a provision in force | 224,914 |
 | Theorems checked by the Lean kernel | 51,059 |
 | Defect candidates | 2,629 |
 | of which the citing words were found in an act as published | 2,238 |

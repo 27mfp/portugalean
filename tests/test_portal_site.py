@@ -109,8 +109,8 @@ class Site(unittest.TestCase):
 
     def test_lean_line_claims_no_approval(self):
         # It says what the data hold, never that a citation is right or a norm in force:
-        # the kernel checks consistency, not the reading (CPP 187.º, n.º 2, e) links CPP
-        # articles where the sentence means the Código Penal's).
+        # the kernel checks consistency, not the reading (CPP 187.º, n.º 2, e) linked CPP
+        # articles where the sentence means the Código Penal's, until the parser was fixed).
         line = lean_line(self.read("cc/1937.html"))
         self.assertIn("com o estado que a página indica", line)
         self.assertIn("repealed_", self.read("cc/1937.html"))

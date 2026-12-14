@@ -64,24 +64,24 @@ this output; an AI agent read three samples of it. It is published so that it ca
 | Provisions | 1,094,953 |
 | References extracted | 404,730 |
 | Resolved to a provision in force | 224,918 |
-| Theorems checked by the Lean kernel | 51,084 |
-| Defect candidates | 2,654 |
-| of which the citing words were found in an act as published | 2,261 |
-| of which read by anyone | the 33 above, and 402 by an AI agent |
+| Theorems checked by the Lean kernel | 51,059 |
+| Defect candidates | 2,629 |
+| of which the citing words were found in an act as published | 2,238 |
+| of which read by anyone | the 33 above, and 397 by an AI agent |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and
 rejected 196. In the two larger samples, each 200 drawn from the whole board as it stood,
 80 and then 98 were rejected: between two candidates in five and one in two. The readings
-of the 402 that are still on the board:
+of the 397 that are still on the board:
 
 | Kind of candidate | On the board | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|---:|
 | Cites a provision that does not exist | 792 | 130 | 76 | 3 | 51 |
-| Cites a repealed provision | 1,156 | 168 | 62 | 46 | 60 |
-| Cites an act with no article left in force | 706 | 104 | 46 | 21 | 37 |
+| Cites a repealed provision | 1,149 | 168 | 62 | 46 | 60 |
+| Cites an act with no article left in force | 688 | 99 | 46 | 21 | 32 |
 
-The other 48 rejected were false alarms of kinds the program now recognises, and are no
+The other 53 rejected were false alarms of kinds the program now recognises, and are no
 longer on the board. Those that remain are mostly provisions that did their work once or
 were made for one occasion, errors of DRE's consolidated text (an act repealed as a whole
 with articles left in force, an amendment or a rectification never entered), which are not

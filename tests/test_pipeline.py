@@ -572,11 +572,42 @@ class NotTodaysText(unittest.TestCase):
         corpus = SimpleNamespace(
             prov={"art-34/n-2": {"repealed_on": None, "article_id": "art-34"}, "art-35": {"repealed_on": "2019-01-01", "article_id": None}, "art-36/n-7": {"repealed_on": None, "article_id": "art-36"}},
             first_changed={"art-34": "2019-01-01"},
+            first_repealed={},
         )
         self.assertEqual(Corpus.in_force_until(corpus, "art-34/n-2"), ("2019-01-01", False))
         self.assertEqual(Corpus.in_force_until(corpus, "art-35"), ("2019-01-01", True))
         # An article with a note that has no date says nothing.
         self.assertEqual(Corpus.in_force_until(corpus, "art-36/n-7"), ("", False))
+
+    def test_article_repealed_twice(self):
+        from types import SimpleNamespace
+
+        # Lei n.º 53/2006, artigo 32.º: repealed by Lei n.º 64-B/2011 from 2012-01-01 and again,
+        # with the whole law, by Lei n.º 80/2013 from 2013-12-01, which is the day DRE gives.
+        # Artigo 31.º has the second note alone.
+        corpus = SimpleNamespace(
+            prov={
+                "art-32/n-5": {"repealed_on": "2013-12-01", "article_id": "art-32"}, "art-32": {"repealed_on": "2013-12-01", "article_id": None}, "art-31/n-3": {"repealed_on": "2013-12-01", "article_id": "art-31"},
+                "ebf-41": {"repealed_on": "2014-11-05", "article_id": None}, "ebf-41/n-3": {"repealed_on": "2014-11-05", "article_id": "ebf-41"}, "art-9": {"repealed_on": "2000-01-01", "article_id": None},
+            },
+            first_changed={"art-32": "2008-02-21"},
+            first_repealed={"art-32": ("2012-01-01", "2012-01-01"), "ebf-41": ("2014-11-05", "2007-01-01"), "art-9": ("2000-01-01", "1998-08-16")},
+        )
+        self.assertEqual(Corpus.in_force_until(corpus, "art-32/n-5"), ("2012-01-01", False))
+        self.assertEqual(Corpus.in_force_until(corpus, "art-32"), ("2012-01-01", False))
+        self.assertEqual(Corpus.in_force_until(corpus, "art-31/n-3"), ("2013-12-01", True))
+        # Estatuto dos Benefícios Fiscais, artigo 41.º: a repeal note of 2007 (Lei n.º 53-A/2006),
+        # changed until 2014 and repealed that year by Decreto-Lei n.º 162/2014. The article stood
+        # until then; a número of it may have gone in 2007.
+        self.assertEqual(Corpus.in_force_until(corpus, "ebf-41"), ("2014-11-05", True))
+        self.assertEqual(Corpus.in_force_until(corpus, "ebf-41/n-3"), ("2007-01-01", False))
+        # Decreto-Lei n.º 325/93, artigo 9.º: repealed and put back on 1998-08-16, repealed in 2000.
+        self.assertEqual(Corpus.in_force_until(corpus, "art-9"), ("2000-01-01", True))
+        # Lei n.º 66-B/2012, art. 34.º, the budget for 2013, cites artigo 32.º a year after that
+        # first repeal: still a candidate. Its citation of artigo 31.º is spent.
+        budget = {"name": "Orçamento do Estado para 2013", "publication_date": "2012-12-31", "as_of": "2026-12-10"}
+        self.assertEqual(_spent_budget(budget, *Corpus.in_force_until(corpus, "art-32/n-5")), "")
+        self.assertIn("its year is over", _spent_budget(budget, *Corpus.in_force_until(corpus, "art-31/n-3")))
 
     def test_act_repealed_as_a_whole_with_an_article_left_in_force(self):
         from types import SimpleNamespace

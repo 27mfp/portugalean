@@ -348,6 +348,17 @@ class Corpus:
         self.newest_note = {row["provision_id"]: row for row in conn.execute("SELECT provision_id, action, amending_url, amending_title, effective_date FROM amendment WHERE seq = 0")}
         self.first_changed = {row[0]: row[1] for row in conn.execute("SELECT provision_id, min(effective_date) FROM amendment GROUP BY provision_id HAVING count(*) = count(effective_date)")}
         self.added_on = {row[0]: row[1] for row in conn.execute("SELECT provision_id, min(effective_date) FROM amendment WHERE action = 'aditado' AND effective_date IS NOT NULL GROUP BY provision_id")}
+        # Articles with repeal notes on more than one day: the first day of the newest run of
+        # repeal notes, and the first day of any repeal note ("" when one of them has no day).
+        self.first_repealed: dict[str, tuple[str, str]] = {}
+        notes: dict[str, list] = {}
+        for row in conn.execute("SELECT provision_id, action, effective_date FROM amendment WHERE action != 'retificado' ORDER BY provision_id, seq"):
+            notes.setdefault(row[0], []).append((row[1], row[2]))
+        for article, newest_first in notes.items():
+            days = [day for action, day in newest_first if action == "revogado"]
+            if len(set(days)) > 1:
+                run = days[: next((i for i, (action, _) in enumerate(newest_first) if action != "revogado"), len(newest_first))]
+                self.first_repealed[article] = tuple("" if None in some or not some else min(some) for some in (run, days))
         self._repealed_whole: dict[str, str] = {}
         for row in conn.execute("SELECT provision_id, amending_url FROM amendment WHERE action = 'revogado' ORDER BY provision_id, seq DESC"):
             self.redirected[row["provision_id"]] = redirecting.get(row["amending_url"], "")  # the newest note is the first
@@ -405,11 +416,26 @@ class Corpus:
         whether the day is DRE's own. DRE dates the repeal of an article; a número it shows as
         "(Revogado)" inside an article that stands has no date, and can only have been repealed
         by an act that changed the article: n.º 2 of artigo 34.º of Lei n.º 73/2013, whose only
-        note is of Lei n.º 51/2018, with effect from 2019-01-01."""
+        note is of Lei n.º 51/2018, with effect from 2019-01-01.
+
+        DRE's day is that of the last repeal. An article with repeal notes on two days was
+        repealed twice, or in parts, and what is cited may have gone on the first: artigo 32.º of
+        Lei n.º 53/2006, repealed by Lei n.º 64-B/2011 (art. 38.º, n.º 3) from 2012-01-01 and
+        again, with the whole law, by Lei n.º 80/2013 from 2013-12-01. "Previstas nos n.os 5 e 12
+        do artigo 32.º da Lei n.º 53/2006" (Lei n.º 66-B/2012, art. 34.º, of 31 December 2012)
+        was written after the first. The day is then the first on which it may have gone, and
+        not DRE's. For a part of the article that is the first repeal note of all. The article
+        itself stood for as long as it was still changed or put back: artigo 41.º of the Estatuto
+        dos Benefícios Fiscais, with a repeal note of 2007, changed until 2014 and repealed that
+        year; artigo 9.º of Decreto-Lei n.º 325/93, repealed and put back on the same day of
+        1998 (Decretos-Leis n.os 249/98 and 363-A/98) and repealed in 2000."""
         prov = self.prov[provision_id]
+        article = prov["article_id"] or provision_id
         if prov["repealed_on"]:
-            return prov["repealed_on"], True
-        return self.first_changed.get(prov["article_id"] or provision_id) or "", False
+            last_run, any_repeal = self.first_repealed.get(article, (prov["repealed_on"],) * 2)
+            first = last_run if provision_id == article else any_repeal
+            return (first, False) if first < prov["repealed_on"] else (prov["repealed_on"], True)
+        return self.first_changed.get(article) or "", False
 
     def repealed_as_a_whole_by(self, inst: dict) -> str:
         """The act that, by DRE's notes, repealed the instrument as a whole: every article that
@@ -774,7 +800,7 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
         if _EMERGENCY_DECREE.search(ctx.inst["sumario"] or "") and until and ctx.inst["publication_date"]:
             # Thirty days, not fifteen: the decree may come out before the period it regulates begins.
             if until > (date.fromisoformat(ctx.inst["publication_date"]) + timedelta(days=30)).isoformat():
-                return "a decree for one period of state of emergency, citing what " + (f"stayed in force until {until}" if dated else f"no act changed before {until}")
+                return "a decree for one period of state of emergency, citing what " + (f"stayed in force until {until}" if dated else f"no act repealed before {until}")
     if target.status == M.RESOLVED_REVOKED and ctx.inst["publication_date"]:
         limit = _OWN_DEADLINE.search(ctx.text, lo, hi)
         until, dated = ctx.corpus.in_force_until(target.target_id)
@@ -783,7 +809,7 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
             number = _SMALL_NUMBER.get(limit.group(1).lower()) or int(limit.group(1))
             days = number * {"d": 1, "m": 31, "a": 366}[limit.group(2)[0].lower()] + 366
             if until > (date.fromisoformat(ctx.inst["publication_date"]) + timedelta(days=days)).isoformat():
-                return "a time limit counted from this act's own publication, which ran before what it cites was " + (f"repealed on {until}" if dated else f"changed by any act ({until})")
+                return "a time limit counted from this act's own publication, which ran before what it cites was " + (f"repealed on {until}" if dated else f"repealed by any act ({until})")
         # The act that repeals a provision and cites it in another of its articles does so
         # knowingly: "mantêm-se as previstas nos artigos 18.º e 20.º do Decreto-Lei n.º 73/2013"
         # (Decreto-Lei n.º 45/2019, art. 38.º, n.º 2, whose art. 41.º repeals that decree "sem
@@ -809,11 +835,12 @@ def _spent_budget(inst: dict, until: str, dated: bool, *, added_on: str = "") ->
     "Durante o ano de 2011"), which Decreto-Lei n.º 114/2011 repealed in November 2011.
     A provision repealed before the citing article existed stays a candidate: "O disposto nos
     n.os 8 a 10 do artigo 32.º da Lei n.º 53/2006" (Lei n.º 83-C/2013, art. 38.º, the budget for
-    2014, of 31 December 2013) cites what was repealed on 1 December 2013; and "n.º 7 do artigo
-    16.º da Lei n.º 63-A/2008" (Lei n.º 82-B/2014, art. 259.º-A, added by Lei n.º 159-E/2015
-    with effect from 31 December 2015) cites what Lei n.º 23-A/2015 had already repealed on
-    31 March 2015. So does any citation in a budget whose year has not ended. An undated `until`
-    is a day before which the provision was not repealed, so it is compared the same way."""
+    2014, of 31 December 2013) cites what Lei n.º 64-B/2011 had repealed two years before; and
+    "n.º 7 do artigo 16.º da Lei n.º 63-A/2008" (Lei n.º 82-B/2014, art. 259.º-A, added by Lei
+    n.º 159-E/2015 with effect from 31 December 2015) cites what Lei n.º 23-A/2015 had already
+    repealed on 31 March 2015. So does any citation in a budget whose year has not ended. An
+    undated `until` is a day before which the provision was not repealed, so it is compared the
+    same way."""
     budget = _BUDGET_YEAR.search(inst["name"] or "")
     if not budget or not until:
         return ""
@@ -821,10 +848,10 @@ def _spent_budget(inst: dict, until: str, dated: bool, *, added_on: str = "") ->
         return ""
     year_end = f"{budget.group(1)}-12-31"
     if until > year_end:
-        return f"the budget of {budget.group(1)}, citing what " + (f"stayed in force until {until}" if dated else f"no act changed before {until}")
+        return f"the budget of {budget.group(1)}, citing what " + (f"stayed in force until {until}" if dated else f"no act repealed before {until}")
     published = inst["publication_date"] or ""
     if published and until > published and (inst["as_of"] or "") > year_end:
-        return f"the budget of {budget.group(1)}, published on {published}, citing what " + (f"was repealed on {until}" if dated else f"no act changed before {until}") + ", and its year is over"
+        return f"the budget of {budget.group(1)}, published on {published}, citing what " + (f"was repealed on {until}" if dated else f"no act repealed before {until}") + ", and its year is over"
     return ""
 
 

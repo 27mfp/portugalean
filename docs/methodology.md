@@ -102,7 +102,14 @@ Rules that keep false positives out, each found by reading real cases:
   is `historical`. DRE gives a número or an alínea no date of repeal. Where the article has
   one, that is the day; where it has none, the unit stood at least until the first act that
   changed the article took effect: n.º 2 of artigo 34.º of Lei n.º 73/2013, cited by the
-  budgets of 2015 to 2018, has one note, of Lei n.º 51/2018, in force from 2019.
+  budgets of 2015 to 2018, has one note, of Lei n.º 51/2018, in force from 2019. DRE's day
+  is that of the last repeal. An article it notes as repealed on two days was repealed
+  twice, or in parts, and the day is then the first on which what is cited may have gone:
+  the first repeal note for a part of the article; for the article itself, the first of the
+  repeal notes that nothing follows but other repeals. Artigo 32.º of Lei n.º 53/2006 was
+  repealed by Lei n.º 64-B/2011 from 2012 and again, with the whole law, by Lei
+  n.º 80/2013; the budget for 2013 (Lei n.º 66-B/2012, art. 34.º) cites it after the first
+  and stays a candidate.
 - **A time limit counted from the act itself orders something once.** `As portarias referidas
   no artigo 16.º, no n.º 4 do artigo 47.º [...] são publicadas no prazo de 60 dias após a
   publicação da presente lei` (Lei n.º 52/2008, art. 184.º, n.º 3; Lei n.º 62/2013 repealed
@@ -273,7 +280,7 @@ an AI agent, not a lawyer**, and each record says so. The verdict table is in
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,261 of the 2,654 on the board. Nobody has read that evidence, except for three
+were found: 2,238 of the 2,629 on the board. Nobody has read that evidence, except for three
 samples, 450 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 

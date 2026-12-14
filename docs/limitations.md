@@ -97,13 +97,13 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,654 candidates, 33 have the
-  project's review and 402 a contributed reading by an AI agent. Twice, 200 were drawn from
+- **Most of it was not read, and none of it by a lawyer.** Of 2,629 candidates, 33 have the
+  project's review and 397 a contributed reading by an AI agent. Twice, 200 were drawn from
   the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31 uncertain and
   80 rejected; of the second, 70, 32 and 98. Between two candidates in five and one in two
-  were false alarms, and the rules written since remove 39 of those 178. Among the readings
+  were false alarms, and the rules written since remove 44 of those 178. Among the readings
   on the board, 76 of 130 missing targets are confirmed, 62 of 168 repealed targets and 46
-  of 104 targets in an act with no article in force. A confirmed reading says that the acts
+  of 99 targets in an act with no article in force. A confirmed reading says that the acts
   as published show what the program says, not that a lawyer would call it a defect.
 - **A reading is only as good as the acts its reader opened.** Readings that called a
   citation of Lei n.º 67/98 left behind were published before anyone had opened Lei
@@ -155,8 +155,14 @@ nine codes applies there, and more:
   as a whole, the day is the one DRE gives the repeal. Decreto-Lei n.º 166/2026 and Portaria
   n.º 394/2026/1 say their effects begin on 31 December 2026, after the snapshot, and DRE
   dates their repeals in August. The references concerned are not candidates either way.
-- **The cross-check found the citing words in an act as published for 2,261 candidates.**
-  For the other 393 the acts named in DRE's amendment notes do not print the sentence as the
+- **The day of a repeal is DRE's, and DRE dates articles.** A número or an alínea of a
+  repealed article carries the article's day. Where the article has repeal notes on two
+  days the first is used (docs/methodology.md). Where a número was repealed by an act that
+  DRE notes as a change of the article, before the article itself went, the day is too
+  late, and a rule that asks whether the cited text was still in force on some day (the
+  budget, a state of emergency, a time limit) may answer yes when it was not.
+- **The cross-check found the citing words in an act as published for 2,238 candidates.**
+  For the other 391 the acts named in DRE's amendment notes do not print the sentence as the
   consolidated text has it; nobody looked further.
 - **The reference sample is 60.** 59 resolved references of 60 point at the provision the
   sentence means. The one that does not is a citation of an EU regulation's article read as
@@ -191,7 +197,7 @@ nine codes applies there, and more:
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
   matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,294
-  provisions, 51,084 theorems, a few minutes); there 67 provisions have a designation the
+  provisions, 51,059 theorems, a few minutes); there 67 provisions have a designation the
   key cannot hold and 133 candidate references have no theorem.
 
 ## The tooling

@@ -53,39 +53,40 @@ candidates are those of the nine codes.
 | References | 404,730 |
 | resolved | 224,918 |
 | unsupported | 70,164 |
-| historical | 48,347 |
-| ambiguous | 32,614 |
+| historical | 48,407 |
+| ambiguous | 32,579 |
 | external_named / not_ingested / eu | 13,238 / 6,921 / 5,139 |
-| resolved_revoked | 1,862 |
+| resolved_revoked | 1,837 |
 | target_missing | 792 |
 | unverifiable_structure | 735 |
-| Defect candidates | 2,654 (23 verified, 2,631 potential; 2,522 with a kernel-checked theorem) |
-| by kind | 792 missing targets, 1,156 repealed targets, 706 targets in an act with no article in force |
-| citing words found in an act as published | 2,261 |
-| Read | 33 by the project's review (the nine codes), 402 contributed readings by an AI agent |
+| Defect candidates | 2,629 (23 verified, 2,606 potential; 2,497 with a kernel-checked theorem) |
+| by kind | 792 missing targets, 1,149 repealed targets, 688 targets in an act with no article in force |
+| citing words found in an act as published | 2,238 |
+| Read | 33 by the project's review (the nine codes), 397 contributed readings by an AI agent |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
-| Lean | 1,035,294 provisions encoded, 51,084 theorems audited, the same three axioms |
+| Lean | 1,035,294 provisions encoded, 51,059 theorems audited, the same three axioms |
 
 The candidates were 4,502 on 2026-12-10, 2,933 after the first sample was read, 2,817
-after the second and 2,654 after the third. They fell as each class of false alarm found by reading was given a rule
-(below); no rule was added without reading the references it moved.
+after the second, 2,654 after the third and 2,629 after a rule that came in a pull request.
+They fell as each class of false alarm found by reading was given a rule (below); no rule
+was added without reading the references it moved.
 
 **The samples.** For each kind, the candidates with the smallest `sha256("reading-1|" + uid)`
 were read against the acts as published. First 50: 20 missing targets, 20 repealed targets,
 10 targets in a repealed act. Then the next 200 that nobody had read, in proportion to the
-kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of the 450, 48
+kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of the 450, 53
 were false alarms of kinds that then became rules, and left the board: 9 of the first
-sample, 23 of the second, 16 of the third. Two confirmed readings of the first sample were
+sample, 25 of the second, 19 of the third. Two confirmed readings of the first sample were
 of a copy, in a republication, of a citation that is a candidate in the act republished;
-they are now recorded there. The 402 readings are in
+they are now recorded there. The 397 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
 | missing target | 130 | 76 | 3 | 51 |
 | repealed target | 168 | 62 | 46 | 60 |
-| target in an act with no article in force | 104 | 46 | 21 | 37 |
+| target in an act with no article in force | 99 | 46 | 21 | 32 |
 
 The second and third samples are the better measure, because each was drawn from the whole
 board as it stood: of the second 200, 89 confirmed, 31 uncertain, 80 rejected; of the third,
@@ -110,11 +111,13 @@ them: 26 are in an act made for one occasion or in a provision that has done its
 are sentences the program misreads, 9 are in a republication annexed to another act, 8 are
 errors of DRE's consolidated text, 5 cite what a repealing act redirects without calling it
 repealed, and 3 cite from an act repealed as a whole. The rules of the third sample removed
-7 of them. Of the third sample's 82 rejected that stay: 37 are in an act made for one
+7 of them. Of the third sample's 82 rejected that stayed then: 37 are in an act made for one
 occasion or in a provision that has done its work, 16 are errors of DRE's consolidated
 text, 9 cite what another act says how to read, 8 cite from an act repealed or replaced as
 a whole that DRE shows in force, 8 are sentences the program misreads, 2 are in a
-republication and 2 cite a repealed provision on purpose. docs/limitations.md describes them.
+republication and 2 cite a repealed provision on purpose. The budget rule that came later
+removed 2 of the second sample's and 3 of the third's, all five in budget acts.
+docs/limitations.md describes those that stay.
 
 Of the first sample's 9 rejected, 6 are errors of DRE's consolidated text: an act repealed
 as a whole whose articles DRE still shows in force (Decreto-Lei n.º 306/2007, Decreto-Lei
@@ -182,6 +185,18 @@ the neighbouring-reference query.
   out of `target_missing`, and none into either. Of the 185 references that moved, 131 are
   in reprints, where each of the 38 pairs of annex and act was checked; the other 54 were
   read. The nine codes did not change.
+- A pull request from outside (antonio-mendes, #2) widened the budget rule: once the
+  budget's year is over, a citation of what was repealed after the budget was published is
+  `historical`, unless the citing article was added to the budget after that repeal (Lei
+  n.º 82-B/2014, art. 259.º-A, added in December 2015, cites what Lei n.º 23-A/2015 had
+  repealed in March, and stays a candidate). Measuring it showed that the day a repeal is
+  dated by was DRE's last: an article with repeal notes on two days is now dated by the
+  first on which what is cited may have gone, which keeps five citations of artigo 32.º of
+  Lei n.º 53/2006 by the budget for 2013 on the board. Together they moved 25 references
+  out of `resolved_revoked`, none into it and none in or out of `target_missing`; 35 that
+  were `ambiguous`, cited by a budget and repealed by an act that says how references to it
+  are read, are now `historical`. The contributor read the references the rule moved, and
+  so did the project. The nine codes did not change.
 - The whole-act rule follows DRE's date for the repeal. Decreto-Lei n.º 166/2026 and Portaria
   n.º 394/2026/1 say their effects begin on 31 December 2026, and DRE dates the repeals they
   make in August. The citing acts are on their way out either way; the note on the
@@ -204,7 +219,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 33 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 2,219 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 2,199 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

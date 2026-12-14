@@ -92,6 +92,25 @@ class Citations(unittest.TestCase):
         (citation,) = build_citations(text, tokenize(text))
         self.assertEqual(text[citation.start : citation.end], "artigo 6.º-ter da Convenção da União de Paris para a Proteção da Propriedade Industrial")
 
+    def test_digit_after_the_letter_belongs_to_the_act_number(self):
+        # Decreto-Lei n.º 116/2008, artigo 27.º. The article and the act both have a suffix.
+        text = "enquanto não entrar em vigor o n.º 2 do artigo 6.º-A do Decreto-Lei n.º 519-F2/79, de 29 de Dezembro, aditado pelo artigo 18.º deste decreto-lei"
+        first, second = build_citations(text, tokenize(text))
+        self.assertEqual(text[first.start : first.end], "n.º 2 do artigo 6.º-A do Decreto-Lei n.º 519-F2/79, de 29 de Dezembro")
+        self.assertEqual(shape(first), {"numero": ["2"], "artigo": ["6-A"]})
+        act = first.inst.inst
+        self.assertEqual((act["type"], act["number"], act["year"]), ("dec-lei", "519-f2", 1979))
+        self.assertEqual(text[second.start : second.end], "artigo 18.º deste decreto-lei")
+
+    def test_partial_act_numbers_are_not_citations(self):
+        # A list of acts can start with a compound number (Decreto-Lei n.º 32/2018, artigo 12.º).
+        self.assertEqual(cite("n.os 519-N1/79 (cria o ramo de clínica geral"), [])
+        # An unknown series must not fall back to the act numbered 203.
+        text = "artigo 8.º da Portaria n.º 203-B/2024/11"
+        (citation,) = build_citations(text, tokenize(text))
+        self.assertIsNone(citation.inst)
+        self.assertTrue(citation.tail)
+
     def test_list_and_range_of_alineas(self):
         found = cite("isentas ao abrigo das alíneas a) a j), p) e q) do n.º 1 do artigo 14.º")[0]
         self.assertEqual((found["artigo"], found["numero"]), (["14"], ["1"]))

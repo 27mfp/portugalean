@@ -43,6 +43,7 @@ from ptlaw.analysis.pipeline import (
     Corpus,
     _Stop,
     _approved_names,
+    _instrument_by_number,
     _kept_apart,
     _name_key,
     _outside_numbering,
@@ -53,6 +54,7 @@ from ptlaw.analysis.pipeline import (
 from ptlaw.ingestion.dre import DreError
 from ptlaw.ingestion.export import download_snapshot, export_snapshot, import_snapshot
 from ptlaw.ingestion.fetch import fetch_all
+from ptlaw.parsers.references import build_citations, tokenize
 from ptlaw.reports.build import build_reports
 from ptlaw.verification.leangen import generate
 from tests.support import AS_OF, FIXTURE, Workspace, quiet
@@ -309,6 +311,46 @@ class Pipeline(unittest.TestCase):
 
 
 class Names(unittest.TestCase):
+    def test_an_explicit_series_selects_only_that_portaria(self):
+        from types import SimpleNamespace
+
+        # Portaria n.º 108/2025/1, artigo 2.º. Add a namesake in the other series.
+        first = {"numero": "328/2024/1", "ano": 2024}
+        second = {"numero": "328/2024/2", "ano": 2024}
+        key = ("port", "328")
+        corpus = SimpleNamespace(by_number={key: [first, second]}, catalog={})
+
+        def resolve(number):
+            text = f"n.º 3 do artigo 3.º da Portaria n.º {number}, de 18 de dezembro"
+            (citation,) = build_citations(text, tokenize(text))
+            self.assertEqual(text[citation.start : citation.end], text)
+            return _instrument_by_number(corpus, citation.inst.inst)
+
+        self.assertEqual(resolve("328/2024/1"), first)
+        self.assertEqual(resolve("328/2024/2"), second)
+        with self.assertRaises(_Stop) as caught:
+            resolve("328/2024")
+        self.assertEqual(caught.exception.status, M.AMBIGUOUS)
+        corpus.by_number[key] = [first]
+        self.assertEqual(resolve("328/2024"), first)
+        with self.assertRaises(_Stop) as caught:
+            resolve("328/2024/2")
+        self.assertEqual(caught.exception.status, M.NOT_INGESTED)
+
+    def test_catalog_hint_must_match_the_region(self):
+        from types import SimpleNamespace
+
+        # Decreto Legislativo Regional n.º 1-A/2020/M, artigo 13.º, n.º 3, cites Madeira.
+        text = "artigo 57.º do Decreto Legislativo Regional n.º 4/2007/M, de 11 de janeiro"
+        (citation,) = build_citations(text, tokenize(text))
+        azores = {"numero": "4/2007/A", "ano": 2007, "tipo": "decreto-legislativo-regional", "key": "2007-1039350185"}
+        key = ("declegreg", "4")
+        corpus = SimpleNamespace(by_number={key: [azores]}, catalog={key: [azores]})
+        with self.assertRaises(_Stop) as caught:
+            _instrument_by_number(corpus, citation.inst.inst)
+        self.assertEqual(caught.exception.status, M.NOT_INGESTED)
+        self.assertNotIn(azores["key"], caught.exception.note)
+
     def test_name_under_which_an_act_approves_its_code(self):
         # Sumário of Decreto-Lei n.º 433/99; DRE lists it as "Código de Procedimento e Processo Tributário - CPPT".
         self.assertEqual(_approved_names("Aprova o Código de Procedimento e de Processo Tributário"), ["Código de Procedimento e de Processo Tributário"])
@@ -524,6 +566,9 @@ class NotTodaysText(unittest.TestCase):
             self.assertTrue(_EMERGENCY_DECREE.search(summary), summary)
         # Portaria n.º 91/2020 lasts longer than any one period.
         self.assertFalse(_EMERGENCY_DECREE.search("Define, em execução do disposto no n.º 2 do artigo 3.º da Lei n.º 4-C/2020, de 6 de abril, que estabelece um regime excecional"))
+
+    def test_reprint_numbers_do_not_start_inside_an_act_suffix(self):
+        self.assertEqual(_ACT_NUMBER.findall("519-F2/79, 328/2024/1"), [("519-F2", "79", ""), ("328", "2024", "1")])
 
     def test_annex_that_reprints_an_act_named_before_the_verb(self):
         from collections import defaultdict

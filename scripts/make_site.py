@@ -20,7 +20,6 @@ import re
 import shutil
 from collections import Counter
 from pathlib import Path
-from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO = "https://github.com/microchipgnu/portugalean"
@@ -78,65 +77,9 @@ def verdicts(nine: dict, as_of: str) -> dict[str, list[list[str]]]:
     return found
 
 
-WHAT = {
-    "nonexistent_target": ("Remete para «{q}», que não existe no texto.", "Cites “{q}”, which does not exist in the text."),
-    "repealed_target": ("Remete para «{q}», que está revogado.", "Cites “{q}”, which is repealed."),
-    "suspended_target": ("Remete para «{q}», que está suspenso.", "Cites “{q}”, which is suspended."),
-    "repealed_act": ("Remete para «{q}», de um diploma sem nenhum artigo em vigor.", "Cites “{q}”, of an act with no article left in force."),
-}
-VERDICT = {
-    "confirmed": ("confirmado nos diplomas publicados", "confirmed in the acts as published"),
-    "uncertain": ("incerto: pode ainda produzir efeitos", "uncertain: may still be doing its job"),
-    "rejected": ("rejeitado: não é um defeito", "rejected: not a defect"),
-}
-
-
-def review_link(finding: str) -> str:
-    return f"{REVIEW}&finding={quote(finding)}&title={quote(finding + ': ')}"
-
-
-def finding_card(defect: dict, lines: dict, read: list[list[str]]) -> str:
-    source, formal, published = defect["source"], defect["formal"] or {}, defect["as_published"] or {}
-    code = source["instrument"].split(" - ")[0]
-    verified = defect["classification"] == "verified_structural_defect"
-    context = e(defect["context"]).replace("⟦", "<mark>").replace("⟧", "</mark>")
-    pt, en = WHAT[defect["rule"]]
-    links = [f'<a href="{e(source["url"])}">{both("Texto consolidado", "Consolidated text")}</a>']
-    act = published.get("citing_words_found_in") or {}
-    if act.get("url"):
-        links.append(f'<a href="{e(act["url"])}">{both("Diploma publicado", "Act as published")}</a>')
-    if formal.get("theorem") in lines:
-        file, line = lines[formal["theorem"]]
-        links.append(f'<a href="{REPO}/blob/main/{file}#L{line}">{both("Teorema em Lean", "Lean theorem")}</a>')
-    by_ai = [r for r in read if r[0] == "ai"]
-    by_lawyers = [r for r in read if r[0] == "lawyer"]
-    lawyer = both(*VERDICT[by_lawyers[0][1]]) + " · " + e(by_lawyers[0][2]) if by_lawyers else both("ainda ninguém", "nobody yet")
-    notes = "".join(f"<p><b>{e(by)}:</b> {e(note)}</p>" for _tier, _verdict, by, note in read)
-    return f"""
-<article class="finding" data-state="{'verified' if verified else 'potential'}" data-code="{e(code)}">
-  <header>
-    <span class="tag {'ok' if verified else 'open'}">{both('Verificado', 'Verified') if verified else both('Por decidir', 'Open')}</span>
-    <h3>{e(where(source['path']))}</h3>
-    <span class="code">{e(code)}</span>
-  </header>
-  <p class="what">{both(pt.format(q=e(defect['quote'])), en.format(q=e(defect['quote'])))}</p>
-  <blockquote lang="pt">{context}</blockquote>
-  <dl>
-    <div><dt>{both('Lido por IA', 'Read by AI')}</dt><dd>{both(*VERDICT[by_ai[0][1]]) if by_ai else both('ainda não', 'not yet')}</dd></div>
-    <div><dt>{both('Jurista', 'Lawyer')}</dt><dd class="{'' if by_lawyers else 'missing'}">{lawyer}</dd></div>
-    <div><dt>Lean</dt><dd>{both('provado pelo kernel', 'proved by the kernel') if formal.get('kernel_checked') else both('sem teorema', 'no theorem')}</dd></div>
-  </dl>
-  <details><summary>{both('Notas de quem leu (em inglês)', 'Notes of those who read it')}</summary>{notes}</details>
-  <footer>
-    <span class="links">{' · '.join(links)}</span>
-    <a class="button small" href="{e(review_link(defect['id']))}">{both('Rever ou contestar', 'Review or contest')}</a>
-    <code>{e(defect['id'])}</code>
-  </footer>
-</article>"""
-
-
-def board_data(full: dict, read: dict) -> dict:
-    """What quadro.html shows, with instruments listed once."""
+def board_data(full: dict, read: dict, proofs: dict[str, str]) -> dict:
+    """What quadro.html shows, with instruments listed once. `proofs` gives, for the findings
+    of the nine codes, the line of their theorem in the committed Lean files."""
     coverage = {inst["id"]: inst for inst in full["coverage"]["instruments"]}
     position: dict[str, int] = {}
     instruments: list[list] = []
@@ -161,6 +104,8 @@ def board_data(full: dict, read: dict) -> dict:
             # The act as published in which the cross-check found the citing words, if it found them.
             "p": (((defect["as_published"] or {}).get("citing_words_found_in")) or {}).get("url") or "",
         })  # fmt: skip
+        if defect["id"] in proofs:
+            candidates[-1]["h"] = proofs[defect["id"]]
     return {"snapshot": full["snapshot"], "instruments": instruments, "candidates": candidates}
 
 
@@ -185,7 +130,6 @@ def page(title: str, body: str, script: str, here: str) -> str:
 <nav>
   <a class="brand" href="{home}#top">portugalean</a>
   <a href="lei/">{both('Ler a lei', 'Read the law')}</a>
-  <a href="{home}#resultados">{both('Resultados', 'Findings')}</a>
   <a href="quadro.html">{both('Quadro', 'Board')}</a>
   <a href="{home}#metodo">{both('Método', 'Method')}</a>
   <a href="{home}#participar">{both('Participar', 'Take part')}</a>
@@ -208,26 +152,17 @@ def page(title: str, body: str, script: str, here: str) -> str:
 
 
 def index(nine: dict, full: dict | None, read: dict) -> str:
-    counts, coverage, defects = nine["counts"], nine["coverage"], nine["defects"]
-    lines = theorem_lines()
-    checked = sum(inst["lean"]["references_checked"] or 0 for inst in coverage["instruments"])
-    per_instrument = Counter(d["source"]["provision"].split("#")[0] for d in defects)
-    codes = sorted({d["source"]["instrument"].split(" - ")[0] for d in defects})
-    tiles = [
-        (counts["instruments"], "diplomas lidos à mão", "instruments checked by hand"),
-        (counts["provisions"], "disposições com identificador", "provisions with an identifier"),
-        (counts["references"], "remissões extraídas", "cross-references extracted"),
-        (checked, "verificadas pelo kernel do Lean", "checked by the Lean kernel"),
-        (counts["defect_candidates"], "remetem para norma inexistente ou revogada", "point at a missing or repealed provision"),
-        (counts["verified_structural_defects"], "confirmam-se nos diplomas publicados", "hold up in the acts as published"),
+    counts, everything = nine["counts"], (full or nine)["counts"]
+    board_size = everything["defect_candidates"]
+    by_lawyers = sum(1 for reviews in read.values() if any(review[0] == "lawyer" for review in reviews))
+    figures = [
+        (counts["references"], "remissões nos nove códigos", "cross-references in the nine codes"),
+        (counts["defect_candidates"], "candidatos nos nove códigos", "candidates in the nine codes"),
+        (board_size, "candidatos em todo o Diário da República", "candidates across the Diário da República"),
+        (by_lawyers, "lidos por um jurista", "read by a lawyer"),
     ]
-    rows = "".join(
-        f"""<tr><td><a href="{e(inst['url'])}">{e(inst['name'].split(' - ')[0])}</a></td><td>{number(inst['articles'])}</td>
-<td>{number(inst['provisions'])}</td><td>{number(inst['references'])}</td><td>{number(inst['lean']['references_checked'] or 0)}</td>
-<td>{number(per_instrument[inst['id']])}</td></tr>"""
-        for inst in coverage["instruments"]
-    )
-    chips = "".join(f'<button class="chip" data-filter="code:{e(code)}">{e(code)}</button>' for code in codes)
+    if not full:
+        figures.pop(2)
     steps = [
         ("Ler", "Read", "O texto consolidado de cada diploma é descarregado do Diário da República Eletrónico e guardado tal como veio.",
          "The consolidated text of each act is downloaded from the Diário da República Eletrónico and kept as received."),
@@ -238,31 +173,6 @@ def index(nine: dict, full: dict | None, read: dict) -> str:
         ("Provar e comparar", "Prove and compare", "O kernel do Lean confirma cada facto sobre os dados; depois cada caso é lido nos diplomas tal como foram publicados.",
          "The Lean kernel confirms each fact about the data; then each case is read in the acts as they were published."),
     ]
-    read_here = [read.get(d["id"], []) for d in defects]
-    by_ai = sum(1 for reviews in read_here if any(r[0] == "ai" for r in reviews))
-    by_lawyers = sum(1 for reviews in read_here if any(r[0] == "lawyer" for r in reviews))
-
-    corpus = ""
-    if full:
-        all_counts, all_defects = full["counts"], full["defects"]
-        unread = sum(1 for d in all_defects if not read.get(d["id"]))
-        corpus_tiles = [
-            (all_counts["instruments"], "diplomas consolidados", "consolidated acts"),
-            (all_counts["provisions"], "disposições", "provisions"),
-            (all_counts["references"], "remissões extraídas", "cross-references extracted"),
-            (full["lean"]["theorems_audited"], "teoremas verificados pelo Lean", "theorems checked by Lean"),
-            (all_counts["defect_candidates"], "candidatos", "candidates"),
-            (unread, "ainda não lidos por ninguém", "not yet read by anyone"),
-        ]
-        corpus = f"""
-<section id="corpus">
-  <h2>{both('Todo o Diário da República', 'The whole Diário da República')}</h2>
-  <p>{both('O mesmo programa correu sobre todos os diplomas consolidados. Aqui a maior parte não foi lida: são candidatos, e parte deles vai revelar-se falso alarme. Cada um precisa de alguém que abra o diploma e diga se é verdade.',
-            'The same program ran over every consolidated act. Most of these results have not been read: they are candidates, and some will turn out to be false alarms. Each one needs someone to open the act and say whether it is true.')}</p>
-  <div class="tiles">{''.join(f'<div class="tile"><b>{number(value)}</b><span>{both(pt, en)}</span></div>' for value, pt, en in corpus_tiles)}</div>
-  <p class="actions"><a class="button" href="quadro.html">{both('Abrir o quadro de candidatos', 'Open the candidate board')}</a></p>
-</section>"""
-
     people = Counter()
     for reviews in read.values():
         for tier, _verdict, by, _note in reviews:
@@ -272,37 +182,31 @@ def index(nine: dict, full: dict | None, read: dict) -> str:
         f"<tr><td>{e(by)}</td><td>{both(*tier_names[tier])}</td><td>{number(total)}</td></tr>"
         for (tier, by), total in sorted(people.items(), key=lambda item: (-item[1], item[0]))
     )
+    snapshot = e(nine["snapshot"])
+    pt_size, en_size = f"{board_size:,}".replace(",", "."), f"{board_size:,}"
 
     body = f"""
 <section class="hero">
-  <p class="kicker">{both(f'Instantâneo de {e(nine["snapshot"])}', f'Snapshot of {e(nine["snapshot"])}')}</p>
+  <p class="kicker">{both(f'Instantâneo de {snapshot}', f'Snapshot of {snapshot}')}</p>
   <h1>{both('As remissões da lei portuguesa, verificadas em Lean.', 'The cross-references of Portuguese law, checked in Lean.')}</h1>
-  <p class="lede">{both('Quando um artigo remete para outro, esse outro existe e está em vigor? Um programa lê os diplomas, segue cada remissão e o Lean confirma o resultado. O que falha é mostrado aqui, com a frase, o diploma e a prova, para que qualquer pessoa o possa verificar.',
-                         'When one article points to another, does that other one exist, and is it in force? A program reads the acts and follows every reference, and Lean confirms the result. What fails is shown here with the sentence, the act and the proof, so that anyone can check it.')}</p>
-  <p class="actions"><a class="button" href="quadro.html">{both('Rever um candidato', 'Review a candidate')}</a> <a class="button ghost" href="#participar">{both('Como participar', 'How to take part')}</a></p>
-  <a class="reader" href="lei/"><span class="title">{both('Ler os códigos →', 'Read the codes →')}</span>
-    <span class="what">{both(f'Os nove códigos, artigo a artigo. Cada remissão é uma ligação para o número ou a alínea que cita, cada artigo mostra o que o cita, e um documento pode ser conferido contra eles. Texto do DRE a {e(nine["snapshot"])}, sem atualização diária.',
-                            f'The nine codes, article by article. Every cross-reference links to the número or alínea it cites, every article shows what cites it, and a document can be checked against them. DRE\'s text as of {e(nine["snapshot"])}, not updated daily.')}</span></a>
+  <p class="lede">{both('Quando um artigo remete para outro, esse outro existe e está em vigor? Um programa lê os diplomas, segue cada remissão e o Lean confirma o resultado.',
+                         'When one article points to another, does that other one exist, and is it in force? A program reads the acts and follows every reference, and Lean confirms the result.')}</p>
+  <div class="doors">
+    <a class="door" href="lei/"><span class="title">{both('Ler a lei →', 'Read the law →')}</span>
+      <span class="what">{both(f'Os nove códigos, artigo a artigo. Cada remissão é uma ligação para o número ou a alínea que cita, e cada artigo mostra o que o cita. Texto do DRE a {snapshot}, sem atualização diária.',
+                              f'The nine codes, article by article. Every cross-reference links to the número or alínea it cites, and every article shows what cites it. DRE\'s text as of {snapshot}, not updated daily.')}</span></a>
+    <a class="door" href="quadro.html"><span class="title">{both('Rever candidatos →', 'Review candidates →')}</span>
+      <span class="what">{both(f'{pt_size} remissões que apontam para uma norma revogada ou que não existe. São resultado de máquina: cada uma precisa de alguém que abra o diploma e diga se é verdade.',
+                              f'{en_size} cross-references that point at a repealed or missing provision. They are machine output: each needs someone to open the act and say whether it is true.')}</span></a>
+  </div>
 </section>
 
 <section id="resultados">
-  <h2>{both('Nove códigos, lidos um a um', 'Nine codes, read one by one')}</h2>
-  <div class="tiles">{''.join(f'<div class="tile"><b>{number(value)}</b><span>{both(pt, en)}</span></div>' for value, pt, en in tiles)}</div>
-  <div class="progress">
-    <div><b>{number(len(defects))}</b> {both('candidatos', 'candidates')}</div>
-    <div><b>{number(by_ai)}</b> {both('lidos por IA nos diplomas publicados', 'read by an AI in the acts as published')}</div>
-    <div class="{'' if by_lawyers else 'missing'}"><b>{number(by_lawyers)}</b> {both('lidos por um jurista', 'read by a lawyer')}</div>
-  </div>
-  <p>{both('São factos sobre o texto, não conclusões jurídicas: a maior parte são remissões desatualizadas que um jurista lê sem tropeçar. A comparação com os diplomas publicados foi feita por IA. Falta a leitura de quem sabe: se é jurista, escolha um e diga se concorda.',
-            'These are facts about the text, not legal conclusions: most are stale references a practitioner reads past. The comparison with the published acts was made by an AI. What is missing is a reading by someone who knows the law: if that is you, pick one and say whether you agree.')}</p>
-  <p class="chips"><button class="chip on" data-filter="all">{both('Todos', 'All')}</button><button class="chip" data-filter="state:verified">{both('Verificados', 'Verified')}</button><button class="chip" data-filter="state:potential">{both('Por decidir', 'Open')}</button>{chips}</p>
-  <div class="findings">{''.join(finding_card(d, lines, read.get(d['id'], [])) for d in defects)}</div>
-  <div class="scroll"><table>
-    <thead><tr><th>{both('Diploma', 'Instrument')}</th><th>{both('Artigos', 'Articles')}</th><th>{both('Disposições', 'Provisions')}</th><th>{both('Remissões', 'References')}</th><th>{both('Verificadas em Lean', 'Checked in Lean')}</th><th>{both('Candidatos', 'Candidates')}</th></tr></thead>
-    <tbody>{rows}</tbody>
-  </table></div>
+  <div class="tiles four">{''.join(f'<div class="tile{" missing" if not value else ""}"><b>{number(value)}</b><span>{both(pt, en)}</span></div>' for value, pt, en in figures)}</div>
+  <p>{both('São factos sobre o texto, não conclusões jurídicas: a maior parte são remissões desatualizadas que um jurista lê sem tropeçar, e parte serão falsos alarmes. As que foram comparadas com os diplomas publicados foram-no por IA. Falta a leitura de quem sabe: se é jurista, escolha uma no quadro e diga se concorda.',
+            'These are facts about the text, not legal conclusions: most are stale references a practitioner reads past, and some will be false alarms. Those compared with the published acts were compared by an AI. What is missing is a reading by someone who knows the law: if that is you, pick one on the board and say whether you agree.')}</p>
 </section>
-{corpus}
+
 <section id="metodo">
   <h2>{both('Método', 'Method')}</h2>
   <ol class="steps">{''.join(f'<li><h3>{both(pt, en)}</h3><p>{both(pt_text, en_text)}</p></li>' for pt, en, pt_text, en_text in steps)}</ol>
@@ -387,10 +291,10 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 .tile b{display:block;font-size:2.1rem;font-variant-numeric:tabular-nums;line-height:1.15}.tile>span{color:var(--soft);font-size:.9rem}
 .progress{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:0 0 1rem;padding:.8rem 1rem;border-left:4px solid var(--green);background:var(--panel)}.progress b{font-size:1.3rem}
 .missing{color:var(--red)}
-.reader{display:block;max-width:46rem;margin:1.8rem 0 0;padding:1rem 1.2rem;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:8px;color:var(--ink);text-decoration:none}
-.reader:hover{border-color:var(--green)}.reader .title{display:block;font-size:1.2rem;font-weight:700;color:var(--green);margin-bottom:.25rem}.reader .what{display:block;color:var(--soft)}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem;max-width:none}.chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:.25rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;max-width:100%;text-align:left}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:.9rem;margin:1.8rem 0 0}
+.door{display:block;padding:1.1rem 1.2rem;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:8px;color:var(--ink);text-decoration:none}
+.door:hover{border-color:var(--green)}.door .title{display:block;font-size:1.25rem;font-weight:700;color:var(--green);margin-bottom:.3rem}.door .what{display:block;color:var(--soft)}
+@media (min-width:44rem){.tiles.four{grid-template-columns:repeat(4,1fr)}}
 .controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 .6rem}
 .controls input[type=search],.controls select{font:inherit;font-size:.95rem;padding:.45rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);max-width:100%}
 .controls input[type=search]{flex:1 1 16rem}.controls label{font-size:.9rem;color:var(--soft)}.count{color:var(--soft);font-size:.9rem}
@@ -426,11 +330,6 @@ document.getElementById('lang').onclick = () => setLang(root.dataset.lang === 'p
 """
 
 INDEX_JS = """
-document.querySelectorAll('.chip').forEach(chip => chip.onclick = () => {
-  document.querySelectorAll('.chip').forEach(other => other.classList.toggle('on', other === chip));
-  const [kind, value] = chip.dataset.filter.split(':');
-  document.querySelectorAll('.finding').forEach(card => { card.hidden = kind !== 'all' && card.dataset[kind] !== value; });
-});
 document.getElementById('copy').onclick = () => {
   const text = document.getElementById('prompt').textContent;
   if (navigator.clipboard) navigator.clipboard.writeText(text);
@@ -472,7 +371,7 @@ function card(c) {
     <div><dt>Lean</dt><dd>${c.l ? both('provado sobre os dados', 'proved on the data') : both('sem teorema', 'no theorem')}</dd></div>
     ${readings}
   </dl>
-  <footer><span class="links"><a href="${esc(source[2])}">${both('Texto consolidado', 'Consolidated text')}</a>${c.p ? ` · <a href="${esc(c.p)}">${both('Diploma publicado', 'Act as published')}</a>` : ''}</span>
+  <footer><span class="links"><a href="${esc(source[2])}">${both('Texto consolidado', 'Consolidated text')}</a>${c.p ? ` · <a href="${esc(c.p)}">${both('Diploma publicado', 'Act as published')}</a>` : ''}${c.h ? ` · <a href="${esc(c.h)}">${both('Teorema em Lean', 'Lean theorem')}</a>` : ''}</span>
     <a class="button small" href="${link}">${both('Rever', 'Review')}</a><code>${esc(c.i)}</code></footer>
 </article>`;
 }
@@ -513,7 +412,14 @@ def main() -> None:
     everything = ROOT / "reports" / f"{args.as_of}-all" / "report.json.gz"
     full = json.loads(gzip.decompress(everything.read_bytes())) if everything.exists() else None
     read = verdicts(nine, args.as_of)
-    data = board_data(full or nine, read)
+    lines = theorem_lines()
+    proofs = {}
+    for defect in nine["defects"]:
+        theorem = (defect["formal"] or {}).get("theorem")
+        if theorem in lines:
+            file, line = lines[theorem]
+            proofs[defect["id"]] = f"{REPO}/blob/main/{file}#L{line}"
+    data = board_data(full or nine, read, proofs)
     args.out.mkdir(parents=True, exist_ok=True)
     compact = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (args.out / "candidates.json").write_text(compact, encoding="utf-8")

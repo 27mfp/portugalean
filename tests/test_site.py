@@ -84,7 +84,15 @@ class Site(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(set(ids), candidates(data["snapshot"]))
         nine = json.loads((paths.REPORTS_DIR / data["snapshot"] / "report.json").read_text(encoding="utf-8"))
-        self.assertEqual(index.count('<article class="finding"'), len(nine["defects"]))
+        # The home page carries no finding of its own: the board has every one, and the findings
+        # of the nine codes link their theorem in the committed Lean files.
+        self.assertEqual(index.count('<article class="finding"'), 0)
+        board_ids = {candidate["i"]: candidate for candidate in data["candidates"]}
+        self.assertLessEqual({defect["id"] for defect in nine["defects"]}, set(board_ids))
+        proved = {defect["id"] for defect in nine["defects"] if (defect["formal"] or {}).get("kernel_checked")}
+        self.assertTrue(proved)
+        for finding in proved:
+            self.assertRegex(board_ids[finding].get("h", ""), r"/blob/main/verification/PtLaw/Data/\w+\.lean#L\d+$", finding)
         # Every finding of the nine codes is on the board too, with its reading by the project's AI
         # reviewer; the other candidates that show a reading are those somebody contributed one for.
         read = {candidate["i"] for candidate in data["candidates"] if candidate["r"]}

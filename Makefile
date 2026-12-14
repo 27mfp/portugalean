@@ -1,90 +1,305 @@
-# Every step of the pipeline. `make help` lists them.
-PY    ?= python3
-AS_OF ?= 2026-12-10
+# Every step of the pipeline. Run `make` or `make help` to list commands.
+.PHONY: help \
+	list-containers start-dependencies _start-dev stop-dependencies rebuild-dev enter-container show-container-logs \
+	all offline pipeline fetch catalog normalize import references lean check analyze report export crosscheck reviews fixtures site portal \
+	full full-pipeline full-export full-offline test clean
 
-.PHONY: help all offline fetch catalog normalize import references lean check analyze report export crosscheck reviews fixtures site portal full full-pipeline full-export full-offline test clean
+PY            ?= python3
+AS_OF         ?= 2026-12-10
+PORTAL_OUT    ?= build/site/lei
+FULL          ?= build/full
+FULL_SNAPSHOT ?= data/snapshots/$(AS_OF)-all
+SNAPSHOT_URL  ?=
 
-help:
-	@echo "make all          fetch from DRE, then run the whole pipeline (network: DRE, about 1 request/second)"
-	@echo "make offline      the same from datasets/snapshots/$(AS_OF), without network"
-	@echo "make test         unit and end-to-end tests on the fixture (no network; builds Lean if lake is installed)"
-	@echo "make check        lake build + source guard + axiom audit of the generated Lean"
-	@echo "make reviews      cross-check defect candidates against the acts as published (network), record verdicts, re-classify"
-	@echo "make full         the same pipeline on every diploma in the raw cache (after 'ptlaw fetch --all'), in a copy under build/full"
-	@echo "make full-offline the same from an exported full snapshot (FULL_SNAPSHOT or SNAPSHOT_URL), without fetching from DRE"
-	@echo "make full-export  export the full database in build/full to FULL_SNAPSHOT for reuse with 'make full-offline'"
-	@echo "make site         the web pages, from the committed reports: build/site"
-	@echo "make portal       a page per article with its citations linked, after 'make import references': build/site/lei"
-	@echo "single steps:     fetch catalog normalize import references lean check analyze report export crosscheck fixtures"
-	@echo "AS_OF=YYYY-MM-DD selects the snapshot date (default $(AS_OF))"
+# Execution mode for pipeline and test targets:
+#   auto (default)  run inside the dev container when it is running, else run on the host
+#   1               require the dev container (fail if it is not running)
+#   0               always run on the host (used inside the container itself)
+USE_CONTAINER ?= auto
 
-all: fetch normalize pipeline
-offline: import pipeline
-.PHONY: pipeline
-pipeline: references lean check analyze report
+# Reads a key from an optional .env file, stripping CRLF, inline comments, and surrounding quotes.
+READ_ENV = $(shell sed -n 's/^$(1)=//p' .env 2>/dev/null | head -1 | tr -d '\r' | sed 's/[[:space:]]*\#.*//; s/^[[:space:]]*//; s/[[:space:]]*$$//; s/^"\(.*\)"$$/\1/; s/^'\''\(.*\)'\''$$/\1/')
 
-fetch:
-	$(PY) -m ptlaw fetch --as-of $(AS_OF)
-catalog:
-	$(PY) -m ptlaw catalog
-normalize:
-	$(PY) -m ptlaw normalize --as-of $(AS_OF)
-import:
-	$(PY) -m ptlaw import --as-of $(AS_OF)
-export:
-	$(PY) -m ptlaw export --as-of $(AS_OF)
-references:
-	$(PY) -m ptlaw references
-lean:
-	$(PY) -m ptlaw lean
-check:
-	$(PY) scripts/check_lean.py
-analyze:
-	$(PY) -m ptlaw analyze
-report:
-	$(PY) -m ptlaw report
-crosscheck:
-	$(PY) -m ptlaw crosscheck
+# Optional container development settings. Values may also come from .env (see .env.example).
+ifndef PROJECT_NAME
+PROJECT_NAME := $(or $(call READ_ENV,PROJECT_NAME),portugalean)
+endif
+ifndef PORT
+PORT := $(or $(call READ_ENV,PORT),8000)
+endif
+ifndef PYTHON_VERSION
+PYTHON_VERSION := $(or $(call READ_ENV,PYTHON_VERSION),3.12)
+endif
+
+# Container engine: docker or apple (Apple's `container` CLI on macOS).
+# Every container target works the same way on both. With docker, the Makefile uses
+# docker/docker-compose.yml. Apple's CLI has no Compose, so the Makefile runs the
+# same container with the same settings. Override from your environment or per call:
+#
+#   export CONTAINER_ENGINE=apple
+#   make start-dependencies CONTAINER_ENGINE=docker
+ifndef CONTAINER_ENGINE
+ifeq ($(USE_CONTAINER),0)
+CONTAINER_ENGINE := docker
+else ifeq ($(shell docker info >/dev/null 2>&1 && echo yes),yes)
+CONTAINER_ENGINE := docker
+else ifeq ($(shell command -v container >/dev/null 2>&1 && echo yes),yes)
+CONTAINER_ENGINE := apple
+else
+CONTAINER_ENGINE := docker
+endif
+endif
+
+ifeq ($(CONTAINER_ENGINE),apple)
+CONTAINER_CLI := container
+# With --name, the container ID is the name.
+LIST_RUNNING := container ls -q
+# Lean 4 compilation needs more than Apple container CLI's 1 GiB default.
+CONTAINER_MEMORY ?= 4G
+else ifeq ($(CONTAINER_ENGINE),docker)
+CONTAINER_CLI := docker
+LIST_RUNNING := docker ps --format '{{.Names}}'
+else
+$(error Unsupported CONTAINER_ENGINE=$(CONTAINER_ENGINE). Use docker or apple)
+endif
+
+# Development image and port, as docker/docker-compose.yml names them.
+DEV_IMAGE := $(PROJECT_NAME)-dev:latest
+APP_PORT  := 8000
+COMPOSE   := PROJECT_NAME=$(PROJECT_NAME) PORT=$(PORT) PYTHON_VERSION=$(PYTHON_VERSION) docker compose -p $(PROJECT_NAME) -f docker/docker-compose.yml
+
+define ANNOUNCEMENT
+	@printf '\n \033[92m*** %s ***\033[0m\n\n' '$1'
+endef
+
+ifeq ($(CONTAINER_ENGINE),apple)
+
+define VALIDATE_CONTAINER_ENGINE
+	@command -v container >/dev/null 2>&1 || { \
+		echo "Apple container CLI not found. Install Apple container or use CONTAINER_ENGINE=docker."; \
+		exit 1; \
+	}
+	@[ "$$(uname -s)" = "Darwin" ] || { \
+		echo "Apple container runtime is only supported on macOS."; \
+		exit 1; \
+	}
+	@container system status >/dev/null 2>&1 || container system start
+endef
+
+else
+
+define VALIDATE_CONTAINER_ENGINE
+	@command -v docker >/dev/null 2>&1 || { \
+		echo "Docker CLI not found. Install Docker or use CONTAINER_ENGINE=apple."; \
+		exit 1; \
+	}
+	@docker info >/dev/null 2>&1 || { \
+		echo "The Docker daemon does not answer. Start Docker or use CONTAINER_ENGINE=apple."; \
+		exit 1; \
+	}
+endef
+
+endif
+
+# Builds the development image (docker/Dev.Dockerfile). Pass --no-cache as $1 for a clean rebuild.
+define BUILD_DEV_IMAGE
+	@$(CONTAINER_CLI) build $1 \
+		-f docker/Dev.Dockerfile \
+		--build-arg PYTHON_VERSION=$(PYTHON_VERSION) \
+		-t $(DEV_IMAGE) \
+		.
+endef
+
+# Exact container name match: a prefix match would also catch other projects' containers.
+define CONTAINER_RUNNING
+$(LIST_RUNNING) 2>/dev/null | grep -qx '$(PROJECT_NAME)'
+endef
+
+# Fails with a clear message when the development container is not running.
+define REQUIRE_UP
+	$(VALIDATE_CONTAINER_ENGINE)
+	@$(CONTAINER_RUNNING) || { \
+		echo "$(PROJECT_NAME) is not running. Run: make start-dependencies"; exit 1; }
+endef
+
+# Allocates a TTY only when both stdin and stdout are terminals, and forwards PORTAL_SITE_URL if set.
+define _EXEC_CMD
+set --; \
+[ -t 0 ] && [ -t 1 ] && set -- "$$@" -it || set -- "$$@" -i; \
+[ -n "$$PORTAL_SITE_URL" ] && set -- "$$@" -e "PORTAL_SITE_URL=$$PORTAL_SITE_URL"; \
+$(CONTAINER_CLI) exec "$$@" $1 $2
+endef
+
+define CONTAINER_EXEC
+	@$(call _EXEC_CMD,$1,bash -c '$(subst ','\'',$2)')
+endef
+
+# Runs a command inside the development container when opted in, else directly on the host.
+ifeq ($(USE_CONTAINER),0)
+define RUN
+	$1
+endef
+else ifeq ($(USE_CONTAINER),1)
+define RUN
+	$(REQUIRE_UP)
+	$(call CONTAINER_EXEC,$(PROJECT_NAME),$1)
+endef
+else ifeq ($(USE_CONTAINER),auto)
+define RUN
+	@if $(CONTAINER_RUNNING); then \
+		$(call _EXEC_CMD,$(PROJECT_NAME),bash -c '$(subst ','\'',$1)'); \
+	else \
+		$1; \
+	fi
+endef
+else
+$(error Unsupported USE_CONTAINER=$(USE_CONTAINER). Use auto, 1, or 0)
+endif
+
+help: ### Prints the available commands. A command needs a comment with three cardinals after its name.
+	@awk -F ':.*###' '$$0 ~ FS {printf "%22s%s\n", $$1 ":", $$2;}' \
+		$(MAKEFILE_LIST) | grep -v '@awk' | sort -b
+
+list-containers: ### Lists the project containers that are running
+	$(call VALIDATE_CONTAINER_ENGINE)
+	$(call ANNOUNCEMENT,Running containers of $(PROJECT_NAME) ($(CONTAINER_ENGINE)))
+	@$(LIST_RUNNING) | awk -v name='$(PROJECT_NAME)' '$$1 == name {print "\t • " $$1}'
+
+start-dependencies: ### Starts the optional development container in the background (builds the image if missing)
+	$(call VALIDATE_CONTAINER_ENGINE)
+	@if $(CONTAINER_RUNNING); then \
+		echo "$(PROJECT_NAME) is up and running. Nothing to do here..."; \
+	else \
+		$(MAKE) --no-print-directory _start-dev; \
+	fi
+
+# Engine-specific start. Called only when the container is not running.
+_start-dev:
+	$(call ANNOUNCEMENT,Starting $(PROJECT_NAME) with $(CONTAINER_ENGINE)...)
+ifeq ($(CONTAINER_ENGINE),docker)
+	@$(COMPOSE) up -d
+else
+	@# Build the image only when it is missing, as Compose does.
+	@$(CONTAINER_CLI) image inspect $(DEV_IMAGE) >/dev/null 2>&1 || $(CONTAINER_CLI) build \
+		-f docker/Dev.Dockerfile \
+		--build-arg PYTHON_VERSION=$(PYTHON_VERSION) \
+		-t $(DEV_IMAGE) \
+		.
+	@# A stopped container with the same name blocks a new one.
+	@$(CONTAINER_CLI) rm -f $(PROJECT_NAME) >/dev/null 2>&1 || true
+	@$(CONTAINER_CLI) run -d \
+		--name $(PROJECT_NAME) \
+		-v "$(CURDIR):/usr/src/app" \
+		-w /usr/src/app \
+		-p 127.0.0.1:$(PORT):$(APP_PORT) \
+		$(if $(CONTAINER_MEMORY),--memory $(CONTAINER_MEMORY)) \
+		$(DEV_IMAGE) >/dev/null
+endif
+
+stop-dependencies: ### Stops and removes the development container
+	$(call VALIDATE_CONTAINER_ENGINE)
+ifeq ($(CONTAINER_ENGINE),docker)
+	@$(COMPOSE) down
+else
+	@$(CONTAINER_CLI) rm -f $(PROJECT_NAME) >/dev/null 2>&1 || true
+endif
+
+rebuild-dev: ### Rebuilds the development image from scratch. Stop the container first
+	$(call VALIDATE_CONTAINER_ENGINE)
+	@if $(CONTAINER_RUNNING); then \
+		echo "$(PROJECT_NAME) is running. Run: make stop-dependencies"; exit 1; fi
+	$(call ANNOUNCEMENT,Rebuilding the development image...)
+	@$(CONTAINER_CLI) image rm -f $(DEV_IMAGE) >/dev/null 2>&1 || true
+ifeq ($(CONTAINER_ENGINE),docker)
+	@$(COMPOSE) build --no-cache
+else
+	$(call BUILD_DEV_IMAGE,--no-cache)
+endif
+
+enter-container: ### Opens a bash shell in the development container
+	$(REQUIRE_UP)
+	@$(call _EXEC_CMD,$(PROJECT_NAME),bash)
+
+show-container-logs: ### Continuously shows the development container logs
+	$(REQUIRE_UP)
+	@$(CONTAINER_CLI) logs -f $(PROJECT_NAME)
+
+all: fetch normalize pipeline ### Fetches from DRE and runs the whole pipeline (AS_OF=YYYY-MM-DD, ~1 req/s)
+offline: import pipeline ### Runs the whole pipeline from datasets/snapshots/<AS_OF>, without network
+pipeline: references lean check analyze report ### Runs references, lean, check, analyze, and report
+
+fetch: ### Fetches the nine codes from DRE (~1 request/second; AS_OF=YYYY-MM-DD)
+	$(call RUN,$(PY) -m ptlaw fetch --as-of $(AS_OF))
+
+catalog: ### Fetches the DRE catalog of consolidated acts
+	$(call RUN,$(PY) -m ptlaw catalog)
+
+normalize: ### Normalizes fetched DRE texts into the SQLite database (AS_OF=YYYY-MM-DD)
+	$(call RUN,$(PY) -m ptlaw normalize --as-of $(AS_OF))
+
+import: ### Imports datasets/snapshots/<AS_OF> into the SQLite database
+	$(call RUN,$(PY) -m ptlaw import --as-of $(AS_OF))
+
+export: ### Exports the SQLite database to datasets/snapshots/<AS_OF>
+	$(call RUN,$(PY) -m ptlaw export --as-of $(AS_OF))
+
+references: ### Extracts and resolves cross-references in the database
+	$(call RUN,$(PY) -m ptlaw references)
+
+lean: ### Generates Lean 4 verification files from the database
+	$(call RUN,$(PY) -m ptlaw lean)
+
+check: ### Runs lake build, source guard, and axiom audit of the generated Lean
+	$(call RUN,$(PY) scripts/check_lean.py)
+
+analyze: ### Classifies references and writes findings to the database
+	$(call RUN,$(PY) -m ptlaw analyze)
+
+report: ### Generates reports/<AS_OF>/ from the database
+	$(call RUN,$(PY) -m ptlaw report)
+
+crosscheck: ### Compares defect candidates against the acts as published on DRE
+	$(call RUN,$(PY) -m ptlaw crosscheck)
+
 # The verdicts in scripts/make_reviews.py belong to snapshot 2026-12-10.
-reviews: crosscheck
-	$(PY) scripts/make_reviews.py
-	$(PY) -m ptlaw analyze
-	$(PY) -m ptlaw report
-fixtures:
-	$(PY) scripts/make_fixtures.py
+reviews: crosscheck ### Cross-checks candidates against DRE, records verdicts, and re-classifies
+	$(call RUN,$(PY) scripts/make_reviews.py)
+	$(call RUN,$(PY) -m ptlaw analyze)
+	$(call RUN,$(PY) -m ptlaw report)
+
+fixtures: ### Rebuilds the test fixtures under datasets/fixtures/
+	$(call RUN,$(PY) scripts/make_fixtures.py)
+
 # The web pages, from the committed reports and readings: build/site.
-site:
-	$(PY) scripts/make_site.py --as-of $(AS_OF)
+site: ### Builds the web pages from committed reports into build/site
+	$(call RUN,$(PY) scripts/make_site.py --as-of $(AS_OF))
+
 # The portal reads the database, so it needs `make import references` first (a few seconds).
 # PORTAL_ARGS takes --service-url URL [--ask] once portal/worker is deployed, and --index to
 # let search engines index the pages (off by default).
-PORTAL_OUT ?= build/site/lei
-portal:
-	$(PY) portal/build.py --as-of $(AS_OF) --out $(PORTAL_OUT) $(PORTAL_ARGS)
+portal: ### Builds the reading portal to PORTAL_OUT (needs make import references; takes PORTAL_ARGS)
+	$(call RUN,$(PY) portal/build.py --as-of $(AS_OF) --out $(PORTAL_OUT) $(PORTAL_ARGS))
+
 # Every consolidated diploma in the raw cache (after `python3 -m ptlaw fetch --all`), not only
 # the nine codes. It runs in a copy of the repository, so that the committed data of the nine
 # codes stays as it is; only the report comes back, as reports/<as-of>-all/report.json.gz.
-FULL ?= build/full
-FULL_SNAPSHOT ?= data/snapshots/$(AS_OF)-all
-SNAPSHOT_URL ?=
-full-pipeline:
-	cd $(FULL) && $(PY) -m ptlaw references && $(PY) -m ptlaw lean && $(PY) scripts/check_lean.py \
-		&& $(PY) -m ptlaw analyze && $(PY) -m ptlaw report
-	mkdir -p reports/$(AS_OF)-all
-	gzip -9nc $(FULL)/reports/$(AS_OF)/report.json > reports/$(AS_OF)-all/report.json.gz
-full:
-	mkdir -p $(FULL)
-	rsync -a --delete --exclude /.git --exclude /data --exclude /build --exclude .lake --exclude __pycache__ ./ $(FULL)/
-	cd $(FULL) && export PTLAW_DATA_DIR=$(abspath data) && $(PY) -m ptlaw normalize --all --as-of $(AS_OF)
-	$(MAKE) full-pipeline FULL=$(FULL) AS_OF=$(AS_OF) PY=$(PY)
-full-export:
-	PTLAW_BUILD_DIR=$(abspath $(FULL)/build) $(PY) -m ptlaw export --as-of $(AS_OF) --dir $(abspath $(FULL_SNAPSHOT))
-full-offline:
-	mkdir -p $(FULL)
-	rsync -a --delete --exclude /.git --exclude /data --exclude /build --exclude .lake --exclude __pycache__ ./ $(FULL)/
-	cd $(FULL) && $(PY) -m ptlaw import --as-of $(AS_OF) --dir $(abspath $(FULL_SNAPSHOT)) $(if $(SNAPSHOT_URL),--url $(SNAPSHOT_URL))
-	$(MAKE) full-pipeline FULL=$(FULL) AS_OF=$(AS_OF) PY=$(PY)
-test:
-	$(PY) -m unittest discover -s tests -t .
-clean:
-	rm -rf build .lake
+full-pipeline: ### Runs references, Lean check, analyze, and report inside FULL and writes report.json.gz
+	$(call RUN,cd "$(FULL)" && $(PY) -m ptlaw references && $(PY) -m ptlaw lean && $(PY) scripts/check_lean.py && $(PY) -m ptlaw analyze && $(PY) -m ptlaw report)
+	$(call RUN,mkdir -p "reports/$(AS_OF)-all" && gzip -9nc "$(FULL)/reports/$(AS_OF)/report.json" > "reports/$(AS_OF)-all/report.json.gz")
+
+full: ### Runs the whole-corpus pipeline on the raw cache in FULL (after ptlaw fetch --all)
+	$(call RUN,root="$$PWD"; mkdir -p "$(FULL)" && rsync -a --delete --exclude /.git --exclude /.env --exclude /data --exclude /build --exclude .lake --exclude __pycache__ ./ "$(FULL)/" && (cd "$(FULL)" && PTLAW_DATA_DIR="$$root/data" $(PY) -m ptlaw normalize --all --as-of $(AS_OF)))
+	$(MAKE) full-pipeline FULL="$(FULL)" AS_OF="$(AS_OF)" PY="$(PY)" USE_CONTAINER="$(USE_CONTAINER)"
+
+full-export: ### Exports the full database in FULL to FULL_SNAPSHOT for make full-offline
+	$(call RUN,full="$(FULL)"; if [ "$${full#/}" = "$$full" ]; then full="$$PWD/$$full"; fi; snap="$(FULL_SNAPSHOT)"; if [ "$${snap#/}" = "$$snap" ]; then snap="$$PWD/$$snap"; fi; PTLAW_BUILD_DIR="$$full/build" $(PY) -m ptlaw export --as-of $(AS_OF) --dir "$$snap")
+
+full-offline: ### Runs the whole-corpus pipeline from FULL_SNAPSHOT or SNAPSHOT_URL, without DRE
+	$(call RUN,snap="$(FULL_SNAPSHOT)"; if [ "$${snap#/}" = "$$snap" ]; then snap="$$PWD/$$snap"; fi; mkdir -p "$(FULL)" && rsync -a --delete --exclude /.git --exclude /.env --exclude /data --exclude /build --exclude .lake --exclude __pycache__ ./ "$(FULL)/" && (cd "$(FULL)" && $(PY) -m ptlaw import --as-of $(AS_OF) --dir "$$snap" $(if $(SNAPSHOT_URL),--url "$(SNAPSHOT_URL)")))
+	$(MAKE) full-pipeline FULL="$(FULL)" AS_OF="$(AS_OF)" PY="$(PY)" USE_CONTAINER="$(USE_CONTAINER)"
+
+test: ### Runs unit and end-to-end tests on the fixture (no network; builds Lean if lake is installed)
+	$(call RUN,$(PY) -m unittest discover -s tests -t .)
+
+clean: ### Removes generated build artifacts (build/, .lake/)
+	$(call RUN,rm -rf build .lake)

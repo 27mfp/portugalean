@@ -1,0 +1,19 @@
+# Optional development container. The repository is mounted at /usr/src/app.
+services:
+  dev:
+    build:
+      context: ..
+      dockerfile: docker/Dev.Dockerfile
+      args:
+        PYTHON_VERSION: ${PYTHON_VERSION:-3.12}
+    image: ${PROJECT_NAME:-portugalean}-dev:latest
+    container_name: ${PROJECT_NAME:-portugalean}
+    init: true
+    ports:
+      # Local preview server (`python3 -m http.server -d build/site --bind 0.0.0.0 8000`).
+      - "127.0.0.1:${PORT:-8000}:8000"
+    volumes:
+      - ..:/usr/src/app
+
+x-podman:
+  in_pod: false

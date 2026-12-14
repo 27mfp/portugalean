@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 2026-12-11. The repository was made public on 2026-12-10.
+Last updated 2026-12-14. The repository was made public on 2026-12-10.
 
 ## Milestones
 
@@ -9,7 +9,7 @@ Last updated 2026-12-11. The repository was made public on 2026-12-10.
 | 1 | Research of sources, with tested endpoints | done: docs/research.md |
 | 2 | Data model with stable identifiers and temporal fields | done: `ptlaw/db.py`, `schemas/`, docs/architecture.md |
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
-| 4 | Reference parser and resolver, dependency graph | done: 12,812 references, incoming and outgoing queries |
+| 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
 | 6 | Lean 4 verification | done: 27,205 provisions, 116 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | done: 33 of 33 candidates cross-checked, 40 resolved references sampled (and 60 of the whole corpus); for the whole corpus the evidence was gathered for every candidate and three samples, 450 in all, were read |
@@ -24,8 +24,8 @@ From `reports/2026-12-10/report.json`.
 | | |
 |---|---:|
 | Instruments / provisions / articles | 9 / 28,467 / 6,065 |
-| References | 12,812 |
-| resolved | 9,402 |
+| References | 12,813 |
+| resolved | 9,403 |
 | unsupported | 2,138 |
 | ambiguous | 811 |
 | external_named / not_ingested / eu | 235 / 88 / 18 |
@@ -44,8 +44,9 @@ From `reports/2026-12-10/report.json`.
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 
-From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. The 23 verified
-candidates are those of the nine codes.
+From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. This report predates
+the change to article lists across instruments. The 23 verified candidates are those of
+the nine codes.
 
 | | |
 |---|---:|

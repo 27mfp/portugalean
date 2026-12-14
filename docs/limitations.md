@@ -83,14 +83,14 @@ What the results do not show, and what a reader should check before relying on t
   rule applicable to earlier facts. Where the cross-check found such a clause the verdict is
   `uncertain` (7 findings). Where it found none, there may still be one in an act that was
   not fetched.
-- **"Structural defect" is not "legal defect".** Most of the 23 are stale cross-references
+- **"Structural defect" is not "legal defect".** Most of the 24 are stale cross-references
   that any practitioner reads past. A few change what the sentence says on its face.
 - **The reviewer was an AI agent.** It read the official texts and wrote down its reasons,
   one paragraph per finding (`scripts/make_reviews.py`). No lawyer has reviewed the verdicts.
   Treat them as a prepared file for a legal reviewer, not as a legal opinion.
-- **One confirmed finding has no Lean theorem** (Código do IRC art. 51.º n.º 1 b), "número
-  anterior" in a first número): the model has no way to say "the número before the first".
-  It stays a potential defect.
+- **Relative references depend on the numbering extracted from the text.** For Código do IRC
+  art. 51.º n.º 1 b), Lean proves that no positive número precedes n.º 1 in the article.
+  Deciding whether the drafter meant the previous alínea remains a question for the reader.
 
 ## The whole corpus
 

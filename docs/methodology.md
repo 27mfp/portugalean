@@ -297,12 +297,14 @@ text names one of its alíneas).
 
 ### What is encoded
 
-For each instrument: every article, número, alínea, subalínea and item as a `Node` (key,
-status, date of the wording) in a binary search tree ordered by a number computed from the
-key; the provisions that contain a citation; and every reference whose target lies in that
-instrument, as a pair (reference id, target key). 27,205 provisions; 1,262 structural
-containers are left out, because the resolver does not resolve references to chapters or
-sections. `Artigo único` is article 0. In the whole corpus a few provisions have a
+For each instrument, Lean stores every article, número, alínea, subalínea and item as a
+`Node` (key, status, date of the wording) in a binary search tree ordered by a number
+computed from the key. It also stores the citing provisions and pairs of reference id
+and target key. A reference to the número before the first uses the source key instead.
+
+The nine codes have 27,205 encoded provisions. The 1,262 structural containers are left
+out because the resolver does not resolve references to chapters or sections.
+`Artigo único` is article 0. In the whole corpus a few provisions have a
 designation the key cannot hold (an alínea `llll)`); the manifest counts them apart
 (`provisions_not_encodable`).
 
@@ -316,12 +318,20 @@ designation the key cannot hold (an alínea `llll)`); the manifest counts them a
 | `sources_exist` | every provision that contains a citation exists |
 | `exceptions_eq` | the list of references that do not land on a provision in force, **recomputed by Lean from the data**, equals the list the pipeline claims |
 | `refs_resolve` | every reference not on that list points at a provision that exists and is in force |
+| `no_previous_numero_<uid>` | the citing provision exists inside a número and the article has no earlier positive número |
 | `absent_<uid>` | no provision of the instrument has the key the citation names |
 | `repealed_<uid>`, `suspended_<uid>` | the cited provision exists and has that status |
 
-`exceptions_eq` is what ties the findings to the data: if the pipeline left out a broken
-reference, or listed a sound one, the kernel finds the computed list different and the
-build fails. The tests do exactly that to a copy of the data and expect the failure.
+For a standalone “número anterior” in n.º 1 (CIRC art. 51.º n.º 1 b)), there is no
+target key. A zero in the número field designates the article level. The generator
+records the source key separately and uses `sources_exist` to prove that it occurs
+in the tree. Lean checks that the key belongs to n.º 1 and proves there is no
+positive número below 1. This works inside an alínea or subalínea as well.
+
+For references with target keys, `exceptions_eq` ties the findings to the data. If the
+pipeline left out a broken reference or listed a sound one, the kernel would compute a
+different list and the build would fail. The tests do exactly that to a copy of the data
+and expect the failure.
 
 ### Trust boundary
 
@@ -344,7 +354,7 @@ Not checked by Lean, and therefore trusted:
 1. a source guard: no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `opaque`,
    `implemented_by`, `extern`, `partial` or `csimp` anywhere under `verification/`;
 2. `lake build` with the pinned toolchain (`leanprover/lean4:v4.36.0`, no dependencies);
-3. `#print axioms` for all 116 theorems: only `propext`, `Classical.choice` and `Quot.sound`
+3. `#print axioms` for all 118 theorems: only `propext`, `Classical.choice` and `Quot.sound`
    may appear, which are the axioms `decide` and `omega` rely on.
 
 Data theorems are closed by `decide +kernel`, which evaluates in the kernel itself and

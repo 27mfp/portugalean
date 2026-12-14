@@ -242,6 +242,20 @@ theorem absent_of_statusOf? {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true) {k :
     intro n hn heq
     exact find?_none hwf hf n hn (by rw [heq])
 
+/-- The citing provision exists inside a número, and no provision in the same
+article belongs to an earlier número. Zero denotes the absence of this level. -/
+def NoPreviousNumero (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧ 0 < src.num ∧
+  ¬ ∃ p ∈ t.toList, p.key.body = src.body ∧ p.key.art = src.art ∧ p.key.sfx = src.sfx ∧
+    0 < p.key.num ∧ p.key.num < src.num
+
+theorem no_previous_numero_of_first {t : T} {src : Key}
+    (hsrc : ∃ n ∈ t.toList, n.key = src) (hfirst : src.num = 1) :
+    t.NoPreviousNumero src := by
+  refine ⟨hsrc, by omega, ?_⟩
+  rintro ⟨p, _, _, _, _, hpos, hlt⟩
+  omega
+
 /-- Hierarchy check: every provision below article level has its parent. -/
 def closed (t : T) : Bool :=
   t.toList.all fun n => n.key.isArticle || (t.statusOf? n.key.parent).isSome

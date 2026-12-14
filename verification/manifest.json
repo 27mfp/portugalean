@@ -448,6 +448,20 @@
    "reference_id": 10009,
    "theorem": "PtLaw.Data.Ct.suspended_e38f4094f6"
   },
+  "e8237bdedc": {
+   "file": "verification/PtLaw/Data/Circ.lean",
+   "reference_id": 6440,
+   "source_key": [
+    1,
+    51,
+    0,
+    1,
+    2,
+    0,
+    0
+   ],
+   "theorem": "PtLaw.Data.Circ.no_previous_numero_e8237bdedc"
+  },
   "ecf88700db": {
    "file": "verification/PtLaw/Data/Cc.lean",
    "key": [
@@ -516,12 +530,12 @@
    ]
   },
   "circ": {
-   "exceptions": 5,
+   "exceptions": 6,
    "file": "verification/PtLaw/Data/Circ.lean",
    "id": "pt/lei/2/2014",
    "namespace": "PtLaw.Data.Circ",
    "provisions": 1809,
-   "references": 1117,
+   "references": 1118,
    "sources": 773,
    "theorems": [
     "tree_wf",
@@ -536,7 +550,8 @@
     "repealed_848a2a8a6b",
     "repealed_e27f3b59f9",
     "repealed_debfa12fc4",
-    "absent_4dac235a80"
+    "absent_4dac235a80",
+    "no_previous_numero_e8237bdedc"
    ]
   },
   "cirs": {
@@ -699,14 +714,7 @@
    ]
   }
  },
- "not_encoded": [
-  {
-   "reason": "the target has no key (relative form without an antecedent)",
-   "reference_id": 6440,
-   "status": "target_missing",
-   "uid": "e8237bdedc"
-  }
- ],
+ "not_encoded": [],
  "provisions_not_encodable": 0,
  "provisions_not_encoded": 1262,
  "toolchain": "leanprover/lean4:v4.36.0"

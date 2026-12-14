@@ -93,6 +93,9 @@ class Site(unittest.TestCase):
         self.assertTrue(proved)
         for finding in proved:
             self.assertRegex(board_ids[finding].get("h", ""), r"/blob/main/verification/PtLaw/Data/\w+\.lean#L\d+$", finding)
+            self.assertEqual(board_ids[finding]["l"], 1, finding)
+        for defect in nine["defects"]:
+            self.assertEqual(board_ids[defect["id"]]["v"], int(defect["classification"] == "verified_structural_defect"), defect["id"])
         # Every finding of the nine codes is on the board too, with its reading by the project's AI
         # reviewer; the other candidates that show a reading are those somebody contributed one for.
         read = {candidate["i"] for candidate in data["candidates"] if candidate["r"]}

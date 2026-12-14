@@ -9,9 +9,10 @@ maps to a distinct key, and the key maps back to the id.
 
 What Lean is told, and what it works out for itself:
 
-* told: the provisions (key, status, date) and, per reference, the key it targets;
-* told, then checked: the list of references that do not land on a provision in
-  force (``expected``). Lean recomputes that list from the tree, so a resolver
+* told: the provisions (key, status, date) and the target key of each reference,
+  or its source key for "número anterior" in a first número;
+* told, then checked: the list of keyed references that do not land on a provision
+  in force (``expected``). Lean recomputes that list from the tree, so a resolver
   that wrongly reported "missing" or "resolved" makes the build fail;
 * never told: codes, tree invariants, search results.
 """
@@ -26,6 +27,7 @@ from collections import defaultdict
 from ptlaw import paths
 from ptlaw.analysis import model as M
 from ptlaw.db import connect
+from ptlaw.parsers.references import tokenize
 
 BOUND = 100000  # must equal PtLaw.M in Basic.lean
 ITEM_OFFSET = 1000  # numbered items "1)" share the `sub` slot with subalíneas "i)"
@@ -127,6 +129,19 @@ def _key_lit(key: tuple[int, ...]) -> str:
     return "⟨" + ", ".join(str(part) for part in key) + "⟩"
 
 
+def _previous_numero(ref: sqlite3.Row) -> bool:
+    """Only a standalone relative número in this article, never an implicit list member."""
+    if (ref["method"] != "relative" or ref["target_id"] != ref["source_article_id"]
+            or ref["target_instrument"] != ref["source_instrument"] or ref["target_numero"] is not None):
+        return False
+    tokens = tokenize(ref["quote"])
+    if len(tokens) != 1:
+        return False
+    t = tokens[0]
+    return (t.start == 0 and t.end == len(ref["quote"]) and t.kind == "rel"
+            and t.level == "numero" and t.which == "anterior" and not t.plural)
+
+
 def _tree(nodes: list[tuple[tuple[int, ...], str, int]]) -> str:
     """Balanced search tree over nodes sorted by key, one node per line."""
     lines: list[str] = []
@@ -197,25 +212,30 @@ def generate(*, log=print) -> dict:
         nodes[row["instrument_id"]][key] = (_STATUS[row["status"]], int(date.replace("-", "") or 0), row["id"])
         key_of[row["id"]] = key
 
-    # References that can be checked: the target instrument is in the corpus and the
-    # resolver named a provision (found or not).
+    # Most checks use a target key. A relative reference before the first
+    # número has only a source key, so it gets a separate theorem.
     refs: dict[str, list[dict]] = defaultdict(list)
+    first_numero: dict[str, list[tuple[sqlite3.Row, tuple]]] = defaultdict(list)
     sources: dict[str, set[tuple]] = defaultdict(set)
     not_encoded: list[dict] = []
     for ref in conn.execute("SELECT r.*, p.instrument_id AS source_instrument FROM reference r JOIN provision p ON p.id = r.source_id ORDER BY r.id"):
         uid = ref["uid"]
-        if ref["source_id"] in key_of:
-            sources[ref["source_instrument"]].add(key_of[ref["source_id"]])
+        source = key_of.get(ref["source_id"])
+        if source is not None:
+            sources[ref["source_instrument"]].add(source)
         if ref["status"] not in M.CHECKED:
             continue
         if ref["status"] == M.TARGET_MISSING:
+            # CIRC art. 51.º n.º 1 b): the article exists. Encoding a fictitious
+            # n.º 0 would name the article itself. Prove the bound at the source.
+            if source is not None and source[3] == 1 and _previous_numero(ref):
+                first_numero[ref["source_instrument"]].append((ref, source))
+                continue
             key = written_key(ref)
         else:
             key = key_of.get(ref["target_id"])
         found = nodes[ref["target_instrument"]].get(key) if key is not None and ref["target_instrument"] in by_id else None
         if key is None or ref["target_instrument"] not in by_id or (ref["status"] == M.TARGET_MISSING and found is not None):
-            # "número anterior" said in a n.º 1: what is missing has no identifier, so
-            # there is no key whose absence could be proved.
             not_encoded.append({"uid": uid, "reference_id": ref["id"], "status": ref["status"], "reason": "the target has no key (relative form without an antecedent)"})
             continue
         refs[ref["target_instrument"]].append({
@@ -238,8 +258,11 @@ def generate(*, log=print) -> dict:
         ordered = sorted(nodes[inst["id"]].items(), key=lambda item: item[0])
         tree_nodes = [(key, status, since) for key, (status, since, _pid) in ordered]
         inst_refs = refs[inst["id"]]
+        relative = first_numero[inst["id"]]
         expected = [(r["id"], {None: "none", ".revoked": "some .revoked", ".suspended": "some .suspended"}[r["found"]]) for r in inst_refs if r["found"] != ".live"]
         source_keys = sorted(sources[inst["id"]])
+        checked_count = len(inst_refs) + len(relative)
+        exception_count = len(expected) + len(relative)
 
         out = [
             "import PtLaw.Basic",
@@ -248,8 +271,9 @@ def generate(*, log=print) -> dict:
             f"{inst['name']} ({inst['id']}), consolidated text as in force on {inst['as_of']}.",
             f"Generated by `python -m ptlaw lean` from content hash {inst['content_hash'][:16]}. Do not edit.",
             "",
-            f"{len(tree_nodes)} provisions; {len(inst_refs)} references into this instrument, of which",
-            f"{len(expected)} do not land on a provision in force; {len(source_keys)} citing provisions.",
+            f"{len(tree_nodes)} provisions; {checked_count} references into this instrument, of which",
+            f"{exception_count} do not land on a provision in force; {len(source_keys)} citing provisions.",
+            *([f"References checked at the source instead of by target key: {len(relative)}."] if relative else []),
             "-/",
             "",
             "set_option maxRecDepth 100000",
@@ -322,15 +346,28 @@ def generate(*, log=print) -> dict:
                 ]
             theorems.append(name)
             manifest["findings"][r["uid"]] = {"theorem": f"PtLaw.Data.{ns}.{name}", "file": f"verification/PtLaw/Data/{ns}.lean", "reference_id": r["reference_id"], "key": list(r["key"])}
+        for ref, source in relative:
+            name = f"no_previous_numero_{ref['uid']}"
+            out += [
+                "",
+                f"/-- `{ref['source_id']}` cites \"{ref['quote']}\" in the first número. -/",
+                f"theorem {name} : tree.NoPreviousNumero {_key_lit(source)} :=",
+                "  T.no_previous_numero_of_first (sources_exist _ (by decide +kernel)) rfl",
+            ]
+            theorems.append(name)
+            manifest["findings"][ref["uid"]] = {
+                "theorem": f"PtLaw.Data.{ns}.{name}", "file": f"verification/PtLaw/Data/{ns}.lean",
+                "reference_id": ref["id"], "source_key": list(source),
+            }
         out += ["", f"end PtLaw.Data.{ns}", ""]
         (data_dir / f"{ns}.lean").write_text("\n".join(out), encoding="utf-8")
         audit += [f"#print axioms PtLaw.Data.{ns}.{name}" for name in theorems]
         manifest["instruments"][inst["slug"]] = {
             "id": inst["id"], "namespace": f"PtLaw.Data.{ns}", "file": f"verification/PtLaw/Data/{ns}.lean",
-            "provisions": len(tree_nodes), "references": len(inst_refs), "exceptions": len(expected),
+            "provisions": len(tree_nodes), "references": checked_count, "exceptions": exception_count,
             "sources": len(source_keys), "theorems": theorems,
         }  # fmt: skip
-        log(f"lean: {ns:5} {len(tree_nodes):6} provisions {len(inst_refs):6} references {len(expected):4} exceptions")
+        log(f"lean: {ns:5} {len(tree_nodes):6} provisions {checked_count:6} references {exception_count:4} exceptions")
 
     namespaces = [namespace(inst["slug"], inst["id"]) for inst in instruments]
     (paths.LEAN_DIR.parent / "PtLaw.lean").write_text(
@@ -339,7 +376,7 @@ def generate(*, log=print) -> dict:
         encoding="utf-8",
     )
     core = ["Key.code_inj", "T.find?_some", "T.find?_none", "T.keys_unique", "T.exists_of_statusOf?", "T.absent_of_statusOf?",
-            "T.parent_exists", "live_of_not_exception", "present_of_allPresent"]  # fmt: skip
+            "T.no_previous_numero_of_first", "T.parent_exists", "live_of_not_exception", "present_of_allPresent"]  # fmt: skip
     (paths.LEAN_DIR / "Audit.lean").write_text(
         "-- Generated. Run by scripts/check_lean.py: lists the axioms every theorem depends on.\n"
         "import PtLaw\n" + "".join(f"#print axioms PtLaw.{name}\n" for name in core) + "\n".join(audit) + "\n",

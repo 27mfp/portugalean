@@ -77,9 +77,9 @@ def verdicts(nine: dict, as_of: str) -> dict[str, list[list[str]]]:
     return found
 
 
-def board_data(full: dict, read: dict, proofs: dict[str, str]) -> dict:
+def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> dict:
     """What quadro.html shows, with instruments listed once. `proofs` gives, for the findings
-    of the nine codes, the line of their theorem in the committed Lean files."""
+    of the nine codes, the line of their checked theorem and their verification status."""
     coverage = {inst["id"]: inst for inst in full["coverage"]["instruments"]}
     position: dict[str, int] = {}
     instruments: list[list] = []
@@ -105,7 +105,9 @@ def board_data(full: dict, read: dict, proofs: dict[str, str]) -> dict:
             "p": (((defect["as_published"] or {}).get("citing_words_found_in")) or {}).get("url") or "",
         })  # fmt: skip
         if defect["id"] in proofs:
-            candidates[-1]["h"] = proofs[defect["id"]]
+            # The nine codes can have newer proofs than the full-corpus run.
+            link, verified = proofs[defect["id"]]
+            candidates[-1].update(h=link, l=1, v=int(verified))
     return {"snapshot": full["snapshot"], "instruments": instruments, "candidates": candidates}
 
 
@@ -416,9 +418,9 @@ def main() -> None:
     proofs = {}
     for defect in nine["defects"]:
         theorem = (defect["formal"] or {}).get("theorem")
-        if theorem in lines:
+        if theorem in lines and defect["formal"]["kernel_checked"]:
             file, line = lines[theorem]
-            proofs[defect["id"]] = f"{REPO}/blob/main/{file}#L{line}"
+            proofs[defect["id"]] = (f"{REPO}/blob/main/{file}#L{line}", defect["classification"] == "verified_structural_defect")
     data = board_data(full or nine, read, proofs)
     args.out.mkdir(parents=True, exist_ok=True)
     compact = json.dumps(data, ensure_ascii=False, separators=(",", ":"))

@@ -32,8 +32,8 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 33 |
-| Verified structural defects | 23 |
-| Potential defects left for legal review | 10 |
+| Verified structural defects | 24 |
+| Potential defects left for legal review | 9 |
 
 All 33 candidates are listed with their evidence in
 [`reports/2026-12-10/report.md`](reports/2026-12-10/report.md). Three examples:
@@ -130,8 +130,9 @@ sqlite3 build/ptlaw.sqlite "select status, count(*) from reference group by 1"
   report. Deterministic; no language model anywhere.
 - **Verification layer** (`verification/`, Lean 4): one search tree per instrument and the
   list of references into it. Lean recomputes the list of references that do not land on a
-  provision in force and proves it equal to the one the pipeline claims. A wrong claim fails
-  the build.
+  provision in force and proves it equal to the one the pipeline claims. When “número
+  anterior” occurs in a first número, Lean checks the citing provision directly and proves
+  that the article has no earlier número.
 
 A finding is called a verified structural defect only when the resolver is confident, a
 Lean theorem states the fact, the build containing that theorem passed the audit, and a

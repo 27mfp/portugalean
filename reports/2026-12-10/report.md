@@ -22,8 +22,8 @@ Source: Diário da República Eletrónico (diariodarepublica.pt), Legislação C
 | Defect candidates | 33 |
 | of which: repealed target | 25 |
 | of which: nonexistent target | 8 |
-| Verified structural defects | 23 |
-| Candidates with a kernel-checked Lean theorem | 32 |
+| Verified structural defects | 24 |
+| Candidates with a kernel-checked Lean theorem | 33 |
 
 Findings by classification:
 
@@ -34,8 +34,8 @@ Findings by classification:
 | external reference | 253 |
 | missing source data | 89 |
 | valid historical reference | 86 |
-| verified structural defect | 23 |
-| potential defect | 10 |
+| verified structural defect | 24 |
+| potential defect | 9 |
 
 ## Coverage
 
@@ -56,9 +56,9 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 ## Formal verification
 
 - Lean toolchain `leanprover/lean4:v4.36.0`; build and axiom audit passed.
-- 116 theorems audited; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
+- 118 theorems audited; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
 - 27,205 provisions encoded (1,262 are not: structural containers such as chapters and annexes, and 0 provisions whose designation the key cannot hold); for each instrument Lean proves that identifiers are unique, that every unit has its parent, and that every encoded reference outside a recomputed list of exceptions points at a provision in force.
-- References that could not be encoded: 1.
+- References that could not be encoded: 0.
 
 ## Review
 
@@ -150,7 +150,19 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cirs.absent_c9def3d678` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): CIRS art. 17.º-A n.º 6 cites 'alínea a) do n.º 1 do artigo 60.º'. Same cause as art. 10.º-A n.º 6: art. 60.º n.º 1 has had no alíneas since Lei n.º 42/2016.
 
-### 8. Artigo 1937.º, alínea d) (CC)
+### 8. Artigo 51.º, n.º 1, alínea b) (CIRC)
+
+- **Finding** `F-e8237bdedc`: verified structural defect (nonexistent target)
+- **Source**: [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634), Diploma > Anexo > Capítulo III > Secção II > Subsecção IX > Artigo 51.º > n.º 1 > alínea b) (`pt/lei/2/2014#b1/art-51/n-1/al-b`), article wording of 2023-12-29
+- **Text**: b) A participação referida no ⟦número anterior⟧ tenha sido detida, de modo ininterrupto, durante o ano anterior à distribuição ou, se detida há menos tempo, seja mantida durante o tempo necessário para compl
+- **Resolution**: target_missing, method relative, confidence high. Artigo 51.º, alínea b) cites "número anterior", but número 1 has no número anterior.
+- **Dates**: citing article 2023-12-29, target article 2023-12-29: citing article amended on or after the date of the target's current version.
+- **As published**: citing words found in [Lei n.º 7-A/2016](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532); [Lei n.º 82-A/2023](https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021) prints the número as `1 - [...]`.
+  - Target in [Código do Imposto sobre o Rendimento das Pessoas Coletivas](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007): repeal clause: "São revogados os n.os 10 e 11 do artigo 14.º, o n.º 5 do artigo 23.º, a alínea e) do n.º 1 do artigo 26.º, n.os 4 a 7 do artigo 30.º, os artigos 35.º, 36.º, 37.º e 38.º, o n.º 2 do artigo 41.º, o artigo 45.º, os n.os 4 e 7 do artigo 48.º, os n.os 11 e 12 do ar"
+- **Formal evidence**: `PtLaw.Data.Circ.no_previous_numero_e8237bdedc` (kernel-checked)
+- **Review** (confirmed, 2026-12-10): Código do IRC art. 51.º n.º 1 b) says 'a participação referida no número anterior'. Printed so in Lei n.º 7-A/2016 (art. 133.º); Lei n.º 82-A/2023 prints n.º 1 as unchanged. N.º 1 is the first número; the participation is described in alínea a) of the same número.
+
+### 9. Artigo 1937.º, alínea d) (CC)
 
 - **Finding** `F-179b0e8a3d`: verified structural defect (repealed target)
 - **Source**: [Código Civil - CC](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075), Diploma > Anexo > Livro IV > Título III > Capítulo II > Secção III > Subsecção II > Divisão II > Artigo 1937.º > alínea d) (`pt/dec-lei/47344/1966#b1/art-1937/al-d`), article wording of 1994-09-08
@@ -162,7 +174,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cc.repealed_179b0e8a3d` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código Civil art. 1937.º d) cites 'n.º 3 do artigo 2192.º'. Printed so in the Código Civil of 1966; Decreto-Lei n.º 227/94 prints alínea d) as unchanged. Lei n.º 49/2018 repealed art. 2192.º n.º 3 and moved its content to n.º 2; the same law changed the parallel citation in art. 2195.º b) to 'n.º 2 do artigo 2192.º' but left this one.
 
-### 9. Artigo 412.º, n.º 4 (CPP)
+### 10. Artigo 412.º, n.º 4 (CPP)
 
 - **Finding** `F-2ac533e518`: verified structural defect (repealed target)
 - **Source**: [Código de Processo Penal - CPP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075), Diploma > CÓDIGO DE PROCESSO PENAL > Disposições preliminares e gerais > Parte II > Livro IX > Título I > Capítulo II > Artigo 412.º > n.º 4 (`pt/dec-lei/78/1987#b1/art-412/n-4`), article wording of 2015-04-14
@@ -174,7 +186,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cpp.repealed_2ac533e518` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código de Processo Penal art. 412.º n.º 4 cites 'n.º 3 do artigo 364.º'. Printed so in Lei n.º 27/2015. Lei n.º 94/2021 repealed art. 364.º n.º 3 (repeal clause and 'art. 364.º ... 3 - (Revogado.)') without touching art. 412.º.
 
-### 10. Artigo 249.º, n.º 7 (CPC)
+### 11. Artigo 249.º, n.º 7 (CPC)
 
 - **Finding** `F-43b8a3639f`: verified structural defect (repealed target)
 - **Source**: [Código de Processo Civil - CPC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575), Diploma > Anexo > Livro II > Título I > Capítulo II > Secção II > Subsecção IV > Divisão I > Artigo 249.º > n.º 7 (`pt/lei/41/2013#b1/art-249/n-7`), article wording of 2024-11-07
@@ -186,7 +198,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cpc.repealed_43b8a3639f` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código de Processo Civil art. 249.º n.º 7 says 'a parte final do número anterior'. The sentence was n.º 2 (Decreto-Lei n.º 97/2019) and pointed at n.º 1. Decreto-Lei n.º 87/2024 renumbered it ('7 - (Anterior n.º 2.)') and repealed n.º 6 in the same breath, so the número before it is now '6 - (Revogado.)'. The rule on the day of notification is in n.º 5.
 
-### 11. Artigo 86.º-B, n.º 5 (CIRC)
+### 12. Artigo 86.º-B, n.º 5 (CIRC)
 
 - **Finding** `F-9ce9dc86b4`: verified structural defect (repealed target)
 - **Source**: [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634), Diploma > Anexo > Capítulo III > Secção VII > Artigo 86.º-B > n.º 5 (`pt/lei/2/2014#b1/art-86-B/n-5`), article wording of 2022-12-30
@@ -198,7 +210,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Circ.repealed_9ce9dc86b4` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IRC art. 86.º-B n.º 5 cites 'o limite previsto no n.º 2'. Printed so in the republication by Lei n.º 2/2014; four later acts print n.º 5 as unchanged. Lei n.º 71/2018 art. 265.º: 'É revogado o n.º 2 do artigo 86.º-B do Código do IRC.'
 
-### 12. Artigo 7.º, n.º 3, alínea d) (CIRS)
+### 13. Artigo 7.º, n.º 3, alínea d) (CIRS)
 
 - **Finding** `F-a0d9c3bac2`: verified structural defect (repealed target)
 - **Source**: [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167), Diploma > Anexo > Capítulo I > Secção I > Artigo 7.º > n.º 3 > alínea d) (`pt/lei/82-e/2014#b1/art-7/n-3/al-d`), article wording of 2020-03-31
@@ -210,7 +222,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cirs.repealed_a0d9c3bac2` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): CIRS art. 7.º n.º 3 d) cites 'n.º 7 do artigo 5.º'. Lei n.º 82-E/2014 repealed art. 5.º n.º 7 and, in the same republication, prints both '7 - (Revogado.)' in art. 5.º and this citation in art. 7.º.
 
-### 13. Artigo 479.º, n.º 1, alínea c) (CPP)
+### 14. Artigo 479.º, n.º 1, alínea c) (CPP)
 
 - **Finding** `F-dd16fc25a1`: verified structural defect (repealed target)
 - **Source**: [Código de Processo Penal - CPP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075), Diploma > CÓDIGO DE PROCESSO PENAL > Disposições preliminares e gerais > Parte II > Livro X > Título II > Capítulo I > Artigo 479.º > n.º 1 > alínea c) (`pt/dec-lei/78/1987#b1/art-479/n-1/al-c`), article wording of 1995-11-28
@@ -221,7 +233,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cpp.repealed_dd16fc25a1` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código de Processo Penal art. 479.º n.º 1 c) cites 'artigo 481.º'. Printed so in Decreto-Lei n.º 317/95. Lei n.º 115/2009 art. 8.º n.º 2 a) repealed 'os artigos 476.º, 480.º a 486.º, ...' of the code.
 
-### 14. Artigo 137.º, n.º 7 (CIRC)
+### 15. Artigo 137.º, n.º 7 (CIRC)
 
 - **Finding** `F-debfa12fc4`: verified structural defect (repealed target)
 - **Source**: [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634), Diploma > Anexo > Capítulo VIII > Artigo 137.º > n.º 7 (`pt/lei/2/2014#b1/art-137/n-7`), article wording of 2014-01-16
@@ -234,7 +246,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Circ.repealed_debfa12fc4` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IRC art. 137.º n.º 7 cites 'pagamento especial por conta previsto no artigo 106.º'. Lei n.º 12/2022 art. 329.º repealed art. 106.º and expressly leaves it out of the rule that keeps the other repealed provisions in force ('com exceção do artigo 106.º'). Whether n.º 7 still matters for payments made before 2022 is a legal question.
 
-### 15. Artigo 87.º, n.º 4 (Código do Imposto sobre o Valor Acrescentado)
+### 16. Artigo 87.º, n.º 4 (Código do Imposto sobre o Valor Acrescentado)
 
 - **Finding** `F-f7d695ec87`: verified structural defect (repealed target)
 - **Source**: [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675), Diploma > Anexo IV > Capítulo VI > Artigo 87.º > n.º 4 (`pt/dec-lei/102/2008#b1/art-87/n-4`), article wording of 2008-06-20
@@ -246,7 +258,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_f7d695ec87` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IVA art. 87.º n.º 4 cites 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008. Decreto-Lei n.º 49/2025 repealed art. 65.º n.º 2 (repeal clause and '2 - (Revogado.)').
 
-### 16. Artigo 102.º-A, n.º 1 (CIRS)
+### 17. Artigo 102.º-A, n.º 1 (CIRS)
 
 - **Finding** `F-ff76cf04cd`: verified structural defect (repealed target)
 - **Source**: [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167), Diploma > Anexo > Capítulo V > Artigo 102.º-A > n.º 1 (`pt/lei/82-e/2014#b1/art-102-A/n-1`), article wording of 2014-12-31
@@ -258,7 +270,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cirs.repealed_ff76cf04cd` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): CIRS art. 102.º-A n.º 1 cites 'deduções à coleta previstas no artigo 79.º'. The republication by Lei n.º 82-E/2014 prints this citation and, in the same text, 'Artigo 79.º ... (Revogado.)'.
 
-### 17. Artigo 45.º, n.º 1 (Código do Imposto sobre o Valor Acrescentado)
+### 18. Artigo 45.º, n.º 1 (Código do Imposto sobre o Valor Acrescentado)
 
 - **Finding** `F-0532df0083`: verified structural defect (repealed target)
 - **Source**: [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675), Diploma > Anexo IV > Capítulo V > Secção III > Artigo 45.º > n.º 1 (`pt/dec-lei/102/2008#b1/art-45/n-1`), article wording of 2025-03-27
@@ -270,7 +282,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_0532df0083` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IVA art. 45.º n.º 1 cites 'artigos 41.º ou 43.º'. Printed so in the republication by Decreto-Lei n.º 102/2008; Decreto-Lei n.º 197/2012 prints n.º 1 as unchanged. Lei n.º 66-B/2012 art. 199.º: 'São revogados o n.º 33 do artigo 9.º e o artigo 43.º do Código do IVA.' DRE's state field still marks art. 43.º as in force and shows its old wording; its amendment note records the repeal. Art. 41.º remains.
 
-### 18. Artigo 48.º, n.º 1 (Código do Imposto sobre o Valor Acrescentado)
+### 19. Artigo 48.º, n.º 1 (Código do Imposto sobre o Valor Acrescentado)
 
 - **Finding** `F-0a62535224`: verified structural defect (repealed target)
 - **Source**: [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675), Diploma > Anexo IV > Capítulo V > Secção III > Artigo 48.º > n.º 1 (`pt/dec-lei/102/2008#b1/art-48/n-1`), article wording of 2025-03-27
@@ -282,7 +294,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_0a62535224` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IVA art. 48.º n.º 1 cites 'artigos 41.º ou 43.º'. Printed so in Decreto-Lei n.º 197/2012 of August 2012. Lei n.º 66-B/2012 art. 199.º repealed art. 43.º of the code that December and did not amend art. 48.º. Art. 41.º remains.
 
-### 19. Artigo 145.º, n.º 4, alínea b) (CPC)
+### 20. Artigo 145.º, n.º 4, alínea b) (CPC)
 
 - **Finding** `F-234249c1d0`: verified structural defect (repealed target)
 - **Source**: [Código de Processo Civil - CPC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575), Diploma > Anexo > Livro II > Título I > Capítulo I > Secção II > Artigo 145.º > n.º 4 > alínea b) (`pt/lei/41/2013#b1/art-145/n-4/al-b`), article wording of 2019-07-26
@@ -295,7 +307,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cpc.repealed_234249c1d0` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código de Processo Civil art. 145.º n.º 4 b) cites 'alíneas a) a c) do n.º 7 do artigo anterior'. Printed so in Decreto-Lei n.º 97/2019. Decreto-Lei n.º 87/2024 repealed alínea c) of art. 144.º n.º 7 and did not amend art. 145.º. Alíneas a) and b) remain.
 
-### 20. Artigo 5.º, n.º 7 (CT)
+### 21. Artigo 5.º, n.º 7 (CT)
 
 - **Finding** `F-4b178a6e73`: verified structural defect (repealed target)
 - **Source**: [Código do Trabalho - CT](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2009-34546475), Diploma > Anexo > Livro I > Título I > Capítulo II > Artigo 5.º > n.º 7 (`pt/lei/7/2009#b1/art-5/n-7`), article wording of 2023-04-03
@@ -307,7 +319,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Ct.repealed_4b178a6e73` (kernel-checked)
 - **Review** (confirmed, 2026-12-11): Código do Trabalho art. 5.º n.º 7 says 'a violação do disposto nos n.os 1, 3, 4 ou 5'. Printed so in Lei n.º 7/2009 and not amended since. Lei n.º 13/2023 art. 33.º: 'São revogados: a) O n.º 5 do artigo 5.º, os n.os 5 e 6 do artigo 127.º e o n.º 5 do artigo 433.º do Código do Trabalho'; its art. 2.º does not list art. 5.º among the articles it rewrites. Its art. 35.º n.º 1 ('Aplicação no tempo') keeps the earlier wording only for 'efeitos de factos ou situações anteriores'. N.os 1, 3 and 4 remain.
 
-### 21. Artigo 78.º, n.º 6 (Código do Imposto sobre o Valor Acrescentado)
+### 22. Artigo 78.º, n.º 6 (Código do Imposto sobre o Valor Acrescentado)
 
 - **Finding** `F-8904c51fbd`: verified structural defect (repealed target)
 - **Source**: [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675), Diploma > Anexo IV > Capítulo V > Secção V > Artigo 78.º > n.º 6 (`pt/dec-lei/102/2008#b1/art-78/n-6`), article wording of 2014-12-31
@@ -319,7 +331,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_8904c51fbd` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IVA art. 78.º n.º 6 cites 'alíneas b) e c) do n.º 1 do artigo 67.º'. Printed so in the republication by Decreto-Lei n.º 102/2008; five later acts print n.º 6 as unchanged. Decreto-Lei n.º 49/2025 repealed alínea c). Alínea b) remains.
 
-### 22. Artigo 92.º, n.º 3, alínea a) (CIRS)
+### 23. Artigo 92.º, n.º 3, alínea a) (CIRS)
 
 - **Finding** `F-bf3e00b0f3`: verified structural defect (repealed target)
 - **Source**: [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167), Diploma > Anexo > Capítulo IV > Artigo 92.º > n.º 3 > alínea a) (`pt/lei/82-e/2014#b1/art-92/n-3/al-a`), article wording of 2023-12-29
@@ -333,7 +345,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Formal evidence**: `PtLaw.Data.Cirs.repealed_bf3e00b0f3` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): CIRS art. 92.º n.º 3 a) cites 'alíneas a), b) e c) do n.º 6 do artigo 10.º'. The republication by Lei n.º 82-E/2014 prints this citation and, in art. 10.º n.º 6, 'c) (Revogada).' Alíneas a) and b) remain.
 
-### 23. Artigo 90.º, n.º 10 (CIRC)
+### 24. Artigo 90.º, n.º 10 (CIRC)
 
 - **Finding** `F-e27f3b59f9`: verified structural defect (repealed target)
 - **Source**: [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634), Diploma > Anexo > Capítulo V > Artigo 90.º > n.º 10 (`pt/lei/2/2014#b1/art-90/n-10`), article wording of 2022-06-27
@@ -346,18 +358,6 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
   - Target in [Lei n.º 82-C/2014](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083): repeal clause: "São revogados o n.º 4 do artigo 28.º-C, a alínea d) do n.º 3 do artigo 75.º e o n.º 7 do artigo 90.º do Código do IRC."
 - **Formal evidence**: `PtLaw.Data.Circ.repealed_e27f3b59f9` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código do IRC art. 90.º n.º 10 cites 'alíneas b) e c) do n.º 1'. Lei n.º 114/2017: 'É revogada a alínea c) do n.º 1 do artigo 90.º do Código do IRC'; that law and Lei n.º 12/2022 print n.º 10 as unchanged. Alínea b) remains.
-
-### 24. Artigo 51.º, n.º 1, alínea b) (CIRC)
-
-- **Finding** `F-e8237bdedc`: potential defect (nonexistent target)
-- **Source**: [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634), Diploma > Anexo > Capítulo III > Secção II > Subsecção IX > Artigo 51.º > n.º 1 > alínea b) (`pt/lei/2/2014#b1/art-51/n-1/al-b`), article wording of 2023-12-29
-- **Text**: b) A participação referida no ⟦número anterior⟧ tenha sido detida, de modo ininterrupto, durante o ano anterior à distribuição ou, se detida há menos tempo, seja mantida durante o tempo necessário para compl
-- **Resolution**: target_missing, method relative, confidence high. Artigo 51.º, alínea b) cites "número anterior", but número 1 has no número anterior.
-- **Dates**: citing article 2023-12-29, target article 2023-12-29: citing article amended on or after the date of the target's current version.
-- **As published**: citing words found in [Lei n.º 7-A/2016](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532); [Lei n.º 82-A/2023](https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021) prints the número as `1 - [...]`.
-  - Target in [Código do Imposto sobre o Rendimento das Pessoas Coletivas](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007): repeal clause: "São revogados os n.os 10 e 11 do artigo 14.º, o n.º 5 do artigo 23.º, a alínea e) do n.º 1 do artigo 26.º, n.os 4 a 7 do artigo 30.º, os artigos 35.º, 36.º, 37.º e 38.º, o n.º 2 do artigo 41.º, o artigo 45.º, os n.os 4 e 7 do artigo 48.º, os n.os 11 e 12 do ar"
-- **Formal evidence**: none (not encodable)
-- **Review** (confirmed, 2026-12-10): Código do IRC art. 51.º n.º 1 b) says 'a participação referida no número anterior'. Printed so in Lei n.º 7-A/2016 (art. 133.º); Lei n.º 82-A/2023 prints n.º 1 as unchanged. N.º 1 is the first número; the participation is described in alínea a) of the same número. Not encoded in Lean: the model has no notion of 'the número before the first'.
 
 ### 25. Artigo 72.º-A, n.º 1 (CIRS)
 

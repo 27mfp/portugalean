@@ -11,7 +11,7 @@ Last updated 2026-12-11. The repository was made public on 2026-12-10.
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
 | 4 | Reference parser and resolver, dependency graph | done: 12,812 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
-| 6 | Lean 4 verification | done: 27,205 provisions, 116 theorems, axiom audit clean |
+| 6 | Lean 4 verification | done: 27,205 provisions, 118 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | done: 33 of 33 candidates cross-checked, 40 resolved references sampled (and 60 of the whole corpus); for the whole corpus the evidence was gathered for every candidate and three samples, 450 in all, were read |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first step exists: a second snapshot (2026-12-11) and `ptlaw diff` |
 | 9 | Tests, CI, documented commands | 67 tests; CI runs them, the Lean check and the schema checks on every push |
@@ -35,17 +35,18 @@ From `reports/2026-12-10/report.json`.
 | unverifiable_structure | 1 |
 | parser_error | 0 |
 | Defect candidates | 33 |
-| verified structural defects | 23 (7 missing targets, 16 repealed targets) |
-| potential defects | 10 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words, 1 not encodable in Lean) |
+| verified structural defects | 24 (8 missing targets, 16 repealed targets) |
+| potential defects | 9 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words) |
 | Review verdicts | 24 confirmed, 9 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
-| Lean | 116 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
+| Lean | 118 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 
-From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. The 23 verified
-candidates are those of the nine codes.
+From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. This run predates
+the proof for “número anterior” in a first número. The board uses the newer checks of
+the nine codes where the two reports share a finding.
 
 | | |
 |---|---:|

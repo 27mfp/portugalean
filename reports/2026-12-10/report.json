@@ -31,8 +31,8 @@
    "external_reference": 253,
    "missing_source_data": 89,
    "valid_historical_reference": 86,
-   "verified_structural_defect": 23,
-   "potential_defect": 10
+   "verified_structural_defect": 24,
+   "potential_defect": 9
   },
   "data_anomalies": {
    "identifier_format": 154,
@@ -50,8 +50,8 @@
    "repealed_target": 25,
    "nonexistent_target": 8
   },
-  "verified_structural_defects": 23,
-  "mechanically_verified_findings": 32,
+  "verified_structural_defects": 24,
+  "mechanically_verified_findings": 33,
   "resolved_references_whose_target_article_changed_after_the_citing_article": 1558,
   "resolved_references_to_a_provision_whose_repeal_is_published": 0
  },
@@ -100,8 +100,8 @@
     "lean": {
      "namespace": "PtLaw.Data.Circ",
      "provisions_encoded": 1809,
-     "references_checked": 1117,
-     "theorems": 13
+     "references_checked": 1118,
+     "theorems": 14
     }
    },
    {
@@ -262,9 +262,9 @@
  },
  "lean": {
   "toolchain": "leanprover/lean4:v4.36.0",
-  "version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "build_and_audit_passed": true,
-  "theorems_audited": 116,
+  "theorems_audited": 118,
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -273,15 +273,8 @@
   "provisions_encoded": 27205,
   "provisions_not_encoded": 1262,
   "provisions_not_encodable": 0,
-  "references_not_encodable": [
-   {
-    "reason": "the target has no key (relative form without an antecedent)",
-    "reference_id": 6440,
-    "status": "target_missing",
-    "uid": "e8237bdedc"
-   }
-  ],
-  "manifest_sha256": "7bf4ebd89aa421d7ad28194b1d0505d6320c9bb03700f46a8faba822c9102279"
+  "references_not_encodable": [],
+  "manifest_sha256": "75e33816a54ab9c0e2c84ce13ed0e4ecf632a13c4580c621282107edd46c6238"
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",
@@ -985,6 +978,95 @@
   },
   {
    "rank": 8,
+   "id": "F-e8237bdedc",
+   "classification": "verified_structural_defect",
+   "rule": "nonexistent_target",
+   "source": {
+    "article_version": "2023-12-29",
+    "instrument": "Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC",
+    "path": "Diploma > Anexo > Capítulo III > Secção II > Subsecção IX > Artigo 51.º > n.º 1 > alínea b)",
+    "provision": "pt/lei/2/2014#b1/art-51/n-1/al-b",
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634"
+   },
+   "quote": "número anterior",
+   "context": "b) A participação referida no ⟦número anterior⟧ tenha sido detida, de modo ininterrupto, durante o ano anterior à distribuição ou, se detida há menos tempo, seja mantida durante o tempo necessário para compl",
+   "expected_target": {
+    "alinea": null,
+    "artigo": "51",
+    "body": 1,
+    "instrument": "pt/lei/2/2014",
+    "instrument_as_written": null,
+    "numero": null,
+    "sub": null,
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634"
+   },
+   "resolution": {
+    "confidence": "high",
+    "method": "relative",
+    "note": "número 1 has no número anterior",
+    "status": "target_missing",
+    "target": "pt/lei/2/2014#b1/art-51",
+    "nearest_existing_provision": {
+     "path": "Diploma > Anexo > Capítulo III > Secção II > Subsecção IX > Artigo 51.º",
+     "status": "in_force"
+    }
+   },
+   "temporal": {
+    "citing_article_version": "2023-12-29",
+    "order": "citing article amended on or after the date of the target's current version",
+    "target_article_version": "2023-12-29"
+   },
+   "explanation": "Artigo 51.º, alínea b) cites \"número anterior\", but número 1 has no número anterior.",
+   "formal": {
+    "kernel_checked": true,
+    "theorem": "PtLaw.Data.Circ.no_previous_numero_e8237bdedc"
+   },
+   "review": {
+    "checked_against": [
+     "https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021",
+     "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+     "https://diariodarepublica.pt/dr/detalhe/lei/5-2016-73740378",
+     "https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083",
+     "https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007"
+    ],
+    "citing_words_found_in_an_act": true,
+    "date": "2026-12-10",
+    "finding": "F-e8237bdedc",
+    "note": "Código do IRC art. 51.º n.º 1 b) says 'a participação referida no número anterior'. Printed so in Lei n.º 7-A/2016 (art. 133.º); Lei n.º 82-A/2023 prints n.º 1 as unchanged. N.º 1 is the first número; the participation is described in alínea a) of the same número.",
+    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
+    "verdict": "confirmed"
+   },
+   "as_published": {
+    "citing_words_found_in": {
+     "act": "Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30",
+     "url": "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+     "pdf": "https://files.diariodarepublica.pt/1s/2016/03/06201/0000200244.pdf"
+    },
+    "later_acts_print_the_citing_numero_as": [
+     {
+      "act": "Lei n.º 82-A/2023 - Diário da República n.º 250/2023, 2º Suplemento, Série I de 2023-12-29",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021",
+      "printed": [
+       "1 - [...]"
+      ]
+     }
+    ],
+    "target": [
+     {
+      "act": "Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC as published",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007",
+      "pdf": "https://files.diariodarepublica.pt/1s/2014/01/01100/0025300346.pdf",
+      "printed_as_repealed": [],
+      "repeal_clauses": [
+       "São revogados os n.os 10 e 11 do artigo 14.º, o n.º 5 do artigo 23.º, a alínea e) do n.º 1 do artigo 26.º, n.os 4 a 7 do artigo 30.º, os artigos 35.º, 36.º, 37.º e 38.º, o n.º 2 do artigo 41.º, o artigo 45.º, os n.os 4 e 7 do artigo 48.º, os n.os 11 e 12 do artigo 51.º, o artigo 65.º, a alínea f) do n.º 4 e as alíneas d) e e) do n.º 8 e alínea b) do n.º 9 do artigo 69.º, o n.º 8 do artigo 74.º, o "
+      ],
+      "transitional_clauses": []
+     }
+    ]
+   }
+  },
+  {
+   "rank": 9,
    "id": "F-179b0e8a3d",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1065,7 +1147,7 @@
    }
   },
   {
-   "rank": 9,
+   "rank": 10,
    "id": "F-2ac533e518",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1148,7 +1230,7 @@
    }
   },
   {
-   "rank": 10,
+   "rank": 11,
    "id": "F-43b8a3639f",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1237,7 +1319,7 @@
    }
   },
   {
-   "rank": 11,
+   "rank": 12,
    "id": "F-9ce9dc86b4",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1348,7 +1430,7 @@
    }
   },
   {
-   "rank": 12,
+   "rank": 13,
    "id": "F-a0d9c3bac2",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1428,7 +1510,7 @@
    }
   },
   {
-   "rank": 13,
+   "rank": 14,
    "id": "F-dd16fc25a1",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1495,7 +1577,7 @@
    }
   },
   {
-   "rank": 14,
+   "rank": 15,
    "id": "F-debfa12fc4",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1589,7 +1671,7 @@
    }
   },
   {
-   "rank": 15,
+   "rank": 16,
    "id": "F-f7d695ec87",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1670,7 +1752,7 @@
    }
   },
   {
-   "rank": 16,
+   "rank": 17,
    "id": "F-ff76cf04cd",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1749,7 +1831,7 @@
    }
   },
   {
-   "rank": 17,
+   "rank": 18,
    "id": "F-0532df0083",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1836,7 +1918,7 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 19,
    "id": "F-0a62535224",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1915,7 +1997,7 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 20,
    "id": "F-234249c1d0",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2004,7 +2086,7 @@
    }
   },
   {
-   "rank": 20,
+   "rank": 21,
    "id": "F-4b178a6e73",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2083,7 +2165,7 @@
    }
   },
   {
-   "rank": 21,
+   "rank": 22,
    "id": "F-8904c51fbd",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2204,7 +2286,7 @@
    }
   },
   {
-   "rank": 22,
+   "rank": 23,
    "id": "F-bf3e00b0f3",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2308,7 +2390,7 @@
    }
   },
   {
-   "rank": 23,
+   "rank": 24,
    "id": "F-e27f3b59f9",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2422,95 +2504,6 @@
       "printed_as_repealed": [],
       "repeal_clauses": [
        "São revogados o n.º 4 do artigo 28.º-C, a alínea d) do n.º 3 do artigo 75.º e o n.º 7 do artigo 90.º do Código do IRC."
-      ],
-      "transitional_clauses": []
-     }
-    ]
-   }
-  },
-  {
-   "rank": 24,
-   "id": "F-e8237bdedc",
-   "classification": "potential_defect",
-   "rule": "nonexistent_target",
-   "source": {
-    "article_version": "2023-12-29",
-    "instrument": "Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC",
-    "path": "Diploma > Anexo > Capítulo III > Secção II > Subsecção IX > Artigo 51.º > n.º 1 > alínea b)",
-    "provision": "pt/lei/2/2014#b1/art-51/n-1/al-b",
-    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634"
-   },
-   "quote": "número anterior",
-   "context": "b) A participação referida no ⟦número anterior⟧ tenha sido detida, de modo ininterrupto, durante o ano anterior à distribuição ou, se detida há menos tempo, seja mantida durante o tempo necessário para compl",
-   "expected_target": {
-    "alinea": null,
-    "artigo": "51",
-    "body": 1,
-    "instrument": "pt/lei/2/2014",
-    "instrument_as_written": null,
-    "numero": null,
-    "sub": null,
-    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634"
-   },
-   "resolution": {
-    "confidence": "high",
-    "method": "relative",
-    "note": "número 1 has no número anterior",
-    "status": "target_missing",
-    "target": "pt/lei/2/2014#b1/art-51",
-    "nearest_existing_provision": {
-     "path": "Diploma > Anexo > Capítulo III > Secção II > Subsecção IX > Artigo 51.º",
-     "status": "in_force"
-    }
-   },
-   "temporal": {
-    "citing_article_version": "2023-12-29",
-    "order": "citing article amended on or after the date of the target's current version",
-    "target_article_version": "2023-12-29"
-   },
-   "explanation": "Artigo 51.º, alínea b) cites \"número anterior\", but número 1 has no número anterior.",
-   "formal": {
-    "kernel_checked": false,
-    "theorem": null
-   },
-   "review": {
-    "checked_against": [
-     "https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021",
-     "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
-     "https://diariodarepublica.pt/dr/detalhe/lei/5-2016-73740378",
-     "https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083",
-     "https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007"
-    ],
-    "citing_words_found_in_an_act": true,
-    "date": "2026-12-10",
-    "finding": "F-e8237bdedc",
-    "note": "Código do IRC art. 51.º n.º 1 b) says 'a participação referida no número anterior'. Printed so in Lei n.º 7-A/2016 (art. 133.º); Lei n.º 82-A/2023 prints n.º 1 as unchanged. N.º 1 is the first número; the participation is described in alínea a) of the same número. Not encoded in Lean: the model has no notion of 'the número before the first'.",
-    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
-    "verdict": "confirmed"
-   },
-   "as_published": {
-    "citing_words_found_in": {
-     "act": "Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30",
-     "url": "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
-     "pdf": "https://files.diariodarepublica.pt/1s/2016/03/06201/0000200244.pdf"
-    },
-    "later_acts_print_the_citing_numero_as": [
-     {
-      "act": "Lei n.º 82-A/2023 - Diário da República n.º 250/2023, 2º Suplemento, Série I de 2023-12-29",
-      "url": "https://diariodarepublica.pt/dr/detalhe/lei/82-a-2023-835959021",
-      "printed": [
-       "1 - [...]"
-      ]
-     }
-    ],
-    "target": [
-     {
-      "act": "Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC as published",
-      "url": "https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007",
-      "pdf": "https://files.diariodarepublica.pt/1s/2014/01/01100/0025300346.pdf",
-      "printed_as_repealed": [],
-      "repeal_clauses": [
-       "São revogados os n.os 10 e 11 do artigo 14.º, o n.º 5 do artigo 23.º, a alínea e) do n.º 1 do artigo 26.º, n.os 4 a 7 do artigo 30.º, os artigos 35.º, 36.º, 37.º e 38.º, o n.º 2 do artigo 41.º, o artigo 45.º, os n.os 4 e 7 do artigo 48.º, os n.os 11 e 12 do artigo 51.º, o artigo 65.º, a alínea f) do n.º 4 e as alíneas d) e e) do n.º 8 e alínea b) do n.º 9 do artigo 69.º, o n.º 8 do artigo 74.º, o "
       ],
       "transitional_clauses": []
      }

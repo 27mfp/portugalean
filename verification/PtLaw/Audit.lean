@@ -6,6 +6,7 @@ import PtLaw
 #print axioms PtLaw.T.keys_unique
 #print axioms PtLaw.T.exists_of_statusOf?
 #print axioms PtLaw.T.absent_of_statusOf?
+#print axioms PtLaw.T.no_previous_numero_of_first
 #print axioms PtLaw.T.parent_exists
 #print axioms PtLaw.live_of_not_exception
 #print axioms PtLaw.present_of_allPresent
@@ -34,6 +35,7 @@ import PtLaw
 #print axioms PtLaw.Data.Circ.repealed_e27f3b59f9
 #print axioms PtLaw.Data.Circ.repealed_debfa12fc4
 #print axioms PtLaw.Data.Circ.absent_4dac235a80
+#print axioms PtLaw.Data.Circ.no_previous_numero_e8237bdedc
 #print axioms PtLaw.Data.Cirs.tree_wf
 #print axioms PtLaw.Data.Cirs.keys_unique
 #print axioms PtLaw.Data.Cirs.tree_closed

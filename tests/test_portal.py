@@ -67,6 +67,14 @@ class Portal(unittest.TestCase):
                 if anchor:
                     self.assertIn(f'id="{anchor}"', Path(target).read_text(encoding="utf-8"), f"{page.name}: {href}")
 
+    def test_every_page_says_which_day_its_text_is_from_and_is_not_indexed(self):
+        pages = list(self.out.rglob("*.html"))
+        self.assertTrue(pages)
+        for page in pages:
+            text = page.read_text(encoding="utf-8")
+            self.assertIn(f'<time datetime="{AS_OF}">{portal.day(AS_OF)}</time>', text, page.name)
+            self.assertIn('<meta name="robots" content="noindex">', text, page.name)
+
     def test_the_source_text_is_shown_unchanged(self):
         for article in self.corpus.articles[f"{'pt/lei/7/2009'}"]:
             inst = self.corpus.instruments[article["instrument_id"]]

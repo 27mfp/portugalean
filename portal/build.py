@@ -392,7 +392,10 @@ def ai_verdict(defect: dict) -> str | None:
 # ---- page frame ----------------------------------------------------------------------------
 
 # Set by build(): whether the question service is offered on the pages.
-SITE = {"ask": False}
+# "as_of" goes in every footer: without a daily refresh, "em vigor" on a page is only true on
+# the snapshot date, and the reader has to see which date that is. "index" is off until the
+# owner turns it on, so that search engines do not keep copies of a text that is ageing.
+SITE = {"ask": False, "as_of": "", "index": False}
 
 
 def frame(title: str, body: str, base: str, here: str = "", scripts: tuple[str, ...] = ("app.js",), meta: str = "", search: bool = True) -> str:
@@ -407,13 +410,14 @@ def frame(title: str, body: str, base: str, here: str = "", scripts: tuple[str, 
     <input id="find" name="q" type="search" autocomplete="off" placeholder="Procurar: art. 1937 CC" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="find-hits">
     <ol class="hits" id="find-hits" role="listbox" hidden></ol>
   </form>"""
+    robots = "" if SITE["index"] else '<meta name="robots" content="noindex">\n'
     return f"""<!doctype html>
 <html lang="pt">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="portal-base" content="{base}">
-{meta}<title>{e(title)}</title>
+{robots}{meta}<title>{e(title)}</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2337352f'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='white' font-family='Georgia'%3E%C2%A7%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="{base}assets/style.css">
 {tags}
@@ -427,7 +431,7 @@ def frame(title: str, body: str, base: str, here: str = "", scripts: tuple[str, 
 <main>
 {body}
 </main>
-<footer class="foot">Texto consolidado do DRE, sem valor legal. A versão oficial é a do <a href="https://diariodarepublica.pt">Diário da República</a>. Nada aqui é aconselhamento jurídico. <a href="{REPO}">Código e método</a></footer>
+<footer class="foot">Texto consolidado do DRE em <time datetime="{e(SITE["as_of"])}">{e(day(SITE["as_of"]))}</time>, sem valor legal; alterações posteriores não estão aqui. A versão oficial é a do <a href="https://diariodarepublica.pt">Diário da República</a>. Nada aqui é aconselhamento jurídico. <a href="{REPO}">Código e método</a></footer>
 </body>
 </html>
 """
@@ -956,9 +960,9 @@ def write_data(c: Corpus, out: Path) -> None:
 
 # ---- main ----------------------------------------------------------------------------------
 
-def build(db: Path, as_of: str, out: Path, service: str | None = None, ask: bool = False) -> Corpus:
+def build(db: Path, as_of: str, out: Path, service: str | None = None, ask: bool = False, index: bool = False) -> Corpus:
     c = Corpus(db, as_of)
-    SITE["ask"] = bool(service and ask)
+    SITE.update(ask=bool(service and ask), as_of=as_of, index=index)
     if out.exists():
         # Only a folder this script made (or an empty one) is replaced: PORTAL_OUT=_site
         # would otherwise take the main site with it.
@@ -994,10 +998,11 @@ def main() -> None:
     parser.add_argument("--out", type=Path, default=ROOT / "build" / "site" / "lei")
     parser.add_argument("--service-url", default=None, help="base URL of portal/worker: the page then offers its MCP endpoint")
     parser.add_argument("--ask", action="store_true", help="also show the question box (the service must have a model configured)")
+    parser.add_argument("--index", action="store_true", help="let search engines index the pages (off by default: the text ages until the snapshot is refreshed daily)")
     args = parser.parse_args()
     if not args.db.exists():
         raise SystemExit(f"{args.db} not found: run `make import references` first")
-    c = build(args.db, args.as_of, args.out, args.service_url, args.ask)
+    c = build(args.db, args.as_of, args.out, args.service_url, args.ask, args.index)
     pages = sum(len(v) for v in c.articles.values())
     print(f"portal: {pages} article pages, {len(c.slugs)} codes -> {args.out}")
 

@@ -54,7 +54,8 @@ fixtures:
 site:
 	$(PY) scripts/make_site.py --as-of $(AS_OF)
 # The portal reads the database, so it needs `make import references` first (a few seconds).
-# PORTAL_ARGS takes --service-url URL [--ask] once portal/worker is deployed.
+# PORTAL_ARGS takes --service-url URL [--ask] once portal/worker is deployed, and --index to
+# let search engines index the pages (off by default).
 PORTAL_OUT ?= build/site/lei
 portal:
 	$(PY) portal/build.py --as-of $(AS_OF) --out $(PORTAL_OUT) $(PORTAL_ARGS)

@@ -55,6 +55,26 @@ class Keys(unittest.TestCase):
     def test_containers_have_no_key(self):
         self.assertIsNone(provision_key("pt/lei/7/2009#frag-123"))
 
+    def test_article_suffixes_with_z_round_trip(self):
+        for article in ("30-Z", "11-AZ", "4-ZA", "99-ZZ"):
+            self.assertEqual(decode(encode(0, article, "1", "z")), f"b0/art-{article}/n-1/al-z")
+
+    def test_explicit_zero_cannot_stand_for_an_absent_level(self):
+        # DL 15/1984, art. 2.º, has a decimal (0.0196) parsed as n.º 0.
+        for local in ("art-2/n-0", "art-2/n-0/al-c", "art-0"):
+            with self.subTest(local=local), self.assertRaises(ValueError):
+                provision_key("pt/dec-lei/15/1984#b0/" + local)
+
+    def test_four_letter_alineas_keep_their_level_and_spelling(self):
+        # Portaria 8/2014, art. 13.º n.º 3, has a citation to alínea viii).
+        for label in ("viii", "llll", "zzzz"):
+            local = "b1/art-13/n-3/al-" + label
+            key = provision_key("pt/port/8/2014#" + local)
+            self.assertEqual(decode(key), local)
+        self.assertNotEqual(encode(1, "13", "3", "viii"), encode(1, "13", "3", sub="viii"))
+        with self.assertRaises(ValueError):
+            encode(1, "13", "3", "zzzzz")
+
     def test_code_orders_units_under_their_article(self):
         article, numero, alinea, following = encode(1, "5"), encode(1, "5", "1"), encode(1, "5", "1", "a"), encode(1, "5-A")
         self.assertLess(code(article), code(numero))
@@ -62,47 +82,116 @@ class Keys(unittest.TestCase):
         self.assertLess(code(alinea), code(following))
 
 
-class PreviousNumero(unittest.TestCase):
-    def test_only_a_previous_numero_in_the_first_is_proved_at_the_source(self):
-        with Workspace() as ws, closing(ws.db()) as db:
-            extract_and_resolve(log=quiet)
-            # Move the fixture's "número anterior" from n.º 2 into n.º 1 to
-            # exercise the generator independently of the CIRC finding id.
-            ref = ws.reference("b1/art-285/n-2", "número anterior")
-            uid = ref["uid"]
-            self.assertNotIn(uid, generate(log=quiet)["findings"])
-            db.execute("UPDATE reference SET status='target_missing', target_id=source_article_id, "
-                       "target_numero=NULL WHERE uid=?", (uid,))
-
-            def at(source, quote):
-                db.execute("UPDATE reference SET source_id=?, quote=? WHERE uid=?",
-                           (ref["source_article_id"] + "/" + source, quote, uid))
-                db.commit()
-                return generate(log=quiet)
-
-            for source, quote in (("n-2", "número anterior"), ("n-1", "número seguinte"), ("n-1", "alínea anterior")):
-                self.assertNotIn(uid, at(source, quote)["findings"])
-            manifest = at("n-1", "número anterior")
-            proof = manifest["findings"][uid]
-            self.assertEqual(proof["source_key"], [1, 285, 0, 1, 0, 0, 0])
-            self.assertEqual(proof["theorem"], f"PtLaw.Data.Ct.no_previous_numero_{uid}")
-            self.assertNotIn(uid, [r["uid"] for r in manifest["not_encoded"]])
-
-
-@unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
 class Kernel(unittest.TestCase):
-    """Builds the fixture's Lean project: about ten seconds."""
+    """Run the resolver, generator and, when available, Lean on the same examples."""
 
     @classmethod
     def setUpClass(cls):
         cls.ws = Workspace().__enter__()
         cls.addClassCleanup(cls.ws.__exit__)
+        with closing(cls.ws.db()) as db:
+            # Portaria 193/2021, art. 1.º, in a new numbering body of the fixture.
+            article = "pt/lei/7/2009#b2/art-1"
+            db.execute("""
+                INSERT INTO provision (id, instrument_id, article_id, kind, body, label, designation,
+                                       text, ord, path, level, status, provenance, content_hash)
+                VALUES (?, 'pt/lei/7/2009', ?, 'artigo', 2, 'Artigo 1.º', '1',
+                        'Sem prejuízo do disposto no artigo anterior, são objeto de portaria autónoma.',
+                        999, 'Artigo 1.º', 1, 'in_force', 'dre:fragment', 'fixture')
+            """, (article, article))
+
+            # Use real phrases in the temporary fixture. Padding keeps the
+            # offsets of every other unit in the article intact.
+            def put(local, words):
+                row = db.execute("SELECT * FROM provision WHERE id LIKE ?", ("%#b1/" + local,)).fetchone()
+                article = row["article_id"]
+                text = db.execute("SELECT text FROM provision WHERE id=?", (article,)).fetchone()[0]
+                start = row["text_start"] or 0
+                end = row["text_end"] or len(text)
+                if start + len(words) > end:
+                    raise AssertionError(local)
+                db.execute("UPDATE provision SET text=? WHERE id=?", (text[:start] + words.ljust(end - start) + text[end:], article))
+
+            put("art-285/n-1", "1 - A autorização prevista no número anterior. Sem prejuízo do disposto na alínea anterior. ")
+            put("art-285/n-14", "14 - O cartão eletrónico previsto no número seguinte. ")
+            put("art-285/n-8/al-a", "a) Antes de decorrido o prazo mencionado na alínea anterior. ")
+            put("art-285/n-11/al-a", "a) Os municípios abrangidos;\nTenham sido abrangidas pela alínea anterior. ")
+            put("art-334", "O prazo referido no número anterior. ")
+            put("art-248/n-1", "1 - O financiamento referido na alínea anterior. ")
+            # DL 31/2006, art. 12.º-G: the second número starts on the same line.
+            put("art-462/n-1", "1 - A informação. 2 - A documentação prevista no número anterior. ")
+            # Lei 2/1999, art. 17.º: the next issue of a publication.
+            put("art-1531/n-2", "2. No primeiro número subsequente à sua ratificação. ")
+            # Portaria 1445-A/1995, art. 186.º: numbering missed by the splitter.
+            put("art-2194", "- 1 - Os distintivos. 2 - As platinas referidas no número anterior. ")
+            # Unmarked paragraphs and old-style § labels may supply an antecedent.
+            put("art-498/n-1", "1 - A especificação.\nA aplicação do disposto no número anterior. ")
+            put("art-730", "O curso referido no número seguinte.<br/>§ 1.º A aprovação no curso a que se refere o número anterior. ")
+            db.commit()
         extract_and_resolve(log=quiet)
         cls.manifest = generate(log=quiet)
+
+    def proof(self, local, quote):
+        ref = self.ws.reference(local, quote)
+        self.assertEqual(ref["status"], "target_missing")
+        return self.manifest["findings"].get(ref["uid"], {}).get("source_key")
+
+    def test_bounds_in_the_citing_article(self):
+        self.assertEqual(self.proof("b2/art-1", "artigo anterior"), [2, 1, 0, 0, 0, 0, 0])
+        self.assertEqual(self.proof("b1/art-285/n-1", "número anterior"), [1, 285, 0, 1, 0, 0, 0])
+        self.assertEqual(self.proof("b1/art-285/n-14", "número seguinte"), [1, 285, 0, 14, 0, 0, 0])
+        self.assertEqual(self.proof("b1/art-285/n-8/al-a", "alínea anterior"), [1, 285, 0, 8, 1, 0, 0])
+        first = self.ws.reference("b1/art-285/n-1", "número anterior")["uid"]
+        self.assertEqual(self.manifest["findings"][first]["theorem"], f"PtLaw.Data.Ct.no_previous_numero_{first}")
+        self.assertNotIn(first, [r["uid"] for r in self.manifest["not_encoded"]])
+        resolved = self.ws.reference("b1/art-285/n-2", "número anterior")
+        self.assertEqual(resolved["status"], "resolved")
+        self.assertNotIn(resolved["uid"], self.manifest["findings"])
+
+    def test_the_entire_article_must_lack_the_level(self):
+        self.assertEqual(self.proof("b1/art-334", "número anterior"), [1, 334, 0, 0, 0, 0, 0])
+        self.assertEqual(self.proof("b1/art-248/n-1", "alínea anterior"), [1, 248, 0, 1, 0, 0, 0])
+        # Other números in this article have alíneas.
+        self.assertIsNone(self.proof("b1/art-285/n-1", "alínea anterior"))
+
+    def test_possible_misreadings_stay_out_of_the_proofs(self):
+        self.assertIsNone(self.proof("b1/art-285/n-11/al-a", "alínea anterior"))
+        self.assertIsNone(self.proof("b1/art-462/n-1", "número anterior"))
+        self.assertIsNone(self.proof("b1/art-1531/n-2", "número subsequente"))
+        self.assertIsNone(self.proof("b1/art-2194", "número anterior"))
+        self.assertIsNone(self.proof("b1/art-498/n-1", "número anterior"))
+        self.assertIsNone(self.proof("b1/art-730", "número anterior"))
+        self.assertIsNone(self.proof("b1/art-730", "número seguinte"))
 
     def build(self) -> subprocess.CompletedProcess:
         return subprocess.run(["lake", "build"], cwd=self.ws.root, capture_output=True, text=True)
 
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
+    def test_relative_bounds_include_gaps_and_keep_scopes_separate(self):
+        # A repealed n.º 3 still rules out "no next número" at n.º 1.
+        # Art. 1.º-A is a separate article, even with no subdivisions.
+        cases = """import PtLaw.Basic
+open PtLaw
+def first : Key := ⟨1, 1, 0, 1, 1, 0, 0⟩
+def last : Key := ⟨1, 1, 0, 3, 0, 0, 0⟩
+def suffixed : Key := ⟨1, 1, 1, 0, 0, 0, 0⟩
+def nodes : T :=
+  .node (.node .leaf ⟨first, .live, 0⟩ .leaf) ⟨last, .revoked, 0⟩
+    (.node .leaf ⟨suffixed, .live, 0⟩ .leaf)
+example : nodes.NoPreviousArticle first := by unfold T.NoPreviousArticle; decide +kernel
+example : nodes.NoPreviousAlinea first := by unfold T.NoPreviousAlinea; decide +kernel
+example : nodes.NoNextNumero last := by unfold T.NoNextNumero; decide +kernel
+example : ¬ nodes.NoNextNumero first := by unfold T.NoNextNumero; decide +kernel
+example : ¬ nodes.NoAlineas last := by unfold T.NoAlineas; decide +kernel
+example : nodes.NoNumeros suffixed := by unfold T.NoNumeros; decide +kernel
+example : ¬ nodes.NoPreviousArticle suffixed := by unfold T.NoPreviousArticle; decide +kernel
+example : ¬ nodes.NoNumeros { suffixed with body := 2 } := by unfold T.NoNumeros; decide +kernel
+"""
+        subprocess.run(["lake", "build", "PtLaw.Basic"], cwd=self.ws.root, check=True, capture_output=True)
+        result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=cases, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
     def test_generated_theorems_are_accepted_and_false_ones_rejected(self):
         source = (paths.LEAN_DIR / "Data" / "Cc.lean").read_text(encoding="utf-8")
         self.assertIn("theorem repealed_179b0e8a3d", source)

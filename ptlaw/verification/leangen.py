@@ -4,13 +4,13 @@ For each instrument: its provisions as a search tree, the references that point
 into it, and theorems whose proofs are evaluated by Lean's kernel. This module is
 the trust boundary between the dataset and the proofs: Lean proves statements
 about the *encoded* data, so the encoding below must be faithful. It is small on
-purpose, deterministic, and tested (tests/test_leangen.py): every provision id
+purpose, deterministic, and tested (tests/test_lean.py): every provision id
 maps to a distinct key, and the key maps back to the id.
 
 What Lean is told, and what it works out for itself:
 
 * told: the provisions (key, status, date) and the target key of each reference,
-  or its source key for "número anterior" in a first número;
+  or its source key for a relative citation with no target key;
 * told, then checked: the list of keyed references that do not land on a provision
   in force (``expected``). Lean recomputes that list from the tree, so a resolver
   that wrongly reported "missing" or "resolved" makes the build fail;
@@ -29,7 +29,7 @@ from ptlaw.analysis import model as M
 from ptlaw.db import connect
 from ptlaw.parsers.references import tokenize
 
-BOUND = 100000  # must equal PtLaw.M in Basic.lean
+BOUND = 1_000_000  # PtLaw.M in Basic.lean. Four letters need up to 27**4 - 1.
 ITEM_OFFSET = 1000  # numbered items "1)" share the `sub` slot with subalíneas "i)"
 _ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50}
 _STATUS = {"in_force": ".live", "revoked": ".revoked", "suspended": ".suspended"}
@@ -57,15 +57,19 @@ def _roman(value: str) -> int:
 def encode(body: int, article: str, numero: str | None = None, alinea: str | None = None,
            sub: str | None = None, sub_kind: str | None = None, dup: int = 0) -> tuple[int, ...]:  # fmt: skip
     """(body, art, sfx, num, al, sub, dup): the fields of ``PtLaw.Key``."""
-    # "Artigo único" is article 0: no act numbers an article so.
     match = re.fullmatch(r"(\d+)(?:-([A-Z]+))?", "0" if article == "unico" else article)
     if not match:
         raise ValueError(f"article designation not encodable: {article!r}")
+    art = int(match.group(1))
+    num = int(numero) if numero is not None else 0
+    # Zero denotes "Artigo único" or the absence of a número, never a printed 0.
+    if (art == 0 and article != "unico") or (num == 0 and numero is not None):
+        raise ValueError(f"reserved zero in designation: {article!r}, {numero!r}")
     key = (
         body,
-        int(match.group(1)),
+        art,
         _letters(match.group(2), 26) if match.group(2) else 0,
-        int(numero) if numero else 0,
+        num,
         _letters(alinea, 27) if alinea else 0,
         0 if not sub else ITEM_OFFSET + int(sub) if sub_kind == "item" else _roman(sub),
         dup,
@@ -81,8 +85,8 @@ def decode(key: tuple[int, ...]) -> str:
     def letters(number: int, base: int) -> str:
         out = ""
         while number:
-            number, digit = divmod(number, base)
-            out = chr(ord("a") + digit - 1) + out
+            number, digit = divmod(number - 1, base)
+            out = chr(ord("a") + digit) + out
         return out
 
     def roman(number: int) -> str:
@@ -129,17 +133,74 @@ def _key_lit(key: tuple[int, ...]) -> str:
     return "⟨" + ", ".join(str(part) for part in key) + "⟩"
 
 
-def _previous_numero(ref: sqlite3.Row) -> bool:
-    """Only a standalone relative número in this article, never an implicit list member."""
-    if (ref["method"] != "relative" or ref["target_id"] != ref["source_article_id"]
-            or ref["target_instrument"] != ref["source_instrument"] or ref["target_numero"] is not None):
-        return False
+def _relative_claim(conn: sqlite3.Connection, ref: sqlite3.Row, source: tuple[int, ...]) -> str | None:
+    """Choose a structural claim for a single relative citation. Lean checks it at the source."""
+    body, art, sfx, num, al, sub, dup = source
+    if (ref["method"] != "relative" or ref["ref_type"] != "relative" or dup
+            or ref["target_instrument"] != ref["source_instrument"] or ref["target_body"] != body):
+        return None
     tokens = tokenize(ref["quote"])
     if len(tokens) != 1:
-        return False
+        return None
     t = tokens[0]
-    return (t.start == 0 and t.end == len(ref["quote"]) and t.kind == "rel"
-            and t.level == "numero" and t.which == "anterior" and not t.plural)
+    if (t.kind != "rel" or t.plural or t.which not in ("anterior", "seguinte")
+            or t.start != 0 or t.end != len(ref["quote"])):
+        return None
+    article = conn.execute(
+        "SELECT a.text, a.structure_ok, a.designation, p.text_start, p.text_end FROM provision p "
+        "JOIN provision a ON a.id = p.article_id WHERE p.id=? AND a.id=?",
+        (ref["source_id"], ref["source_article_id"]),
+    ).fetchone()
+    if not article or not article["structure_ok"] or not article["text"]:
+        return None
+    text, start, end = article["text"], ref["start"], ref["end"]
+    lo, hi = article["text_start"] or 0, article["text_end"] or len(text)
+    if not (lo <= start < end <= hi) or text[start:end] != ref["quote"]:
+        return None
+
+    # A paragraph inside the source may have lost its label (DL 26/2002,
+    # art. 4.º) or use § or Roman numerals. Allow recognised child units.
+    left, right = (lo, start) if t.which == "anterior" else (end, hi)
+    for br in re.finditer(r"[\r\n]+|<br\s*/?>", text[left:right].rstrip(), re.I):
+        if not conn.execute("SELECT 1 FROM provision WHERE article_id=? AND text_start=? LIMIT 1",
+                            (ref["source_article_id"], left + br.end())).fetchone():
+            return None
+
+    if t.level == "artigo":
+        if (t.which == "anterior" and art == 1 and not sfx and ref["target_id"] is None
+                and ref["target_article"] is None and ref["target_numero"] is None):
+            return "no_previous_article"
+        return None
+    if (ref["target_id"] != ref["source_article_id"] or ref["target_article"] != article["designation"]
+            or ref["target_alinea"] or ref["target_sub"]):
+        return None
+    if t.level == "numero":
+        # A newspaper issue ("primeiro número subsequente", Lei 2/1999, art. 17.º)
+        # and a drafting instruction ("em número seguinte àquele") need another reading.
+        if ref["target_numero"] is not None or not re.search(r"\b(?:o|ao|do|no|pelo)\s+$", text[:start], re.I):
+            return None
+        # The splitter missed an inline "2 -" in DL 31/2006, art. 12.º-G,
+        # and a leading "- 1 -" in Portaria 1445-A/1995, art. 186.º.
+        context = text[:start] if num and t.which == "anterior" else text
+        if any(int(m) > num for m in re.findall(r"\b(\d{1,3})\s*[-–—]\s+(?=\S)", context)):
+            return None
+        if num:
+            if t.which == "seguinte":
+                return "no_next_numero"
+            return "no_previous_numero" if num == 1 else None
+    elif t.level == "alinea":
+        if t.which != "anterior" or sub or ref["target_numero"] != (str(num) if num else None):
+            return None
+        if al:
+            return "no_previous_alinea" if al == 1 else None
+    else:
+        return None
+
+    # No enclosing unit. Only make a claim if the entire article lacks this level.
+    if conn.execute("SELECT 1 FROM provision WHERE article_id=? AND kind=? LIMIT 1",
+                    (ref["source_article_id"], t.level)).fetchone():
+        return None
+    return "no_numeros" if t.level == "numero" else "no_alineas"
 
 
 def _tree(nodes: list[tuple[tuple[int, ...], str, int]]) -> str:
@@ -191,9 +252,7 @@ def generate(*, log=print) -> dict:
     article_date = {row["id"]: row["version_date"] for row in conn.execute("SELECT id, version_date FROM provision WHERE kind = 'artigo'")}
     nodes: dict[str, dict[tuple, tuple]] = defaultdict(dict)  # instrument -> key -> (status, since, provision id)
     key_of: dict[str, tuple] = {}
-    # Not encoded: the containers (a chapter or an annex is not what a citation of an article,
-    # número or alínea points at), and the few provisions whose designation no key can hold
-    # ("alínea llll)" of Decreto Legislativo Regional n.º 29/2011/A, art. 4.º).
+    # Count structural containers separately from designations that do not fit a key.
     skipped = unencodable = 0
     for row in conn.execute("SELECT id, instrument_id, article_id, status, version_date FROM provision ORDER BY instrument_id, ord"):
         try:
@@ -212,10 +271,9 @@ def generate(*, log=print) -> dict:
         nodes[row["instrument_id"]][key] = (_STATUS[row["status"]], int(date.replace("-", "") or 0), row["id"])
         key_of[row["id"]] = key
 
-    # Most checks use a target key. A relative reference before the first
-    # número has only a source key, so it gets a separate theorem.
+    # A relative citation without a target key can still have a proof at the source.
     refs: dict[str, list[dict]] = defaultdict(list)
-    first_numero: dict[str, list[tuple[sqlite3.Row, tuple]]] = defaultdict(list)
+    at_source: dict[str, list[tuple[sqlite3.Row, tuple, str]]] = defaultdict(list)
     sources: dict[str, set[tuple]] = defaultdict(set)
     not_encoded: list[dict] = []
     for ref in conn.execute("SELECT r.*, p.instrument_id AS source_instrument FROM reference r JOIN provision p ON p.id = r.source_id ORDER BY r.id"):
@@ -226,17 +284,21 @@ def generate(*, log=print) -> dict:
         if ref["status"] not in M.CHECKED:
             continue
         if ref["status"] == M.TARGET_MISSING:
-            # CIRC art. 51.º n.º 1 b): the article exists. Encoding a fictitious
-            # n.º 0 would name the article itself. Prove the bound at the source.
-            if source is not None and source[3] == 1 and _previous_numero(ref):
-                first_numero[ref["source_instrument"]].append((ref, source))
+            if source is not None and (claim := _relative_claim(conn, ref, source)):
+                at_source[ref["source_instrument"]].append((ref, source, claim))
                 continue
             key = written_key(ref)
         else:
             key = key_of.get(ref["target_id"])
         found = nodes[ref["target_instrument"]].get(key) if key is not None and ref["target_instrument"] in by_id else None
         if key is None or ref["target_instrument"] not in by_id or (ref["status"] == M.TARGET_MISSING and found is not None):
-            not_encoded.append({"uid": uid, "reference_id": ref["id"], "status": ref["status"], "reason": "the target has no key (relative form without an antecedent)"})
+            if ref["target_instrument"] not in by_id:
+                reason = "target instrument outside the encoded corpus"
+            elif ref["method"] == "relative" and ref["status"] == M.TARGET_MISSING:
+                reason = "relative citation without a distinct target key or a supported source proof"
+            else:
+                reason = "target key unavailable" if key is None else "the proposed missing key exists"
+            not_encoded.append({"uid": uid, "reference_id": ref["id"], "status": ref["status"], "reason": reason})
             continue
         refs[ref["target_instrument"]].append({
             "uid": uid, "id": int(uid, 16), "reference_id": ref["id"], "key": key, "status": ref["status"],
@@ -258,7 +320,7 @@ def generate(*, log=print) -> dict:
         ordered = sorted(nodes[inst["id"]].items(), key=lambda item: item[0])
         tree_nodes = [(key, status, since) for key, (status, since, _pid) in ordered]
         inst_refs = refs[inst["id"]]
-        relative = first_numero[inst["id"]]
+        relative = at_source[inst["id"]]
         expected = [(r["id"], {None: "none", ".revoked": "some .revoked", ".suspended": "some .suspended"}[r["found"]]) for r in inst_refs if r["found"] != ".live"]
         source_keys = sorted(sources[inst["id"]])
         checked_count = len(inst_refs) + len(relative)
@@ -346,13 +408,19 @@ def generate(*, log=print) -> dict:
                 ]
             theorems.append(name)
             manifest["findings"][r["uid"]] = {"theorem": f"PtLaw.Data.{ns}.{name}", "file": f"verification/PtLaw/Data/{ns}.lean", "reference_id": r["reference_id"], "key": list(r["key"])}
-        for ref, source in relative:
-            name = f"no_previous_numero_{ref['uid']}"
+        for ref, source, claim in relative:
+            name = f"{claim}_{ref['uid']}"
+            predicate = "".join(word.capitalize() for word in claim.split("_"))
+            proof = "⟨sources_exist _ (by decide +kernel), by decide +kernel⟩"
+            detail = ""
+            if claim == "no_previous_numero":
+                proof = "T.no_previous_numero_of_first (sources_exist _ (by decide +kernel)) rfl"
+                detail = " in the first número"
             out += [
                 "",
-                f"/-- `{ref['source_id']}` cites \"{ref['quote']}\" in the first número. -/",
-                f"theorem {name} : tree.NoPreviousNumero {_key_lit(source)} :=",
-                "  T.no_previous_numero_of_first (sources_exist _ (by decide +kernel)) rfl",
+                f"/-- `{ref['source_id']}` cites \"{ref['quote']}\"{detail}. -/",
+                f"theorem {name} : tree.{predicate} {_key_lit(source)} :=",
+                f"  {proof}",
             ]
             theorems.append(name)
             manifest["findings"][ref["uid"]] = {

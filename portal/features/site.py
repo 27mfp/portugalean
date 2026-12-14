@@ -58,6 +58,8 @@ _lean: dict[int, dict] = {}
 # `def expected : List (Nat × Option Status) := [(0x<uid>, …), …]`.
 LEAN_REF = re.compile(r"⟨0x([0-9a-f]+),")
 LEAN_EXPECTED = re.compile(r"\(0x([0-9a-f]+),")
+# A relative citation without a target key has its own theorem at the source.
+LEAN_SOURCE = re.compile(r"^theorem (\w+_([0-9a-f]+)) : tree\.\w+ ⟨([0-9, ]+)⟩ :=", re.M)
 
 
 def _section(text: str, name: str) -> str:
@@ -99,18 +101,27 @@ def lean(c) -> dict:
             if not (m and (inst.get("content_hash") or "").startswith(m.group(1))):
                 continue
             refs = set(LEAN_REF.findall(_section(text, "refs")))
-            if len(refs) != entry.get("references"):
+            exceptions = set(LEAN_EXPECTED.findall(_section(text, "expected")))
+            # CIRC art. 51.º n.º 1 b): the manifest counts this proof in both
+            # totals, but neither list contains a fictitious n.º 0.
+            for name, uid, key in LEAN_SOURCE.findall(text):
+                finding = info["findings"].get(uid, {})
+                if (finding.get("file") == entry["file"] and name in entry["theorems"]
+                        and finding.get("theorem") == f"{entry['namespace']}.{name}"
+                        and key == ", ".join(map(str, finding.get("source_key", [])))):
+                    refs.add(uid)
+                    exceptions.add(uid)
+            if len(refs) != entry.get("references") or len(exceptions) != entry.get("exceptions"):
                 continue  # the file does not hold what the manifest says: claim nothing
             info["codes"][slug] = entry
             info["uids"] |= refs
-            info["exceptions"] |= set(LEAN_EXPECTED.findall(_section(text, "expected")))
+            info["exceptions"] |= exceptions
     _lean[id(c)] = info
     return info
 
 
 def expected_refs(c, article: dict) -> list[dict]:
-    """The references of this article that the Lean files should hold: a target named in one
-    of the codes whose data matched, with a key to name it by."""
+    """References in the matching codes checked by target key or at the source."""
     info = lean(c)
     ids = {c.by_slug[s]["id"] for s in info["codes"]}
     return [
@@ -143,6 +154,8 @@ def badge(c, article: dict, base: str) -> str:
     if len(refs) != len(expected):
         return off
     theorems = ["refs_resolve", "exceptions_eq"] if refs else ["keys_unique", "parents_exist"]
+    if refs and all("source_key" in info["findings"].get(r["uid"], {}) for r in refs):
+        theorems = ["sources_exist"]
     own = [info["findings"][r["uid"]]["theorem"].rsplit(".", 1)[-1] for r in refs if r["uid"] in info["findings"]]
     code = core.code_name(inst)
     if not refs:
@@ -163,10 +176,10 @@ def badge(c, article: dict, base: str) -> str:
                     f"{'uma disposição que existe' if there == 1 else 'disposições que existem'}, com o estado que a página indica; "
                     f"{core.count(missing)} para {'uma que não existe' if missing == 1 else 'disposições que não existem'}.")
         line += " Não confere se a remissão foi bem lida." if n == 1 else " Não confere se cada remissão foi bem lida."
-    # A citation whose target has no key ("número anterior" in a n.º 1) has no theorem; say so.
+    # Only flag references for which neither type of proof was generated.
     skipped = sum(1 for r in c.outgoing.get(article["id"], []) if r["uid"] in info["not_encoded"])
     if skipped:
-        line += f" {'Uma remissão' if skipped == 1 else f'{core.count(skipped)} remissões'} sem endereço que se possa nomear não {'tem' if skipped == 1 else 'têm'} teorema."
+        line += f" {'Uma remissão' if skipped == 1 else f'{core.count(skipped)} remissões'} sem prova no Lean."
     title = "Teoremas: " + ", ".join(theorems + own)
     return f'<p class="lean">{how}Dados conferidos pelo Lean · o que isto quer dizer</a> <span title="{core.e(title)}">{line}</span></p>'
 
@@ -237,8 +250,7 @@ def method_page(c) -> str:
         + f". Juristas: {n(lawyers)} de {n(len(defects))} lidas."
     )
     left = len(info["not_encoded"])
-    unnamed = (f" (exceto {n(left)}" if left > 1 else " (exceto uma" if left == 1 else "")
-    unnamed += ", em que o que falta nem tem endereço: uma remissão relativa sem antecedente, como «número anterior» num n.º 1)" if left else ""
+    unnamed = f" ({n(left)} sem prova)" if left else ""
     sample = (rep.get("review") or {}).get("resolved_sample") or {}
     sample_line = (
         f"<li><b>Uma remissão resolvida não é por isso certa.</b> Uma citação do artigo 12.º onde se queria o 13.º passa. "
@@ -282,10 +294,11 @@ def method_page(c) -> str:
     <li>que não há duas disposições com o mesmo endereço;</li>
     <li>que cada número, alínea e subalínea pertence a uma disposição que existe;</li>
     <li>que cada disposição que contém uma remissão existe;</li>
-    <li>que a lista das remissões que não chegam a uma norma em vigor, <b>recalculada pelo Lean a partir dos dados</b>, é igual à que o programa apresenta; e que todas as outras apontam para uma norma que existe e está em vigor;</li>
-    <li>para cada remissão partida, um teorema próprio: a disposição citada não existe, ou existe e está revogada{unnamed}.</li>
+    <li>para as remissões com endereço de destino, se a lista das que não chegam a uma norma em vigor, <b>recalculada pelo Lean a partir dos dados</b>, coincide com a do programa e se as restantes chegam a disposições em vigor.</li>
+    <li>para certas remissões relativas, o que a estrutura permite concluir na origem. Por exemplo, no n.º 1 não há «número anterior» dentro do artigo.</li>
+    <li>para cada remissão partida, um teorema sobre a ausência ou revogação da disposição citada{unnamed}.</li>
   </ul>
-  <p>Se o programa esquecesse uma remissão partida, ou apontasse como partida uma que não está, a verificação falhava. A auditoria recusa atalhos (provas por completar, axiomas novos) e lista os axiomas de que cada teorema depende.</p>
+  <p>Se a lista de exceções não coincidir com o que o Lean calcula para os destinos codificados, a verificação falha. A auditoria recusa atalhos (provas por completar, axiomas novos) e lista os axiomas de que cada teorema depende.</p>
   {lean_state}
   <h3>O que o Lean não prova</h3>
   <p>O Lean prova que o que este site diz é <b>coerente com os dados</b>. Não prova que os dados sejam a lei. Ficam fora da prova, e dependem de confiança:</p>
@@ -338,16 +351,16 @@ def counts_section(c, info: dict, defects: list, statuses: Counter) -> str:
         extra = exc - cand
         by = {r["uid"]: r for r in c.refs}
         suspended = sum(1 for u in extra if u in by and (c.provisions.get(by[u]["target_id"] or "") or {}).get("status") == "suspended")
-        parts = [f"as {n(len(exc & cand))} remissões partidas que têm endereço"]
+        parts = [f"as {n(len(exc & cand))} remissões partidas com prova"]
         if suspended:
             parts.append(f"{n(suspended)} para disposições suspensas, que o programa não aponta como partidas")
         if len(extra) - suspended:
             parts.append(f"{n(len(extra) - suspended)} outras que o programa não aponta como candidatas")
         items.append(f"<li><b>{n(len(exc))} no Lean</b> (O que o Lean prova): as remissões que não chegam a uma norma em vigor: {', '.join(parts)}"
-                     + (f"; {'falta' if no_key == 1 else 'faltam'} {n(no_key)} {'remissão partida' if no_key == 1 else 'remissões partidas'} sem endereço que se possa nomear" if no_key else "") + ".</li>")
+                     + (f". Há {n(no_key)} {'remissão partida' if no_key == 1 else 'remissões partidas'} sem prova" if no_key else "") + ".</li>")
         if lean_refs != linked:
             gap = linked - lean_refs
-            items.append(f"<li><b>{n(lean_refs)} remissões no Lean, {n(linked)} na tabela de estados</b>: a tabela conta todas as remissões para disposições dos códigos; o Lean, as que têm endereço ({n(gap)} não {'tem' if gap == 1 else 'têm'}).</li>")
+            items.append(f"<li><b>{n(lean_refs)} remissões no Lean, {n(linked)} na tabela de estados</b>. A tabela inclui {n(gap)} {'remissão sem prova' if gap == 1 else 'remissões sem prova'} no Lean.</li>")
     try:
         from features import graph as G
         g = G.graph(c)

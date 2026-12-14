@@ -142,7 +142,10 @@ pattern removes all of its kind at once.
    `target_missing` and `resolved_revoked`.
 
 The whole corpus is rebuilt with `make full` after `python3 -m ptlaw fetch --all` (about
-three hours at one request per second; the Lean build then takes a few minutes).
+three hours at one request per second; the Lean build then takes a few minutes). If you
+already have an exported full snapshot (created with `make full-export`), `make full-offline`
+(or `make full-offline SNAPSHOT_URL=<base-url>`) imports and verifies it in about a minute
+without hitting DRE.
 
 ## What gets merged
 

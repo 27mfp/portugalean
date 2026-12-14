@@ -2,10 +2,12 @@
 
 import gzip
 import hashlib
+import http.server
 import json
 import shutil
 import sqlite3
 import tempfile
+import threading
 import unittest
 from pathlib import Path
 
@@ -48,7 +50,7 @@ from ptlaw.analysis.pipeline import (
     reference_uid,
 )
 from ptlaw.ingestion.dre import DreError
-from ptlaw.ingestion.export import export_snapshot, import_snapshot
+from ptlaw.ingestion.export import download_snapshot, export_snapshot, import_snapshot
 from ptlaw.ingestion.fetch import fetch_all
 from ptlaw.reports.build import build_reports
 from ptlaw.verification.leangen import generate
@@ -223,6 +225,70 @@ class Pipeline(unittest.TestCase):
         with self.assertRaises(SystemExit) as raised:
             import_snapshot(AS_OF, in_dir=out, db_path=self.ws.root / "other.sqlite", log=quiet)
         self.assertIn("does not match the hash", str(raised.exception))
+
+    def test_download_snapshot_caches_and_verifies(self):
+        served = self.ws.root / "served"
+        export_snapshot(AS_OF, out_dir=served, log=quiet)
+
+        requests: list[str] = []
+
+        class Handler(http.server.SimpleHTTPRequestHandler):
+            def __init__(self, *args, **kwargs):
+                super().__init__(*args, directory=str(served), **kwargs)
+
+            def do_GET(self):
+                requests.append(self.path)
+                super().do_GET()
+
+            def log_message(self, format, *args):
+                pass
+
+        server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        thread = threading.Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        self.addCleanup(server.shutdown)
+        self.addCleanup(server.server_close)
+        base_url = f"http://127.0.0.1:{server.server_address[1]}"
+
+        dest = self.ws.root / "downloaded"
+        download_snapshot(base_url, dest, as_of=AS_OF, log=quiet)
+        self.assertIn("/MANIFEST.json", requests)
+        self.assertIn("/provision.jsonl.gz", requests)
+        import_snapshot(AS_OF, in_dir=dest, db_path=self.ws.root / "downloaded.sqlite", log=quiet)
+
+        # Second download keeps verified files in place and only re-reads MANIFEST.json.
+        requests.clear()
+        download_snapshot(base_url, dest, as_of=AS_OF, log=quiet)
+        self.assertEqual(requests, ["/MANIFEST.json"])
+
+        # Wrong snapshot date and unsupported scheme are rejected.
+        with self.assertRaises(SystemExit) as raised:
+            download_snapshot(base_url, self.ws.root / "wrong-date", as_of="2099-01-01", log=quiet)
+        self.assertIn("2099-01-01", str(raised.exception))
+        with self.assertRaises(SystemExit) as raised:
+            download_snapshot(f"file://{served}", self.ws.root / "bad-scheme", log=quiet)
+        self.assertIn("unsupported URL scheme", str(raised.exception))
+
+        # Corrupt table file is rejected and leaves no partial file behind.
+        manifest_path = served / "MANIFEST.json"
+        original_manifest = manifest_path.read_bytes()
+        original_prov = (served / "provision.jsonl.gz").read_bytes()
+        (served / "provision.jsonl.gz").write_bytes(gzip.compress(b"{}\n", mtime=0))
+        bad_dest = self.ws.root / "corrupt"
+        with self.assertRaises(SystemExit) as raised:
+            download_snapshot(base_url, bad_dest, as_of=AS_OF, log=quiet)
+        self.assertIn("does not match the hash", str(raised.exception))
+        self.assertFalse((bad_dest / ".provision.jsonl.gz.part").exists())
+        (served / "provision.jsonl.gz").write_bytes(original_prov)
+
+        # Unexpected filenames in MANIFEST.json (e.g. path traversal) are rejected.
+        bad_manifest = json.loads(original_manifest)
+        bad_manifest["files"]["../escape.jsonl.gz"] = {"rows": 0, "sha256_of_content": "0" * 64, "bytes_of_content": 0}
+        manifest_path.write_text(json.dumps(bad_manifest), encoding="utf-8")
+        with self.assertRaises(SystemExit) as raised:
+            download_snapshot(base_url, self.ws.root / "traversal", as_of=AS_OF, log=quiet)
+        self.assertIn("unexpected file", str(raised.exception))
+        manifest_path.write_bytes(original_manifest)
 
     def test_report_is_built_and_valid(self):
         self._review("confirmed")

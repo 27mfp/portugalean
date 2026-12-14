@@ -8,8 +8,10 @@ make check      # Lean build + source guard + axiom audit (about 15 s clean)
 make offline    # whole pipeline from datasets/snapshots/<date>, no network
 make all        # whole pipeline from DRE; cached after the first run
 make reviews    # cross-check + verdicts + re-classify + report
-make full       # the pipeline on every diploma in the raw cache, in a copy under build/full
-make site       # the web pages, from the committed reports and readings
+make full         # the pipeline on every diploma in the raw cache, in a copy under build/full
+make full-offline # the same from an exported full snapshot (FULL_SNAPSHOT or SNAPSHOT_URL)
+make full-export  # export build/full/build/ptlaw.sqlite to FULL_SNAPSHOT for full-offline
+make site         # the web pages, from the committed reports and readings
 ```
 
 Pipeline order: `fetch → normalize → references → lean → check → analyze → report`, then

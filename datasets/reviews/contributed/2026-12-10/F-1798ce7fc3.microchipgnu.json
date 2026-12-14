@@ -1,0 +1,16 @@
+{
+ "finding": "F-1798ce7fc3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 229/2000, artigo 6.º, n.º 1: 'A contrapartida referida na alínea f) do n.º 1 da cláusula anterior'. The clause before is artigo 5.º, whose n.º 1, alínea f), was the yearly contrapartida as published in 2000. Decreto-Lei n.º 83/2005, artigo 1.º, rewrote that número ('d) (Revogada.) e) (Revogada.) f) [Passa a alínea d).]') and did not amend artigo 6.º. Since then artigo 5.º, n.º 1, has no alínea f): the citation names an alínea that has moved, and alínea d) is meant. The program looked for the alínea in artigo 6.º itself, the wrong article, but the reference is stale all the same.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2000-558976",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2005-549587"
+ ]
+}

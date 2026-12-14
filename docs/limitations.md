@@ -98,13 +98,15 @@ What the results do not show, and what a reader should check before relying on t
 nine codes applies there, and more:
 
 - **Most of it was not read, and none of it by a lawyer.** Of 2,629 candidates, 33 have the
-  project's review and 397 a contributed reading by an AI agent. Twice, 200 were drawn from
-  the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31 uncertain and
-  80 rejected; of the second, 70, 32 and 98. Between two candidates in five and one in two
-  were false alarms, and the rules written since remove 44 of those 178. Among the readings
-  on the board, 76 of 130 missing targets are confirmed, 62 of 168 repealed targets and 46
-  of 99 targets in an act with no article in force. A confirmed reading says that the acts
-  as published show what the program says, not that a lawyer would call it a defect.
+  project's review and 446 a contributed reading by an AI agent, 49 of them chosen by a
+  contributor as likely false alarms and so no measure of the rate. Twice, 200 were drawn
+  from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
+  uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and
+  one in two were false alarms, and the rules written since remove 44 of those 178. Among
+  the sample readings on the board, 76 of 130 missing targets are confirmed, 62 of 168
+  repealed targets and 46 of 99 targets in an act with no article in force. A confirmed
+  reading says that the acts as published show what the program says, not that a lawyer
+  would call it a defect.
 - **A reading is only as good as the acts its reader opened.** Readings that called a
   citation of Lei n.º 67/98 left behind were published before anyone had opened Lei
   n.º 59/2019, whose art. 67.º, n.º 3, redirects such references where they concern data

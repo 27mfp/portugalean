@@ -108,6 +108,65 @@ class Citations(unittest.TestCase):
         self.assertEqual([shape(c) for c in citations], [{"numero": ["2"], "alinea": ["e"]}, {"artigo": ["1097"], "numero": ["3"]}])
         self.assertTrue(citations[0].shares_head_with_next)
 
+    def test_alineas_with_separate_parents(self):
+        # Código do IVA, art. 87.º n.º 4. The second reference includes the c).
+        text = "as alíneas a) do n.º 2 do artigo 65.º e c) do n.º 1 do artigo 67.º"
+        first, second = build_citations(text, tokenize(text))
+        self.assertEqual(shape(first), {"alinea": ["a"], "numero": ["2"], "artigo": ["65"]})
+        self.assertEqual(shape(second), {"alinea": ["c"], "numero": ["1"], "artigo": ["67"]})
+        self.assertEqual(text[second.start:second.end], "c) do n.º 1 do artigo 67.º")
+        # Código do IRS, art. 119.º n.º 7 b).
+        self.assertEqual(cite("alíneas a) e b) do n.º 1 e b) do n.º 2"), [
+            {"alinea": ["a", "b"], "numero": ["1"]}, {"alinea": ["b"], "numero": ["2"]},
+        ])
+
+    def test_continuation_keeps_each_range_with_its_article(self):
+        # Decreto-Lei n.º 12/2006, art. 96.º.
+        text = "alíneas a) a g) do artigo 212.º, a) a j), m) e n) do artigo 213.º e a) a g) do artigo 214.º"
+        first, middle, last = build_citations(text, tokenize(text))
+        self.assertEqual(shape(middle), {"alinea": ["a", "j", "m", "n"], "artigo": ["213"]})
+        self.assertEqual([i.range_role for i in middle.alinea.items], ["start", "end", "", ""])
+        self.assertEqual([text[i.start:i.end] for i in middle.alinea.items], ["a)", "j)", "m)", "n)"])
+        self.assertEqual(shape(last), {"alinea": ["a", "g"], "artigo": ["214"]})
+
+    def test_subalineas_with_separate_alineas(self):
+        # Decreto Regulamentar Regional n.º 4/2015/A, art. 2.º.
+        text = "subalíneas iii) e iv) da alínea a), iv) e v) da alínea b) e i) da alínea d), do artigo 4.º"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual([shape(c) for c in citations], [
+            {"sub": ["iii", "iv"], "alinea": ["a"]},
+            {"sub": ["iv", "v"], "alinea": ["b"]},
+            {"sub": ["i"], "alinea": ["d"], "artigo": ["4"]},
+        ])
+        self.assertEqual([text[c.start:c.end] for c in citations], [
+            "subalíneas iii) e iv) da alínea a)", "iv) e v) da alínea b)", "i) da alínea d), do artigo 4.º",
+        ])
+
+    def test_subalineas_can_share_the_article_but_have_different_alineas(self):
+        # Portaria n.º 238/2016, art. 99.º. "vii)" cannot be part of the preceding alínea list.
+        text = "subalíneas vi) da alínea a) e vii) da alínea b) do artigo 95.º"
+        first, second = build_citations(text, tokenize(text))
+        self.assertTrue(first.shares_head_with_next)
+        self.assertEqual(shape(first), {"sub": ["vi"], "alinea": ["a"]})
+        self.assertEqual(shape(second), {"sub": ["vii"], "alinea": ["b"], "artigo": ["95"]})
+
+    def test_bare_labels_require_a_plural_head_and_another_parent(self):
+        for text in ("alínea a) do n.º 1 e b) do n.º 2", "alíneas a) e b) do n.º 1;\nc) Do n.º 2",
+                     "alíneas a) do n.º 1, salvo indicação, b) do n.º 2"):
+            self.assertEqual(cite(text)[-1], {"numero": ["2"]}, text)
+        self.assertEqual(cite("subalíneas i) e ii) das alíneas a) e b) do n.º 1"),
+                         [{"sub": ["i", "ii"], "alinea": ["a", "b"], "numero": ["1"]}])
+
+    def test_different_parent_levels_do_not_share_an_article(self):
+        # Decreto-Lei n.º 66/2011, art. 12.º n.º 6. Art. 13.º has no n.º 2.
+        text = "Sem prejuízo do disposto nas alíneas a) do n.º 2 e b) do artigo seguinte"
+        first, second = build_citations(text, tokenize(text))
+        self.assertFalse(first.shares_head_with_next)
+        self.assertEqual(shape(second), {"alinea": ["b"], "artigo": "rel:seguinte"})
+        # The same boundary can occur after another group with an omitted head.
+        longer = "alíneas c) do n.º 1, a) do n.º 2 e b) do artigo seguinte"
+        self.assertFalse(build_citations(longer, tokenize(longer))[1].shares_head_with_next)
+
     def test_qualifier_does_not_end_a_list(self):
         # Código de Processo Penal, art. 187.º, n.º 2, alínea e): the list goes on past "na parte
         # em que remete para", and the Código Penal named at its end may own every member.

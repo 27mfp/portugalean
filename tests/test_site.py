@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from functools import cache
 from pathlib import Path
 
 from ptlaw import paths, schema
@@ -14,14 +15,16 @@ from ptlaw import paths, schema
 CONTRIBUTED = paths.DATASETS_DIR / "reviews" / "contributed"
 
 
+@cache
 def candidates(snapshot: str) -> set[str]:
     """Ids a reading may be about: the candidates of the whole corpus, or of the nine codes."""
+    nine = json.loads((paths.REPORTS_DIR / snapshot / "report.json").read_text(encoding="utf-8"))
+    known = {defect["id"] for defect in nine["defects"]}
     everything = paths.REPORTS_DIR / f"{snapshot}-all" / "report.json.gz"
     if everything.exists():
         report = json.loads(gzip.decompress(everything.read_bytes()))
-    else:
-        report = json.loads((paths.REPORTS_DIR / snapshot / "report.json").read_text(encoding="utf-8"))
-    return {defect["id"] for defect in report["defects"]}
+        known.update(defect["id"] for defect in report["defects"])
+    return known
 
 
 def problems(name: str, review: dict, known: set[str]) -> list[str]:
@@ -93,8 +96,7 @@ class Site(unittest.TestCase):
         self.assertTrue(proved)
         for finding in proved:
             self.assertRegex(board_ids[finding].get("h", ""), r"/blob/main/verification/PtLaw/Data/\w+\.lean#L\d+$", finding)
-        # Every finding of the nine codes is on the board too, with its reading by the project's AI
-        # reviewer; the other candidates that show a reading are those somebody contributed one for.
+        # Only candidates with a project verdict or a contributed reading appear as read.
         read = {candidate["i"] for candidate in data["candidates"] if candidate["r"]}
         contributed = {path.name.split(".")[0] for path in (CONTRIBUTED / data["snapshot"]).glob("F-*.json")}
         self.assertEqual(read, {defect["id"] for defect in nine["defects"] if defect["review"]} | contributed)

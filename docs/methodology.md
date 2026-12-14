@@ -20,6 +20,10 @@ The grammar reads:
   `o Código`, `o referido diploma`;
 - shared heads: in `alínea e) do n.º 2 e do n.º 3 do artigo 1097.º` the first chain takes
   its article from the second.
+- A plural label can introduce groups with different parents. In `alíneas a) do n.º 2 do
+  artigo 65.º e c) do n.º 1 do artigo 67.º`, the second citation starts at `c)`. In
+  `subalíneas ii) da alínea a) e v) e vi) da alínea c)`, both `v)` and `vi)` belong to
+  `c)`. A new group needs a comma, `e` or `ou` and an explicit parent of its own.
 
 It records the exact words and their offsets in the article, and what the text leaves
 unsaid. It never looks at the corpus.
@@ -247,7 +251,7 @@ Other analyses in the report:
 - **Circular references**: strongly connected components of the article graph. Reported as
   measurements; mutual citation is ordinary drafting.
 - **References affected by amendments**: resolved references whose target article has a
-  newer wording than the citing article (1,558 in the current run). A review queue, not a
+  newer wording than the citing article (1,557 in the current run). A review queue, not a
   list of defects.
 
 ## 4. Cross-check against the acts as published
@@ -273,10 +277,10 @@ A reviewer then reads that evidence and records a verdict in `datasets/reviews/<
 | `uncertain` | the structural fact holds, but the repealing act keeps the repealed rule applicable to some cases, or does not name the provision it is taken to repeal, so the reference may still be doing its job |
 | `rejected` | the finding is wrong: the sentence was misread, it cites the provision on purpose, or the consolidated text is wrong where the act as published is right |
 
-For snapshot 2026-12-10 all 33 candidates were reviewed: 24 confirmed, 9 uncertain, none
-rejected. The citing words were found in an act as published for all 33. **The reviewer was
-an AI agent, not a lawyer**, and each record says so. The verdict table is in
-`scripts/make_reviews.py`, with one paragraph of reasons per finding.
+For snapshot 2026-12-10 an AI agent reviewed 33 of 34 candidates. It confirmed 24,
+marked 9 uncertain and rejected none. The cross-check found the citing words for all
+34 in acts as published. F-fb2d6bf121 awaits review. Each verdict in
+`scripts/make_reviews.py` has a paragraph of reasons.
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
@@ -344,7 +348,7 @@ Not checked by Lean, and therefore trusted:
 1. a source guard: no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `opaque`,
    `implemented_by`, `extern`, `partial` or `csimp` anywhere under `verification/`;
 2. `lake build` with the pinned toolchain (`leanprover/lean4:v4.36.0`, no dependencies);
-3. `#print axioms` for all 116 theorems: only `propext`, `Classical.choice` and `Quot.sound`
+3. `#print axioms` for all 117 theorems: only `propext`, `Classical.choice` and `Quot.sound`
    may appear, which are the axioms `decide` and `omega` rely on.
 
 Data theorems are closed by `decide +kernel`, which evaluates in the kernel itself and

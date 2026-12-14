@@ -27,15 +27,15 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Instruments | 9 (Constituição, Código Civil, Código Penal, Código do Trabalho, CPC, CPP, CIRS, CIRC, CIVA) |
 | Provisions | 28,467 |
 | References extracted | 12,812 |
-| Resolved to a provision in force | 9,402 |
+| Resolved to a provision in force | 9,401 |
 | Ambiguous | 811 |
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
-| Defect candidates | 33 |
+| Defect candidates | 34 |
 | Verified structural defects | 23 |
-| Potential defects left for legal review | 10 |
+| Potential defects left for legal review | 11 |
 
-All 33 candidates are listed with their evidence in
+All 34 candidates are listed with their evidence in
 [`reports/2026-12-10/report.md`](reports/2026-12-10/report.md). Three examples:
 
 - Código do Trabalho, art. 463.º n.º 3 cites "alínea e) do número anterior"; n.º 2 has no
@@ -55,8 +55,8 @@ the project needs most. Pode escrever em português.
 
 ## Every consolidated act, not reviewed
 
-The same pipeline was then run on every consolidated diploma DRE lists. No person has read
-this output; an AI agent read three samples of it. It is published so that it can be checked, not as a result.
+The full run predates the fix for lists of alíneas and subalíneas. The board also shows
+the new CIVA candidate from the nine codes. An AI agent read three samples of the full run.
 
 | | |
 |---|---:|
@@ -67,7 +67,7 @@ this output; an AI agent read three samples of it. It is published so that it ca
 | Theorems checked by the Lean kernel | 51,059 |
 | Defect candidates | 2,629 |
 | of which the citing words were found in an act as published | 2,238 |
-| of which read by anyone | the 33 above, and 446 by AI agents |
+| of which read by anyone | 33 from the nine codes and 446 by AI agents |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and

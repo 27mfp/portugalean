@@ -7,7 +7,7 @@ What the results do not show, and what a reader should check before relying on t
 - **The consolidated text has no legal value.** Decreto-Lei n.º 83/2016, art. 2.º, describes
   it as "texto consolidado, sem valor legal". It is an editorial product of INCM. An error
   in the consolidation appears here as an error in the law. The acts as published were read
-  for the 33 candidates of the nine codes and for three samples, 450 in all, of the whole
+  for 33 of the 34 candidates of the nine codes and for three samples, 450 in all, of the whole
   corpus; for the other candidates the evidence was gathered and nobody has read it.
 - **DRE has no documented API.** The pipeline uses the internal endpoints of the website
   (docs/research.md, Part 2). They can change without notice; the client then stops with an
@@ -62,9 +62,8 @@ What the results do not show, and what a reader should check before relying on t
 
 - **Recall is unmeasured.** A citation the grammar does not recognise at all is not counted
   anywhere. The 40-reference sample measures whether resolved references are right, not how
-  many references were missed. Known misses: in `as alíneas a) do n.º 2 do artigo 65.º e c) do n.º 1 do artigo 67.º` the
-  bare `c)` is lost and the second citation is read as n.º 1 of artigo 67.º; references to
-  chapters, sections and annexes are not resolved.
+  many references were missed. A bare label in a later group requires an explicit plural
+  head and its own parent. References to chapters, sections and annexes remain unresolved.
 - **2,138 references are `unsupported`**: 1,566 sit inside quoted amending text and 572 are
   open sets or plural relative forms. They are not analysed.
 - **811 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real

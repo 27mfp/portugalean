@@ -1,0 +1,19 @@
+{
+ "finding": "F-39ff29731b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 112/2020 approves, 'para 2020', a COVID-19 support regime whose stoppages are limited to a maximum of 60 days 'compreendidos entre 18 de março e 31 de dezembro de 2020' (artigo 7.º, n.º 1), so it is a one-year regime that is over. Inside it the slip is real: Portaria n.º 204-A/2020 rewrote artigo 6.º (the renumbering was confirmed by Declaração de Retificação n.º 40/2020), placing the fishermen's eligibility conditions in n.º 2, alíneas a) to d) (d) revoked), while artigo 9.º, n.º 4, alínea b) still cites 'alínea b) do n.º 1 do artigo 6.º'; Portarias n.º 258/2020 and n.º 286-A/2020 left n.º 4 unchanged. Because the regime and all its periods ended on 31 December 2020, the reference is spent.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/112-2020-133459191",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2020-145440391",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/258-2020-147096352",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804"
+ ]
+}

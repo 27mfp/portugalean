@@ -1,0 +1,15 @@
+{
+ "finding": "F-4ee3a18ddf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento Específico do Domínio da Inclusão Social e Emprego (approved in annex to Portaria n.º 97-A/2015, in the wording republished by Portaria n.º 66/2019), artigo 158.º-J, n.º 2, reads 'Para efeitos do disposto na alínea anterior, a DGES assume perante a autoridade de gestão a qualidade de beneficiário...'. N.º 1 is a single unlettered paragraph identifying DGES as beneficiário elegível, and artigo 158.º-J contains no alíneas at all (the same formula appears in artigo 158.º-E, n.º 2). 'Alínea anterior' is evidently a drafting slip for 'número anterior', but as printed it names a nonexistent alínea; the words are in the as-published text of Portaria n.º 66/2019 and no later amendment or rectification changes them.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751"
+ ]
+}

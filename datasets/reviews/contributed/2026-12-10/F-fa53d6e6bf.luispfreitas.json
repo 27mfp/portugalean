@@ -1,0 +1,18 @@
+{
+ "finding": "F-fa53d6e6bf",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing provision is artigo 35.º-O of Decreto-Lei n.º 10-A/2020, in the wording given by Decreto-Lei n.º 119-A/2021, artigo 2.º: a temporary COVID-19 measure authorising vehicles to circulate on the INEM inspection certificate only 'até ao dia 31 de dezembro de 2022'. Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea a), considers artigo 35.º-O revoked, with entry into force on 1 October 2022 (artigo 6.º), so the measure is spent. Moreover, the cited target exists in Portaria n.º 260/2014, artigo 31.º, n.º 1, alínea a), as published: 'O certificado de vistoria de veículo, emitido pelo INEM'. The candidate is therefore not a defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/260-2014-64797338"
+ ]
+}

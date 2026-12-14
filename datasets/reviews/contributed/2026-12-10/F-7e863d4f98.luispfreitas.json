@@ -1,0 +1,15 @@
+{
+ "finding": "F-7e863d4f98",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Regulamento n.º 1403/2024 is an alteration of the municipal Regulamento para Concessão de Benefícios Sociais aos Bombeiros Voluntários do Concelho das Caldas da Rainha: its artigo 2.º enacts the new wording of artigo 7.º (including n.º 5, 'com exceção do disposto na alínea anterior'), and its Anexo I is expressly the 'Republicação do Regulamento para Concessão de Benefícios Sociais aos Bombeiros Voluntários do Concelho das Caldas da Rainha' with the same words. The candidate provision is the copy in that annexed republication (source path Anexo I, Capítulo III, artigo 7.º, n.º 5). Under the rule for a citation printed in a republication of another act annexed to the act the candidate names, this is not a defect of the annexing act; the slip (if any) belongs to the republished regulation.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1403-2024-898867413"
+ ]
+}

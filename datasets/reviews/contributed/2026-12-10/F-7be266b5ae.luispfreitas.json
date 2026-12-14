@@ -1,0 +1,17 @@
+{
+ "finding": "F-7be266b5ae",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Regulamentar Regional n.º 7/2006/M, artigo 1.º, as published, cites 'artigos 179.º a 182.º da Lei n.º 35/2004, de 29 de Julho'; those provisions exist in the 2004 act (Capítulo XV, 'Mapas de horário de trabalho'). Lei n.º 7/2009, artigo 12.º, n.º 1, alínea b), expressly repeals Lei n.º 35/2004, and none of the deferred-effect provisions in n.os 3 to 6 (including n.º 6) covers articles 179.º to 182.º; the law contains no clause redirecting references to the repealed act. The citing regional decree remains in force, so the citation points at repealed provisions with no transitional rule keeping them alive.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2006-345106",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-42a9182348",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 12/2009, artigo 16.º, n.º 4, as published, requires identification 'de acordo com o disposto nos n.os 10 e 11 do artigo 12.º'. Lei n.º 99/2017, artigo 2.º, amended artigo 12.º but did not touch artigo 16.º, and its artigo 15.º expressly repealed 'os n.os 11 e 12 do artigo 12.º', reprinting n.º 11 as '11 - (Revogado.)'. No transitional clause keeps n.º 11 applicable: artigo 14.º only exempts tissues and cells already stored from the new Código Único Europeu obligations. The citation therefore still points to the repealed n.º 11 alongside the surviving n.º 10.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2009-603264",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021"
+ ]
+}

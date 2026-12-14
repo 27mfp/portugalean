@@ -1,0 +1,18 @@
+{
+ "finding": "F-a286746823",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 157/2006, artigo 14.º, n.º 2 (reprinted in the annex to Lei n.º 30/2012), cites 'n.º 3 do artigo 370.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na redação que lhe foi dada pelo Decreto-Lei n.º 278/2009, de 2 de Outubro'. The citation expressly pins a wording in time, so later changes to the CCP article (whose current consolidated n.º 3 appears as '(Revogado.)' in Decreto-Lei n.º 111-B/2017 and Decreto-Lei n.º 177/2026) do not break it. Decreto-Lei n.º 111-B/2017, artigo 12.º, n.º 1, also applies its regime only to procedures initiated after its entry into force and contracts resulting from those procedures. This is the 'wording in time' false alarm, not a repealed-target defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"
+ ]
+}

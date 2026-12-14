@@ -1,0 +1,16 @@
+{
+ "finding": "F-d13e637f9f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 93.º, n.º 2, do Estatuto anexo à Lei n.º 23/2011 fixou o início dos efeitos da regra remuneratória do artigo 28.º, n.º 2, no começo da comissão de serviço subsequente à entrada em vigor do Estatuto. O artigo 7.º da Lei n.º 73-C/2025 revogou o artigo 28.º. A disposição temporal refere-se àquela comissão específica, sem mandar aplicar a remuneração a novas comissões.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2011-287780",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-c-2025-993605848"
+ ]
+}

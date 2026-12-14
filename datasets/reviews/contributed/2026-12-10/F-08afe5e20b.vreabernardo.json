@@ -1,0 +1,16 @@
+{
+ "finding": "F-08afe5e20b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 50.º, n.º 1, do Decreto Legislativo Regional n.º 13/2007/A determinou a aplicação do artigo 46.º, n.º 2, desde a entrada em vigor do diploma. O artigo 2.º do Decreto Legislativo Regional n.º 13/2011/A revogou o artigo 46.º e a republicação manteve a frase no artigo 50.º. Esta fixa o início da aplicação em 2007 e não pressupõe a vigência atual do artigo 46.º.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2007-638174",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2011-287823"
+ ]
+}

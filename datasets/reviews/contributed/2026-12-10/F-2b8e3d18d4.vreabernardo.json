@@ -1,0 +1,16 @@
+{
+ "finding": "F-2b8e3d18d4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 40.º, n.º 12, do Decreto-Lei n.º 310/82 excluiu os médicos que já tinham iniciado o internato da aplicação dos n.os 1 e 2 do artigo 10.º, incluindo o horário do internato complementar do n.º 2. O Decreto-Lei n.º 128/92 sujeitou os internos de então ao novo regime (artigo 28.º, n.º 1) e revogou o artigo 10.º (artigo 33.º, alínea a)). A exceção de 1982 delimita uma transição passada.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258"
+ ]
+}

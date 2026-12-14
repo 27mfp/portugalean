@@ -1,0 +1,15 @@
+{
+ "finding": "F-50de87f35d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "No artigo 22.º, n.º 1, do regulamento anexo à Portaria n.º 37-A/2021, «n.º 101» identifica a edição do Diário da República de 27 de maio de 2019 em que foi publicado o Despacho n.º 5186/2019. Não é uma subdivisão do artigo 22.º.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/37-a-2021-157397604"
+ ]
+}

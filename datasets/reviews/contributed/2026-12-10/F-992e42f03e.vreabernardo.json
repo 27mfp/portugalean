@@ -1,0 +1,15 @@
+{
+ "finding": "F-992e42f03e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 6, da Lei n.º 37/97 descreve o limite da freguesia de São Brás. No percurso pela Rua do Dr. Azevedo Neves, «até ao n.º 90» indica o ponto onde o limite muda de direção, não um número do artigo 4.º.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-1997-153560"
+ ]
+}

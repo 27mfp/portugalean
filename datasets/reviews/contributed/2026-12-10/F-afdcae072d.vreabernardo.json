@@ -1,0 +1,15 @@
+{
+ "finding": "F-afdcae072d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 177.º, n.º 1, da Lei n.º 7-A/2016 identifica expressamente o artigo 199.º-A como aditado ao CPPT. O artigo 176.º da mesma lei publica esse aditamento sob a epígrafe «Avaliação da garantia». O programa procurou o artigo na própria lei orçamental.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
+ ]
+}

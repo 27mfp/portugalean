@@ -1,0 +1,15 @@
+{
+ "finding": "F-adad2787af",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 17.º, n.º 4, da Lei n.º 2/99 determina que as alterações ao estatuto editorial sejam reproduzidas no primeiro número subsequente à ratificação. Trata-se da próxima edição da publicação periódica referida no n.º 1, não de um n.º 5 do artigo 17.º.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-1999-196218"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-1d925f7e96",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 23.º, n.º 4, alínea b), do anexo ao Decreto Regulamentar Regional n.º 13/2022/A trata das abreviaturas e menciona as expressões «número anterior» e «número seguinte» como formas de remissão. Não manda consultar um n.º 5 do artigo 23.º.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2022-200595719"
+ ]
+}

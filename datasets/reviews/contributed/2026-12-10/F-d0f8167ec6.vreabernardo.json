@@ -1,0 +1,17 @@
+{
+ "finding": "F-d0f8167ec6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 17.º, n.º 1, do Decreto-Lei n.º 90/92 fez cessar, à entrada em vigor, os destacamentos e requisições nos três organismos identificados no artigo 16.º da Lei n.º 108/91. A medida esgotou-se nessa data. O artigo 5.º da Lei n.º 81/2017 só veio revogar o artigo 16.º em 2017.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1992-522994",
+  "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+  "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+ ]
+}

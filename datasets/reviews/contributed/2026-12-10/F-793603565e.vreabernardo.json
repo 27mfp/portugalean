@@ -1,0 +1,16 @@
+{
+ "finding": "F-793603565e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 2, do Decreto-Lei n.º 258/97 fixou em 1 de janeiro de 1997 o início dos efeitos do artigo 3.º, relativo ao montante garantido ao Instituto Nacional do Desporto. O artigo 3.º, alínea c), do Decreto-Lei n.º 317/2002 revogou esse artigo posteriormente. A cláusula inicial continua a identificar a regra cujos efeitos datou.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-1997-658595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2002-404744"
+ ]
+}

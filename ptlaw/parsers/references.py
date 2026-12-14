@@ -89,6 +89,12 @@ _NAME_BEFORE_NUMBER = re.compile(
     r"(?<![\wÀ-ÿ.\-])(?!(?:Os?|As?|N[oa]s?|Aos?|D[oa]s?|Pel[oa]s?|E|Ou|Anterior(?:es)?|Antigos?|Ac?tua(?:l|is)|Novos?|[IVXLCDM]+)[\s,(«]*$)"
     r"[A-ZÀ-Ý][\wÀ-ÿ-]*[\s,(«]*$"
 )
+# The name rule skips the Roman numeral in "Avenida João XXI, n.º 63" (Decreto-Lei
+# n.º 43-B/2024, art. 16.º) and cannot see past "até ao" in the boundary description
+# "Rua do Dr. Azevedo Neves até ao n.º 90" (Lei n.º 37/97, art. 4.º).
+_STREET_BEFORE_NUMBER = re.compile(
+    r"\b(?:Rua|Avenida)(?:\s+(?:d[aeo]s?|e|[A-ZÀ-Ý][\w-]*\.?))+(?:,\s*|\s+até\s+ao\s+)$"
+)
 _ARTICLE_OF_A_NAME = re.compile(r"\bart(?:igos?|s?\.)\s+[\d.ºo°\-A-Z]+\s+d[aeo]s?\s+[^,;.]{1,40},\s*$", re.IGNORECASE)
 # A número of an article is a citation whatever stands before it: "«ANEXO 7 Bancos (N.º 7 do
 # artigo 4.º, n.º 3 do artigo 55.º" (Resolução da Assembleia da República n.º 22/85).
@@ -316,6 +322,7 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
         if (
             _NUMBER_OWNERS.search(text, *before)
             or _REGISTER_ENTRY.search(text, max(0, match.start() - 420), match.start())
+            or (_STREET_BEFORE_NUMBER.search(text, *before) and not _OF_AN_ARTICLE.match(text, match.end()))
             or (_NAME_BEFORE_NUMBER.search(text, *before) and not _ARTICLE_OF_A_NAME.search(text, max(0, match.start() - 90), match.start()) and not _OF_AN_ARTICLE.match(text, match.end()))
             or (owned_until >= 0 and text[match.end() : match.end() + 1] == ":" and _NEXT_LABEL.fullmatch(text, owned_until, match.start()))
         ):

@@ -93,6 +93,9 @@ class Site(unittest.TestCase):
         # "${...}" is the board's own JavaScript; a bare "{name[" would be Python that was never formatted.
         self.assertIsNone(re.search(r"(?<!\$)\{[a-z_]+\[", index + board), "an unformatted placeholder was written to a page")
         self.assertIn("candidates.js", board)
+        # The portal is reached from the first screen and from the menu of both pages.
+        self.assertEqual(index.count('href="lei/"'), 2)
+        self.assertEqual(board.count('href="lei/"'), 1)
 
 
 if __name__ == "__main__":

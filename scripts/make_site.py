@@ -184,6 +184,7 @@ def page(title: str, body: str, script: str, here: str) -> str:
                         'Not an official version of the law and not legal advice. The authoritative text is the <a href="https://diariodarepublica.pt">Diário da República</a>.')}</p>
 <nav>
   <a class="brand" href="{home}#top">portugalean</a>
+  <a href="lei/">{both('Ler a lei', 'Read the law')}</a>
   <a href="{home}#resultados">{both('Resultados', 'Findings')}</a>
   <a href="quadro.html">{both('Quadro', 'Board')}</a>
   <a href="{home}#metodo">{both('Método', 'Method')}</a>
@@ -279,6 +280,9 @@ def index(nine: dict, full: dict | None, read: dict) -> str:
   <p class="lede">{both('Quando um artigo remete para outro, esse outro existe e está em vigor? Um programa lê os diplomas, segue cada remissão e o Lean confirma o resultado. O que falha é mostrado aqui, com a frase, o diploma e a prova, para que qualquer pessoa o possa verificar.',
                          'When one article points to another, does that other one exist, and is it in force? A program reads the acts and follows every reference, and Lean confirms the result. What fails is shown here with the sentence, the act and the proof, so that anyone can check it.')}</p>
   <p class="actions"><a class="button" href="quadro.html">{both('Rever um candidato', 'Review a candidate')}</a> <a class="button ghost" href="#participar">{both('Como participar', 'How to take part')}</a></p>
+  <a class="reader" href="lei/"><span class="title">{both('Ler os códigos →', 'Read the codes →')}</span>
+    <span class="what">{both(f'Os nove códigos, artigo a artigo. Cada remissão é uma ligação para o número ou a alínea que cita, cada artigo mostra o que o cita, e um documento pode ser conferido contra eles. Texto do DRE a {e(nine["snapshot"])}, sem atualização diária.',
+                            f'The nine codes, article by article. Every cross-reference links to the número or alínea it cites, every article shows what cites it, and a document can be checked against them. DRE\'s text as of {e(nine["snapshot"])}, not updated daily.')}</span></a>
 </section>
 
 <section id="resultados">
@@ -383,6 +387,8 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 .tile b{display:block;font-size:2.1rem;font-variant-numeric:tabular-nums;line-height:1.15}.tile>span{color:var(--soft);font-size:.9rem}
 .progress{display:flex;flex-wrap:wrap;gap:.5rem 2rem;margin:0 0 1rem;padding:.8rem 1rem;border-left:4px solid var(--green);background:var(--panel)}.progress b{font-size:1.3rem}
 .missing{color:var(--red)}
+.reader{display:block;max-width:46rem;margin:1.8rem 0 0;padding:1rem 1.2rem;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--green);border-radius:8px;color:var(--ink);text-decoration:none}
+.reader:hover{border-color:var(--green)}.reader .title{display:block;font-size:1.2rem;font-weight:700;color:var(--green);margin-bottom:.25rem}.reader .what{display:block;color:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:.4rem;max-width:none}.chip{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:.25rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;max-width:100%;text-align:left}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 .6rem}

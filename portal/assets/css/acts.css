@@ -1,0 +1,50 @@
+/* Acts outside the codes: the list of diplomas, act pages, and the panels on article pages. */
+.chip.plain { background: var(--soft); color: var(--muted); }
+.chip.warn { background: #fbf0d9; color: #8a5a00; }
+
+.acts-list > li { padding: 12px 0; }
+.act-h { font-size: 15px; line-height: 1.45; }
+.act-h .act-name { color: var(--link); font-weight: 500; }
+.act-num { color: var(--muted); font-size: 13px; margin-left: 4px; white-space: nowrap; }
+.act-s { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 4px; font-size: 13px; }
+a.dre { color: var(--muted); font-size: 13px; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+a.dre:hover { color: var(--link); }
+.act-q { margin: 6px 0 0; font: 14px/1.5 var(--serif); color: #4a4944; }
+.act-q a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.act-q a:hover { color: var(--link); }
+.acts-list .meta { margin: 4px 0 0; }
+.acts-list .meta a.act-name { color: var(--link); font-weight: 400; }
+.act-alts { list-style: none; padding: 0; margin: 6px 0 0; }
+.act-alts li { padding: 4px 0; font-size: 14px; }
+.act-d { margin: 2px 0 0; font-size: 14px; color: #4a4944; }
+.act-fact { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+section.acts-cited > .meta, section.acts-chain > .meta { margin-top: 10px; }
+section.acts-cited > .meta a { color: var(--link); }
+
+/* the chain: cited provision -> repealing act -> that act's state */
+ol.chain { list-style: none; margin: 6px 0 0; padding: 0 0 0 14px; border-left: 2px solid var(--line); font-size: 14px; }
+ol.chain li { padding: 2px 0; }
+ol.chain a:not(.act-name):not(.dre) { color: var(--link); }
+
+/* the list of diplomas */
+.acts-find { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 20px 0 6px; }
+.acts-find input[type="search"] { flex: 1 1 300px; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; color: var(--ink); background: #fff; }
+.acts-find input[type="search"]:focus, .acts-find select:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+.acts-find select { flex: 0 1 18rem; min-width: 0; max-width: 100%; }
+.diplomas .epi a, .revogados p a { color: var(--link); }
+.acts-only { display: flex; gap: 6px; align-items: center; font-size: 14px; color: var(--muted); }
+.acts-rows { margin-top: 8px; }
+.diplomas > .meta:last-child { margin-top: 28px; }
+
+/* revogados: tables of counts */
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.revogados tbody th { font-weight: 400; }
+.revogados tbody th .act-name { color: var(--link); }
+.revogados tbody th .act-num { display: block; margin: 2px 0 0; }
+.revogados tbody th .sub { display: block; color: var(--muted); font-size: 13px; }
+.revogados .tbl table { min-width: 560px; }
+.act-page .props dd .act-fact:first-of-type { margin-top: 6px; }
+
+@media (max-width: 640px) {
+  .acts-find input[type="search"] { flex-basis: 100%; }
+}

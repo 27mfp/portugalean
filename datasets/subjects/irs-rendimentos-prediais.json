@@ -1,0 +1,274 @@
+{
+ "slug": "irs-rendimentos-prediais",
+ "title": "IRS: rendimentos prediais (categoria F)",
+ "scope": "A tributação em IRS das rendas e outros rendimentos de prédios: o que são rendimentos da categoria F, como se determina o rendimento, deduções e perdas, taxa especial, retenção na fonte e recibos de renda.",
+ "as_of": "2026-12-10",
+ "seed": {
+  "generator": "portal/subjects_seed.py",
+  "definition": "datasets/subjects/definitions/irs-rendimentos-prediais.json",
+  "epigrafes": [
+   {
+    "code": "cirs",
+    "words": [
+     "categoria F"
+    ]
+   }
+  ],
+  "keywords": [
+   "rendimentos prediais",
+   "categoria F",
+   "quitação de rendas"
+  ],
+  "exclude": []
+ },
+ "code_sections": [
+  {
+   "id": "sec:cirs:frag-70051756",
+   "code": "cirs",
+   "section": "pt/lei/82-e/2014#frag-70051756",
+   "label": "Secção V",
+   "epigrafe": "Rendimentos prediais",
+   "provenance": {
+    "source": "definicao"
+   }
+  }
+ ],
+ "code_ranges": [
+  {
+   "id": "rng:cirs/8",
+   "code": "cirs",
+   "from": "8",
+   "to": "8",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "rng:cirs/55",
+   "code": "cirs",
+   "from": "55",
+   "to": "55",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "rng:cirs/72",
+   "code": "cirs",
+   "from": "72",
+   "to": "72",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "rng:cirs/101",
+   "code": "cirs",
+   "from": "101",
+   "to": "101",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "rng:cirs/115",
+   "code": "cirs",
+   "from": "115",
+   "to": "115",
+   "provenance": {
+    "source": "definicao"
+   }
+  }
+ ],
+ "code_articles": [],
+ "acts": [
+  {
+   "id": "act:portaria/2015-71124567",
+   "key": "2015-71124567",
+   "tipo": "portaria",
+   "name": "Portaria n.º 98-A/2015",
+   "role": "regulamentação",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:decreto-lei/1989-34554075",
+   "key": "1989-34554075",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 215/89",
+   "role": "citado",
+   "provenance": {
+    "source": "seed",
+    "rule": "cited"
+   }
+  },
+  {
+   "id": "act:decreto-lei/1994-115749405",
+   "key": "1994-115749405",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 163/94",
+   "role": "citado",
+   "provenance": {
+    "source": "seed",
+    "rule": "cited"
+   }
+  },
+  {
+   "id": "act:decreto-lei/1998-34438775",
+   "key": "1998-34438775",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 398/98",
+   "role": "citado",
+   "provenance": {
+    "source": "seed",
+    "rule": "cited"
+   }
+  },
+  {
+   "id": "act:lei/2020-130893466",
+   "key": "2020-130893466",
+   "tipo": "lei",
+   "name": "Lei n.º 2/2020",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2022-205695052",
+   "key": "2022-205695052",
+   "tipo": "lei",
+   "name": "Lei n.º 24-D/2022",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2023-836109751",
+   "key": "2023-836109751",
+   "tipo": "lei",
+   "name": "Lei n.º 82/2023",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2022-185325094",
+   "key": "2022-185325094",
+   "tipo": "lei",
+   "name": "Lei n.º 12/2022",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2018-117551927",
+   "key": "2018-117551927",
+   "tipo": "lei",
+   "name": "Lei n.º 71/2018",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2017-114425596",
+   "key": "2017-114425596",
+   "tipo": "lei",
+   "name": "Lei n.º 114/2017",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2024-902119318",
+   "key": "2024-902119318",
+   "tipo": "lei",
+   "name": "Lei n.º 45-A/2024",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2023-222471959",
+   "key": "2023-222471959",
+   "tipo": "lei",
+   "name": "Lei n.º 56/2023",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2016-105703328",
+   "key": "2016-105703328",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 41/2016",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2024-887317007",
+   "key": "2024-887317007",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 57/2024",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2026-1124729375",
+   "key": "2026-1124729375",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 97/2026",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2019-124821531",
+   "key": "2019-124821531",
+   "tipo": "lei",
+   "name": "Lei n.º 119/2019",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2023-213498858",
+   "key": "2023-213498858",
+   "tipo": "lei",
+   "name": "Lei n.º 21/2023",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  }
+ ],
+ "related_by_title": [],
+ "withdrawn": []
+}

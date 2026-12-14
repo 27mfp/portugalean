@@ -1,0 +1,55 @@
+/* Subject pages: one regime per page. Groups read as quiet blocks; provenance is small and
+   muted, so the law comes first and the "why is this here" is there when wanted. */
+.materia h3, .materias-index h3 { font-size: 15px; font-weight: 600; margin: 22px 0 4px; }
+.materia section h2 + h3 { margin-top: 8px; }
+.materia .seedline { margin: 20px 0 8px; }
+.materia .seedline a { color: var(--link); }
+.materia .group { padding: 6px 0 10px; border-top: 1px solid var(--line); }
+.materia .group:first-of-type { border-top: 0; }
+.materia .ent-head h3 { margin-top: 10px; }
+.materia .prov { margin: 2px 0 6px; font-size: 13px; color: var(--muted); }
+.materia .by-seed { color: #8a5a00; font-weight: 500; }
+.materia .by-jurist { color: var(--ok); font-weight: 500; }
+.materia .by-def { color: var(--ink); font-weight: 500; }
+.materia .do { white-space: nowrap; margin-left: 6px; }
+.materia .do a, .materia .where a, .materia .prov a { color: var(--link); }
+.materia .do a:hover { text-decoration: underline; }
+.materia details.arts summary, .materia details.rel summary, .materia details.pairs-box summary { cursor: pointer; font-size: 14px; color: var(--link); padding: 4px 0; }
+.materia details.arts .toc { padding-left: 0; margin: 4px 0 6px; }
+.materia .singles { padding-left: 0; }
+.materia .singles { margin: 0 0 8px; }
+.materia .singles .art .do { margin-left: auto; font-size: 13px; }
+.materia .acts-list li { padding: 10px 0; }
+.materia .act-line { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.materia .act-line > a { color: var(--link); font-weight: 500; }
+.materia .act-line .chip { white-space: nowrap; }
+.materia .role { font-size: 12px; color: var(--muted); }
+.materia .sum { margin: 2px 0 0; font: 15px/1.45 var(--serif); color: #4a4944; }
+.materia .where { display: block; margin-top: 2px; font-size: 13px; }
+.materia .chip.warn { background: #fbf0d9; color: #8a5a00; }
+.materia .empty { margin: 2px 0 8px; }
+.materia .hist li .sub { color: var(--muted); font-size: 13px; margin-left: 4px; }
+.materia .hist .where { font-size: 13px; }
+.materia .pairs li { padding: 5px 0; }
+.materia .pairs a { color: var(--link); }
+.materia .pgraph { margin: 12px 0 8px; min-height: 120px; border: 1px solid var(--line); border-radius: 10px; }
+.materia ul.bul { margin: 0; padding-left: 18px; font-size: 14px; }
+.materia ul.bul li { margin: 0 0 6px; }
+.materia .how p { font-size: 14px; }
+.materia .how .btn { margin-top: 4px; }
+
+.materias-index .subjects li { padding: 0; }
+.materias-index .subjects a { display: flex; flex-direction: column; gap: 2px; padding: 14px 12px; margin: 0 -12px; border-radius: 8px; }
+.materias-index .subjects a:hover { background: var(--soft); color: var(--ink); }
+.materias-index .subjects b { font: 600 19px/1.3 var(--serif); }
+.materias-index .scope { font-size: 14px; color: #4a4944; }
+.materias-index .meta a { color: var(--link); }
+
+/* Article pages: the contribution links stay small, above the pager. */
+.improve h2 { margin-top: 40px; }
+.improve p { margin: 0 0 4px; font-size: 14px; }
+.improve a { color: var(--link); }
+@media (max-width: 640px) {
+  .materia .singles .art { flex-wrap: wrap; gap: 0 10px; }
+  .materia .singles .art .do { margin-left: 0; flex-basis: 100%; }
+}

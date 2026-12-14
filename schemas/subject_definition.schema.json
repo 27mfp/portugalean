@@ -1,0 +1,162 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Subject definition",
+ "description": "What a person proposes as the core of a subject: datasets/subjects/definitions/<slug>.json. portal/subjects_seed.py checks every act and article against the database and stops on anything it cannot verify; its entries are shown as proposed, to be confirmed by lawyers.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "slug",
+  "title",
+  "scope",
+  "acts",
+  "sections",
+  "articles",
+  "epigrafes",
+  "keywords",
+  "exclude"
+ ],
+ "properties": {
+  "slug": {
+   "type": "string",
+   "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "title": {
+   "type": "string"
+  },
+  "scope": {
+   "type": "string",
+   "description": "One paragraph: what the subject covers"
+  },
+  "acts": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "tipo",
+     "numero",
+     "role",
+     "confirm"
+    ],
+    "properties": {
+     "tipo": {
+      "type": "string",
+      "description": "DRE's catalog type: lei, decreto-lei, portaria…"
+     },
+     "numero": {
+      "type": "string",
+      "description": "As cited: 6/2006, 480/99, 98-A/2015"
+     },
+     "role": {
+      "enum": [
+       "regime geral",
+       "procedimento",
+       "regulamentação",
+       "regime conexo",
+       "regime transitório",
+       "norma do OE",
+       "citado",
+       "alteração",
+       "outro"
+      ]
+     },
+     "confirm": {
+      "type": "string",
+      "description": "Words the act's summary in DRE's catalog must contain"
+     }
+    }
+   }
+  },
+  "sections": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "epigrafe"
+    ],
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "epigrafe": {
+      "type": "string",
+      "description": "The section's heading, whole, as DRE prints it (case and accents aside); it must name exactly one section of the code"
+     }
+    }
+   }
+  },
+  "articles": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "from",
+     "to"
+    ],
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "from": {
+      "type": "string"
+     },
+     "to": {
+      "type": "string"
+     },
+     "confirm": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      },
+      "description": "Every article of the range must contain one of these (heading or text, case and accents aside)"
+     },
+     "note": {
+      "type": "string",
+      "description": "What the range is, for the page"
+     }
+    }
+   }
+  },
+  "epigrafes": {
+   "type": "array",
+   "description": "Automatic: articles of a code whose heading contains one of the words",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "words"
+    ],
+    "properties": {
+     "code": {
+      "type": "string"
+     },
+     "words": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  },
+  "keywords": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "Automatic, listed apart: acts whose catalog summary contains one of these"
+  },
+  "exclude": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "A summary that contains one of these is not listed"
+  }
+ }
+}

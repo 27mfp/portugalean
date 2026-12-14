@@ -1,0 +1,183 @@
+{
+ "slug": "despedimento",
+ "title": "Despedimento e cessação do contrato de trabalho",
+ "scope": "A cessação do contrato de trabalho: caducidade, revogação, despedimento por facto imputável ao trabalhador, coletivo, por extinção do posto de trabalho e por inadaptação, resolução e denúncia pelo trabalhador, ilicitude, compensações e a ação de impugnação.",
+ "as_of": "2026-12-10",
+ "seed": {
+  "generator": "portal/subjects_seed.py",
+  "definition": "datasets/subjects/definitions/despedimento.json",
+  "epigrafes": [
+   {
+    "code": "ct",
+    "words": [
+     "despedimento"
+    ]
+   }
+  ],
+  "keywords": [
+   "despedimento",
+   "cessação do contrato de trabalho",
+   "compensação do trabalho",
+   "eventualidade de desemprego",
+   "subsídio de desemprego"
+  ],
+  "exclude": []
+ },
+ "code_sections": [
+  {
+   "id": "sec:ct:frag-40172275",
+   "code": "ct",
+   "section": "pt/lei/7/2009#frag-40172275",
+   "label": "Capítulo VII",
+   "epigrafe": "Cessação de contrato de trabalho",
+   "provenance": {
+    "source": "definicao"
+   }
+  }
+ ],
+ "code_ranges": [],
+ "code_articles": [
+  {
+   "id": "art:ct/63",
+   "code": "ct",
+   "article": "63",
+   "provenance": {
+    "source": "seed",
+    "rule": "epigrafe"
+   }
+  },
+  {
+   "id": "art:ct/101-F",
+   "code": "ct",
+   "article": "101-F",
+   "provenance": {
+    "source": "seed",
+    "rule": "epigrafe"
+   }
+  },
+  {
+   "id": "art:ct/410",
+   "code": "ct",
+   "article": "410",
+   "provenance": {
+    "source": "seed",
+    "rule": "epigrafe"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "id": "act:decreto-lei/1999-34575575",
+   "key": "1999-34575575",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 480/99",
+   "role": "procedimento",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:lei/2013-70381999",
+   "key": "2013-70381999",
+   "tipo": "lei",
+   "name": "Lei n.º 70/2013",
+   "role": "regime conexo",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2006-34533075",
+   "key": "2006-34533075",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 220/2006",
+   "role": "regime conexo",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:lei/2009-34514275",
+   "key": "2009-34514275",
+   "tipo": "lei",
+   "name": "Lei n.º 105/2009",
+   "role": "regulamentação",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:lei/2012-56361777",
+   "key": "2012-56361777",
+   "tipo": "lei",
+   "name": "Lei n.º 23/2012",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2023-211366691",
+   "key": "2023-211366691",
+   "tipo": "lei",
+   "name": "Lei n.º 13/2023",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2019-124448779",
+   "key": "2019-124448779",
+   "tipo": "lei",
+   "name": "Lei n.º 93/2019",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2017-108008049",
+   "key": "2017-108008049",
+   "tipo": "lei",
+   "name": "Lei n.º 73/2017",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  }
+ ],
+ "related_by_title": [
+  {
+   "id": "act:decreto-lei/2013-115620698",
+   "key": "2013-115620698",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 12/2013",
+   "matched": [
+    "eventualidade de desemprego"
+   ],
+   "provenance": {
+    "source": "seed",
+    "rule": "title"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2012-115611854",
+   "key": "2012-115611854",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 65/2012",
+   "matched": [
+    "eventualidade de desemprego"
+   ],
+   "provenance": {
+    "source": "seed",
+    "rule": "title"
+   }
+  }
+ ],
+ "withdrawn": []
+}

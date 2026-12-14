@@ -1,0 +1,76 @@
+{
+ "slug": "irs-rendimentos-prediais",
+ "title": "IRS: rendimentos prediais (categoria F)",
+ "scope": "A tributação em IRS das rendas e outros rendimentos de prédios: o que são rendimentos da categoria F, como se determina o rendimento, deduções e perdas, taxa especial, retenção na fonte e recibos de renda.",
+ "acts": [
+  {
+   "tipo": "portaria",
+   "numero": "98-A/2015",
+   "role": "regulamentação",
+   "confirm": "recibo eletrónico de quitação de rendas"
+  }
+ ],
+ "sections": [
+  {
+   "code": "cirs",
+   "epigrafe": "Rendimentos prediais"
+  }
+ ],
+ "articles": [
+  {
+   "code": "cirs",
+   "from": "8",
+   "to": "8",
+   "confirm": [
+    "categoria F"
+   ]
+  },
+  {
+   "code": "cirs",
+   "from": "55",
+   "to": "55",
+   "confirm": [
+    "categoria F"
+   ]
+  },
+  {
+   "code": "cirs",
+   "from": "72",
+   "to": "72",
+   "confirm": [
+    "categoria F",
+    "rendimentos prediais"
+   ]
+  },
+  {
+   "code": "cirs",
+   "from": "101",
+   "to": "101",
+   "confirm": [
+    "categoria F"
+   ]
+  },
+  {
+   "code": "cirs",
+   "from": "115",
+   "to": "115",
+   "confirm": [
+    "categoria F"
+   ]
+  }
+ ],
+ "epigrafes": [
+  {
+   "code": "cirs",
+   "words": [
+    "categoria F"
+   ]
+  }
+ ],
+ "keywords": [
+  "rendimentos prediais",
+  "categoria F",
+  "quitação de rendas"
+ ],
+ "exclude": []
+}

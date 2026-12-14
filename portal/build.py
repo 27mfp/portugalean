@@ -25,10 +25,16 @@ import json
 import re
 import shutil
 import sqlite3
+import sys
 from collections import defaultdict
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import quote, urlencode
+
+# Feature modules (portal/features/) import this module as `build`; run as a script it is
+# __main__, and a second import would make a second, empty copy of SITE and the helpers.
+sys.modules.setdefault("build", sys.modules[__name__])
+import features  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 HERE = Path(__file__).resolve().parent
@@ -298,6 +304,23 @@ class Corpus:
                 self.incoming[target].append(ref)
 
         self.defects = self._defects()
+        self.catalog, self.full_report = self._catalog(db), self._full_report()
+
+    def _catalog(self, db: Path) -> dict[str, dict]:
+        """DRE's list of consolidated acts (titles, numbers, addresses; text only for the ingested ones), by key."""
+        conn = sqlite3.connect(db)
+        conn.row_factory = sqlite3.Row
+        try:
+            return {r["key"]: dict(r) for r in conn.execute("SELECT * FROM catalog") if not r["error"]}
+        except sqlite3.OperationalError:
+            return {}
+        finally:
+            conn.close()
+
+    def _full_report(self) -> dict:
+        """The pipeline's run over every consolidated act, if it was committed (reports/<as-of>-all)."""
+        path = ROOT / "reports" / f"{self.as_of}-all" / "report.json.gz"
+        return json.loads(gzip.decompress(path.read_bytes())) if path.exists() else {}
 
     def article_of(self, provision_id: str | None) -> str | None:
         p = self.provisions.get(provision_id or "")
@@ -398,13 +421,15 @@ def ai_verdict(defect: dict) -> str | None:
 SITE = {"ask": False, "as_of": "", "index": False}
 
 
-def frame(title: str, body: str, base: str, here: str = "", scripts: tuple[str, ...] = ("app.js",), meta: str = "", search: bool = True) -> str:
-    nav = [("verificar.html", 'Verificar<span class="long"> documento</span>'), ("rever.html", "Rever")]
+def frame(title: str, body: str, base: str, here: str = "", scripts: tuple[str, ...] = ("app.js",), meta: str = "", search: bool = True, kind: str = "page") -> str:
+    nav = [(href, label) for _, (href, label) in features.NAV]
+    nav += [("verificar.html", 'Verificar<span class="long"> documento</span>'), ("rever.html", 'Rever<span class="long"> remissões</span>')]
     if SITE["ask"]:
         nav.append(("perguntar.html", "Perguntar"))
     current = ' aria-current="page"'
     links = "".join(f'<a href="{base}{href}"{current if href == here else ""}>{label}</a>' for href, label in nav)
-    tags = "".join(f'<script src="{base}assets/{s}" defer></script>' for s in scripts)
+    names = list(dict.fromkeys([*scripts, *features.scripts_for(kind)]))
+    tags = "".join(f'<script src="{base}assets/{s}" defer></script>' for s in names)
     finder = f"""<form class="find" role="search" action="{base}index.html">
     <label class="sr" for="find">Procurar um artigo</label>
     <input id="find" name="q" type="search" autocomplete="off" placeholder="Procurar: art. 1937 CC" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="find-hits">
@@ -412,7 +437,7 @@ def frame(title: str, body: str, base: str, here: str = "", scripts: tuple[str, 
   </form>"""
     robots = "" if SITE["index"] else '<meta name="robots" content="noindex">\n'
     return f"""<!doctype html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -648,6 +673,28 @@ def article_page(c: Corpus, article: dict, prev: dict | None, nxt: dict | None) 
         by = f" · {e(act_name(maker['amending_title']))}" if maker else ""
         props.append(("Redação", f"{e(day(article['version_date']))}{by}"))
     rows = "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in props)
+    # DRE's consolidated text sometimes already carries a wording that takes effect after the
+    # data's date (CPC 549.º, Decreto-Lei n.º 222/2026, from 10 Jun 2027). Say so above the text:
+    # until then the earlier wording applies, and these data do not have it.
+    if article["version_date"] and maker and (maker["effective_date"] or "") > c.as_of:
+        # In force, but not in the wording shown: say both in the status line.
+        rows = rows.replace(status_chip(article["status"]), chip("em vigor, na redação anterior", "ok"), 1)
+        rows += f'<dt>Efeitos</dt><dd>{chip("esta redação a partir de " + day(maker["effective_date"]), "bad")}</dd>'
+        notes_future = (f'<aside class="note future"><p><b>Esta redação ainda não está em vigor.</b> O DRE já a publica como texto '
+                        f'consolidado, mas a alteração do {e(act_name(maker["amending_title"]))} só produz efeitos a '
+                        f'{e(day(maker["effective_date"]))}. Até lá vigora a redação anterior, que estes dados não incluem.</p></aside>')
+    else:
+        notes_future = ""
+    if article["status"] == "revoked":
+        # The text kept for a revoked article is its last wording before the repeal: say so,
+        # and by which act when DRE's notes name one.
+        repeal = next((a for a in history if (a["action"] or "").lower().startswith("revog")), None)
+        by_act = f" pelo {e(act_name(repeal['amending_title']))}" if repeal and act_name(repeal["amending_title"]) else ""
+        when = (repeal and repeal["effective_date"]) or article["repealed_on"]
+        when_txt = f", com efeitos a {e(day(when))}" if when else ""
+        notes_future += (f'<aside class="note future"><p><b>Artigo revogado{by_act}{when_txt}.</b> O texto abaixo é o da última '
+                         f'redação antes da revogação, mostrado só para referência.</p></aside>')
+        rows = re.sub(r"<dt>Redação</dt><dd>.*?</dd>", "", rows)
 
     notes = "".join(defect_note(c, d, base) for d in c.defects.get(article["id"], []))
 
@@ -677,14 +724,13 @@ def article_page(c: Corpus, article: dict, prev: dict | None, nxt: dict | None) 
     if rest:
         cited_html += f'<li class="more"><details><summary>mais {len(rest)}</summary><ol class="plain">{"".join(rest)}</ol></details></li>'
 
-    def change(a: dict) -> str:
-        when = published(a["amending_title"]) or a["effective_date"]
-        name = e(act_name(a["amending_title"]))
-        link = f'<a href="{e(web(a["amending_url"]))}">{name}</a>' if web(a["amending_url"]) else name
-        effect = f' <span class="sub">efeitos a {e(day(a["effective_date"]))}</span>' if a["effective_date"] and a["effective_date"] != when else ""
-        return f"<li><b>{e(day(when))}</b> {e(a['action'].capitalize())} · {link}{effect}</li>"
-
-    changes = "".join(change(a) for a in history)
+    # The history as a timeline (features/lawyer.py: acts, dates of publication and of effect,
+    # the wording shown); without that feature, a plain list of the acts.
+    lawyer = sys.modules.get("features.lawyer")
+    if lawyer:
+        changes = lawyer.timeline(c, article, history)
+    else:
+        changes = "".join(f"<li>{e(a['action'].capitalize())} · {e(act_name(a['amending_title']))}</li>" for a in history)
 
     sections = []
     if cited:
@@ -692,7 +738,7 @@ def article_page(c: Corpus, article: dict, prev: dict | None, nxt: dict | None) 
     if targets:
         sections.append(f'<section><h2>Remete para <span class="n">{len(targets)}</span></h2><ul class="plain">{cites}</ul></section>')
     if changes:
-        sections.append(f'<section><h2>Histórico</h2><ul class="plain hist">{changes}</ul></section>')
+        sections.append(f'<section class="tl"><h2>Linha do tempo <span class="n">{len(history)}</span></h2><ol class="plain tl-list">{changes}</ol></section>')
 
     pager = '<nav class="pager">'
     pager += f'<a href="{quote(article_key(inst, prev["id"]))}.html">← {e(fix_label(prev["label"]))}</a>' if prev else "<span></span>"
@@ -708,15 +754,20 @@ def article_page(c: Corpus, article: dict, prev: dict | None, nxt: dict | None) 
   <h1>{e(label)}</h1>
   {f'<p class="epi">{e(epigrafe)}</p>' if epigrafe else ""}
   <dl class="props">{rows}</dl>
+  {features.render(features.ARTICLE["head"], c, article, base)}
+  {notes_future}
   {notes}
   <div class="law{' gone' if article['status'] == 'revoked' else ''}">
 {render_text(c, article, base)}
   </div>
+  {features.render(features.ARTICLE["after_text"], c, article, base)}
   {"".join(sections)}
+  {features.render(features.ARTICLE["sections"], c, article, base)}
+  {features.render(features.ARTICLE["end"], c, article, base)}
   {pager}
 </article>"""
     desc = f'<meta name="description" content="{e(title)}{": " + e(epigrafe) if epigrafe else ""}">\n'
-    return frame(title, body, base, meta=desc)
+    return frame(title, body, base, meta=desc, kind="article")
 
 
 # ---- table of contents per code ------------------------------------------------------------
@@ -760,27 +811,61 @@ def toc_page(c: Corpus, inst: dict) -> str:
     body = f"""<div class="read">
   <h1>{e(code_name(inst))}</h1>
   <p class="epi">{count(len(articles))} artigos, {count(in_force)} em vigor · texto consolidado de {e(day(inst['last_consolidated']))} {f' · <a href="{e(web(inst["source_url"]))}">no DRE</a>' if web(inst["source_url"]) else ""}</p>
+  {features.render(features.TOC, c, inst)}
   <ol class="toc root">{tree}</ol>
   {approving}
 </div>"""
-    return frame(code_name(inst), body, base)
+    return frame(code_name(inst), body, base, kind="toc")
 
 
 # ---- home ----------------------------------------------------------------------------------
 
 def home_page(c: Corpus) -> str:
+    # The tool list is grouped; a tool chooses its group with features.tool(group=…), and one
+    # that does not is placed by its order.
+    groups = ["Ler", "Verificar", "Acompanhar", "Contribuir"]
+    defects = c.all_defects()
+    unread: dict[str, int] = defaultdict(int)
+    for d in defects:
+        if not lawyer_readings(d):
+            unread[c.inst(c.article_of(d["source"]["provision"]))["slug"]] += 1
+    refs_of: dict[str, int] = defaultdict(int)
+    for r in c.refs:
+        refs_of[c.provisions[r["source_article_id"]]["instrument_id"]] += 1
     rows = []
     for slug in c.slugs:
         inst = c.by_slug[slug]
         arts = [a for a in c.articles[inst["id"]] if a["body"] == inst["principal_body"]]
-        broken = sum(len(c.defects.get(a["id"], [])) for a in c.articles[inst["id"]])
-        flag = f'<span class="bad-n">{broken} por rever</span>' if broken else ""
-        rows.append(f'<li><a href="{slug}/index.html">{e(code_name(inst))}</a><span class="n">{count(len(arts))} artigos</span>{flag}</li>')
-    refs = sum(1 for r in c.refs)
-    resolved = sum(1 for r in c.refs if r["status"] == "resolved")
+        todo = unread.get(slug, 0)
+        flag = f'<a class="bad-n" href="rever.html?codigo={slug}">{count(todo)}</a>' if todo else '<span class="none">—</span>'
+        rows.append(
+            f'<tr><th scope="row"><a href="{slug}/index.html">{e(code_name(inst))}</a></th>'
+            f'<td class="num">{count(len(arts))}</td><td class="num">{count(refs_of.get(inst["id"], 0))}</td><td class="num">{flag}</td></tr>'
+        )
     articles = sum(len(v) for v in c.articles.values())
-    defects = c.all_defects()
-    read = sum(1 for d in defects if lawyer_readings(d))
+
+    # Built-in pages first in their group, then what the features registered.
+    tools: list[tuple[str, str, str, int]] = [
+        ("verificar.html", "Verificar documento", "As citações de um contrato ou parecer ainda estão certas?", 0),
+        ("rever.html", "Rever remissões", f"{len(defects)} remissões para normas inexistentes ou revogadas · {sum(1 for d in defects if lawyer_readings(d))} lidas por juristas", 0),
+    ]
+    if SITE["ask"]:
+        tools.append(("perguntar.html", "Perguntar", "Em português, com citações verificadas", 0))
+    tools += [(href, title, line, order) for order, (href, title, line) in features.TOOLS]
+
+    def group(href: str, order: int) -> str:
+        chosen = {"verificar.html": "Verificar", "rever.html": "Contribuir", "perguntar.html": "Ler"}.get(href) or getattr(features, "GROUPS", {}).get(href)
+        if chosen in groups:
+            return chosen
+        return groups[0 if order < 40 else 1 if order < 60 else 2 if order < 80 else 3]
+
+    grouped: dict[str, list[str]] = defaultdict(list)
+    for href, title, line, order in tools:
+        grouped[group(href, order)].append(f'<li><a href="{href}"><b>{title}</b><span>{line}</span></a></li>')
+    blocks = "".join(
+        f'<section class="tgroup" aria-labelledby="g-{i}"><h2 id="g-{i}">{name}</h2><ul>{"".join(grouped[name])}</ul></section>'
+        for i, name in enumerate(groups) if grouped.get(name)
+    )
     body = f"""<div class="home">
   <h1>A lei portuguesa, ligada.</h1>
   <p class="lead">Cada artigo, número e alínea tem endereço próprio. Cada remissão é uma ligação que pode seguir.</p>
@@ -789,16 +874,16 @@ def home_page(c: Corpus) -> str:
     <input id="q" name="q" type="search" autocomplete="off" placeholder="art. 1937 CC, ou uma palavra: arrendamento" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="q-hits">
     <ol class="hits" id="q-hits" role="listbox" hidden></ol>
   </form>
-  <p class="stats">{count(articles)} artigos · {count(refs)} remissões, {count(resolved)} resolvidas · texto do DRE de {e(day(c.as_of))}</p>
-  <ul class="tools">
-    <li><a href="verificar.html"><b>Verificar documento</b><span>As citações de um contrato ou parecer ainda estão certas?</span></a></li>
-    <li><a href="rever.html"><b>Rever remissões</b><span>{len(defects)} remissões para normas inexistentes ou revogadas · {read} lidas por juristas</span></a></li>
-    {'<li><a href="perguntar.html"><b>Perguntar</b><span>Em português, com citações verificadas</span></a></li>' if SITE["ask"] else ""}
-  </ul>
-  <h2>Códigos</h2>
-  <ul class="codes">{"".join(rows)}</ul>
+  <p class="stats">{count(articles)} artigos · {count(len(c.refs))} remissões · texto do DRE em vigor a {e(day(c.as_of))}</p>
+  <div class="tgroups">{blocks}</div>
+  <h2 class="codes-h">Códigos</h2>
+  <div class="tbl codes-t"><table>
+    <thead><tr><th scope="col"><span class="sr">Código</span></th><th scope="col" class="num">Artigos</th><th scope="col" class="num">Remissões</th><th scope="col" class="num"><abbr title="Remissões para normas que não existem ou estão revogadas, ainda sem leitura de um jurista">Partidas<span class="m-hide"> por rever</span></abbr></th></tr></thead>
+    <tbody>{"".join(rows)}</tbody>
+  </table></div>
+  {features.render(features.HOME, c)}
 </div>"""
-    return frame("portugalean — a lei portuguesa, ligada", body, "", scripts=("app.js",), search=False)
+    return frame("portugalean — a lei portuguesa, ligada", body, "", scripts=("app.js",), search=False, kind="home")
 
 
 # ---- document check, review, questions -----------------------------------------------------
@@ -807,7 +892,7 @@ def check_page(c: Corpus) -> str:
     options = '<option value="">nenhum: assinalar</option>' + "".join(f'<option value="{s}">{e(code_name(c.by_slug[s]))}</option>' for s in c.slugs)
     body = f"""<div class="read wide">
   <h1>Verificar documento</h1>
-  <p class="epi">Cole o texto ou escolha um ficheiro .docx ou .txt. Cada citação de um dos códigos é procurada e comparada com o texto em vigor. O documento não sai do seu computador: tudo corre no navegador.</p>
+  <p class="epi">Cole o texto ou escolha um ficheiro .docx ou .txt. Cada citação de um dos códigos é procurada e comparada com o texto em vigor; as de outros diplomas são listadas, sem verificação. O documento não sai do seu computador: tudo corre no navegador.</p>
   <div class="drop" id="drop">
     <label for="file" class="btn">Escolher ficheiro</label>
     <input id="file" type="file" accept=".docx,.txt" class="sr">
@@ -816,36 +901,68 @@ def check_page(c: Corpus) -> str:
   <p id="ferr" class="ferr" role="alert" hidden></p>
   <label class="sr" for="paste">Texto do documento</label>
   <textarea id="paste" rows="7" placeholder="…ou cole aqui o texto. Ex.: nos termos do n.º 4 do artigo 1074.º do Código Civil"></textarea>
-  <div class="row">
+  <div class="row checkrow">
     <label>Data do documento <input id="docdate" type="date"></label>
     <label>Quando o código não é nomeado <select id="defcode">{options}</select></label>
     <button id="run" class="btn dark" type="button">Verificar</button>
   </div>
+  <p class="print-only" id="print-head"></p>
   <div id="summary" class="chips"></div>
+  <div class="export" id="export" role="group" aria-label="Exportar o relatório" hidden>
+    <button id="copy" class="btn" type="button">Copiar relatório</button>
+    <button id="csv" class="btn" type="button">Descarregar CSV</button>
+    <button id="print" class="btn" type="button">Imprimir</button>
+    <span id="export-msg" class="meta" role="status"></span>
+  </div>
   <div id="result"></div>
 </div>"""
-    return frame("Verificar documento", body, "", here="verificar.html", scripts=("app.js", "check.js"))
+    # The report says which data it was checked against; the date is the snapshot's.
+    meta = f'<meta name="data-as-of" content="{e(c.as_of)}">\n'
+    return frame("Verificar documento", body, "", here="verificar.html", scripts=("app.js", "check.js"), meta=meta, kind="check")
 
 
 def review_page(c: Corpus) -> str:
+    """The candidates as a queue: those no lawyer has read first, in the program's order. In
+    the browser review.js shows one at a time, with Saltar and the next three; without it
+    every card is on the page."""
     verdicts = issue_options("verdict")
-    defects = c.all_defects()
+    defects = sorted(c.all_defects(), key=lambda d: (bool(lawyer_readings(d)), d["rank"] or 0))
+    kinds = {"lawyer": "Jurista", "person": "Outra pessoa", "ai_agent": "Agente de IA"}
     cards = []
     for d in defects:
         article = c.article_of(d["source"]["provision"])
+        slug = c.inst(article)["slug"]
         context = e(d.get("context") or d["quote"])
         context = context.replace("⟦", "<mark>").replace("⟧", "</mark>")
         rule = RULE_PT.get(d["rule"], "Remete para «{q}».").format(q=e(d["quote"]))
-        verdict = ai_verdict(d)
         lawyers = lawyer_readings(d)
-        note = (d.get("review") or {}).get("note")
         published = web((d.get("as_published") or {}).get("url") or d["source"]["url"])
-        cards.append(f"""<section class="card" id="{e(d['id'])}" data-id="{e(d['id'])}">
-  <h2><a href="{c.url(d['source']['provision'], '')}">{e(where(d['source']['path']))}</a> <span class="code">{e(c.inst(article)['slug'].upper())}</span></h2>
+
+        # Who has read it: the project's review, then each contributed reading, each labelled
+        # with the kind of reader it declared. Lawyers and AI agents are never counted together.
+        readers = []
+        review = d.get("review")
+        if review:
+            ai = review["reviewer"].startswith("AI agent")
+            who = "Agente de IA do projeto" if ai else review["reviewer"]
+            acts = len(review.get("checked_against") or [])
+            note = f'<details class="ai"><summary>Nota{" (em inglês)" if ai else ""}</summary><p>{e(review.get("note"))}</p></details>' if review.get("note") else ""
+            readers.append(f'<li><b>{e(who)}</b> · {e(VERDICT_PT.get(review["verdict"], review["verdict"]))}{f" · {e(day(review.get('date')))}" if review.get("date") else ""}{f" · leu {acts} {'ato' if acts == 1 else 'atos'} publicados" if acts else ""}{note}</li>')
+        for r in sorted(d["readings"], key=lambda r: (r["reviewer"]["kind"] != "lawyer", r["date"])):
+            rv = r["reviewer"]
+            name = rv.get("name") or rv["github"]
+            model = f" ({e(rv['model'])})" if rv["kind"] == "ai_agent" and rv.get("model") else ""
+            note = f'<details class="ai"><summary>Nota</summary><p>{e(r["note"])}</p></details>' if r.get("note") else ""
+            readers.append(f'<li><b>{e(kinds.get(rv["kind"], rv["kind"]))}</b>{model} · {e(name)} · {e(VERDICT_PT.get(r["verdict"], r["verdict"]))} · {e(day(r["date"]))}{note}</li>')
+        if not lawyers:
+            readers.append('<li class="none">Nenhum jurista, ainda.</li>')
+        cards.append(f"""<section class="card" id="{e(d['id'])}" data-id="{e(d['id'])}" data-code="{e(slug)}" data-read="{len(lawyers)}" aria-labelledby="h-{e(d['id'])}">
+  <h2 id="h-{e(d['id'])}" tabindex="-1"><a href="{c.url(d['source']['provision'], '')}">{e(where(d['source']['path']))}</a> <span class="code">{e(slug.upper())}</span></h2>
   <blockquote class="law">{context}</blockquote>
   <p>{rule}</p>
-  <p class="meta">{e(d['id'])} · IA: {e(VERDICT_PT.get(verdict, verdict) if verdict else "por ler")} · Juristas: {len(lawyers) or "ainda ninguém"}{f' · <a href="{e(published)}">ato no DRE</a>' if published else ""}</p>
-  {f'<details class="ai"><summary>Leitura da IA (em inglês)</summary><p>{e(note)}</p></details>' if note else ""}
+  <p class="meta">{e(d['id'])}{f' · <a href="{e(published)}">ato no DRE</a>' if published else ""}</p>
+  <h3 class="who-h">Quem já leu</h3>
+  <ul class="who">{"".join(readers)}</ul>
   <fieldset>
     <legend>O programa tem razão?</legend>
     <label><input type="radio" name="v-{e(d['id'])}" value="0"> Sim, está partida</label>
@@ -854,19 +971,33 @@ def review_page(c: Corpus) -> str:
   </fieldset>
   <label class="sr" for="w-{e(d['id'])}">Porquê</label>
   <textarea id="w-{e(d['id'])}" rows="2" placeholder="Porquê? Uma frase e o artigo em que se baseia."></textarea>
-  <a class="btn send" href="{e(ISSUE_URL + '&' + urlencode({'title': d['id'] + ': ', 'finding': d['id']}))}" target="_blank" rel="noopener">Enviar leitura</a>
+  <p class="sendrow"><a class="btn send" href="{e(ISSUE_URL + '&' + urlencode({'title': d['id'] + ': ', 'finding': d['id']}))}" target="_blank" rel="noopener">Enviar leitura</a> <span class="sent-note" hidden>Abriu o formulário no GitHub. Obrigado.</span></p>
 </section>""")
     read = sum(1 for d in defects if lawyer_readings(d))
     tally = {v: sum(1 for d in defects if ai_verdict(d) == v) for v in ("confirmed", "uncertain", "rejected")}
     ai = f"{tally['confirmed']} confirmadas e {tally['uncertain']} incertas" + (f", {tally['rejected']} rejeitadas" if tally["rejected"] else "")
-    body = f"""<div class="read">
+    names = {s: code_name(c.by_slug[s]) for s in c.slugs}
+    body = f"""<div class="read review">
   <h1>Rever remissões</h1>
-  <p class="epi">Um programa encontrou {len(defects)} remissões para normas que não existem ou estão revogadas nos {len(c.slugs)} códigos. Uma IA leu-as nos atos publicados: {ai}. Falta o olhar de um jurista: {read} de {len(defects)} lidas.</p>
-  <p class="meta">Enviar abre o formulário do projeto no GitHub, já preenchido. É preciso uma conta GitHub; o seu nome só é publicado se o autorizar lá.</p>
+  <p class="epi">Um programa encontrou {len(defects)} remissões para normas que não existem ou estão revogadas nos {len(c.slugs)} códigos. Uma IA leu-as nos atos publicados: {ai}. Falta o olhar de um jurista.</p>
+  <div class="progress"><progress max="{len(defects)}" value="{read}" aria-labelledby="prog-l"></progress> <span id="prog-l">{read} de {len(defects)} lidas por juristas</span> <span id="mine" class="meta"></span></div>
+  <p class="meta">Enviar abre o formulário do projeto no GitHub, já preenchido. É preciso uma conta GitHub; o seu nome só é publicado se o autorizar lá. Nada é enviado por este site.</p>
+  <div class="queue" id="queue" hidden>
+    <span id="qpos" aria-live="polite"></span>
+    <span id="qcode"></span>
+    <button id="skip" class="btn" type="button">Saltar</button>
+    <button id="all" class="btn" type="button" aria-pressed="false">Ver todas</button>
+  </div>
+  <div id="cards">
   {"".join(cards)}
+  </div>
+  <nav class="next" id="next" aria-labelledby="next-h" hidden><h2 id="next-h">A seguir na fila</h2><ol></ol></nav>
 </div>"""
-    meta = f'<meta name="issue-url" content="{e(ISSUE_URL)}">\n<meta name="issue-verdicts" content="{e(json.dumps(verdicts, ensure_ascii=False))}">\n'
-    return frame("Rever remissões", body, "", here="rever.html", scripts=("app.js", "review.js"), meta=meta)
+    meta = (
+        f'<meta name="issue-url" content="{e(ISSUE_URL)}">\n<meta name="issue-verdicts" content="{e(json.dumps(verdicts, ensure_ascii=False))}">\n'
+        f'<meta name="code-names" content="{e(json.dumps(names, ensure_ascii=False))}">\n'
+    )
+    return frame("Rever remissões", body, "", here="rever.html", scripts=("app.js", "review.js"), meta=meta, kind="review")
 
 
 def ask_page(c: Corpus, service: str | None, ask: bool) -> str:
@@ -908,7 +1039,7 @@ def ask_page(c: Corpus, service: str | None, ask: bool) -> str:
   {box}
   {setup}
 </div>"""
-    return frame("Perguntar", body, "", here="perguntar.html", scripts=scripts)
+    return frame("Perguntar", body, "", here="perguntar.html", scripts=scripts, kind="ask")
 
 
 # ---- data for the browser and for the question service -------------------------------------
@@ -940,6 +1071,11 @@ def write_data(c: Corpus, out: Path) -> None:
             units = {unit_anchor(u["id"], a["id"]): u["status"] for u in c.units.get(a["id"], [])}
             if principal:
                 units_out[key] = [a["status"], a["version_date"], clean_epigrafe(a["epigrafe"]), act_name(maker["amending_title"]) if maker else "", units]
+                # A sixth field only for a wording DRE already shows but whose act takes effect
+                # after the data's date (CPC 549.º, from 10 Jun 2027): the document check must
+                # call that a scheduled change, not a change.
+                if maker and re.match(r"\d{4}-\d{2}-\d{2}$", maker["effective_date"] or "") and maker["effective_date"] > c.as_of:
+                    units_out[key].append(maker["effective_date"])
             outgoing = []
             for ref in c.outgoing.get(a["id"], []):
                 if ref["status"] in LINKED and c.article_of(ref["target_id"]):
@@ -961,6 +1097,7 @@ def write_data(c: Corpus, out: Path) -> None:
 # ---- main ----------------------------------------------------------------------------------
 
 def build(db: Path, as_of: str, out: Path, service: str | None = None, ask: bool = False, index: bool = False) -> Corpus:
+    features.load()
     c = Corpus(db, as_of)
     SITE.update(ask=bool(service and ask), as_of=as_of, index=index)
     if out.exists():
@@ -972,7 +1109,12 @@ def build(db: Path, as_of: str, out: Path, service: str | None = None, ask: bool
     (out / "assets").mkdir(parents=True)
     (out / MARKER).write_text("made by portal/build.py; replaced on every build\n")
     for asset in (HERE / "assets").iterdir():
-        shutil.copy(asset, out / "assets" / asset.name)
+        if asset.is_file():
+            shutil.copy(asset, out / "assets" / asset.name)
+    # Each feature's stylesheet joins the one the pages load.
+    with (out / "assets" / "style.css").open("a", encoding="utf-8") as css:
+        for sheet in sorted((HERE / "assets" / "css").glob("*.css")):
+            css.write(f"\n/* ---- {sheet.name} */\n" + sheet.read_text(encoding="utf-8"))
     for slug in c.slugs:
         inst = c.by_slug[slug]
         folder = out / slug
@@ -988,6 +1130,8 @@ def build(db: Path, as_of: str, out: Path, service: str | None = None, ask: bool
     (out / "rever.html").write_text(review_page(c), encoding="utf-8")
     (out / "perguntar.html").write_text(ask_page(c, service, ask), encoding="utf-8")
     write_data(c, out)
+    for _, write in features.PAGES:
+        write(c, out)
     return c
 
 

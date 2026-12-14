@@ -1,0 +1,20 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Contribution",
+ "description": "The machine-readable block a portal page puts in an issue it opens (.github/ISSUE_TEMPLATE/remissao.yml, materia.yml). It says what the contribution is about; what the reader says is in the form's other fields. portal/subjects_seed.py apply reads it.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["v", "kind", "as_of", "page"],
+ "properties": {
+  "v": {"enum": [1]},
+  "kind": {
+   "enum": ["wrong_citation", "missing_citation", "related_act", "subject_add_act", "subject_confirm", "subject_withdraw", "subject_new"],
+   "description": "wrong_citation: a link points at the wrong provision; missing_citation: the text cites something the page does not link; related_act: an act related to an article; subject_*: a change to a subject file"
+  },
+  "as_of": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$", "description": "Snapshot of the page the reader was on"},
+  "page": {"type": "string", "pattern": "^[A-Za-z0-9/_.-]+\\.html$", "description": "Path of that page under /lei/"},
+  "article": {"type": "string", "pattern": "^pt/[^#\\s]+#[^\\s]+$", "description": "Provision id of the article"},
+  "subject": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"},
+  "entry": {"type": "string", "description": "Id of an entry of the subject file: sec:…, art:…, act:…, cited:…"}
+ }
+}

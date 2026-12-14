@@ -1,0 +1,62 @@
+/* Lawyer tools: timeline, changes, feeds, definitions, time limits, see also. */
+.chip.warn { background: #fbf0d9; color: #8a5a00; }
+
+/* timeline on article pages: a thin rule with a dot per act; the wording in force is filled */
+.tl-list { position: relative; margin-left: 6px; }
+.tl-list::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; border-left: 1px solid var(--line); }
+.tl-list li.tl-i { position: relative; border-top: 0; padding: 7px 0 7px 20px; }
+.tl-i::before { content: ""; position: absolute; left: -4px; top: 14px; width: 7px; height: 7px; border-radius: 50%; background: #fff; border: 1px solid #c9c8c3; }
+.tl-i.now::before { background: var(--ok); border-color: var(--ok); }
+.tl-i.later::before { border-style: dashed; border-color: #8a5a00; }
+.tl-i p { margin: 0; }
+.tl-h b { font-weight: 500; margin-right: 2px; }
+.tl-h a { color: var(--link); }
+.tl-d { font-size: 13px; color: var(--muted); }
+
+/* page furniture */
+.lw-sec { margin-top: 40px; }
+.lw-sec h2 .n, .lw-also h2 .n { font-size: 13px; color: var(--muted); font-weight: 500; }
+.lw-month h3 { font-size: 14px; font-weight: 600; color: var(--muted); margin: 22px 0 4px; }
+.lw-filter input[type="search"] { font: inherit; font-size: 14px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 8px; min-width: 220px; }
+.lw-filter select { font: inherit; font-size: 14px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
+.lw-filter input:focus, .lw-filter select:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+.lw-notice { padding: 12px 14px; background: var(--soft); border-radius: 8px; font-size: 14px; }
+.lw-follow { display: flex; gap: 12px; align-items: flex-start; font-size: 13px; color: var(--muted); margin: 16px 0; }
+.lw-follow .btn { flex: none; }
+.lw-toc { margin: 16px 0 8px; }
+.lw-toc p { margin: 0 0 4px; }
+.lw-feeds a { color: var(--link); }
+
+/* changes */
+.lw-ev p { margin: 0; }
+.lw-ev-h a { color: var(--link); font-weight: 500; }
+.lw-code { display: inline-block; min-width: 38px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.lw-items { margin-top: 4px !important; font-size: 14px; }
+.lw-items a { color: var(--link); }
+.lw-act { color: var(--muted); }
+.lw-more { display: inline; }
+.lw-more summary { display: inline; cursor: pointer; color: var(--link); }
+
+/* definitions */
+.lw-defs li p { margin: 0; }
+.lw-term { font-weight: 600; }
+.lw-sent { font: 15px/1.5 var(--serif); color: #4a4944; margin: 2px 0 !important; }
+.lw-head { color: var(--muted); }
+.lw-defs .meta a, .lw-notice a, .lw-count th a, .lw-toc a { color: var(--link); }
+
+/* time limits */
+.lw-count td, .lw-count th { white-space: nowrap; }
+.lw-limits .lw-p { white-space: nowrap; font-weight: 500; width: 1%; }
+
+/* see also */
+.lw-also li { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: baseline; }
+.lw-epi { color: var(--muted); }
+.lw-via { flex-basis: 100%; font-size: 12px; }
+
+@media (max-width: 640px) {
+  .lw-follow { flex-direction: column; gap: 8px; }
+  .lw-filter input[type="search"] { min-width: 0; width: 100%; }
+  .lw-limits .lw-p { white-space: normal; width: auto; }
+}
+.lw-others { margin-top: 14px; font-size: 14px; }
+.lw-others summary { cursor: pointer; color: var(--link); margin-bottom: 10px; }

@@ -133,7 +133,7 @@ textarea { width: 100%; resize: vertical; }
 .chips .bad { background: var(--bad-bg); color: var(--bad); }
 .chips .warn { background: #fbf0d9; color: #8a5a00; }
 .chips .ok { background: var(--ok-bg); color: var(--ok); }
-.tbl { overflow-x: auto; }
+.tbl { overflow-x: auto; position: relative; } /* screen-reader-only text inside a wide table must not widen the page */
 table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; border: 1px solid var(--line); border-radius: 10px; overflow: clip; }
 th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
 thead th { font-size: 12px; font-weight: 500; color: var(--muted); background: #fbfbfa; }
@@ -196,3 +196,12 @@ details.ai summary { cursor: pointer; }
 #review button.hide { background: var(--ink); color: #fff; }
 #review button.kept { background: #fbf0d9; color: #8a5a00; }
 .ferr{color:var(--bad,#b3261e);font-size:14px;margin:8px 0 0}
+.note.future { background: var(--bad-bg); }
+
+/* With every feature's link the top bar no longer fits a phone: it scrolls sideways inside
+   the screen instead of widening the page. */
+.top nav a { white-space: nowrap; flex: none; }
+@media (max-width: 900px) {
+  .top nav { order: 3; flex: 1 0 100%; margin-left: -10px; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .top nav::-webkit-scrollbar { display: none; }
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "arrendamento-urbano",
+ "title": "Arrendamento urbano",
+ "scope": "O contrato de arrendamento de prédios urbanos, para habitação e para outros fins: celebração, renda, obras, transmissão, resolução e cessação, despejo, e as regras fiscais e processuais que lhe dizem respeito.",
+ "acts": [
+  {
+   "tipo": "lei",
+   "numero": "6/2006",
+   "role": "regime geral",
+   "confirm": "Arrendamento Urbano"
+  },
+  {
+   "tipo": "decreto-lei",
+   "numero": "1/2013",
+   "role": "procedimento",
+   "confirm": "procedimento especial de despejo"
+  },
+  {
+   "tipo": "portaria",
+   "numero": "9/2013",
+   "role": "regulamentação",
+   "confirm": "Procedimento Especial de Despejo"
+  },
+  {
+   "tipo": "decreto-lei",
+   "numero": "34/2021",
+   "role": "procedimento",
+   "confirm": "Injunção em Matéria de Arrendamento"
+  },
+  {
+   "tipo": "portaria",
+   "numero": "257/2021",
+   "role": "regulamentação",
+   "confirm": "injunção em matéria de arrendamento"
+  },
+  {
+   "tipo": "decreto-lei",
+   "numero": "160/2006",
+   "role": "regulamentação",
+   "confirm": "contrato de arrendamento"
+  },
+  {
+   "tipo": "decreto-lei",
+   "numero": "157/2006",
+   "role": "regulamentação",
+   "confirm": "obras em prédios arrendados"
+  }
+ ],
+ "sections": [
+  {
+   "code": "cc",
+   "epigrafe": "Arrendamento de prédios urbanos"
+  },
+  {
+   "code": "cirs",
+   "epigrafe": "Rendimentos prediais"
+  }
+ ],
+ "articles": [
+  {
+   "code": "cc",
+   "from": "1022",
+   "to": "1063",
+   "note": "Locação: disposições gerais, obrigações das partes, resolução e caducidade, transmissão, sublocação"
+  },
+  {
+   "code": "cpc",
+   "from": "862",
+   "to": "865",
+   "confirm": [
+    "arrend",
+    "desocupa"
+   ],
+   "note": "Execução para entrega de coisa imóvel arrendada e diferimento da desocupação"
+  },
+  {
+   "code": "cirs",
+   "from": "8",
+   "to": "8",
+   "confirm": [
+    "categoria F"
+   ]
+  }
+ ],
+ "epigrafes": [
+  {
+   "code": "cc",
+   "words": [
+    "arrendamento"
+   ]
+  },
+  {
+   "code": "cpc",
+   "words": [
+    "arrendada",
+    "arrendado",
+    "despejo"
+   ]
+  }
+ ],
+ "keywords": [
+  "arrendamento urbano",
+  "arrendamento para habitação",
+  "arrendamento habitacional",
+  "despejo",
+  "senhorio",
+  "inquilino",
+  "arrendatário",
+  "Balcão Nacional do Arrendamento",
+  "NRAU"
+ ],
+ "exclude": [
+  "dívida pública",
+  "concessão",
+  "energia",
+  "eletricidade",
+  "electricidade",
+  "baldios",
+  "arrendamento rural"
+ ]
+}

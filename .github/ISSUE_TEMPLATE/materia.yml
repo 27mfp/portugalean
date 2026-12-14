@@ -1,0 +1,88 @@
+name: Subject / Matéria
+description: Suggest an act for a subject, confirm or withdraw one of its entries, or propose a subject. / Sugerir um diploma para uma matéria, confirmar ou retirar uma entrada, ou propor uma matéria.
+title: "Matéria: "
+labels: ["contribution", "subject"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Pode escrever em português.** Cada matéria do portal parte de uma definição escrita por uma pessoa e de regras automáticas; a página diz de onde vem cada entrada. Um jurista que confirma uma entrada torna-a uma entrada «jurista», com o nome e a data que indicar abaixo; uma entrada retirada deixa de aparecer e não volta quando a lista for gerada de novo. O responsável do projeto junta a sua leitura ao ficheiro `datasets/subjects/<matéria>.json` com `portal/subjects_seed.py apply`.
+
+        Nada foi enviado pelo site: só o que submeter aqui fica registado. The block at the end identifies the subject and the entry; please leave it as it is.
+  - type: input
+    id: subject
+    attributes:
+      label: Subject / Matéria
+      placeholder: Arrendamento urbano
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: What you propose / O que propõe
+      options:
+        - Suggest an act for this subject / Sugerir um diploma para esta matéria
+        - Confirm an entry / Confirmar uma entrada
+        - Withdraw an entry / Retirar uma entrada
+        - Propose a new subject / Propor uma nova matéria
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry or act / Entrada ou diploma
+      description: The entry as the page names it, or the act you suggest (number and date). / A entrada como a página a identifica, ou o diploma que sugere.
+      placeholder: Lei n.º 6/2006, de 27 de fevereiro
+    validations:
+      required: false
+  - type: dropdown
+    id: role
+    attributes:
+      label: Role in the subject / Papel na matéria
+      options:
+        - regime geral
+        - procedimento
+        - regulamentação
+        - regime conexo
+        - regime transitório
+        - norma do OE
+        - alteração
+        - outro
+    validations:
+      required: false
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Why / Porquê
+      description: One or two sentences, and what they rest on. / Uma ou duas frases e em que se baseiam.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source / Fonte
+      description: A link to the act in the Diário da República, or its citation. / Ligação para o diploma no Diário da República, ou a sua citação.
+    validations:
+      required: false
+  - type: input
+    id: name
+    attributes:
+      label: Name to record / Nome a registar
+      description: The name a confirmed entry is recorded under. Leave empty and only your GitHub name is used, if you allow it below. / O nome com que a entrada confirmada fica registada.
+    validations:
+      required: false
+  - type: textarea
+    id: data
+    attributes:
+      label: For the project, do not edit / Para o projeto, não altere
+      description: Filled in by the page; schemas/contribution.schema.json. / Preenchido pela página.
+      render: json
+    validations:
+      required: false
+  - type: checkboxes
+    id: who
+    attributes:
+      label: About you / Sobre si
+      options:
+        - label: I am a lawyer or jurist (nobody checks this) / Sou jurista (ninguém o verifica)
+        - label: You may publish my GitHub name with this contribution / Podem publicar o meu nome do GitHub com esta contribuição

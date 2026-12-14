@@ -32,6 +32,8 @@ jobs:
       # citations resolved (a few seconds, no network), then a page is written per article.
       - name: Build the portal
         run: make import references portal PY=python PORTAL_OUT=_site/lei
+        env:
+          PORTAL_SITE_URL: https://microchipgnu.github.io/portugalean/lei/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

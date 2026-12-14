@@ -1,0 +1,325 @@
+{
+ "slug": "arrendamento-urbano",
+ "title": "Arrendamento urbano",
+ "scope": "O contrato de arrendamento de prédios urbanos, para habitação e para outros fins: celebração, renda, obras, transmissão, resolução e cessação, despejo, e as regras fiscais e processuais que lhe dizem respeito.",
+ "as_of": "2026-12-10",
+ "seed": {
+  "generator": "portal/subjects_seed.py",
+  "definition": "datasets/subjects/definitions/arrendamento-urbano.json",
+  "epigrafes": [
+   {
+    "code": "cc",
+    "words": [
+     "arrendamento"
+    ]
+   },
+   {
+    "code": "cpc",
+    "words": [
+     "arrendada",
+     "arrendado",
+     "despejo"
+    ]
+   }
+  ],
+  "keywords": [
+   "arrendamento urbano",
+   "arrendamento para habitação",
+   "arrendamento habitacional",
+   "despejo",
+   "senhorio",
+   "inquilino",
+   "arrendatário",
+   "Balcão Nacional do Arrendamento",
+   "NRAU"
+  ],
+  "exclude": [
+   "dívida pública",
+   "concessão",
+   "energia",
+   "eletricidade",
+   "electricidade",
+   "baldios",
+   "arrendamento rural"
+  ]
+ },
+ "code_sections": [
+  {
+   "id": "sec:cc:frag-42013875",
+   "code": "cc",
+   "section": "pt/dec-lei/47344/1966#frag-42013875",
+   "label": "Secção VII",
+   "epigrafe": "Arrendamento de prédios urbanos",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "sec:cirs:frag-70051756",
+   "code": "cirs",
+   "section": "pt/lei/82-e/2014#frag-70051756",
+   "label": "Secção V",
+   "epigrafe": "Rendimentos prediais",
+   "provenance": {
+    "source": "definicao"
+   }
+  }
+ ],
+ "code_ranges": [
+  {
+   "id": "rng:cc/1022-1063",
+   "code": "cc",
+   "from": "1022",
+   "to": "1063",
+   "provenance": {
+    "source": "definicao"
+   },
+   "note": "Locação: disposições gerais, obrigações das partes, resolução e caducidade, transmissão, sublocação"
+  },
+  {
+   "id": "rng:cpc/862-865",
+   "code": "cpc",
+   "from": "862",
+   "to": "865",
+   "provenance": {
+    "source": "definicao"
+   },
+   "note": "Execução para entrega de coisa imóvel arrendada e diferimento da desocupação"
+  },
+  {
+   "id": "rng:cirs/8",
+   "code": "cirs",
+   "from": "8",
+   "to": "8",
+   "provenance": {
+    "source": "definicao"
+   }
+  }
+ ],
+ "code_articles": [
+  {
+   "id": "art:cc/819",
+   "code": "cc",
+   "article": "819",
+   "provenance": {
+    "source": "seed",
+    "rule": "epigrafe"
+   }
+  },
+  {
+   "id": "art:cc/1682-B",
+   "code": "cc",
+   "article": "1682-B",
+   "provenance": {
+    "source": "seed",
+    "rule": "epigrafe"
+   }
+  }
+ ],
+ "acts": [
+  {
+   "id": "act:lei/2006-34578375",
+   "key": "2006-34578375",
+   "tipo": "lei",
+   "name": "Lei n.º 6/2006",
+   "role": "regime geral",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2013-222520426",
+   "key": "2013-222520426",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 1/2013",
+   "role": "procedimento",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:portaria/2013-55042775",
+   "key": "2013-55042775",
+   "tipo": "portaria",
+   "name": "Portaria n.º 9/2013",
+   "role": "regulamentação",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2021-222520466",
+   "key": "2021-222520466",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 34/2021",
+   "role": "procedimento",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:portaria/2021-175999558",
+   "key": "2021-175999558",
+   "tipo": "portaria",
+   "name": "Portaria n.º 257/2021",
+   "role": "regulamentação",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2006-162450421",
+   "key": "2006-162450421",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 160/2006",
+   "role": "regulamentação",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2006-34529275",
+   "key": "2006-34529275",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 157/2006",
+   "role": "regulamentação",
+   "provenance": {
+    "source": "definicao"
+   }
+  },
+  {
+   "id": "act:lei/2020-130893466",
+   "key": "2020-130893466",
+   "tipo": "lei",
+   "name": "Lei n.º 2/2020",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2022-205695052",
+   "key": "2022-205695052",
+   "tipo": "lei",
+   "name": "Lei n.º 24-D/2022",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2023-836109751",
+   "key": "2023-836109751",
+   "tipo": "lei",
+   "name": "Lei n.º 82/2023",
+   "role": "norma do OE",
+   "provenance": {
+    "source": "seed",
+    "rule": "budget"
+   }
+  },
+  {
+   "id": "act:lei/2012-34582275",
+   "key": "2012-34582275",
+   "tipo": "lei",
+   "name": "Lei n.º 31/2012",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2019-119397731",
+   "key": "2019-119397731",
+   "tipo": "lei",
+   "name": "Lei n.º 13/2019",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2024-887317007",
+   "key": "2024-887317007",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 57/2024",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  },
+  {
+   "id": "act:lei/2023-222471959",
+   "key": "2023-222471959",
+   "tipo": "lei",
+   "name": "Lei n.º 56/2023",
+   "role": "alteração",
+   "provenance": {
+    "source": "seed",
+    "rule": "amended"
+   }
+  }
+ ],
+ "related_by_title": [
+  {
+   "id": "act:portaria/2024-852797156",
+   "key": "2024-852797156",
+   "tipo": "portaria",
+   "name": "Portaria n.º 49/2024",
+   "matched": [
+    "senhorio",
+    "arrendatário"
+   ],
+   "provenance": {
+    "source": "seed",
+    "rule": "title"
+   }
+  },
+  {
+   "id": "act:lei/2020-134776325",
+   "key": "2020-134776325",
+   "tipo": "lei",
+   "name": "Lei n.º 4-C/2020",
+   "matched": [
+    "arrendamento urbano"
+   ],
+   "provenance": {
+    "source": "seed",
+    "rule": "title"
+   }
+  },
+  {
+   "id": "act:decreto-lei/2015-119397761",
+   "key": "2015-119397761",
+   "tipo": "decreto-lei",
+   "name": "Decreto-Lei n.º 156/2015",
+   "matched": [
+    "arrendamento para habitação",
+    "arrendatário"
+   ],
+   "provenance": {
+    "source": "seed",
+    "rule": "title"
+   }
+  },
+  {
+   "id": "act:portaria/2013-70040378",
+   "key": "2013-70040378",
+   "tipo": "portaria",
+   "name": "Portaria n.º 226/2013",
+   "matched": [
+    "arrendatário"
+   ],
+   "provenance": {
+    "source": "seed",
+    "rule": "title"
+   }
+  }
+ ],
+ "withdrawn": []
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "despedimento",
+ "title": "Despedimento e cessação do contrato de trabalho",
+ "scope": "A cessação do contrato de trabalho: caducidade, revogação, despedimento por facto imputável ao trabalhador, coletivo, por extinção do posto de trabalho e por inadaptação, resolução e denúncia pelo trabalhador, ilicitude, compensações e a ação de impugnação.",
+ "acts": [
+  {
+   "tipo": "decreto-lei",
+   "numero": "480/1999",
+   "role": "procedimento",
+   "confirm": "Código de Processo do Trabalho"
+  },
+  {
+   "tipo": "lei",
+   "numero": "70/2013",
+   "role": "regime conexo",
+   "confirm": "fundo de compensação do trabalho"
+  },
+  {
+   "tipo": "decreto-lei",
+   "numero": "220/2006",
+   "role": "regime conexo",
+   "confirm": "eventualidade de desemprego"
+  },
+  {
+   "tipo": "lei",
+   "numero": "105/2009",
+   "role": "regulamentação",
+   "confirm": "Regulamenta e altera o Código do Trabalho"
+  }
+ ],
+ "sections": [
+  {
+   "code": "ct",
+   "epigrafe": "Cessação de contrato de trabalho"
+  }
+ ],
+ "articles": [],
+ "epigrafes": [
+  {
+   "code": "ct",
+   "words": [
+    "despedimento"
+   ]
+  }
+ ],
+ "keywords": [
+  "despedimento",
+  "cessação do contrato de trabalho",
+  "compensação do trabalho",
+  "eventualidade de desemprego",
+  "subsídio de desemprego"
+ ],
+ "exclude": []
+}

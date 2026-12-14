@@ -1,0 +1,73 @@
+name: Citation on an article / Remissão num artigo
+description: A wrong link, a citation the page does not link, or an act related to an article. / Uma ligação errada, uma remissão sem ligação, ou um diploma relacionado com um artigo.
+title: "Remissão: "
+labels: ["contribution", "citation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Pode escrever em português.** Esta página do portal abriu o formulário já preenchido. Diga o que está errado ou o que falta, e em que se baseia. Nada foi enviado pelo site: só o que submeter aqui fica registado, com o seu nome do GitHub.
+
+        The block at the end identifies the article for the project; please leave it as it is. What you write in the other fields is what the owner reads before changing the data.
+  - type: input
+    id: article
+    attributes:
+      label: Article / Artigo
+      description: As the page names it. / Como a página o identifica.
+      placeholder: Artigo 1083.º · CC
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What it is / O que é
+      options:
+        - Wrong citation, the link points at the wrong provision / Remissão errada, a ligação aponta para a norma errada
+        - Missing citation, the text cites a provision the page does not link / Remissão em falta, o texto remete e a página não liga
+        - Related act, an act that belongs with this article / Diploma relacionado com este artigo
+    validations:
+      required: true
+  - type: input
+    id: quote
+    attributes:
+      label: The words in the text / As palavras do texto
+      description: The citation as printed, for a wrong or missing one. / A remissão tal como está escrita.
+      placeholder: n.º 2 do artigo 1072.º
+    validations:
+      required: false
+  - type: input
+    id: target
+    attributes:
+      label: Where it should point, or the act / Para onde deve apontar, ou o diploma
+      placeholder: Código Civil, artigo 1072.º, n.º 2 — ou Lei n.º 6/2006
+    validations:
+      required: false
+  - type: textarea
+    id: explanation
+    attributes:
+      label: Why / Porquê
+      description: One or two sentences, and what they rest on. / Uma ou duas frases e em que se baseiam.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source / Fonte
+      description: A link to the act in the Diário da República, or its citation. / Ligação para o diploma no Diário da República, ou a sua citação.
+    validations:
+      required: false
+  - type: textarea
+    id: data
+    attributes:
+      label: For the project, do not edit / Para o projeto, não altere
+      description: Filled in by the page; schemas/contribution.schema.json. / Preenchido pela página.
+      render: json
+    validations:
+      required: false
+  - type: checkboxes
+    id: who
+    attributes:
+      label: About you / Sobre si
+      options:
+        - label: I am a lawyer or jurist (nobody checks this) / Sou jurista (ninguém o verifica)
+        - label: You may publish my GitHub name with this contribution / Podem publicar o meu nome do GitHub com esta contribuição

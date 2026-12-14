@@ -1,0 +1,58 @@
+{
+ "slug": "processo-executivo",
+ "title": "Processo executivo",
+ "scope": "A ação executiva: títulos executivos, execução para pagamento de quantia certa, para entrega de coisa certa e para prestação de facto, penhora, oposição, venda e extinção da execução, e o agente de execução.",
+ "acts": [
+  {
+   "tipo": "portaria",
+   "numero": "282/2013",
+   "role": "regulamentação",
+   "confirm": "ações executivas"
+  },
+  {
+   "tipo": "lei",
+   "numero": "154/2015",
+   "role": "regime conexo",
+   "confirm": "Agentes de Execução"
+  },
+  {
+   "tipo": "portaria",
+   "numero": "331-A/2009",
+   "role": "regulamentação",
+   "confirm": "acção executiva"
+  },
+  {
+   "tipo": "decreto-lei",
+   "numero": "201/2003",
+   "role": "regulamentação",
+   "confirm": "registo informático de execuções"
+  },
+  {
+   "tipo": "portaria",
+   "numero": "313/2009",
+   "role": "regulamentação",
+   "confirm": "lista pública de execuções"
+  }
+ ],
+ "sections": [
+  {
+   "code": "cpc",
+   "epigrafe": "Do processo de execução"
+  }
+ ],
+ "articles": [],
+ "epigrafes": [],
+ "keywords": [
+  "processo executivo",
+  "ação executiva",
+  "acção executiva",
+  "ações executivas",
+  "acções executivas",
+  "agente de execução",
+  "agentes de execução",
+  "execuções",
+  "penhora",
+  "título executivo"
+ ],
+ "exclude": []
+}

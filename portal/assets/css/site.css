@@ -1,0 +1,116 @@
+/* Home, the Lean line on articles, method and API pages, review queue, document check export. */
+
+/* home: the tools in groups, two columns where there is room; the codes as a table */
+.tgroups { columns: 2 260px; column-gap: 32px; margin: 0 0 36px; }
+.tgroup { break-inside: avoid; margin: 0 0 18px; }
+.tgroup h2, .home h2.codes-h { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin: 0 0 4px; }
+.tgroup ul { list-style: none; margin: 0; padding: 0; }
+.tgroup a { display: block; padding: 6px 10px; margin: 0 -10px; border-radius: 7px; }
+.tgroup a:hover, .tgroup a:focus-visible { background: var(--soft); color: var(--ink); }
+.tgroup b { display: block; font-weight: 500; }
+.tgroup span { display: block; color: var(--muted); font-size: 13px; line-height: 1.4; }
+.stats a, .home-foot a { color: var(--link); }
+.codes-t table { border: 0; border-radius: 0; }
+.codes-t th, .codes-t td { padding: 8px 10px 8px 0; }
+.codes-t thead th { background: none; padding-top: 0; }
+.codes-t tbody th { font-weight: 400; }
+.codes-t tbody th a:hover { color: var(--link); }
+th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.codes-t td.num { color: var(--muted); }
+.codes-t abbr { text-decoration: none; }
+.codes-t .bad-n { color: var(--bad); }
+.codes-t .none { color: #c3c2bd; }
+.home-foot { margin-top: 28px; }
+
+/* article: one line on what Lean checked */
+p.lean { margin: -12px 0 22px; font-size: 13px; color: var(--muted); }
+p.lean a.how { display: block; width: fit-content; color: var(--muted); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; margin-right: 4px; }
+p.lean a.how:hover { color: var(--link); text-decoration-color: currentColor; }
+
+/* method and API */
+.method section, .api section { margin-top: 8px; }
+.method h3, .api h3 { font-size: 15px; font-weight: 600; margin: 24px 0 6px; }
+.method section p, .method li, .api section p { font-size: 15px; }
+.method ul { padding-left: 20px; }
+.method li { margin: 0 0 6px; }
+.method .limits li { margin-bottom: 10px; }
+.method a, .api a { color: var(--link); }
+.method td, .method th { font-size: 14px; }
+.toc-mini { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+.toc-mini a { color: var(--muted); }
+.toc-mini a:hover { color: var(--link); }
+.api pre { background: var(--soft); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 8px 0 12px; }
+.api pre code { color: var(--ink); }
+.api .file { margin: 0 0 18px; }
+.api pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+th.nowrap, td.nowrap { white-space: nowrap; }
+.api .file h3 { margin: 16px 0 2px; }
+.api .file h3 code { color: var(--link); font-size: 14px; }
+.api .file p { margin: 0 !important; color: var(--muted); font-size: 14px; }
+
+/* review: progress, queue, who has read */
+.progress { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 18px 0 8px; font-size: 14px; }
+.progress progress { width: 160px; height: 6px; appearance: none; -webkit-appearance: none; border: 0; border-radius: 3px; background: var(--line); overflow: hidden; }
+.progress progress::-webkit-progress-bar { background: var(--line); }
+.progress progress::-webkit-progress-value { background: var(--ok); }
+.progress progress::-moz-progress-bar { background: var(--ok); }
+.queue { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 24px 0 0; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.queue #qpos { margin-right: auto; }
+.queue #qcode a { color: var(--link); }
+.queue[hidden], .next[hidden] { display: none; }
+.review .queue + #cards .card:not([hidden]) { border-top: 0; padding-top: 8px; }
+.card h2:focus { outline: none; }
+.card h2:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; border-radius: 4px; }
+.card .who-h { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 500; margin: 14px 0 4px; }
+.card .who { list-style: none; margin: 0 0 6px; padding: 0; font-size: 13px; color: var(--muted); }
+.card .who li { padding: 3px 0; }
+.card .who b { font-weight: 500; color: var(--ink); }
+.card .who .none { color: var(--bad); }
+.card .who details.ai { margin: 2px 0 0; }
+.card .sendrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 10px; }
+.card .sendrow .send { margin: 0; }
+.card .sent-note { font-size: 13px; color: var(--ok); }
+.next { margin: 8px 0 0; padding: 14px 16px; background: var(--soft); border-radius: 10px; }
+.next h2 { margin: 0 0 6px; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.next ol { margin: 0; padding-left: 20px; font-size: 14px; }
+.next li { padding: 3px 0; }
+.next a { color: var(--link); }
+.next .code { color: var(--muted); font-size: 12px; }
+
+/* document check: export */
+.export { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 14px; }
+.export[hidden] { display: none; }
+.export .meta { margin-left: 4px; }
+.print-only { display: none; }
+
+@media (max-width: 640px) {
+  .tgroups { columns: 1; }
+  .checkrow { flex-direction: column; align-items: stretch; gap: 12px; }
+  .checkrow label { flex-direction: column; align-items: stretch; gap: 4px; }
+  .checkrow select, .checkrow input[type="date"] { width: 100%; max-width: 100%; }
+  .checkrow .btn { margin-left: 0; align-self: flex-start; }
+  /* The report as stacked rows: the state must be seen without scrolling sideways. */
+  #result table { min-width: 0; }
+  #result thead { display: none; }
+  #result tr { display: block; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  #result tbody tr:last-child { border-bottom: 0; }
+  #result th, #result td { display: block; width: auto !important; padding: 2px 0; border: 0; }
+  #result td:nth-child(3) { display: inline; }
+  #result td:nth-child(4) { display: inline; padding-left: 6px; color: var(--muted); }
+  .codes-t th, .codes-t td { padding-right: 6px; font-size: 13px; }
+  p.lean { margin-top: -10px; }
+}
+
+@media print {
+  .top, .foot, .find, .drop, #paste, .row, .export, #ferr, .epi, label[for="paste"] { display: none !important; }
+  body { font-size: 11pt; }
+  main { padding: 0; }
+  .read, .read.wide { margin: 0; max-width: none; }
+  .read h1 { font-size: 20pt; }
+  .print-only { display: block; font-size: 10pt; color: #444; margin: 4pt 0 8pt; }
+  .chips span { border: 1px solid #ccc; }
+  #result table { min-width: 0; }
+  #result a { color: inherit; }
+  tr { break-inside: avoid; }
+}
+@media (max-width: 640px) { .m-hide { display: none; } }

@@ -96,6 +96,142 @@ Locally, without a key: `MOCK_MODEL=1 node portal/worker/dev.mjs` serves the ser
 8787 with a scripted model and an in-memory ledger, reading the data from a portal served on
 port 8765.
 
+## Features
+
+Each feature is a module in `portal/features/` that registers what it adds (see the
+docstring of `portal/features/__init__.py`); deleting the module removes the feature.
+
+### Site (`features/site.py`)
+
+- **Home**: the codes as a table (articles, references, candidates without a lawyer's reading,
+  linking to the review queue for that code) and the tools in four groups, Ler · Verificar ·
+  Acompanhar · Contribuir. A feature picks its group with `features.tool(..., group="Ler")`.
+- **Verificado · como?** on every article: one line on what Lean checked for that article's
+  data, with the theorem names on hover. Shown only when the Lean file of the code carries the
+  content hash of the data on the page and the committed report says that manifest passed
+  its build and audit; otherwise the line says the check does not apply.
+- **`metodo.html`**: the data, the program, the statuses (with their counts), what Lean proves
+  and does not, the limits, how to contribute. Every number is computed.
+- **`api.html`**: the four stable JSON files with examples read back from the files the build
+  wrote, the MCP tools as `mcp_server.py` declares them, and how to run the local server.
+- **`rever.html`** is a queue: one candidate at a time, those no lawyer has read first;
+  Saltar, the next three, who has read each one, progress. Skipped and sent items are kept in
+  the visitor's browser only.
+- **Document check export**: copy the report as text, download CSV (semicolons, formula
+  guard), print view with the dates it was checked against.
+
+### Ligações (`features/graph.py`, `assets/graph.js`, `assets/ligacoes.js`)
+
+`lei/ligacoes.html` is a map of every article of the codes that cites or is cited by another
+(principal bodies only), with an edge per cited article in the direction of the citation. The
+layout is computed at build time, without randomness: each code is a disk, articles start at
+their place in the code along a Hilbert curve (so a book of the code is a patch of the disk),
+then a few rounds of grid-limited forces pull cited articles closer. The page draws it on a
+canvas (zoom, pan, hover card, filters, search, `#cc/1083` opens an article's neighbourhood).
+Data: `data/graph/map.json` (the map) and `data/graph/<code>.json` (every edge touching the code,
+for the "Ligações" block on article pages, loaded when it scrolls into view).
+
+`assets/graph.js` is loaded on article, map and subject pages (kinds `article`, `graph`,
+`materia`, `materias`) and exposes `window.PortalGraph.mount(el, data, opts)` and
+auto-mounts `<div class="pgraph" data-graph="PATH" data-focus="ID" data-height="420">`, reading
+`data/PATH` as `{"nodes": [{id, label, sub, href, kind: article|act|section, code, status:
+in_force|revoked|missing|outside, group}], "edges": [{source, target, status: ok|revoked|missing,
+n}]}`. `href` is relative to the portal, or absolute for acts on DRE. Optional node fields:
+`short` (label without the code, used when `opts.code` is the node's code), `cites`, `cited`.
+Without a focus, nodes cluster by `group` (named once), `outside` nodes (or the group "Fora desta
+matéria") sit pale on a ring around them and acts in a column on the right; in large graphs only
+the most connected nodes carry a label, the rest show it on hover or keyboard focus. A legend in
+words lists what the drawing has (revoked, missing, between codes, acts, outside).
+
+### Matérias and contributions (`features/materias.py`, `features/contribute.py`)
+
+`lei/materias/<slug>.html` gathers the law of one subject. It leads with the core a person
+proposed in the subject's definition (`datasets/subjects/definitions/<slug>.json`,
+`schemas/subject_definition.schema.json`): acts by number with a role, each checked against
+DRE's catalog by number and by words its summary must contain, and code sections and article
+ranges, checked against the database; the run stops on anything it cannot verify. Then come
+what rules found automatically (articles by heading words, acts cited by or that amended the
+articles, State Budget laws among them), acts whose summaries only contain a keyword (apart,
+folded), a graph of the citations (`data/materias/<slug>.graph.json`, at most 80 nodes, always
+also as a list), what changed in the last 12 months, and what the page does not cover. Every
+entry says where it came from: "Proposta na definição", "Automático: <rule>", or a lawyer's name
+and date. The generated `datasets/subjects/<slug>.json` (`schemas/subject.schema.json`) holds no
+counts; the page computes them from the database.
+
+```
+python3 portal/subjects_seed.py            # regenerate; keeps lawyers' confirmations and withdrawals
+python3 portal/subjects_seed.py --check    # fail if the committed files differ (also a test, when the database is built)
+python3 portal/subjects_seed.py apply issue.md --by "Nome" --date 2026-12-12 [--act KEY --role "regime geral"]
+```
+
+Article pages end with "Melhorar esta página" (wrong citation, missing citation, related act)
+and subject pages with confirm / withdraw / suggest links. Each opens a prefilled issue form
+(`.github/ISSUE_TEMPLATE/remissao.yml`, `materia.yml`) whose `data` field carries a block
+matching `schemas/contribution.schema.json`; `apply` merges a subject block into its file.
+The site sends nothing itself.
+
+### Acts and chains (`features/acts.py`)
+
+- `lei/diplomas.html`: every act in DRE's catalog of consolidated acts, searched in the
+  browser by number (`dl 262/86`) or words, filtered by kind. The list is
+  `data/diplomas.json.gz` (about 0.3 MB), read only by that page and unpacked by the browser.
+- `lei/diplomas/<tipo>-<key>.html`: a page per act the codes cite or a subject file
+  (`datasets/subjects/`) names, with every citing article and what the act changed in the codes.
+  `diplomas.html?q=DL 160/2006&tipo=decreto-lei` opens with that search.
+- `lei/revogados.html`: the whole-corpus report's acts repealed and still cited, and the
+  repeals published that take effect later.
+- On article pages, "Outros diplomas citados" (each act the article cites outside the nine
+  codes, with its state) and "Normas citadas que deixaram de vigorar" (the act that repealed
+  a cited provision, the date of effect, and that act's state).
+
+An act is matched by the number the text gives, or by a name equal to the catalog's name of
+exactly one act (accents, pre-1990 spelling, hyphens and function words aside). A name that
+several acts carry lists them all; a name that matches none is not linked; a name whose act
+is younger than the citing wording is flagged. The state comes from the catalog and from
+`reports/<as-of>-all/report.json.gz` (articles in force per act); the text of acts outside
+the codes is not loaded yet, and the pages say what that leaves unknown.
+
+### Tools (`features/tools.py`)
+
+- **Pesquisar** (`pesquisa.html`): full-text search of every article. Words must all appear;
+  `"…"` or `«…»` is an exact phrase; `arrend*` a prefix. Accents, case, plural/singular and the
+  spelling before the 1990 agreement (`acção`/`ação`, `efectivo`/`efetivo`) are folded the same
+  way at build time (`tools.norm`) and in the browser (`assets/search-text.js`); a test checks
+  they agree. Ranked with BM25, headings count more. Each code's index is
+  `data/text/<code>.json` (the text as the page shows it, where each unit starts, and word ->
+  articles), fetched only when that code is searched: 7.1 MB for all nine, 1.9 MB gzipped.
+- **Citar** on every article (slot `head`): the citation in Portuguese legal style
+  ("artigo 1083.º, n.º 2, alínea a), do Código Civil"; the approving decree and other annexes
+  name the act: "artigo 1.º do Decreto-Lei n.º 47344, de 25 de novembro de 1966"), optionally
+  "na redação dada pela Lei n.º …" when the act of the present wording is known (article only),
+  the stable id and the link. A `§` in the margin of each número and alínea does the same for
+  the unit (`assets/cite.js`).
+- **Pasta** (`pasta.html`, `assets/dossier.js`): saved articles and units with the visitor's own
+  notes, reordered, copied as text (or HTML) for a parecer with the as-of date, or downloaded
+  as .txt. Kept in localStorage; nothing is sent.
+- **Palette** (`assets/palette.js`): Ctrl-K / ⌘K, or `/` when not typing, on every page: an
+  article ("1083 cc"), a code, any page in the top bar or the home tool list
+  (`data/palette.json`), or the words in the full-text search.
+  It reads queries with the top bar's parser (`window.portalQuery` in `app.js`): an act outside
+  the codes ("art. 9 NRAU", "Lei n.º 6/2006", "CSC"; acronyms and names in `data/outside.json`,
+  from the catalog plus LGT, EBF, RGIT, CIMI, CIMT in `tools.OUTSIDE_EXTRA`) goes to Diplomas,
+  never to a code article with the same number; words with no heading match go to Pesquisar.
+
+### Lawyer tools (`features/lawyer.py`)
+
+- **Linha do tempo** on article pages: every amendment, newest first, with the act, the day it
+  was published, the day it took effect and a link to DRE; the act that gave the wording shown
+  is marked, and so is one that takes effect after the data's date.
+- **`alteracoes.html`**: amendments of the last 12 months before the data's date, by month and
+  act, and those already published with a later effect, plus the full report's pending repeals.
+- **Feeds**: `feeds/<code>.xml` and `feeds/todos.xml`, Atom 1.0, the 100 newest entries (one per
+  act and code). Links are relative to the feed unless `PORTAL_SITE_URL` (e.g.
+  `https://microchipgnu.github.io/portugalean/lei/`) is set when building.
+- **`definicoes.html`** and **`prazos.html`** (`prazos/<code>.html`): terms defined and time limits
+  stated in the text, found by fixed rules that prefer leaving one out to showing a wrong one.
+- **Ver também** on article pages: up to six articles sharing citations with this one
+  (co-citation and bibliographic coupling, weighted by Adamic–Adar), none linked to it directly.
+
 ## Tests
 
 ```

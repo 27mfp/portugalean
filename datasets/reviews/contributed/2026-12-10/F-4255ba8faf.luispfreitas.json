@@ -1,0 +1,15 @@
+{
+ "finding": "F-4255ba8faf",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Artigo 9.º, n.º 1, of Decreto-Lei n.º 15/2018 defines the abbreviation: 'Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de abril, na sua redação atual, doravante designado abreviadamente por ECD'. The sentence in artigo 10.º, n.º 3, reads 'artigo 34.º do ECD ... passando a aplicar-se o artigo 37.º do mesmo estatuto', so 'mesmo estatuto' refers to the ECD, not to Decreto-Lei n.º 132/2012. The program's anaphora resolution to pt/dec-lei/132/2012#b0/art-37 is therefore a misread, and the revocation of that article does not make this citation a defect. The candidate's true target would be artigo 37.º of Decreto-Lei n.º 139-A/90, not the revoked artigo 37.º of Decreto-Lei n.º 132/2012, so the program's reading is a misread.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2018-114825661"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-ab70049f81",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 243/2013 as published has artigo 10.º, 'Decisão do pedido de atribuição de ponto de receção', with n.os 1 to 4 only - no n.º 7 and no reference to artigo 33.º-K; the citing wording was created by Portaria n.º 133/2015, whose artigo 2.º provides 'São alterados os artigos 3.º, 5.º, 7.º, 9.º, 10.º, ... da Portaria n.º 243/2013 ... que passam a ter a seguinte redação', and whose annexed republication (artigo 6.º) prints '7 - Nos casos previstos no número anterior ... a DGEG procede à seleção dos referidos pedidos nos termos do artigo 33.º-K do Decreto-Lei n.º 172/2006, de 23 de agosto'. Decreto-Lei n.º 76/2019, artigo 10.º, alínea b), revoked that article by name ('os artigos 33.º-E, ..., 33.º-K, ... do Decreto-Lei n.º 172/2006, de 23 de agosto'), its Anexo III republication prints 'Artigo 33.º-K ... (Revogado.)', and its artigos 9.º (processos pendentes) and 12.º keep neither 33.º-K nor references to it applicable. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), then revoked Decreto-Lei n.º 172/2006 as a whole ('O Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual'), while its artigo 306.º keeps this portaria in force only provisionally: 'A regulamentação vigente ... mantém-se em vigor, em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização'. Two readings therefore stay open: either the amended portaria still stands with a citation to a repealed article, or its selection procedure lost its object under the regime that replaced Decreto-Lei n.º 172/2006, so artigo 306.º does not preserve n.º 7 - and Decreto-Lei n.º 15/2022 has no clause redirecting references to the acts it revokes.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

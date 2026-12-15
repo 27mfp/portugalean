@@ -1,0 +1,16 @@
+{
+ "finding": "F-d63a4727f0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The as-published Decreto Regulamentar Regional n.º 20/89/M prints artigo 2.º, n.º 1, alínea b) ('Os funcionários ou agentes que, não se encontrando na carreira de tesoureiro, manuseiem ou tenham à sua guarda, nas áreas de tesouraria ou cobrança, valores, numerário, títulos ou documentos...'), so the cited alínea existed when the 2012 budget act cited it. Decreto Regulamentar Regional n.º 16/2012/M is the Madeira budget execution decree for 2012, and artigo 17.º only limits the grant of 'abono para falhas' during that year, so it is a one-year act whose provisions are spent. The candidate compares the citation against the target's 2018 wording, whose numbering may have changed, but the citation is of the law of its time and does not make this a defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2012-178558",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-1989-550046"
+ ]
+}

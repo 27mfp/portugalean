@@ -1,0 +1,15 @@
+{
+ "finding": "F-92778d666a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 21-A/98, artigo 13.º, n.º 1, dispenses EDIA from the licencings in 'artigo 1.º do Decreto-Lei n.º 448/91, de 29 de Novembro' only 'para efeitos de execução dos projectos de construção relativos à nova Aldeia de Luz', and n.º 2 confines it to works in the new village's plano de pormenor promoted by EDIA. That is the finite, one-off resettlement operation governed by this special Alqueva diploma, so the citation names the licensing regime as it stood in 1998 and the provision is spent. The only saving clause, artigo 15.º, n.º 3 ('manter-se-ão em vigor, para os efeitos do presente diploma'), is confined to the Código das Expropriações remissions in artigo 15.º, n.º 1.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-a-1998-150915"
+ ]
+}

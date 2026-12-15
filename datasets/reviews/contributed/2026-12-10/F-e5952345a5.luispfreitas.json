@@ -1,0 +1,15 @@
+{
+ "finding": "F-e5952345a5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 35/2014 as published, annexed LTFP artigo 31.º: n.º 1 lists alíneas b), c) and d), but n.º 5 has no alíneas at all — it only refers to 'a alínea b) e c) do n.º 1' and 'a alínea d) do mesmo número'. N.º 6 nevertheless prints 'os montantes orçamentados a que se referem as alíneas b), c) e d) do número anterior', so alínea c) of n.º 5, as cited, does not exist; the intended amounts are those of n.º 1 mentioned in n.º 5. No later act checked reprints n.º 6 differently and no transitional rule applies.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932"
+ ]
+}

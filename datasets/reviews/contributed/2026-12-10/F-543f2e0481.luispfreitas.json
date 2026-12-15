@@ -1,0 +1,15 @@
+{
+ "finding": "F-543f2e0481",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 424-F/2008, artigo 9.º, n.º 3, does contain a real drafting slip: it says 'alíneas c) e d) do número anterior' although those alíneas are in n.º 1, since n.º 2 has no alíneas and refers back to 'alíneas a) e b) do número anterior'. But the rule applies only 'durante o período de vigência do PROMAR', the regulation implements PROMAR 2007-2013, and artigo 14.º, n.º 3 sets 'O encerramento das candidaturas ocorre em 31 de Outubro de 2013, se data anterior não for fixada pelo gestor'. The programme and its application window are over, so the provision is spent and the drafting slip is not a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/424-f-2008-551631"
+ ]
+}

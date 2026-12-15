@@ -1,0 +1,15 @@
+{
+ "finding": "F-057bb2a5a9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 40-A/2026, artigo 4.º ('Autorização de despesa'), opens '1 - Aos procedimentos de formação de contratos realizados ao abrigo do presente decreto-lei aplicam-se as seguintes regras' and carries alíneas a) to f) inside that número, so alínea e)'s 'A autorização prevista no número anterior' has no número before it in the article. The authorization meant is the one created by alínea d) of the same número ('... são autorizados pelo membro do Governo responsável pela respetiva área setorial'), which alínea e) then carves out for reforços do agrupamento 02 por contrapartida do agrupamento 01: the sense is recoverable, but as printed the reference names nothing. The words are those of the act as published on 13 February 2026 (VIGENTE; artigo 29.º ends its vigência one year after entry into force, without exempting artigo 4.º), DRE records no later act reprinting alínea e).",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-2026-1050874165"
+ ]
+}

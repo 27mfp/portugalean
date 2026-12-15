@@ -1,0 +1,16 @@
+{
+ "finding": "F-9b6141a7cb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 58/2005, artigo 99.º, alínea a), as published, sets a one-off deadline: 'Até seis meses após a entrada em vigor desta lei' for the identification of water bodies and 'o registo das zonas protegidas, previsto na alínea g) do n.º 6 do artigo 9.º'. By artigo 107.º the law entered into force the day after publication at the end of 2005, so that deadline ran in 2006. Decreto-Lei n.º 130/2012, artigo 3.º, repealed artigo 9.º only in 2012, and its republication prints artigo 9.º as '(Revogado.)' with artigo 99.º unchanged; the citing alínea was already spent when its target was repealed, and names the law as it stood for that deadline.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+ ]
+}

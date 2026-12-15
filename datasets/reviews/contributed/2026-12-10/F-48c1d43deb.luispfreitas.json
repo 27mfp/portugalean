@@ -1,0 +1,15 @@
+{
+ "finding": "F-48c1d43deb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 115/2006, artigo 16.º, n.º 1, as published, speaks of 'a adesão das entidades referidas na alínea b) do n.º 1 do artigo anterior'. Artigo 15.º, 'Composição das CSF', has no números: it is the single sentence 'As CSF integram:' followed by alíneas a) to e), so the n.º 1 the citation names does not exist in the official text. Alínea b) ('Os serviços públicos, nomeadamente os tutelados pelos membros do Governo…') is plainly the provision meant, and artigo 16.º, n.º 2, refers to that same list as 'nas alíneas c), d) e e) do artigo anterior' without 'n.º 1', but as printed the reference points at a número that the preceding article does not have.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2006-344943"
+ ]
+}

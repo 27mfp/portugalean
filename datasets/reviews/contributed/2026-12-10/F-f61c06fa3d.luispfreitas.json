@@ -1,0 +1,16 @@
+{
+ "finding": "F-f61c06fa3d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing provision is spent. Portaria n.º 102-A/2021 regulates two COVID-19 supports of 2021, one of them the apoio simplificado 'previsto no artigo 14.º-A do Decreto-Lei n.º 46-A/2020'; artigo 12.º, n.º 4, ties even the additional support to employers benefiting 'durante o primeiro semestre de 2021', to be claimed 'entre os meses de julho e setembro de 2021'. Artigo 14.º, n.º 3, is only the verification of the employment-maintenance duty for that support: under artigo 14.º, n.º 2, the duties run for the 6-month concession 'bem como nos 90 dias seguintes', the support is paid over six months (artigo 12.º, n.º 1; artigo 15.º, n.º 1, alínea b)), and artigo 20.º, n.º 2, governs applications only 'até ao final da execução dos respetivos processos' — the execution of 2021 processes, not a standing rule. Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ll), repealed Decreto-Lei n.º 46-A/2020 as ceased pandemic legislation, and its artigo 5.º, n.º 2, saves the future effects of facts occurred while it was in force. The citation names the act under which the 2021 support was granted and verified; it is not a reference to a living rule that went missing.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

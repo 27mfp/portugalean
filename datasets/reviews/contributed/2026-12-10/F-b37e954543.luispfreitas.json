@@ -1,0 +1,17 @@
+{
+ "finding": "F-b37e954543",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 28/2006/M, artigo 49.º, n.º 1, still provides that the artigo 34.º supplements 'são pagos no ano seguinte... sem prejuízo do disposto no n.º 5 do artigo anterior'; Decreto Legislativo Regional n.º 29/2009/M reprints that n.º 1 unchanged ('1 - ...'). Decreto Legislativo Regional n.º 28/2022/M, artigo 3.º, n.º 2, expressly repeals 'os n.os 2 a 5 do artigo 48.º' of the 2006 diploma while leaving artigo 49.º, n.º 1 standing. The 2022 transitional regime for supplements (republished 2021 diploma, artigo 41.º) preserves the supplements for integrated workers and saves the artigo 49.º, n.º 2, alínea d) base calculation, but does not keep artigo 48.º, n.º 5 alive, and that número in any event governed only the 2005 transition measurement 'a partir de 1 de Janeiro de 2005'.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2006-537579",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2009-482640",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-0a7d1f7a5c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 142/85, artigo 10.º (Período transitório), n.º 4, keeps services with the comissão instaladora 'até que sejam formalmente recebidos por aquela comissão, nos termos do n.º 2 deste artigo'. Lei n.º 48/99, artigo 19.º, revokes exactly what that citation names - 'São revogados os n.os 1, 2 e 3 do artigo 10.º e os n.os 1 e 2 do artigo 13.º da Lei n.º 142/85, de 18 de Novembro' - while n.os 4 and 5 were left in force and no later act reprints the citation. Lei n.º 48/99 has no transitional or redirecting clause for what it revokes (artigo 20.º only fixes that the diploma produces effects from 15 de Setembro de 1998), so the live n.º 4 still points at a repealed número.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/142-1985-172129",
+  "https://diariodarepublica.pt/dr/detalhe/lei/48-1999-306918"
+ ]
+}

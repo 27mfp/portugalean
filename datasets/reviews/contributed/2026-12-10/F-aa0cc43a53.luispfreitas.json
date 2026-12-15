@@ -1,0 +1,16 @@
+{
+ "finding": "F-aa0cc43a53",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Artigo 20.º, n.º 1 of Decreto Regulamentar Regional n.º 8/2015/M sits under the heading 'Transição e manutenção de serviços e de comissões de serviços' and implements the transfer of the core organic units ('unidades orgânicas nucleares'), Gabinete Jurídico and Gabinete de Planeamento to the SRA under artigo 14.º of Decreto Regulamentar Regional n.º 2/2015/M (as published, 'Transferência de serviços, competências e tutelas'). It entered into force on 6 August 2015 and performed its one-off transfer then; DRE's finding metadata reports a later 2017 alteration/revocation of the target article, which is not visible in the 2015 as-published text and does not undo this spent transitional citation. This is a provision that did its work once, not a continuing defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2015-67191204"
+ ]
+}

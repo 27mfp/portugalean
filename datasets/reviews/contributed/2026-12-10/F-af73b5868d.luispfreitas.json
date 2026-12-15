@@ -1,0 +1,17 @@
+{
+ "finding": "F-af73b5868d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 19/2011/M, artigo 4.º, as published, provides that inspections and reinspections of 'veículos identificados no artigo 23.º da Lei n.º 11/2011, de 26 de Abril' may be carried out by the centre's managing entity on two working days' prior notice to the Direção Regional de Transportes Terrestres; Lei n.º 11/2011, artigo 23.º, was the incompatibilities rule identifying those vehicles (sócios, gerentes, administradores, pessoal, related companies, leased vehicles). Decreto-Lei n.º 132/2026, artigo 47.º, repealed 'os artigos 21.º a 25.º' of Lei n.º 11/2011, including artigo 23.º, and entered into force 90 days after its publication on 3 July 2026; although its new artigo 28.º repeats the incompatibilities rule, it has no clause redirecting references to the repealed article and its transitional rule (artigo 45.º) does not preserve article 23.º. The regional provision was not amended and retains a live reference to a revoked national article.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2011-671454",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618"
+ ]
+}

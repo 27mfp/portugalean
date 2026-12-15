@@ -1,0 +1,16 @@
+{
+ "finding": "F-8c0d0042e8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 102/2017 prints artigo 56.º-C, n.º 7, of Lei n.º 23/2007, which dispenses with 'os documentos referidos nas alíneas c) a e) do n.º 1 do artigo 51.º-A'. Lei n.º 62/2026, artigo 9.º, b), expressly repeals 'A alínea e) do n.º 1 do artigo 51.º-A ... da Lei n.º 23/2007', and does not amend artigo 56.º-C. Its only transitional rule (artigo 10.º) applies to pending requests and proceedings under Lei n.º 27/2008 on asylum, not to Lei n.º 23/2007, and there is no clause redirecting references. Alíneas c) and d) survive, but the cited alínea e) is repealed with no rule keeping it alive.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170"
+ ]
+}

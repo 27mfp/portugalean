@@ -114,6 +114,7 @@ _NORM_NUMBER = re.compile(r"\b\d{1,2}\.\d{2,4},\s*$")
 # alínea ss) do n.º 1 do artigo 10.º" (Decreto-Lei n.º 265/72, art. 244.º), which cites.
 _REGISTER_ENTRY = re.compile(r"\b(?:descrit|inscrit|registad)[oa]s?\b[^;]{0,400}\bsob\s+os?\s*$", re.IGNORECASE)
 _ORDINAL_NUMBER = re.compile(r"\d+\.[ºo°]")
+_SUFFIXED_ARTICLE = re.compile(rf"\d{{1,4}}{_ORD}{_SUFFIX}")
 # DRE places the space inside the superscript (Decreto-Lei n.º 108/2026, annex,
 # art. 6.º), after it or in a second tag (Lei n.º 41/2024, annex, art. 7.º).
 # Match the abbreviation in place so offsets still refer to the original text.
@@ -393,11 +394,11 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             listing = re.match(_NUMVAL, listing).group(0)
         items = _items(listing, match.start("list"), _NUMVAL, lambda raw: re.match(r"\d+", raw).group(0))
         # "n.os 2 e 3, e 136.º": an ordinal after plain numbers is the next article.
-        # Check the source at each item, including "2.o". Before a suffix like
-        # "121.º-B", _NUMVAL can match just the digits to avoid an act number.
+        # In "n.os 2.º e 3.º, e 121.º-B" both lists use ordinals. Check the
+        # source for the suffix because _NUMVAL can match just "121".
         first_is_ordinal = bool(_ORDINAL_NUMBER.match(text, items[0].start))
         for position, item in enumerate(items[1:], 1):
-            if bool(_ORDINAL_NUMBER.match(text, item.start)) != first_is_ordinal:
+            if _SUFFIXED_ARTICLE.match(text, item.start) or bool(_ORDINAL_NUMBER.match(text, item.start)) != first_is_ordinal:
                 items = items[:position]
                 break
         if items and items[-1].range_role == "start":
@@ -443,8 +444,15 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
     accepted.sort(key=lambda t: t.start)
 
     # Articles of a plural head that come after the qualifiers of an earlier one.
-    for match in _BARE_ARTICLE.finditer(text):
-        if any(t.start < match.end() and match.start() < t.end for t in accepted):
+    scan_from = 0
+    while match := _BARE_ARTICLE.search(text, scan_from):
+        scan_from = match.end()
+        overlap = next((t for t in accepted if t.start < match.end() and match.start() < t.end), None)
+        if overlap:
+            # "2.º e 3.º, e 121.º-B" also matches as a single article list.
+            # Resume after the números so the last article gets its own turn.
+            if overlap.kind == "numero" and overlap.end < match.end():
+                scan_from = overlap.end
             continue
         before = [t for t in accepted if t.end <= match.start()]
         # Walk back over the números/alíneas that qualify the previous article.

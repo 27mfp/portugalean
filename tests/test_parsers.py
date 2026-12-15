@@ -157,8 +157,10 @@ class Citations(unittest.TestCase):
         for head in ("n.os ", "n.<sup>os </sup>"):
             found = cite("o disposto nos artigos 133.º, " + head + "2 e 3, e 136.º")
             self.assertEqual(found, [{"artigo": ["133"], "numero": ["2", "3"]}, {"artigo": ["136"]}])
-            found = cite("os artigos 120.º, " + head + "2 e 3, e 121.º-B, n.º 4")
-            self.assertEqual(found, [{"artigo": ["120"], "numero": ["2", "3"]}, {"artigo": ["121-B"], "numero": ["4"]}])
+            for numbers in ("2 e 3", "2.º e 3.º"):
+                with self.subTest(head=head, numbers=numbers):
+                    found = cite(f"os artigos 120.º, {head}{numbers}, e 121.º-B, n.º 4")
+                    self.assertEqual(found, [{"artigo": ["120"], "numero": ["2", "3"]}, {"artigo": ["121-B"], "numero": ["4"]}])
 
     def test_each_article_names_its_own_code(self):
         # Código do IVA, artigo 78.º, n.º 16

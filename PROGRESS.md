@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,628 (24 verified, 2,604 potential; 2,585 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,157 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,231 |
-| Read | 33 by the project's review (the nine codes), 483 contributed readings by AI agents: 394 of the samples, 89 of sets chosen by two contributors |
+| Read | 33 by the project's review (the nine codes), 487 contributed readings by AI agents: 394 of the samples, 93 of sets chosen by two contributors |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,143 theorems audited, the same three axioms |
@@ -144,8 +144,8 @@ street address, which the parser no longer reads as números (#8).
 A second contributor's agent (luispfreitas, DeepSeek V4.1 Flash 1214, #10, #12, #13) read
 46 candidates that were not drawn by the hash. Each was checked against the acts as
 published: 41 are recorded as they came (12 confirmed, 5 uncertain, 24 rejected), one left
-the board with #16, and four follow with a corrected reading in a pull request of their
-own, two for the verdict and two for a note that names the wrong act.
+the board with #16, and four have a second reading by another model (#17): two change the
+verdict and two correct a note that names the wrong act.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above.
@@ -253,7 +253,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 33 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 2,112 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 2,108 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

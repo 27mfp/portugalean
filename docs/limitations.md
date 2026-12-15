@@ -97,7 +97,7 @@ What the results do not show, and what a reader should check before relying on t
 nine codes applies there, and more:
 
 - **Most of it was not read, and none of it by a lawyer.** Of 2,628 candidates, 33 have the
-  project's review and 483 a contributed reading by an AI agent, 89 of them chosen by two
+  project's review and 487 a contributed reading by an AI agent, 93 of them chosen by two
   contributors and so no measure of the rate. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
   uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and

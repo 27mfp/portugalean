@@ -26,6 +26,7 @@ REASON = {
     "relative_reference": "remissão relativa («número anterior»): acompanha a sua norma",
     "citing_written_after_act": "o texto que cita foi publicado no próprio dia do diploma ou depois",
     "citing_changed_later": "o artigo que cita foi alterado depois do diploma",
+    "cited_changed_later": "o artigo citado foi alterado depois do diploma",
 }
 SCOPE = {"nine codes": "nos nove códigos", "whole corpus": "em todo o corpus consolidado"}
 
@@ -235,7 +236,8 @@ def write(c, out: Path) -> None:
     for d in acts:
         (folder / f"{d['_file']}.html").write_text(page(c, d), encoding="utf-8")
     changes = out / "alteracoes.html"
-    if changes.exists():
-        html = changes.read_text(encoding="utf-8")
-        if LINK_MARK in html:
-            changes.write_text(html.replace(LINK_MARK, index_section(c, acts) + "\n  " + LINK_MARK, 1), encoding="utf-8")
+    html = changes.read_text(encoding="utf-8") if changes.exists() else ""
+    # The acts would be unreachable from the index if the lawyer feature changed its markup: fail, do not skip.
+    if html.count(LINK_MARK) != 1:
+        raise RuntimeError(f"{changes} must contain {LINK_MARK!r} exactly once to link the amending acts (found {html.count(LINK_MARK)}); see lawyer.py")
+    changes.write_text(html.replace(LINK_MARK, index_section(c, acts) + "\n  " + LINK_MARK, 1), encoding="utf-8")

@@ -1,0 +1,15 @@
+{
+ "finding": "F-14ffe4c20f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The sentence is artigo 58.º, n.º 4, of Decreto Legislativo Regional n.º 41/2008/A (SIADAPRA), as republished in the annex of Decreto Legislativo Regional n.º 15/2025/A (its artigo 6.º): 'aplica-se, com as devidas adaptações, o disposto nos n.os 3 e seguintes do artigo 69.º'. The same act repeals artigo 69.º (artigo 5.º) and the republication prints 'Artigo 69.º Validações e reconhecimentos (Revogado.)' a few articles after the citation. The stale citation belongs to Decreto Legislativo Regional n.º 41/2008/A, where it is candidate F-1a9bf170d3 and is read there; this copy in the reprint is not counted.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"
+ ]
+}

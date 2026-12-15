@@ -1,0 +1,17 @@
+{
+ "finding": "F-1a9bf170d3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Legislativo Regional n.º 41/2008/A (SIADAPRA), artigo 58.º, n.º 4: when the conselho coordenador da avaliação gives the opinion of alínea e) of n.º 1, 'aplica-se, com as devidas adaptações, o disposto nos n.os 3 e seguintes do artigo 69.º'. Printed so in 2008 and in the republications annexed to Decretos Legislativos Regionais n.os 26/2015/A and 15/2025/A. Artigo 69.º, n.os 3 to 5, said what follows when the council does not validate a proposed appraisal. Decreto Legislativo Regional n.º 15/2025/A, artigo 5.º, repeals 'os artigos 66.º, 67.º, 68.º, 69.º, 75.º, 79.º, 80.º e 83.º' and prints 'Artigo 69.º [...] (Revogado.)'. Its artigo 2.º puts what follows a non-validation in artigo 64.º, n.os 2 and 3, and prints '4 - [...]' for artigo 58.º. The same act corrected the other citation of that article: artigo 60.º, n.º 2, read 'no caso previsto no n.º 5 do artigo 69.º' and now reads 'no caso previsto no n.º 2 do artigo 64.º'. This one was left. Uncertain and not confirmed because of artigo 4.º, n.º 3: 'As alterações introduzidas pelo presente diploma aplicam-se aos desempenhos e aos ciclos avaliativos que se iniciam em janeiro de 2025', so artigo 69.º still governs the appraisals of earlier cycles. For the cycles from January 2025 the citation points at nothing.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2008-453266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"
+ ]
+}

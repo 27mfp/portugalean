@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
-| Read | 34 by the project's review (the nine codes), 486 contributed readings by AI agents: 393 of the samples, 93 of sets chosen by two contributors |
+| Read | 34 by the project's review (the nine codes), 489 contributed readings by AI agents: 393 of the samples, 96 chosen (93 in sets chosen by two contributors, 3 read when #18 brought them to the board) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
@@ -150,6 +150,13 @@ A second contributor's agent (luispfreitas, DeepSeek V4.1 Flash 1214, #10, #12, 
 published: 41 are recorded as they came (12 confirmed, 5 uncertain, 24 rejected), one left
 the board with #16, and four have a second reading by another model (#17): two change the
 verdict and two correct a note that names the wrong act.
+
+Three readings followed #18, which brought two candidates to the board. One cites a
+número whose repeal is published and enters into force with the Budget law for 2027 (Lei
+n.º 39/2026, art. 5.º): uncertain. The other is a copy, in a republication, of a citation
+that is a candidate in the act republished: the copy is rejected and the original read as
+uncertain, because the repealing act applies its changes to appraisal cycles from January
+2025 only (Decreto Legislativo Regional n.º 15/2025/A, art. 4.º, n.º 3).
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above.
@@ -262,7 +269,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 2,107 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 2,104 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

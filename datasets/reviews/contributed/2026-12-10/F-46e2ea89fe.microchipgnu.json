@@ -1,0 +1,19 @@
+{
+ "finding": "F-46e2ea89fe",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Legislativo Regional n.º 13/2024/A, artigo 5.º, n.º 2: the regional top-ups 'reportam-se ao montante efetivamente pago, e que não seja objeto de reembolso, por aplicação dos n.os 9 e 10 do artigo 6.º do Decreto-Lei n.º 241/2007, de 21 de junho, na sua redação atual'. Decreto Legislativo Regional n.º 10/2025/A prints '2 - [...]'. N.º 9 is the ceiling of one minimum wage on those reimbursements, in the wording of Decreto-Lei n.º 64/2019, which Lei n.º 19/2025 left as it was ('9 - [...]'). Lei n.º 39/2026, artigo 4.º: 'São revogados os n.os 4 e 9 do artigo 6.º'; its artigo 2.º prints '9 - [Revogado.]' and '10 - [...]'. But its artigo 5.º says: 'A presente lei entra em vigor com a lei do Orçamento do Estado posterior à sua publicação.' It was published on 3 August 2026, so I read that as the Budget law for 2027. On the day of the snapshot the repeal was published and not yet in force, and DRE's consolidated text already shows n.º 9 as repealed, dated 2026-08-03. Until that Budget law is in force the citation has its object; from then on it cites a repealed ceiling, unless the Region amends artigo 5.º.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2024-898378512",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2025-907097152",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2026-1153918000",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2019-122317423",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2025-908906754"
+ ]
+}

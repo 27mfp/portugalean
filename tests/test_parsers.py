@@ -122,6 +122,39 @@ class Citations(unittest.TestCase):
         found = cite("o disposto nos artigos 133.º, n.os 2 e 3, e 136.º")
         self.assertNotIn("136", [value for citation in found for value in citation.get("numero", [])])
 
+    def test_each_article_names_its_own_code(self):
+        # Código do IVA, artigo 78.º, n.º 16
+        text = "processo de documentação fiscal previsto nos artigos 130.º do Código do IRC e 129.º do Código do IRS."
+        first, second = build_citations(text, tokenize(text))
+        self.assertEqual([(shape(c), c.inst.inst["text"]) for c in (first, second)], [
+            ({"artigo": ["130"]}, "Código do IRC"), ({"artigo": ["129"]}, "Código do IRS"),
+        ])
+        self.assertEqual(text[first.start : first.end], "artigos 130.º do Código do IRC")
+        self.assertEqual(text[second.start : second.end], "129.º do Código do IRS")
+
+    def test_article_lists_with_three_instruments(self):
+        # Lei n.º 61/93, artigo 5.º
+        text = ("do disposto nos artigos 47.º do Código Penal, 26.º e 27.º do Decreto-Lei n.º 402/82, "
+                "de 23 de Setembro, e 488.º e 489.º do Código de Processo Penal;")
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual([(shape(c)["artigo"], c.inst.inst["text"]) for c in citations], [
+            (["47"], "Código Penal"),
+            (["26", "27"], "Decreto-Lei n.º 402/82, de 23 de Setembro"),
+            (["488", "489"], "Código de Processo Penal"),
+        ])
+
+    def test_article_qualifiers_stay_with_their_instrument(self):
+        # Decreto-Lei n.º 343/98, artigo 20.º
+        text = "artigos 167.º do Código das Sociedades Comerciais e 70.º, n.º 1, alínea a), do Código do Registo Comercial"
+        first, second = build_citations(text, tokenize(text))
+        self.assertEqual(shape(first), {"artigo": ["167"]})
+        self.assertEqual(shape(second), {"artigo": ["70"], "numero": ["1"], "alinea": ["a"]})
+        self.assertEqual(second.inst.inst["text"], "Código do Registo Comercial")
+        # Portaria n.º 261/95, artigo 32.º
+        text = ("artigos 8.º, n.º 1, do Decreto-Lei n.º 437/91, de 8 de Novembro, "
+                "e 30.º do Decreto Regulamentar n.º 3/88, de 22 de Janeiro.")
+        self.assertEqual(cite(text), [{"artigo": ["8"], "numero": ["1"]}, {"artigo": ["30"]}])
+
     def test_shared_head(self):
         citations = build_citations(text := "nos termos da alínea e) do n.º 2 e do n.º 3 do artigo 1097.º", tokenize(text))
         self.assertEqual([shape(c) for c in citations], [{"numero": ["2"], "alinea": ["e"]}, {"artigo": ["1097"], "numero": ["3"]}])

@@ -12,8 +12,8 @@ Source: Diário da República Eletrónico (diariodarepublica.pt), Legislação C
 | Instruments ingested | 9 of 6120 consolidated diplomas listed by DRE |
 | Provisions (articles, números, alíneas, subalíneas, containers) | 28,467 |
 | Articles | 6,065 |
-| References extracted | 12,812 |
-| Resolved to a provision in force | 9,402 |
+| References extracted | 12,813 |
+| Resolved to a provision in force | 9,403 |
 | Resolved to a repealed provision | 25 |
 | Target does not exist | 8 |
 | Ambiguous | 811 |
@@ -44,7 +44,7 @@ Findings by classification:
 | [Código Civil - CC](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075) | 2,405 | 6,945 | 1,181 | 987 | 6,455 |
 | [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634) | 186 | 1,855 | 1,931 | 1,082 | 1,809 |
 | [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167) | 215 | 1,749 | 1,973 | 1,113 | 1,716 |
-| [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675) | 167 | 1,471 | 1,697 | 894 | 1,423 |
+| [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675) | 167 | 1,471 | 1,698 | 895 | 1,423 |
 | [Código Penal - CP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675) | 445 | 2,281 | 1,012 | 880 | 2,178 |
 | [Código de Processo Civil - CPC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2013-34580575) | 1,155 | 5,145 | 1,615 | 1,465 | 4,924 |
 | [Código de Processo Penal - CPP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1987-34570075) | 581 | 3,299 | 1,270 | 1,120 | 3,181 |
@@ -493,7 +493,7 @@ Data anomalies in the source (not defects of the law):
 
 Circular references: 90 pairs of articles cite each other and the largest strongly connected component of the article graph has 92 articles. Mutual citation is ordinary drafting; these are measurements, not defects.
 
-References affected by amendments: 1,558 resolved references point at an article whose current wording is newer than the citing article's. Most are harmless; they are the place to look for citations that still resolve but no longer mean what they did.
+References affected by amendments: 1,559 resolved references point at an article whose current wording is newer than the citing article's. Most are harmless; they are the place to look for citations that still resolve but no longer mean what they did.
 
 Repeals already published: 0 resolved references point at a provision that is in force on 2026-12-10 and whose repeal takes effect later. They are right today and will cite a repealed provision from that day on.
 

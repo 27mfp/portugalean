@@ -6,15 +6,15 @@
   "instruments": 9,
   "provisions": 28467,
   "articles": 6065,
-  "references": 12812,
-  "resolved": 9402,
+  "references": 12813,
+  "resolved": 9403,
   "resolved_to_a_repealed_or_suspended_provision": 25,
   "target_missing": 8,
   "ambiguous": 811,
   "unresolved": 2480,
   "historical": 86,
   "by_status": {
-   "resolved": 9402,
+   "resolved": 9403,
    "unsupported": 2138,
    "ambiguous": 811,
    "external_named": 235,
@@ -52,7 +52,7 @@
   },
   "verified_structural_defects": 23,
   "mechanically_verified_findings": 32,
-  "resolved_references_whose_target_article_changed_after_the_citing_article": 1558,
+  "resolved_references_whose_target_article_changed_after_the_citing_article": 1559,
   "resolved_references_to_a_provision_whose_repeal_is_published": 0
  },
  "coverage": {
@@ -122,7 +122,7 @@
     "lean": {
      "namespace": "PtLaw.Data.Cirs",
      "provisions_encoded": 1716,
-     "references_checked": 1087,
+     "references_checked": 1088,
      "theorems": 19
     }
    },
@@ -139,8 +139,8 @@
     "provisions": 1471,
     "articles": 167,
     "articles_in_force": 165,
-    "references": 1697,
-    "resolved": 894,
+    "references": 1698,
+    "resolved": 895,
     "lean": {
      "namespace": "PtLaw.Data.Civa",
      "provisions_encoded": 1423,
@@ -262,7 +262,7 @@
  },
  "lean": {
   "toolchain": "leanprover/lean4:v4.36.0",
-  "version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "build_and_audit_passed": true,
   "theorems_audited": 116,
   "axioms": [
@@ -276,12 +276,12 @@
   "references_not_encodable": [
    {
     "reason": "the target has no key (relative form without an antecedent)",
-    "reference_id": 6440,
+    "reference_id": 6441,
     "status": "target_missing",
     "uid": "e8237bdedc"
    }
   ],
-  "manifest_sha256": "7bf4ebd89aa421d7ad28194b1d0505d6320c9bb03700f46a8faba822c9102279"
+  "manifest_sha256": "130fd261f9f1f5bf2408ee269ed1a5b7f787ffd365bcab6214f7f89199c3ba6d"
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",
@@ -318,7 +318,7 @@
  },
  "graph": {
   "articles_with_outgoing_references": 1995,
-  "article_to_article_edges": 3995,
+  "article_to_article_edges": 3996,
   "mutual_pairs": 90,
   "mutual_pairs_sample": [
    [

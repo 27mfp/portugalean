@@ -205,7 +205,7 @@ _ANAPHOR = re.compile(
 LEVELS = {"sub": 0, "alinea": 1, "numero": 2, "artigo": 3}
 
 _LIST_THEN_OF = re.compile(r"\s*,?\s*d[oa]s?\s+(?:(?:presente|mesmo|referido)\s+)?(?:artigos?|arts?\.|números?|n\.)", re.IGNORECASE)
-# A further article of a plural head, after the números of the one before:
+# A further article of a plural head, after the números or instrument of the one before:
 # "artigos 135.º, n.os 2 e 3, e 136.º, n.º 2"
 _BARE_ARTICLE = re.compile(rf"(?<![\wÀ-ÿ.])(?P<list>{_ARTNUM}(?:{_LIST_SEP}{_ARTNUM})*)")
 _BETWEEN_ARTICLES = re.compile(r"\s*,?\s*(?:e|ou)?\s*", re.IGNORECASE)
@@ -276,6 +276,38 @@ def known_names_pattern(names: dict[str, str]) -> re.Pattern | None:
     ordered = sorted(names, key=len, reverse=True)
     alternatives = "|".join(re.escape(name).replace(r"\ ", r"\s+") for name in ordered)
     return re.compile(rf"(?<![\wÀ-ÿ])(?:{alternatives})(?![\wÀ-ÿ])")
+
+
+def _article_between_instruments(text: str, tokens: list[Token], index: int, match: re.Match) -> bool:
+    # "artigos 130.º do Código do IRC e 129.º do Código do IRS" (CIVA, art. 78.º,
+    # n.º 16). Only the plural head carries over. Each group names its own instrument.
+    if index < 2 or index == len(tokens) or tokens[index - 1].kind != "inst":
+        return False
+    between = text[tokens[index - 1].end : match.start()]
+    if not between.strip() or not _BETWEEN_ARTICLES.fullmatch(between):
+        return False
+
+    # Either group can have qualifiers before its instrument (Portaria n.º 261/95,
+    # art. 32.º and Decreto-Lei n.º 343/98, art. 20.º).
+    left = index - 2
+    while left > 0 and tokens[left].kind in ("numero", "alinea", "sub"):
+        left -= 1
+    head = tokens[left]
+    if head.kind != "artigo" or not head.plural:
+        return False
+
+    def names_instrument(end: int, position: int) -> bool:
+        level = LEVELS["artigo"]
+        for token in tokens[position:]:
+            gap = text[end : token.start]
+            if token.kind == "inst":
+                return bool(_OF.fullmatch(gap))
+            if LEVELS.get(token.kind, level) >= level or not _COMMA.fullmatch(gap):
+                return False
+            level, end = LEVELS[token.kind], token.end
+        return False
+
+    return names_instrument(head.end, left + 1) and names_instrument(match.end(), index)
 
 
 def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
@@ -386,8 +418,7 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             accepted.append(token)
     accepted.sort(key=lambda t: t.start)
 
-    # Articles of a plural head that come after the números of an earlier one.
-    extra: list[Token] = []
+    # Articles of a plural head that come after the qualifiers of an earlier one.
     for match in _BARE_ARTICLE.finditer(text):
         if any(t.start < match.end() and match.start() < t.end for t in accepted):
             continue
@@ -405,10 +436,9 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             and head.plural
             and position < len(before) - 1
             and _COMMA.fullmatch(text[head.end : cursor])
-        ):
+        ) or _article_between_instruments(text, accepted, len(before), match):
             items = _items(match.group("list"), match.start("list"), _ARTNUM, _article_value)
             token = Token("artigo", match.start(), match.end(), items, plural=True)
-            extra.append(token)
             accepted.append(token)
             accepted.sort(key=lambda t: t.start)
     for token, following in zip(accepted, accepted[1:]):

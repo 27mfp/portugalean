@@ -13,6 +13,9 @@ The grammar reads:
 - ascending chains: `alínea b) do n.º 3 do artigo 15.º do Código do Trabalho`;
 - descending chains: `artigo 116.º, n.os 1 e 2`;
 - lists and ranges at every level: `artigos 240.º a 242.º`, `alíneas a) a j), p) e q)`;
+- lists across instruments. In `artigos 130.º do Código do IRC e 129.º do Código do IRS`
+  (CIVA, art. 78.º, n.º 16), the second citation starts at `129.º`. Each group names
+  its own instrument and keeps its own números and alíneas.
 - relative forms: `número anterior`, `artigo seguinte`, `presente artigo`, `mesmo diploma`,
   also `precedente`, `antecedente`, `subsequente`;
 - instruments: the nine codes by their names and acronyms, numbered acts
@@ -255,7 +258,7 @@ Other analyses in the report:
 - **Circular references**: strongly connected components of the article graph. Reported as
   measurements; mutual citation is ordinary drafting.
 - **References affected by amendments**: resolved references whose target article has a
-  newer wording than the citing article (1,558 in the current run). A review queue, not a
+  newer wording than the citing article (1,559 in the current run). A review queue, not a
   list of defects.
 
 ## 4. Cross-check against the acts as published

@@ -151,8 +151,9 @@ sqlite3 build/ptlaw.sqlite "select status, count(*) from reference group by 1"
   report. Deterministic; no language model anywhere.
 - **Verification layer** (`verification/`, Lean 4): one search tree per instrument and the
   list of references into it. Lean recomputes the list of references that do not land on a
-  provision in force and proves it equal to the one the pipeline claims. A wrong claim fails
-  the build.
+  provision in force and proves it equal to the one the pipeline claims. When “número
+  anterior” occurs in a first número, Lean checks the citing provision directly and proves
+  that the article has no earlier número.
 
 A finding is called a verified structural defect only when the resolver is confident, a
 Lean theorem states the fact, the build containing that theorem passed the audit, and a

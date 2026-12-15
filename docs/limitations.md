@@ -82,14 +82,14 @@ What the results do not show, and what a reader should check before relying on t
   rule applicable to earlier facts. Where the cross-check found such a clause the verdict is
   `uncertain` (7 findings). Where it found none, there may still be one in an act that was
   not fetched.
-- **"Structural defect" is not "legal defect".** Most of the 23 are stale cross-references
+- **"Structural defect" is not "legal defect".** Most of the 24 are stale cross-references
   that any practitioner reads past. A few change what the sentence says on its face.
 - **The reviewer was an AI agent.** It read the official texts and wrote down its reasons,
   one paragraph per finding (`scripts/make_reviews.py`). No lawyer has reviewed the verdicts.
   Treat them as a prepared file for a legal reviewer, not as a legal opinion.
-- **One confirmed finding has no Lean theorem** (Código do IRC art. 51.º n.º 1 b), "número
-  anterior" in a first número): the model has no way to say "the número before the first".
-  It stays a potential defect.
+- **Relative references depend on the numbering extracted from the text.** For Código do IRC
+  art. 51.º n.º 1 b), Lean proves that no positive número precedes n.º 1 in the article.
+  Deciding whether the drafter meant the previous alínea remains a question for the reader.
 
 ## The whole corpus
 
@@ -191,15 +191,18 @@ nine codes applies there, and more:
 
 - Lean proves properties of the **encoded dataset**. It does not prove that the dataset is
   the law, nor that the citations were read correctly (docs/methodology.md, trust boundary).
-- The key encoding allows numbers below 100,000 per field and at most three-letter article
-  suffixes. Every provision in the nine codes fits; an instrument that does not would fail
-  at generation, not silently.
+- Each key field is below 1,000,000. All four-letter alíneas fit. The generator counts
+  designations outside the encoding in `provisions_not_encodable`. Zero means
+  “Artigo único” or no número. An explicit n.º 0 and its children are excluded.
+  This affects two units in Decreto-Lei n.º 15/1984, art. 2.º, where the splitter
+  interpreted the decimal `0.0196` as a número.
 - A clean Lean build of the nine codes takes about 15 seconds of wall time (67 seconds of
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
   matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,294
-  provisions, 51,059 theorems, a few minutes); there 67 provisions have a designation the
-  key cannot hold and 133 candidate references have no theorem.
+  provisions, 51,059 theorems in the published snapshot). That run used a smaller key
+  bound. It omitted 67 provisions and 133 references, including 132 candidates and
+  one resolved reference to alínea `viii)` in Portaria n.º 8/2014, art. 13.º.
 
 ## The tooling
 

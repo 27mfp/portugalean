@@ -14,8 +14,8 @@ three that `decide` itself relies on (see `Audit.lean`).
 
 namespace PtLaw
 
-/-- Each component of a `Key` must be below this bound. -/
-def M : Nat := 100000
+/-- Each key component fits below this bound, including four-letter alíneas in base 27. -/
+def M : Nat := 1000000
 
 /-- Exclusive upper bound of every `Key.code`. -/
 def bound : Nat := M * M * M * M * M * M * M
@@ -53,6 +53,10 @@ def code (k : Key) : Nat :=
 /-- An article: nothing below the article level is set. -/
 def isArticle (k : Key) : Bool :=
   decide (k.num = 0) && decide (k.al = 0) && decide (k.sub = 0) && decide (k.dup = 0)
+
+/-- The approving decree, its annexes and article suffixes have distinct scopes. -/
+abbrev SameArticle (a b : Key) : Prop :=
+  a.body = b.body ∧ a.art = b.art ∧ a.sfx = b.sfx
 
 /-- The provision that contains this one: the lowest level that is set is cleared. -/
 def parent (k : Key) : Key :=
@@ -241,6 +245,44 @@ theorem absent_of_statusOf? {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true) {k :
   | none =>
     intro n hn heq
     exact find?_none hwf hf n hn (by rw [heq])
+
+/-- The citing provision exists inside a número, and no provision in the same
+article belongs to an earlier número. Zero denotes the absence of this level. -/
+def NoPreviousNumero (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧ 0 < src.num ∧
+  ¬ ∃ p ∈ t.toList, p.key.body = src.body ∧ p.key.art = src.art ∧ p.key.sfx = src.sfx ∧
+    0 < p.key.num ∧ p.key.num < src.num
+
+theorem no_previous_numero_of_first {t : T} {src : Key}
+    (hsrc : ∃ n ∈ t.toList, n.key = src) (hfirst : src.num = 1) :
+    t.NoPreviousNumero src := by
+  refine ⟨hsrc, by omega, ?_⟩
+  rintro ⟨p, _, _, _, _, hpos, hlt⟩
+  omega
+
+/-- Check every número, including repealed ones and those beyond a gap. -/
+def NoNextNumero (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧ 0 < src.num ∧
+  ∀ p ∈ t.toList, p.key.SameArticle src → p.key.num ≤ src.num
+
+/-- Alíneas are siblings only within the same número (or directly under the article). -/
+def NoPreviousAlinea (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧ 0 < src.al ∧
+  ∀ p ∈ t.toList, p.key.SameArticle src → p.key.num = src.num → 0 < p.key.al → src.al ≤ p.key.al
+
+/-- The citing article has no suffix and no lower article number in its numbering body. -/
+def NoPreviousArticle (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧ 0 < src.art ∧ src.sfx = 0 ∧
+  ∀ p ∈ t.toList, p.key.body = src.body → src.art ≤ p.key.art
+
+/-- The entire article lacks this level, even outside the citing provision. -/
+def NoNumeros (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧
+  ∀ p ∈ t.toList, p.key.SameArticle src → p.key.num = 0
+
+def NoAlineas (t : T) (src : Key) : Prop :=
+  (∃ n ∈ t.toList, n.key = src) ∧
+  ∀ p ∈ t.toList, p.key.SameArticle src → p.key.al = 0
 
 /-- Hierarchy check: every provision below article level has its parent. -/
 def closed (t : T) : Bool :=

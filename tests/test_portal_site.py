@@ -2,6 +2,7 @@
 Lean checked (shown only when the Lean data were made from the data on the page), the method
 and API pages, the review queue, and the document check's export."""
 
+import gzip
 import hashlib
 import html
 import json
@@ -13,6 +14,8 @@ import tempfile
 import unittest
 from collections import Counter
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
 
 from ptlaw import paths
 from ptlaw.analysis.pipeline import extract_and_resolve
@@ -33,6 +36,37 @@ HREF = re.compile(r'href="([^"#?]+)(?:#([^"]*))?"')
 def lean_line(page: str) -> str:
     m = re.search(r'<p class="lean[^"]*">.*?</p>', page)
     return html.unescape(re.sub(r"<[^>]+>", "", m.group(0))) if m else ""
+
+
+class SourceProofs(unittest.TestCase):
+    def test_circ_counts_the_previous_numero_proof_only_when_present(self):
+        # CIRC art. 51.º n.º 1 b) has a source theorem instead of a target in refs.
+        with gzip.open(paths.SNAPSHOTS_DIR / AS_OF / "instrument.jsonl.gz") as rows:
+            circ = next(inst for inst in map(json.loads, rows) if inst["slug"] == "circ")
+        uid = "e8237bdedc"
+        article = {"id": circ["id"] + "#b1/art-51", "instrument_id": circ["id"]}
+        ref = {"uid": uid, "status": "target_missing", "target_instrument": circ["id"]}
+        c = SimpleNamespace(as_of=AS_OF, by_slug={"circ": circ}, instruments={circ["id"]: circ},
+                            outgoing={article["id"]: [ref]})
+        with tempfile.TemporaryDirectory() as tmp, patch.object(site, "LEAN_ROOT", Path(tmp)), patch.object(site, "_lean", {}):
+            for name in ("verification/manifest.json", f"reports/{AS_OF}/report.json", "verification/PtLaw/Data/Circ.lean"):
+                copy = Path(tmp) / name
+                copy.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(paths.ROOT / name, copy)
+            self.assertEqual(site.checked_refs(c, article), [ref])
+            self.assertIn(uid, site.lean(c)["exceptions"])
+            badge = site.badge(c, article, "../")
+            self.assertIn(f"no_previous_numero_{uid}", badge)
+            self.assertNotIn("refs_resolve", badge)
+
+            # A matching count in the manifest alone is not evidence of a proof.
+            file = Path(tmp) / "verification/PtLaw/Data/Circ.lean"
+            text = file.read_text(encoding="utf-8")
+            for changed in (text.replace(f"no_previous_numero_{uid}", "no_previous_numero_fffffffffe"),
+                            text.replace("tree.NoPreviousNumero ⟨1, 51,", "tree.NoPreviousNumero ⟨1, 52,")):
+                file.write_text(changed, encoding="utf-8")
+                site._lean.clear()
+                self.assertIn("Sem verificação Lean", site.badge(c, article, "../"))
 
 
 class Site(unittest.TestCase):

@@ -96,6 +96,9 @@ class Site(unittest.TestCase):
         self.assertTrue(proved)
         for finding in proved:
             self.assertRegex(board_ids[finding].get("h", ""), r"/blob/main/verification/PtLaw/Data/\w+\.lean#L\d+$", finding)
+            self.assertEqual(board_ids[finding]["l"], 1, finding)
+        for defect in nine["defects"]:
+            self.assertEqual(board_ids[defect["id"]]["v"], int(defect["classification"] == "verified_structural_defect"), defect["id"])
         # Only candidates with a project verdict or a contributed reading appear as read.
         read = {candidate["i"] for candidate in data["candidates"] if candidate["r"]}
         contributed = {path.name.split(".")[0] for path in (CONTRIBUTED / data["snapshot"]).glob("F-*.json")}

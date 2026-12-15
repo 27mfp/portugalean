@@ -312,14 +312,17 @@ text names one of its alíneas).
 
 ### What is encoded
 
-For each instrument: every article, número, alínea, subalínea and item as a `Node` (key,
-status, date of the wording) in a binary search tree ordered by a number computed from the
-key; the provisions that contain a citation; and every reference whose target lies in that
-instrument, as a pair (reference id, target key). 27,205 provisions; 1,262 structural
-containers are left out, because the resolver does not resolve references to chapters or
-sections. `Artigo único` is article 0. In the whole corpus a few provisions have a
-designation the key cannot hold (an alínea `llll)`); the manifest counts them apart
-(`provisions_not_encodable`).
+For each instrument, Lean stores every article, número, alínea, subalínea and item as a
+`Node` (key, status, date of the wording) in a binary search tree ordered by a number
+computed from the key. It also stores the citing provisions and pairs of reference id
+and target key. A relative citation without a target key can use a separate proof
+about its source.
+
+The nine codes have 27,205 encoded provisions. The 1,262 structural containers are left
+out because the resolver does not resolve references to chapters or sections.
+`Artigo único` is article 0. Four-letter alíneas such as `llll)` and `viii)` fit in
+the alínea field. The latter is distinct from subalínea `viii)`. The manifest counts
+designations that cannot be encoded in `provisions_not_encodable`.
 
 ### What is proved, per instrument
 
@@ -331,12 +334,38 @@ designation the key cannot hold (an alínea `llll)`); the manifest counts them a
 | `sources_exist` | every provision that contains a citation exists |
 | `exceptions_eq` | the list of references that do not land on a provision in force, **recomputed by Lean from the data**, equals the list the pipeline claims |
 | `refs_resolve` | every reference not on that list points at a provision that exists and is in force |
+| `no_previous_numero_<uid>` | the citing provision exists inside a número and the article has no earlier positive número |
+| `no_next_numero_<uid>` | the source is inside a número and no higher número occurs in the same article |
+| `no_previous_alinea_<uid>` | the source is inside an alínea and no earlier alínea occurs under the same parent |
+| `no_previous_article_<uid>` | the citing article has no suffix and no lower article number occurs in its numbering body |
+| `no_numeros_<uid>`, `no_alineas_<uid>` | the entire citing article lacks the indicated level |
 | `absent_<uid>` | no provision of the instrument has the key the citation names |
 | `repealed_<uid>`, `suspended_<uid>` | the cited provision exists and has that status |
 
-`exceptions_eq` is what ties the findings to the data: if the pipeline left out a broken
-reference, or listed a sound one, the kernel finds the computed list different and the
-build fails. The tests do exactly that to a copy of the data and expect the failure.
+For a standalone “número anterior” in n.º 1 (CIRC art. 51.º n.º 1 b)), there is no
+target key. A zero in the número field designates the article level. The generator
+records the source key separately and uses `sources_exist` to prove that it occurs
+in the tree. Lean checks that the key belongs to n.º 1 and proves there is no
+positive número below 1. This works inside an alínea or subalínea as well.
+
+For “número seguinte”, Lean checks every key in the same body, article and suffix.
+A repealed n.º 3 still counts even if n.º 2 is missing. For “alínea anterior” in a),
+the comparison is limited to the same parent. If the source has no enclosing número
+or alínea, the generator only claims absence when the entire article lacks that level.
+Lean checks these bounds over the encoded provisions, including the citing key.
+
+The generator checks the citation span and requires a single relative expression.
+In the direction of the citation, a new paragraph inside the source must start
+at a recognised unit. An unlabelled paragraph or a § can otherwise be mistaken
+for part of the same número. The generator also skips signs of unsplit numbering,
+possible references to a subalínea and phrases such as “primeiro número subsequente”
+in the press law. Document order and the meaning of the words remain outside
+the proof. A structural proof alone cannot confirm a defect.
+
+For references with target keys, `exceptions_eq` ties the findings to the data. If the
+pipeline left out a broken reference or listed a sound one, the kernel would compute a
+different list and the build would fail. The tests do exactly that to a copy of the data
+and expect the failure.
 
 ### Trust boundary
 

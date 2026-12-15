@@ -334,6 +334,10 @@ def _article_between_instruments(text: str, tokens: list[Token], index: int, mat
     return names_instrument(head.end, left + 1) and names_instrument(match.end(), index)
 
 
+def _next_label(text: str, end: int, match: re.Match) -> bool:
+    return end >= 0 and text.startswith(":", match.end()) and bool(_NEXT_LABEL.fullmatch(text, end, match.start()))
+
+
 def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
     """All atoms in ``text``, in order, without overlaps (earlier and longer wins).
 
@@ -376,6 +380,7 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
     for match in _ART_UNICO.finditer(text):
         found.append(Token("artigo", match.start(), match.end(), [Item("unico", match.start(), match.end())]))
     needs_article: dict[int, int] = {}
+    pending: re.Match | None = None
     owned_until = -1  # where the last number that belonged to a noun or a name ended
     for match in _NUM.finditer(text):
         before = max(0, match.start() - 40), match.start()
@@ -383,6 +388,11 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
         if owner and not _OF_AN_ARTICLE.match(text, match.end()) and (suffix := _SPACED_ARTICLE_END.search(text, *before)):
             needs_article[match.start()] = suffix.start()
             owner = None
+        elif pending and _next_label(text, pending.end(), match):
+            # In "lote 13.º- B, n.º 3: ...; n.º 4: ..." the next label
+            # depends on the same possible article as the first one.
+            needs_article[match.start()] = needs_article[pending.start()]
+        pending = match if match.start() in needs_article else None
         if (
             _NUMBER_OWNERS.search(text, *before)
             or _REGISTER_ENTRY.search(text, max(0, match.start() - 420), match.start())
@@ -392,7 +402,7 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
                 and not _ARTICLE_OF_A_NAME.search(text, max(0, match.start() - 90), match.start())
                 and not _OF_AN_ARTICLE.match(text, match.end())
             )
-            or (owned_until >= 0 and text[match.end() : match.end() + 1] == ":" and _NEXT_LABEL.fullmatch(text, owned_until, match.start()))
+            or _next_label(text, owned_until, match)
         ):
             owned_until = match.end()
             continue

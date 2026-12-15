@@ -122,6 +122,11 @@ class Citations(unittest.TestCase):
             with self.subTest(heading=heading):
                 self.assertEqual(cite(heading), [{"artigo": ["5"]}])
 
+    def test_following_labels_share_the_owner_of_a_spaced_suffix(self):
+        labels = "n.º 3: área de 150 metros; n.º 4: área de 200 metros; n.º 5: área de 300 metros."
+        self.assertEqual(cite("O lote 13.º- B, " + labels), [])
+        self.assertEqual(cite("artigo 13.º- B, " + labels), cite("artigo 13.º-B, " + labels))
+
     def test_article_with_a_three_letter_suffix(self):
         # Portaria n.º 268/2025/1, artigo 230.º-XXX
         self.assertEqual(cite("no que respeita às ações previstas nas alíneas a) e b) do artigo 230.º-VVV, tendo em conta a missão que prossegue;")[0]["artigo"], ["230-VVV"])

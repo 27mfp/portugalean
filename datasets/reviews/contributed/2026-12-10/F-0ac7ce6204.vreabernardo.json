@@ -1,0 +1,17 @@
+{
+ "finding": "F-0ac7ce6204",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A remissão para o artigo 164.º do Decreto-Lei n.º 314/78 está no artigo 14.º, n.º 2, do Decreto-Lei n.º 185/93, reproduzido em anexo pelo artigo 12.º da Lei n.º 31/2003. A Lei n.º 143/2015, artigo 9.º, alínea b), revogou os capítulos III a V do Decreto-Lei n.º 185/93, incluindo o artigo citante. A Lei n.º 141/2015, artigo 6.º, alínea a), revogou o diploma citado. O anexo conserva a redação histórica.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109",
+  "https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247",
+  "https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245"
+ ]
+}

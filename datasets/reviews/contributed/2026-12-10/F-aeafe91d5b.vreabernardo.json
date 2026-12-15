@@ -1,0 +1,15 @@
+{
+ "finding": "F-aeafe91d5b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º, n.º 1, do Decreto-Lei n.º 270/2009 republica no anexo I o Estatuto da Carreira Docente aprovado pelo Decreto-Lei n.º 139-A/90. No artigo 31.º, n.º 15, desse anexo, a formação é atribuída ao n.º 7 do artigo 48.º, embora o artigo 48.º aí termine no n.º 6. A incoerência é da versão do Estatuto reproduzida no anexo. Não é uma segunda remissão autónoma do diploma de 2009.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2009-491219"
+ ]
+}

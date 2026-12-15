@@ -1,0 +1,17 @@
+{
+ "finding": "F-58e3b24111",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 11.º do Decreto Regulamentar Regional n.º 11/2022/M republica no anexo V o Decreto Regulamentar Regional n.º 8/2021/M. É o artigo 1.º deste que menciona o artigo 6.º, n.º 1, alínea d), do Decreto Regulamentar Regional n.º 10/2020/M. O artigo 4.º do Decreto Regulamentar Regional n.º 10/2023/M revogou a alínea. O artigo 28.º do Decreto Regulamentar Regional n.º 4/2024/M revogou ainda o próprio diploma de 2022. A cópia não é uma remissão autónoma.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2023-213069636"
+ ]
+}

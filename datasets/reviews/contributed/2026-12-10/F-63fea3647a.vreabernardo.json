@@ -1,0 +1,17 @@
+{
+ "finding": "F-63fea3647a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 1.º, alínea b) que cita a alínea b) do n.º 1 do artigo 105.º da Lei n.º 5/2004 integra a Portaria n.º 1473-B/2008, republicada no anexo III pelo artigo 12.º da Portaria n.º 296-A/2013. A Lei n.º 16/2022 revogou a Lei n.º 5/2004 (artigo 11.º, alínea a)) e redirecionou as remissões para as disposições correspondentes (artigo 8.º). A cópia de 2013 não é uma remissão autónoma.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/296-a-2013-244541",
+  "https://diariodarepublica.pt/dr/detalhe/lei/51-2011-671004",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+ ]
+}

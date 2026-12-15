@@ -1,0 +1,16 @@
+{
+ "finding": "F-ec1ea7038c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 12.º da Lei n.º 31/2003 republica em anexo o título IV do livro IV do Código Civil. No artigo 1978.º, n.º 4, a alínea e) ficava mal referida porque o n.º 3 não tinha alíneas. O artigo 2.º da Lei n.º 143/2015 passou a remeter expressamente para o n.º 1, onde está a alínea e). A falha da versão de 2003 já foi corrigida no Código.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109",
+  "https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247"
+ ]
+}

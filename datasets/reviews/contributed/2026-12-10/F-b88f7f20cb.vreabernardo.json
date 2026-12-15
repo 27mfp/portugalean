@@ -1,0 +1,17 @@
+{
+ "finding": "F-b88f7f20cb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 20.º que menciona o artigo 27.º do Decreto-Lei n.º 172/2006 pertence ao Decreto-Lei n.º 23/2010. O artigo 41.º do Decreto-Lei n.º 68-A/2015 republicou-o no anexo X. O destino figura na republicação pelo Decreto-Lei n.º 76/2019, anterior à revogação pelo artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022. A eventual falha deve ser apreciada no Decreto-Lei n.º 23/2010, sem contar a cópia de 2015 como outra remissão autónoma.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

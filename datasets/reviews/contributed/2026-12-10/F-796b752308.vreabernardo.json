@@ -1,0 +1,17 @@
+{
+ "finding": "F-796b752308",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 11.º, n.º 1, do Decreto-Lei n.º 111-B/2017 republica o Código dos Contratos Públicos no anexo III. Em 2017, a remissão do artigo 28.º para a alínea b) do n.º 1 do artigo anterior seguia o artigo 27.º-A, sem essa subdivisão. A Lei n.º 30/2021, artigo 26.º, revogou o artigo 27.º-A. A republicação pelo Decreto-Lei n.º 177/2026 conserva a remissão e o artigo 27.º tem essa alínea. A interpretação cabe no próprio Código, sem contar a cópia de 2017 como outra remissão.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"
+ ]
+}

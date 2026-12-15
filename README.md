@@ -115,6 +115,27 @@ make help
 in `datasets/snapshots/`. `make all` needs network access to diariodarepublica.pt and keeps
 to one request per second.
 
+### Running in a container (optional)
+
+You can run the same `make` targets in a development container with Python 3.12, the pinned Lean 4
+toolchain, and Node.js preinstalled. The `Makefile` supports Docker (or Podman with Docker
+compatibility) and Apple's `container` CLI on macOS.
+
+```
+make start-dependencies   # build the dev image if missing and start the container
+make test                 # runs inside the container while it is running
+make check                # runs lake build and axiom audit inside the container
+make enter-container      # open a shell in the container
+make stop-dependencies    # stop and remove the container
+```
+
+When the container is not running, all targets run on the host as before. The container runs as
+the invoking user (`uid:gid`) and forwards `PTLAW_*` and `PORTAL_SITE_URL` environment variables.
+Set `USE_CONTAINER=0` to force host execution or `USE_CONTAINER=1` to require the container. Set
+`CONTAINER_ENGINE=docker` or `CONTAINER_ENGINE=apple` to choose the engine. Copy `.env.example`
+to `.env` only if you want to override `PROJECT_NAME`, `PORT`, `PYTHON_VERSION`, or
+`CONTAINER_USER` (set `CONTAINER_USER=0:0` on rootless Podman).
+
 Looking around:
 
 ```

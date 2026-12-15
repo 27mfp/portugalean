@@ -84,6 +84,49 @@ class Citations(unittest.TestCase):
     def test_suffixed_article(self):
         self.assertEqual(cite("ao abrigo do estabelecido no n.º 2 do artigo 28.º-A, consideram-se")[0]["artigo"], ["28-A"])
 
+    def test_spaces_next_to_an_article_suffix(self):
+        # Lei n.º 77/2017, annex, art. 3.º-A and Lei n.º 23/2007, art. 121.º-I.
+        self.assertEqual(cite("nos termos do artigo 3.º -B;"), [{"artigo": ["3-B"]}])
+        text = "e nos n.os 1 e 2 do artigo 121.º- L."
+        (citation,) = build_citations(text, tokenize(text))
+        self.assertEqual(shape(citation), {"numero": ["1", "2"], "artigo": ["121-L"]})
+        self.assertEqual(text[citation.start : citation.end], "n.os 1 e 2 do artigo 121.º- L")
+        self.assertEqual(cite("artigo 23.º- B, n.º 3"), [{"artigo": ["23-B"], "numero": ["3"]}])
+        self.assertEqual(cite("artigo 23.º - B do RJOC, n.os 1 e 2"), [{"artigo": ["23-B"]}, {"numero": ["1", "2"]}])
+        self.assertEqual(cite("artigo 23.º\u00a0-\u00a0B deste Código"), [{"artigo": ["23-B"]}])
+
+    def test_spaces_in_an_article_list_preserve_each_suffix(self):
+        # Decreto-Lei n.º 152-D/2017, art. 91.º
+        text = "do disposto nos artigos 23.º -A e 23.º -C;"
+        (citation,) = build_citations(text, tokenize(text))
+        self.assertEqual(shape(citation), {"artigo": ["23-A", "23-C"]})
+        self.assertEqual([text[i.start : i.end] for i in citation.artigo.items], ["23.º -A", "23.º -C"])
+        self.assertEqual(cite("artigos 120.º, n.os 2 e 3, e 121.º- B, n.º 4"), [
+            {"artigo": ["120"], "numero": ["2", "3"]}, {"artigo": ["121-B"], "numero": ["4"]},
+        ])
+        self.assertEqual(cite("artigos 90.º, n.º 1, e 90.º- B, n.º 2"), [
+            {"artigo": ["90"], "numero": ["1"]}, {"artigo": ["90-B"], "numero": ["2"]},
+        ])
+
+    def test_spaced_suffix_at_the_end_of_a_range(self):
+        # Decreto-Lei n.º 34/2008, art. 4.º
+        text = "os artigos 446.º-A e 447.º-A a 447.º- D aditados por este decreto-lei"
+        (citation,) = build_citations(text, tokenize(text))
+        self.assertEqual([(i.value, i.range_role) for i in citation.artigo.items],
+                         [("446-A", ""), ("447-A", "start"), ("447-D", "end")])
+
+    def test_heading_separator_is_not_an_article_suffix(self):
+        self.assertEqual(cite("O lote 13.º- B, n.º 3"), [])
+        self.assertEqual(cite("Os artigos 1.º e 2.º são aplicáveis ao lote 13.º- B, n.º 3."), [{"artigo": ["1", "2"]}])
+        for heading in ("Artigo 5.º - A presente lei", "Artigo 5.º- A presente lei", "Artigo 5.º -Aprovação"):
+            with self.subTest(heading=heading):
+                self.assertEqual(cite(heading), [{"artigo": ["5"]}])
+
+    def test_following_labels_share_the_owner_of_a_spaced_suffix(self):
+        labels = "n.º 3: área de 150 metros; n.º 4: área de 200 metros; n.º 5: área de 300 metros."
+        self.assertEqual(cite("O lote 13.º- B, " + labels), [])
+        self.assertEqual(cite("artigo 13.º- B, " + labels), cite("artigo 13.º-B, " + labels))
+
     def test_article_with_a_three_letter_suffix(self):
         # Portaria n.º 268/2025/1, artigo 230.º-XXX
         self.assertEqual(cite("no que respeita às ações previstas nas alíneas a) e b) do artigo 230.º-VVV, tendo em conta a missão que prossegue;")[0]["artigo"], ["230-VVV"])

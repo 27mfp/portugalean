@@ -1,0 +1,9 @@
+{
+ "finding": "F-019accdd1b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 270/2003, artigo 82.º, n.º 6, as published, says 'Pela emissão das licenças ao abrigo do presente artigo são devidas as taxas fixadas nos termos do artigo 19.º'; Decreto-Lei n.º 231/2007 left n.º 6 as it was and reworded only n.º 9. Artigo 19.º (Taxas) was repealed by Decreto-Lei n.º 217/2015, artigo 65.º, alínea a), which repealed artigos 5.º to 63.º. But artigo 82.º sits under 'Disposições transitórias' and covers only companies already operating when the 2003 act entered into force, and by its n.º 2 only their first licensing process. It is a provision that did its work once, and the fee it points to was the fee of that time.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205"]
+}

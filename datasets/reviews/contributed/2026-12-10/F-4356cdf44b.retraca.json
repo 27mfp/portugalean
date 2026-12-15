@@ -1,0 +1,9 @@
+{
+ "finding": "F-4356cdf44b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 145/2009, artigo 66.º, n.º 1, makes a list of its own provisions applicable to in vitro diagnostic devices, including in alínea g) 'O artigo 64.º, relativo ao custo dos actos e serviços que devam ser prestados pela autoridade competente'. Decreto-Lei n.º 29/2024, artigo 53.º, repeals Decreto-Lei n.º 145/2009 'sem prejuízo do disposto no artigo anterior', and artigo 52.º, n.º 6, keeps artigos 66.º, 67.º and 68.º in force until the act executing Regulamento (UE) 2017/746 is published; artigo 64.º is not among the provisions artigo 52.º keeps. Artigo 64.º is therefore repealed, but the repealing act deliberately keeps artigo 66.º alive for in vitro diagnostic devices, which can be read as keeping the regime it lists (artigo 64.º included) applicable to them. The text allows both readings.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"]
+}

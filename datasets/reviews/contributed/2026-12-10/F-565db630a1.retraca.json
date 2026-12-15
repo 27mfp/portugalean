@@ -1,0 +1,9 @@
+{
+ "finding": "F-565db630a1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 310/83, artigo 18.º, n.º 3, as published, deems the old Música, Teatro and Cinema courses adequate for recruiting teachers to the escolas superiores 'nos termos do artigo 4.º e do n.º 2 do artigo 7.º do Decreto-Lei n.º 185/81, de 1 de Julho'; no later act amends artigo 18.º. In the Estatuto approved by Decreto-Lei n.º 185/81, artigo 4.º was the recruitment of assistentes and artigo 7.º, n.º 2 the recruitment of professores-adjuntos 'habilitados com o curso superior adequado', and Decreto-Lei n.º 207/2009, artigo 16.º, repeals 'os artigos 4.º e 7.º' of the Estatuto. Its artigo 13.º keeps the earlier wording only for 'os procedimentos em curso em matéria de concursos abertos ao abrigo do Estatuto, na redacção anterior', until their conclusion, and its artigo 4.º only replaces terms. Lei n.º 7/2010 repealed artigo 9.º of Decreto-Lei n.º 207/2009 and added artigos 8.º-A to 9.º-C, which deal with renewals and transitions of serving teachers; no provision keeps the cited número applicable to new recruitment or redirects the reference.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1983-452686", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490", "https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030"]
+}

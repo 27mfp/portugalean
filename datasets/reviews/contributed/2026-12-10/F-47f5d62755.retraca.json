@@ -1,0 +1,16 @@
+{
+ "finding": "F-47f5d62755",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 62/2022, artigo 10.º, n.º 1, as published, ends 'nomeadamente as ações previstas no n.º 1 do artigo anterior'. The artigo anterior is artigo 9.º (Reserva Ecológica Nacional), printed as a single unnumbered paragraph with alíneas a) to g): it has no n.º 1. The only amending act, Decreto-Lei n.º 15-A/2025, changes artigos 1.º, 5.º and 15.º and adds artigo 3.º-A; it leaves artigos 9.º and 10.º as they were. The meaning is clear (the actions listed in artigo 9.º), but the citation names a número that has never existed.",
+ "reviewer": {
+  "github": "retraca",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2022-201450531",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-a-2025-911312181"
+ ]
+}

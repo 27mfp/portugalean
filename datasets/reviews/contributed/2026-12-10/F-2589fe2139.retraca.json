@@ -1,0 +1,9 @@
+{
+ "finding": "F-2589fe2139",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 24/2014, artigo 5.º, n.º 2, in the wording given by Decreto-Lei n.º 78/2018, requires the information 'previstas nas alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior', which then meant artigo 4.º. Decreto-Lei n.º 109-G/2021, artigo 12.º, added artigos 4.º-A and 4.º-B between artigos 4.º and 5.º, and its artigo 6.º printed this número as '2 - [...]'. The republication annexed to Lei n.º 10/2023 prints n.º 2 unchanged directly after artigo 4.º-B, whose n.º 1 has only alíneas a) to d). Alínea h) of artigo 4.º, n.º 1, the item meant, still exists under that letter; the same decree relettered q) and u) there ('r) [Anterior alínea q).]', 'v) [Anterior alínea u).]').",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2014-572450", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207", "https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552"]
+}

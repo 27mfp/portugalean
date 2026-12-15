@@ -1,0 +1,9 @@
+{
+ "finding": "F-485ccdf912",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 270/2003, artigo 82.º, n.º 1, as published, gives companies already running rail services 'à data de entrada em vigor do presente diploma' a presumption that they meet 'os requisitos a que se referem os artigos 10.º e 11.º' (capacidade financeira, capacidade técnica); Decreto-Lei n.º 231/2007 left n.º 1 as it was. Artigos 10.º and 11.º were repealed by Decreto-Lei n.º 217/2015, artigo 65.º, alínea a), which repealed artigos 5.º to 63.º. Artigo 82.º is a transitional rule ('Disposições transitórias') that by its n.º 2 applied only to those companies' first licensing process under the 2003 act. It did its work once, and it cites the requirements of its time on purpose.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-0db484e914",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citation is in artigo 45.º, n.º 7, of the regulamento approved by Portaria n.º 190-B/2015, as printed in the republication annexed to Portaria n.º 42/2022 under its artigo 4.º ('É republicado em anexo à presente portaria [...] o regulamento geral do FEAC e a regulamentação específica do POAPMC, publicados em anexo à Portaria n.º 190-B/2015'), and printed again in the republication annexed to Declaração de Retificação n.º 13/2022. Whether it is a defect is decided in Portaria n.º 190-B/2015, which is in force and where the same citation is candidate F-a14f3a2e78. There, the n.º 7 added by Portaria n.º 42/2022, artigo 2.º ('Para efeitos do disposto no número anterior'), follows a n.º 6 repealed by Portaria n.º 51/2017, artigo 4.º ('São revogados [...] o n.º 6 do artigo 45.º').",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670", "https://diariodarepublica.pt/dr/detalhe/portaria/190-b-2015-67618691", "https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651", "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2022-180657816"]
+}

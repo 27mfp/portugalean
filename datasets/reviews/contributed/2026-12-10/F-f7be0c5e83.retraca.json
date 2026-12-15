@@ -1,0 +1,9 @@
+{
+ "finding": "F-f7be0c5e83",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 35/2014, artigo 41.º, n.º 1, alínea b), subalínea ii), as published, applies to concursos for careers not yet revised 'o disposto na alínea d) do n.º 1 do artigo 37.º da LTFP, bem como no n.º 11 do artigo 28.º da Portaria n.º 83-A/2009, de 22 de janeiro, alterada e republicada pela Portaria n.º 145-A/2011'; Lei n.º 25/2017 inserted a new n.º 3 in that artigo, renumbered the former n.os 3 and 4 and left n.º 1 as it was. Portaria n.º 125-A/2019, artigo 49.º, provides 'É revogada a Portaria n.º 83-A/2009, de 22 de janeiro, alterada e republicada pela Portaria n.º 145-A/2011, de 6 de abril', and has no clause redirecting references to it. Its artigo 48.º, 'A presente portaria aplica-se aos procedimentos concursais que sejam publicitados após a data da sua entrada em vigor', leaves only concursos published before then under the old portaria, so for any later concurso the cited número no longer exists, as in the reading of the same citation in Lei n.º 12-A/2008, artigo 106.º, n.º 7 (F-7f0415a01a).",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932", "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720", "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401", "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602", "https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400"]
+}

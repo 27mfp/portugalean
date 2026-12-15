@@ -1,0 +1,9 @@
+{
+ "finding": "F-3ce1016d10",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 207-A/2008 opens one tender for five digital terrestrial television frequency rights and a distributor licence and approves its regulation; artigo 3.º, n.º 7, of that regulation lets the restriction of n.º 3 (the rights and the licence 'não podem ser atribuídos a' an entity with a large share of the pay-TV market or linked to one) be changed or lifted 'nomeadamente, nos termos previstos no artigo 20.º da Lei n.º 5/2004, de 10 de Fevereiro'. Lei n.º 16/2022 repeals Lei n.º 5/2004 (artigo 11.º, alínea a)), and its artigo 8.º provides that 'Todas as remissões para a Lei n.º 5/2004, de 10 de fevereiro, consideram-se feitas para as correspondentes disposições da Lei das Comunicações Eletrónicas aprovada em anexo à presente lei'. The reference is carried over by that clause, and it sits in the rules of a single 2008 tender citing the law of its time.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2008-161119", "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"]
+}

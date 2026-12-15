@@ -1,0 +1,9 @@
+{
+ "finding": "F-86c4355e34",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 243/2013, artigo 21.º, n.º 3, as published, sets a 20-day decision 'contados da receção do relatório da vistoria a emitir nos termos dos n.os 5 a 7 do artigo 21.º do Decreto-Lei n.º 172/2006'; those números (the vistoria report) exist in the version republished by Decreto-Lei n.º 215-B/2012. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repeals Decreto-Lei n.º 172/2006 as a whole and has no clause redirecting references to it, so the cited números are gone. But its artigo 306.º keeps the regulations of the repealed decrees in force only 'em tudo o que não contrarie o disposto no presente decreto-lei', and its artigo 33.º, n.º 5, now sets a 10-day decision counted from the vistoria report (artigo 34.º), while artigo 276.º, n.º 2, keeps running deadlines in pending procedures under the old regime. Whether the citing sentence still applies at all depends on reading artigo 306.º, so the structural fact holds but the reference may have no remaining work.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"]
+}

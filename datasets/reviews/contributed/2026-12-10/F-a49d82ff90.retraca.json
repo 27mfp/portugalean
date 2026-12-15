@@ -1,0 +1,9 @@
+{
+ "finding": "F-a49d82ff90",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 54-E/2023, artigo 57.º (Disposição transitória), n.º 2, in the wording given by Portaria n.º 303-A/2023, says that 'No ano de 2023, os critérios referidos nas alíneas d) e e) do artigo 12.º', among others, 'verificam-se a partir do dia 9 de outubro'. Portaria n.º 361/2024/1, artigo 4.º, repeals 'os capítulos ii e iii' of Portaria n.º 54-E/2023 (artigo 12.º is in capítulo II) with effect from 1 January 2025. The citing número is a transitional rule for the 2023 campaign that did its work before the repeal; Portarias n.º 361/2024/1 and n.º 482-A/2025/1, which amend artigo 57.º, reprint it as '2 - [...]' without changing it.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899", "https://diariodarepublica.pt/dr/detalhe/portaria/303-a-2023-222477732", "https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093", "https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590"]
+}

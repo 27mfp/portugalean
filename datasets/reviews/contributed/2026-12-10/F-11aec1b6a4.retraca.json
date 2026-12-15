@@ -1,0 +1,9 @@
+{
+ "finding": "F-11aec1b6a4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 63.º of the Regime Jurídico das Infracções Fiscais Aduaneiras, approved by Decreto-Lei n.º 376-A/89, as published, gives officers who report an infraction 'direito a metade da percentagem referida na alínea b) do n.º 3 do artigo 61.º', that is half of the 25% of the coima that n.º 3, alínea b), gave 'para o autuante'. Lei n.º 15/2001, artigo 2.º, alínea a), repealed the regime 'excepto as normas do seu capítulo IV', which holds artigos 61.º to 64.º. Lei n.º 7/2021, artigo 16.º, alínea e), repeals 'Os n.os 3, 4 e 5 do artigo 61.º', with effect for n.º 3 from 1 January 2022 (artigo 17.º, n.º 8), and has no transitional or redirect clause for artigo 63.º. Artigo 63.º was never amended and still cites the repealed alínea.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-a-1989-302294", "https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110", "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"]
+}

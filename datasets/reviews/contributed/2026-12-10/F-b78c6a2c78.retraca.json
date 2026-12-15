@@ -1,0 +1,18 @@
+{
+ "finding": "F-b78c6a2c78",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto Legislativo Regional n.º 23/2009/A as published, artigo 28.º, n.º 2, allowed a dwelling one size larger than the one 'prevista na alínea i) do número anterior', meaning n.º 1, alínea i) (dwelling size suited to the household). Decreto Legislativo Regional n.º 16/2014/A inserted a new n.º 2 on the corrected monthly income, which has no alíneas, and moved the old text to n.º 3 ('[Anterior n.º 2]'); its republication prints n.º 3 still saying 'alínea i) do número anterior'. The número anterior is now n.º 2, which has no alínea i). The later amendments (Decreto Legislativo Regional n.º 1/2020/A, artigo 65.º, which changes artigo 27.º, and n.º 27/2025/A, artigo 86.º, which changes artigos 23.º, 27.º and 42.º) leave artigo 28.º as it was. The meaning is clear (n.º 1, alínea i)), but the citation names an alínea that does not exist.",
+ "reviewer": {
+  "github": "retraca",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2009-481970",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2014-56384936",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2020-127816253",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450"
+ ]
+}

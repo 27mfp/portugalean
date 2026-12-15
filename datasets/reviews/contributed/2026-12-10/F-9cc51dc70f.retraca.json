@@ -1,0 +1,9 @@
+{
+ "finding": "F-9cc51dc70f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 53/2009, artigo 10.º, n.º 9, alínea c), in the wording of Lei n.º 22/2026, cites 'a informação prestada nos termos da subalínea ii) da alínea d) do n.º 2 do artigo 13.º'. Lei n.º 22/2026, artigo 2.º, as published, gives artigo 13.º, n.º 2, alínea d) the text 'Remeter à ANACOM até 31 de maio de cada ano:' with subalínea ii) 'Informação sobre o estado de funcionamento de cada uma das suas estações ...', and the republication annexed to that law prints it the same way. DRE's consolidated text puts this alínea d) with its subalíneas under n.º 1 and keeps the old 2009 wording of n.º 2, alínea d), without subalíneas. The cited subalínea exists in the act as published; the error is in DRE's consolidation and should be reported to DRE.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654"]
+}

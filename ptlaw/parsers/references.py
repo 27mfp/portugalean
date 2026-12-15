@@ -37,7 +37,16 @@ _ORD = r"(?:\.\s?[ºo°]|[º°])"
 # and the ordinals of treaties: "artigo 6.º-ter da Convenção da União de Paris" (Código da Propriedade
 # Industrial, art. 231.º), which is not artigo 6.º of the code.
 _SUFFIX = r"(?:-[A-Z]{1,3}(?![A-Za-zÀ-ÿ]))"
-_ARTNUM = rf"\d{{1,4}}{_ORD}{_SUFFIX}?"
+# "artigo 3.º -B" (Lei n.º 77/2017, annex, art. 3.º-A) and "artigo 121.º- L"
+# (Lei n.º 23/2007, art. 121.º-I). A heading can also start "Artigo 5.º - A presente lei".
+# Require capitals and a citation boundary for the spaced spelling.
+_SPACED_SUFFIX = (
+    r"(?-i:(?:[^\S\r\n]+-[^\S\r\n]*|-[^\S\r\n]+)[A-Z]{1,3})"
+    r"(?=[^\S\r\n]*(?:$|[,.;:)»\]]|<br\b)"
+    r"|\s+(?:d[ao]s?|de|d(?:est|ess|aquel)[ea]|n[oa]s?|e|em|ou|a|até|aditad[oa]s?)\b)"
+)
+_ARTNUM = rf"\d{{1,4}}{_ORD}(?:{_SUFFIX}|{_SPACED_SUFFIX})?"
+_SPACED_ARTICLE = rf"\d{{1,4}}{_ORD}{_SPACED_SUFFIX}"
 # In a list every further element must carry the ordinal mark, or a bare number
 # after "e" would be swallowed ("artigo 5.º e 30 dias").
 _LIST_SEP = r"(?:\s*,\s*(?:e\s+|ou\s+)?|\s+e\s+|\s+ou\s+|\s+a\s+|\s+até\s+(?:ao\s+)?)"
@@ -53,7 +62,9 @@ _ART_UNICO = re.compile(r"\bartigo\s+único\b", re.IGNORECASE)
 _ACT_SUFFIX = r"-[A-Z]{1,2}\d*"
 # Not a número: "n.º 35/2014" (an act), "n.os 22-A/2007" (acts in a plural list: "Leis
 # n.os 22-A/2007, de 29 de Junho, 66-A/2007 ..."), "n.º 7.3" (a decimal label: "ação n.º 7.3").
-_NUMVAL = rf"\d{{1,3}}(?:\.[ºo°])?\)?(?![\d/]|{_ACT_SUFFIX}\b|\.\d|\s?\d{{3}}\b)"
+# "artigos 90.º, n.º 1, e 90.º- B": leave the entire next article for the
+# plural head, even when a space separates its ordinal and its suffix.
+_NUMVAL = rf"(?!{_SPACED_ARTICLE})\d{{1,3}}(?:\.[ºo°])?\)?(?![\d/]|{_ACT_SUFFIX}\b|\.\d|\s?\d{{3}}\b)"
 # A noun right before "n.º" owns the number: "2.ª série, n.º 43", "medida n.º 7", "verba
 # n.º 26 da Tabela", "declaração modelo n.º 3", "Decretos-Leis n.os 93-A/76", "Eixo
 # prioritário n.º 1", "Diário do Governo, n.º 122". Every word here was read in a sentence
@@ -97,7 +108,12 @@ _NAME_BEFORE_NUMBER = re.compile(
 _STREET_BEFORE_NUMBER = re.compile(
     r"\b(?:Rua|Avenida)(?:\s+(?:d[aeo]s?|e|[A-ZÀ-Ý][\w-]*\.?))+(?:,\s*|\s+até\s+ao\s+)$"
 )
-_ARTICLE_OF_A_NAME = re.compile(r"\bart(?:igos?|s?\.)\s+[\d.ºo°\-A-Z]+\s+d[aeo]s?\s+[^,;.]{1,40},\s*$", re.IGNORECASE)
+# In "artigo 23.º- B, n.º 3" the B belongs to the article. Its plural
+# head may be several list items away.
+_SPACED_ARTICLE_END = re.compile(rf"{_SPACED_ARTICLE}[\s,]*$")
+_ARTICLE_OF_A_NAME = re.compile(
+    rf"\bart(?:igos?|s?\.)\s+(?:{_ARTNUM}|[\d.ºo°\-A-Z]+)\s+d[aeo]s?\s+[^,;.]{{1,40}},\s*$", re.IGNORECASE
+)
 # A número of an article is a citation whatever stands before it: "«ANEXO 7 Bancos (N.º 7 do
 # artigo 4.º, n.º 3 do artigo 55.º" (Resolução da Assembleia da República n.º 22/85).
 _OF_AN_ARTICLE = re.compile(r"\s*,?\s*d[eo]s?\s+art(?:igos?|s?\.)\s", re.IGNORECASE)
@@ -248,7 +264,7 @@ class Token:
 
 
 def _article_value(raw: str) -> str:
-    match = re.match(r"(\d+)\D*?(?:-([A-Z]{1,3}))?$", raw.strip())
+    match = re.match(r"(\d+)\D*?(?:-\s*([A-Z]{1,3}))?$", raw.strip())
     return match.group(1) + (f"-{match.group(2)}" if match and match.group(2) else "")
 
 
@@ -359,14 +375,23 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
         found.append(Token("artigo", match.start(), match.end(), items, plural=plural, open_ended=bool(match.group("open"))))
     for match in _ART_UNICO.finditer(text):
         found.append(Token("artigo", match.start(), match.end(), [Item("unico", match.start(), match.end())]))
+    needs_article: dict[int, int] = {}
     owned_until = -1  # where the last number that belonged to a noun or a name ended
     for match in _NUM.finditer(text):
         before = max(0, match.start() - 40), match.start()
+        owner = _NAME_BEFORE_NUMBER.search(text, *before)
+        if owner and not _OF_AN_ARTICLE.match(text, match.end()) and (suffix := _SPACED_ARTICLE_END.search(text, *before)):
+            needs_article[match.start()] = suffix.start()
+            owner = None
         if (
             _NUMBER_OWNERS.search(text, *before)
             or _REGISTER_ENTRY.search(text, max(0, match.start() - 420), match.start())
             or (_STREET_BEFORE_NUMBER.search(text, *before) and not _OF_AN_ARTICLE.match(text, match.end()))
-            or (_NAME_BEFORE_NUMBER.search(text, *before) and not _ARTICLE_OF_A_NAME.search(text, max(0, match.start() - 90), match.start()) and not _OF_AN_ARTICLE.match(text, match.end()))
+            or (
+                owner
+                and not _ARTICLE_OF_A_NAME.search(text, max(0, match.start() - 90), match.start())
+                and not _OF_AN_ARTICLE.match(text, match.end())
+            )
             or (owned_until >= 0 and text[match.end() : match.end() + 1] == ":" and _NEXT_LABEL.fullmatch(text, owned_until, match.start()))
         ):
             owned_until = match.end()
@@ -450,6 +475,11 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             token = Token("artigo", match.start(), match.end(), items, plural=True)
             accepted.append(token)
             accepted.sort(key=lambda t: t.start)
+    # Only now do we know whether "90.º- B, n.º 2" continued an article
+    # list. An earlier "artigos" alone does not make "lote 13.º- B" one.
+    if needs_article:
+        articles = {item.start for t in accepted if t.kind == "artigo" for item in t.items}
+        accepted = [t for t in accepted if t.kind != "numero" or t.start not in needs_article or needs_article[t.start] in articles]
     for token, following in zip(accepted, accepted[1:]):
         if (
             token.kind == "numero"

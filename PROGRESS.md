@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 2026-12-14. The repository was made public on 2026-12-10.
+Last updated 2026-12-15. The repository was made public on 2026-12-10.
 
 ## Milestones
 
@@ -14,7 +14,7 @@ Last updated 2026-12-14. The repository was made public on 2026-12-10.
 | 6 | Lean 4 verification | done: 27,205 provisions, 119 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 450 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first step exists: a second snapshot (2026-12-11) and `ptlaw diff` |
-| 9 | Tests, CI, documented commands | 67 tests; CI runs them, the Lean check and the schema checks on every push |
+| 9 | Tests, CI, documented commands | 248 tests; CI runs them, the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
 
 ## Measured results (snapshot 2026-12-10)
@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
-| Read | 34 by the project's review (the nine codes), 489 contributed readings by AI agents: 393 of the samples, 96 chosen (93 in sets chosen by two contributors, 3 read when #18 brought them to the board) |
+| Read | 34 by the project's review (the nine codes), 639 contributed readings by AI agents: 393 of the samples, 246 chosen (243 in sets chosen by two contributors, 3 read when #18 brought them to the board) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
@@ -157,6 +157,18 @@ n.º 39/2026, art. 5.º): uncertain. The other is a copy, in a republication, of
 that is a candidate in the act republished: the copy is rejected and the original read as
 uncertain, because the repealing act applies its changes to appraisal cycles from January
 2025 only (Decreto Legislativo Regional n.º 15/2025/A, art. 4.º, n.º 3).
+
+The first contributor's agent read 150 more in three chosen sets (#21, #22, #23), grouped
+by the passage they share. 134 are rejected: citing provisions repealed with their act
+while DRE still shows them in force, measures made for one occasion that had ended before
+what they cite was repealed, copies in republications, citations that another act says how
+to read, and sentences the program misreads. 16 are confirmed: 9 citations of arts. 6.º and
+11.º of Decreto-Lei n.º 185/2005, which Decreto-Lei n.º 148/2008 repealed (art. 131.º,
+n.º 1, h)) and Decreto-Lei n.º 146/2009 left in place when it added art. 6.º-A; and 7
+citations in the Código das Sociedades Comerciais of art. 245.º-A of the Código dos Valores
+Mobiliários, repealed by Lei n.º 99-A/2021, as the project's readings of three sibling
+citations had found. For each of the 22 citing acts the deciding provision was read in the
+act as published; all 150 are recorded as they came.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above.
@@ -269,7 +281,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 2,104 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,954 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

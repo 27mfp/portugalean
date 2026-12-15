@@ -129,6 +129,22 @@ class Pipeline(unittest.TestCase):
         updated = self.ws.reference("b1/art-2195/al-b", "n.º 2 do artigo 2192.º")
         self.assertEqual((updated["status"], updated["target_id"]), (M.RESOLVED, f"{CC}#b1/art-2192/n-2"))
 
+    def test_numeros_kept_in_force_by_another_provision(self):
+        # DL 54/2024, art. 27.º, using the fixture's live n.º 2 and repealed n.º 3.
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def targets(numbers, after):
+            text = f"As referências feitas nos n.<sup>os </sup>{numbers} do artigo 2192.º, {after}."
+            ctx = ArticleContext(corpus, dict(corpus.prov[f"{CC}#b1/art-1937"], text=text))
+            return [(t.numero, t.status) for t, _ in resolve_citation(ctx, 0)]
+
+        saved = "enquanto estes vigorarem por força do n.º 3 do artigo 3.º"
+        self.assertEqual(targets("2 a 3", saved), [("2", M.RESOLVED), ("3", M.HISTORICAL)])
+        self.assertEqual(targets("2 e 99", saved)[-1], ("99", M.TARGET_MISSING))
+        self.assertEqual(targets("2 e 3", "enquanto vigorarem as tarifas reguladas")[-1], ("3", M.RESOLVED_REVOKED))
+
     def test_renumbering_left_a_relative_citation_on_a_repealed_numero(self):
         ref = self.ws.reference("b1/art-249/n-7", "número anterior")
         self.assertEqual((ref["status"], ref["target_id"]), (M.RESOLVED_REVOKED, f"{CPC}#b1/art-249/n-6"))

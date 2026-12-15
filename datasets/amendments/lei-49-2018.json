@@ -33,10 +33,11 @@
     "epigrafes_changed": 25,
     "citations_into_changed": 43,
     "citations_updated_by_act": 11,
-    "citations_fine": 15,
+    "citations_fine": 13,
     "citations_left_behind": 1,
-    "citations_not_checked": 16,
+    "citations_not_checked": 18,
     "citations_not_checked_by_reason": {
+     "cited_changed_later": 2,
      "citing_changed_later": 2,
      "citing_written_after_act": 9,
      "relative_reference": 5

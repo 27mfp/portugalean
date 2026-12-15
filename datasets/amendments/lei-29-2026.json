@@ -541,7 +541,7 @@
     {
      "class": "updated_by_act",
      "reason": null,
-     "what_happened": "moved",
+     "what_happened": null,
      "citing": {
       "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-6",
       "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
@@ -564,19 +564,14 @@
       "text_before": "O possam fazer sem detrimento do edifício; e",
       "text_after": "Colocação de rampas de acesso;"
      },
-     "suggestion": {
-      "key": "/n-5/al-a",
-      "unit": "n.º 5, alínea a)",
-      "article": "Artigo 1425.º",
-      "text": "O possam fazer sem detrimento do edifício; e"
-     },
+     "suggestion": null,
      "repo_status": "resolved",
      "repo_reference_uid": "9e85f1e6f1"
     },
     {
      "class": "updated_by_act",
      "reason": null,
-     "what_happened": "moved",
+     "what_happened": null,
      "citing": {
       "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-6",
       "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
@@ -599,19 +594,14 @@
       "text_before": "Exista acordo entre eles.",
       "text_after": "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas."
      },
-     "suggestion": {
-      "key": "/n-5/al-b",
-      "unit": "n.º 5, alínea b)",
-      "article": "Artigo 1425.º",
-      "text": "Exista acordo entre eles."
-     },
+     "suggestion": null,
      "repo_status": "resolved",
      "repo_reference_uid": "35083d653d"
     },
     {
      "class": "updated_by_act",
      "reason": null,
-     "what_happened": "moved",
+     "what_happened": null,
      "citing": {
       "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-6",
       "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
@@ -634,19 +624,14 @@
       "text_before": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
       "text_after": "Havendo pelo menos duas frações autónomas, dependem da aprovação por maioria simples dos condóminos a instalação de equipamento e exploração de unidades de produção para autoconsumo (UPAC) a partir de fontes renováveis."
      },
-     "suggestion": {
-      "key": "/n-4",
-      "unit": "n.º 4",
-      "article": "Artigo 1425.º",
-      "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
-     },
+     "suggestion": null,
      "repo_status": "resolved",
      "repo_reference_uid": "b47119f307"
     },
     {
      "class": "updated_by_act",
      "reason": null,
-     "what_happened": "moved",
+     "what_happened": null,
      "citing": {
       "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-7",
       "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
@@ -669,19 +654,14 @@
       "text_before": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
       "text_after": "Havendo pelo menos duas frações autónomas, dependem da aprovação por maioria simples dos condóminos a instalação de equipamento e exploração de unidades de produção para autoconsumo (UPAC) a partir de fontes renováveis."
      },
-     "suggestion": {
-      "key": "/n-4",
-      "unit": "n.º 4",
-      "article": "Artigo 1425.º",
-      "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
-     },
+     "suggestion": null,
      "repo_status": "resolved",
      "repo_reference_uid": "bce97d4dd4"
     },
     {
      "class": "updated_by_act",
      "reason": null,
-     "what_happened": "moved",
+     "what_happened": null,
      "citing": {
       "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-7",
       "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
@@ -704,19 +684,14 @@
       "text_before": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
       "text_after": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
      },
-     "suggestion": {
-      "key": "/n-5",
-      "unit": "n.º 5",
-      "article": "Artigo 1425.º",
-      "text": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:"
-     },
+     "suggestion": null,
      "repo_status": "resolved",
      "repo_reference_uid": "8433b51bba"
     },
     {
      "class": "updated_by_act",
      "reason": null,
-     "what_happened": "moved",
+     "what_happened": null,
      "citing": {
       "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-7",
       "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
@@ -739,12 +714,7 @@
       "text_before": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
       "text_after": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
      },
-     "suggestion": {
-      "key": "/n-5",
-      "unit": "n.º 5",
-      "article": "Artigo 1425.º",
-      "text": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:"
-     },
+     "suggestion": null,
      "repo_status": "resolved",
      "repo_reference_uid": "571265779b"
     }

@@ -1,0 +1,16 @@
+{
+ "finding": "F-12a8576af8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 70/2013, artigo 2.º, n.º 2, in the wording of Decreto-Lei n.º 210/2015, which also added artigo 11.º-B: the law applies only to contracts made after its entry into force, 'sem prejuízo do disposto no artigo 11.º-B'. Decreto-Lei n.º 115/2023, artigo 9.º, repeals 'o artigo 11.º-A, 11.º-B'. Its artigo 5.º amends artigo 2.º and prints '2 - [...]', and the republication in its annex prints the número with the citation and artigo 11.º-B as '(Revogado.)'. Artigo 4.º ends the payments to the Fundo de Compensação do Trabalho, and neither it nor the transitional rule of artigo 8.º keeps artigo 11.º-B applicable. The act that repealed the article left the reference to it.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2015-70386137",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2023-261867080"
+ ]
+}

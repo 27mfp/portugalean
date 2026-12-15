@@ -1,0 +1,17 @@
+{
+ "finding": "F-0ecab534e7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 113/2009, artigo 4.º, n.º 2, as published: 'mantêm-se os critérios e prazos estabelecidos na alínea a) do n.º 1 do artigo 15.º da Lei n.º 57/98, de 18 de Agosto, exclusivamente para efeito da interrupção prevista na parte final dessa alínea'. Lei n.º 37/2015, artigo 46.º, n.º 1, repealed Lei n.º 57/98 as a whole and has no clause on references to it. Lei n.º 103/2015, artigo 5.º, then rewrote artigo 4.º: n.º 1, which in 2009 cited the same alínea of Lei n.º 57/98, now cites 'alínea a) do n.º 1 do artigo 11.º da Lei n.º 37/2015, de 5 de maio', and n.º 2 is printed '2 - ...', unchanged. In 2009 the sentence kept the general periods beside the longer one of n.º 1, under a law then in force; it was not written to keep a repealed rule alive. Those periods are now in artigo 11.º, n.º 1, alínea a), of Lei n.º 37/2015, which itself saves 'os prazos de cancelamento previstos na Lei n.º 113/2009'. Since 2015 n.º 2 cites a repealed act, while the número before it cites the act that replaced it.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/113-2009-490258",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+  "https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390"
+ ]
+}

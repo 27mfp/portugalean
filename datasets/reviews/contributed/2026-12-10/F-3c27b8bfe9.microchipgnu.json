@@ -1,0 +1,19 @@
+{
+ "finding": "F-3c27b8bfe9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 15/93, artigo 51.º, n.º 1, as published: 'em conformidade com o n.º 2 do artigo 1.º do mesmo Código', the Código de Processo Penal. Declaração de Rectificação n.º 20/93 corrected only the articles listed at the end of that número, and DRE records no later change to artigo 51.º. In the Code of 1987, artigo 1.º, n.º 2, said which conduct could be treated as 'casos de terrorismo, criminalidade violenta ou altamente organizada'. Lei n.º 48/2007, artigo 1.º, rewrote artigo 1.º of the Code as a single list, with those definitions in alíneas i) to m), and the republication annexed to it prints no n.º 2. Lei n.º 2/2023, artigo 9.º, changed only alínea i). The número cited has not existed since 2007.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-1987-662562",
+  "https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533"
+ ]
+}

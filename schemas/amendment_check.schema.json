@@ -1,0 +1,906 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Amendment check",
+ "description": "What one amending act did to a code and which citations of the changed provisions it left behind. Written by `ptlaw left-behind` to datasets/amendments/.",
+ "type": "object",
+ "required": [
+  "act",
+  "published",
+  "act_url",
+  "database",
+  "codes"
+ ],
+ "properties": {
+  "act": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "published": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "act_url": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "database": {
+   "type": "object",
+   "required": [
+    "as_of",
+    "instruments",
+    "scope"
+   ],
+   "properties": {
+    "as_of": {
+     "type": "string"
+    },
+    "instruments": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "scope": {
+     "enum": [
+      "nine codes",
+      "whole corpus"
+     ]
+    }
+   },
+   "additionalProperties": false
+  },
+  "codes": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "slug",
+     "name",
+     "before",
+     "after",
+     "source",
+     "summary",
+     "articles",
+     "articles_added",
+     "not_attributed",
+     "citations"
+    ],
+    "properties": {
+     "slug": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "before": {
+      "type": "string"
+     },
+     "after": {
+      "type": "string"
+     },
+     "source": {
+      "type": "object",
+      "required": [
+       "retrieved_at",
+       "before_sha256",
+       "after_sha256"
+      ],
+      "properties": {
+       "retrieved_at": {
+        "type": "string"
+       },
+       "before_sha256": {
+        "type": "string"
+       },
+       "after_sha256": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false
+     },
+     "summary": {
+      "type": "object",
+      "required": [
+       "articles_changed",
+       "articles_added",
+       "articles_note_only",
+       "articles_gone",
+       "articles_revoked_now",
+       "units_moved",
+       "units_added",
+       "units_removed",
+       "units_rewritten",
+       "units_spelling_only",
+       "units_revoked_now",
+       "epigrafes_changed",
+       "citations_into_changed",
+       "citations_updated_by_act",
+       "citations_fine",
+       "citations_left_behind",
+       "citations_not_checked",
+       "citations_not_checked_by_reason"
+      ],
+      "properties": {
+       "articles_changed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "articles_added": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "articles_note_only": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "articles_gone": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "articles_revoked_now": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "units_moved": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "units_added": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "units_removed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "units_rewritten": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "units_spelling_only": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "units_revoked_now": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "epigrafes_changed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "citations_into_changed": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "citations_updated_by_act": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "citations_fine": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "citations_left_behind": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "citations_not_checked": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "citations_not_checked_by_reason": {
+        "type": "object"
+       }
+      },
+      "additionalProperties": false
+     },
+     "articles": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "designation",
+        "body",
+        "label",
+        "id",
+        "epigrafe",
+        "epigrafe_segs",
+        "added",
+        "revoked_now",
+        "version_date",
+        "valid_from",
+        "other_acts_same_day",
+        "entries"
+       ],
+       "properties": {
+        "designation": {
+         "type": "string"
+        },
+        "body": {
+         "type": "integer"
+        },
+        "label": {
+         "type": "string"
+        },
+        "id": {
+         "type": "string"
+        },
+        "epigrafe": {
+         "type": "string"
+        },
+        "epigrafe_segs": {
+         "type": [
+          "array",
+          "null"
+         ]
+        },
+        "added": {
+         "type": "boolean"
+        },
+        "revoked_now": {
+         "type": "boolean"
+        },
+        "version_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "valid_from": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "other_acts_same_day": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "entries": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "required": [
+           "kind",
+           "old",
+           "new",
+           "revoked_now"
+          ],
+          "properties": {
+           "kind": {
+            "enum": [
+             "same",
+             "edited",
+             "spelling",
+             "moved",
+             "added",
+             "removed"
+            ]
+           },
+           "old": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           },
+           "new": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           },
+           "revoked_now": {
+            "type": "boolean"
+           },
+           "segs": {
+            "type": "array",
+            "items": {
+             "type": "array"
+            }
+           },
+           "old_moved_from": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           },
+           "old_moved_to": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           }
+          },
+          "additionalProperties": false
+         }
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "articles_added": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "designation",
+        "body",
+        "label",
+        "id",
+        "epigrafe",
+        "epigrafe_segs",
+        "added",
+        "revoked_now",
+        "version_date",
+        "valid_from",
+        "other_acts_same_day",
+        "entries"
+       ],
+       "properties": {
+        "designation": {
+         "type": "string"
+        },
+        "body": {
+         "type": "integer"
+        },
+        "label": {
+         "type": "string"
+        },
+        "id": {
+         "type": "string"
+        },
+        "epigrafe": {
+         "type": "string"
+        },
+        "epigrafe_segs": {
+         "type": [
+          "array",
+          "null"
+         ]
+        },
+        "added": {
+         "type": "boolean"
+        },
+        "revoked_now": {
+         "type": "boolean"
+        },
+        "version_date": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "valid_from": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "other_acts_same_day": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "entries": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "required": [
+           "kind",
+           "old",
+           "new",
+           "revoked_now"
+          ],
+          "properties": {
+           "kind": {
+            "enum": [
+             "same",
+             "edited",
+             "spelling",
+             "moved",
+             "added",
+             "removed"
+            ]
+           },
+           "old": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           },
+           "new": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           },
+           "revoked_now": {
+            "type": "boolean"
+           },
+           "segs": {
+            "type": "array",
+            "items": {
+             "type": "array"
+            }
+           },
+           "old_moved_from": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           },
+           "old_moved_to": {
+            "type": [
+             "object",
+             "null"
+            ],
+            "required": [
+             "key",
+             "kind",
+             "label",
+             "text",
+             "revoked"
+            ],
+            "properties": {
+             "key": {
+              "type": "string"
+             },
+             "kind": {
+              "enum": [
+               "corpo",
+               "numero",
+               "alinea",
+               "subalinea",
+               "item"
+              ]
+             },
+             "label": {
+              "type": "string"
+             },
+             "text": {
+              "type": "string"
+             },
+             "revoked": {
+              "type": "boolean"
+             }
+            },
+            "additionalProperties": false
+           }
+          },
+          "additionalProperties": false
+         }
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "not_attributed": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "label",
+        "designation",
+        "body"
+       ],
+       "properties": {
+        "label": {
+         "type": "string"
+        },
+        "designation": {
+         "type": "string"
+        },
+        "body": {
+         "type": "integer"
+        }
+       },
+       "additionalProperties": false
+      }
+     },
+     "citations": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "class",
+        "reason",
+        "what_happened",
+        "citing",
+        "target",
+        "suggestion",
+        "repo_status",
+        "repo_reference_uid"
+       ],
+       "properties": {
+        "class": {
+         "enum": [
+          "updated_by_act",
+          "left_behind",
+          "not_checked"
+         ]
+        },
+        "reason": {
+         "enum": [
+          "relative_reference",
+          "citing_written_after_act",
+          "citing_changed_later",
+          null
+         ]
+        },
+        "what_happened": {
+         "enum": [
+          "moved",
+          "revoked",
+          "missing",
+          null
+         ]
+        },
+        "citing": {
+         "type": "object",
+         "required": [
+          "provision",
+          "article_id",
+          "instrument",
+          "article",
+          "unit",
+          "before",
+          "quote",
+          "after",
+          "version_qualifiers"
+         ],
+         "properties": {
+          "provision": {
+           "type": "string"
+          },
+          "article_id": {
+           "type": "string"
+          },
+          "instrument": {
+           "type": "string"
+          },
+          "article": {
+           "type": "string"
+          },
+          "unit": {
+           "type": "string"
+          },
+          "before": {
+           "type": "string"
+          },
+          "quote": {
+           "type": "string"
+          },
+          "after": {
+           "type": "string"
+          },
+          "version_qualifiers": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         },
+         "additionalProperties": false
+        },
+        "target": {
+         "type": "object",
+         "required": [
+          "code",
+          "article_id",
+          "article",
+          "designation",
+          "body",
+          "key",
+          "unit",
+          "text_before",
+          "text_after"
+         ],
+         "properties": {
+          "code": {
+           "type": "string"
+          },
+          "article": {
+           "type": "string"
+          },
+          "designation": {
+           "type": "string"
+          },
+          "body": {
+           "type": [
+            "integer",
+            "null"
+           ]
+          },
+          "key": {
+           "type": "string"
+          },
+          "unit": {
+           "type": "string"
+          },
+          "text_before": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "text_after": {
+           "type": [
+            "string",
+            "null"
+           ]
+          },
+          "article_id": {
+           "type": "string"
+          }
+         },
+         "additionalProperties": false
+        },
+        "suggestion": {
+         "type": [
+          "object",
+          "null"
+         ],
+         "required": [
+          "key",
+          "unit",
+          "article",
+          "text"
+         ],
+         "properties": {
+          "key": {
+           "type": "string"
+          },
+          "unit": {
+           "type": "string"
+          },
+          "article": {
+           "type": "string"
+          },
+          "text": {
+           "type": "string"
+          }
+         },
+         "additionalProperties": false
+        },
+        "repo_status": {
+         "type": "string"
+        },
+        "repo_reference_uid": {
+         "type": "string"
+        }
+       },
+       "additionalProperties": false
+      }
+     }
+    },
+    "additionalProperties": false
+   }
+  }
+ },
+ "additionalProperties": false
+}

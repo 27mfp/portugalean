@@ -101,6 +101,18 @@ def cmd_diff(args) -> None:
     print(text(result))
 
 
+def cmd_left_behind(args) -> None:
+    from pathlib import Path
+
+    from ptlaw.analysis import amendments
+
+    result = amendments.check_act(
+        Path(args.db or paths.DB_PATH), act=args.act, codes=args.code, before=args.before, after=args.after, interval=args.interval,
+    )
+    print(amendments.text(result))
+    print(f"wrote {amendments.write(result, Path(args.out))} ({result['_dre_requests']} DRE request(s))")
+
+
 def cmd_crosscheck(args) -> None:
     from ptlaw.analysis.crosscheck import crosscheck
 
@@ -170,6 +182,13 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("old", help="the earlier ptlaw.sqlite")
     p.add_argument("new", help="the later ptlaw.sqlite")
     p.add_argument("--json", metavar="FILE", help="also write the complete list here")
+    p = add("left-behind", cmd_left_behind, "what an amending act changed in a code, and the citations it left behind", net=True)
+    p.add_argument("--act", help="the amending act as the amendment notes name it, e.g. 'Lei n.º 29/2026'")
+    p.add_argument("--code", nargs="+", metavar="SLUG", help="restrict to these codes; with --before and --after and no --act, the one code to compare")
+    p.add_argument("--before", help="earlier day, ISO (default: the day before the act's publication)")
+    p.add_argument("--after", help="later day, ISO (default: the act's publication day)")
+    p.add_argument("--db", metavar="FILE", help="database to search for citations (default build/ptlaw.sqlite)")
+    p.add_argument("--out", metavar="DIR", default=str(paths.DATASETS_DIR / "amendments"), help="where to write the JSON (default %(default)s)")
     p = add("refs", cmd_refs, "list the references made by a provision, or (--incoming) pointing at it")
     p.add_argument("provision", help="provision id, e.g. pt/lei/7/2009#b1/art-3")
     p.add_argument("--incoming", action="store_true", help="references that point at the provision")

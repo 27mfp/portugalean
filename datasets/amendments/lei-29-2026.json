@@ -1,0 +1,754 @@
+{
+ "act": "Lei n.º 29/2026",
+ "published": "2026-06-23",
+ "act_url": "https://diariodarepublica.pt/dr/detalhe/lei/29-2026-1135578391",
+ "database": {
+  "as_of": "2026-12-10",
+  "instruments": 6068,
+  "scope": "whole corpus"
+ },
+ "codes": [
+  {
+   "slug": "cc",
+   "name": "Código Civil",
+   "before": "2026-06-22",
+   "after": "2026-06-23",
+   "source": {
+    "retrieved_at": "2026-12-15T09:53:53Z",
+    "before_sha256": "ec4698dde0b017f80f9a5ff871e7b84c1a7be320165889e3b8cc24441534a2af",
+    "after_sha256": "f24ca445e3293330b595b96bdf8815e8e6b4e4f0ed249eae8bf815cc64a02923"
+   },
+   "summary": {
+    "articles_changed": 1,
+    "articles_added": 0,
+    "articles_note_only": 0,
+    "articles_gone": 0,
+    "articles_revoked_now": 0,
+    "units_moved": 9,
+    "units_added": 1,
+    "units_removed": 0,
+    "units_rewritten": 0,
+    "units_spelling_only": 0,
+    "units_revoked_now": 0,
+    "epigrafes_changed": 0,
+    "citations_into_changed": 13,
+    "citations_updated_by_act": 6,
+    "citations_fine": 4,
+    "citations_left_behind": 1,
+    "citations_not_checked": 2,
+    "citations_not_checked_by_reason": {
+     "relative_reference": 2
+    }
+   },
+   "articles": [
+    {
+     "designation": "1425",
+     "body": 1,
+     "label": "Artigo 1425.º",
+     "id": "pt/dec-lei/47344/1966#b1/art-1425",
+     "epigrafe": "Inovações",
+     "epigrafe_segs": null,
+     "added": false,
+     "revoked_now": false,
+     "version_date": "2026-06-23",
+     "valid_from": "2026-07-01",
+     "other_acts_same_day": [],
+     "entries": [
+      {
+       "kind": "same",
+       "old": {
+        "key": "/n-1",
+        "kind": "numero",
+        "label": "n.º 1",
+        "text": "Sem prejuízo do disposto nos números seguintes, as obras que constituam inovações dependem da aprovação da maioria dos condóminos, devendo essa maioria representar dois terços do valor total do prédio.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-1",
+        "kind": "numero",
+        "label": "n.º 1",
+        "text": "Sem prejuízo do disposto nos números seguintes, as obras que constituam inovações dependem da aprovação da maioria dos condóminos, devendo essa maioria representar dois terços do valor total do prédio.",
+        "revoked": false
+       },
+       "revoked_now": false
+      },
+      {
+       "kind": "same",
+       "old": {
+        "key": "/n-2",
+        "kind": "numero",
+        "label": "n.º 2",
+        "text": "Havendo pelo menos oito frações autónomas, dependem da aprovação por maioria dos condóminos que representem a maioria do valor total do prédio, as seguintes inovações:",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-2",
+        "kind": "numero",
+        "label": "n.º 2",
+        "text": "Havendo pelo menos oito frações autónomas, dependem da aprovação por maioria dos condóminos que representem a maioria do valor total do prédio, as seguintes inovações:",
+        "revoked": false
+       },
+       "revoked_now": false
+      },
+      {
+       "kind": "same",
+       "old": {
+        "key": "/n-2/al-a",
+        "kind": "alinea",
+        "label": "n.º 2, alínea a)",
+        "text": "Colocação de ascensores;",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-2/al-a",
+        "kind": "alinea",
+        "label": "n.º 2, alínea a)",
+        "text": "Colocação de ascensores;",
+        "revoked": false
+       },
+       "revoked_now": false
+      },
+      {
+       "kind": "same",
+       "old": {
+        "key": "/n-2/al-b",
+        "kind": "alinea",
+        "label": "n.º 2, alínea b)",
+        "text": "Instalação de gás canalizado.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-2/al-b",
+        "kind": "alinea",
+        "label": "n.º 2, alínea b)",
+        "text": "Instalação de gás canalizado.",
+        "revoked": false
+       },
+       "revoked_now": false
+      },
+      {
+       "kind": "added",
+       "old": null,
+       "new": {
+        "key": "/n-3",
+        "kind": "numero",
+        "label": "n.º 3",
+        "text": "Havendo pelo menos duas frações autónomas, dependem da aprovação por maioria simples dos condóminos a instalação de equipamento e exploração de unidades de produção para autoconsumo (UPAC) a partir de fontes renováveis.",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "old_moved_from": {
+        "key": "/n-3",
+        "kind": "numero",
+        "label": "n.º 3",
+        "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+        "revoked": false
+       },
+       "old_moved_to": {
+        "key": "/n-4",
+        "kind": "numero",
+        "label": "n.º 4",
+        "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+        "revoked": false
+       }
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-3",
+        "kind": "numero",
+        "label": "n.º 3",
+        "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-4",
+        "kind": "numero",
+        "label": "n.º 4",
+        "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+         "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-3/al-a",
+        "kind": "alinea",
+        "label": "n.º 3, alínea a)",
+        "text": "Colocação de rampas de acesso;",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-4/al-a",
+        "kind": "alinea",
+        "label": "n.º 4, alínea a)",
+        "text": "Colocação de rampas de acesso;",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "Colocação de rampas de acesso;",
+         "Colocação de rampas de acesso;"
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-3/al-b",
+        "kind": "alinea",
+        "label": "n.º 3, alínea b)",
+        "text": "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-4/al-b",
+        "kind": "alinea",
+        "label": "n.º 4, alínea b)",
+        "text": "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas.",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas.",
+         "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas."
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-4",
+        "kind": "numero",
+        "label": "n.º 4",
+        "text": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-5",
+        "kind": "numero",
+        "label": "n.º 5",
+        "text": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
+         "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:"
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-4/al-a",
+        "kind": "alinea",
+        "label": "n.º 4, alínea a)",
+        "text": "O possam fazer sem detrimento do edifício; e",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-5/al-a",
+        "kind": "alinea",
+        "label": "n.º 5, alínea a)",
+        "text": "O possam fazer sem detrimento do edifício; e",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "O possam fazer sem detrimento do edifício; e",
+         "O possam fazer sem detrimento do edifício; e"
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-4/al-b",
+        "kind": "alinea",
+        "label": "n.º 4, alínea b)",
+        "text": "Exista acordo entre eles.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-5/al-b",
+        "kind": "alinea",
+        "label": "n.º 5, alínea b)",
+        "text": "Exista acordo entre eles.",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "Exista acordo entre eles.",
+         "Exista acordo entre eles."
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-5",
+        "kind": "numero",
+        "label": "n.º 5",
+        "text": "Quando as inovações previstas nas alíneas a) e b) do n.º 3 não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculado segundo as regras do enriquecimento sem causa.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-6",
+        "kind": "numero",
+        "label": "n.º 6",
+        "text": "Quando as inovações previstas no n.º 3 e nas alíneas a) e b) do n.º 4 não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculado segundo as regras do enriquecimento sem causa.",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "Quando as inovações previstas ",
+         "Quando as inovações previstas "
+        ],
+        [
+         "ins",
+         "",
+         "no n.º 3 e "
+        ],
+        [
+         "eq",
+         "nas alíneas a) e b) do n.º ",
+         "nas alíneas a) e b) do n.º "
+        ],
+        [
+         "del",
+         "3 ",
+         ""
+        ],
+        [
+         "ins",
+         "",
+         "4 "
+        ],
+        [
+         "eq",
+         "não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculado segundo as regras do enriquecimento sem causa.",
+         "não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculado segundo as regras do enriquecimento sem causa."
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-6",
+        "kind": "numero",
+        "label": "n.º 6",
+        "text": "A intenção de efetuar as inovações previstas no n.º 3 ou o seu levantamento deve ser comunicada ao administrador com 15 dias de antecedência.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-7",
+        "kind": "numero",
+        "label": "n.º 7",
+        "text": "A intenção de proceder ao levantamento das inovações previstas nos n.os 3 e 4, bem como de efetuar as inovações previstas no n.º 4, deve ser comunicada ao administrador com 15 dias de antecedência.",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "A intenção ",
+         "A intenção "
+        ],
+        [
+         "ins",
+         "",
+         "de proceder ao levantamento das inovações previstas nos n.os 3 e 4, bem como "
+        ],
+        [
+         "eq",
+         "de efetuar as inovações previstas no n.º ",
+         "de efetuar as inovações previstas no n.º "
+        ],
+        [
+         "del",
+         "3 ou o seu levantamento ",
+         ""
+        ],
+        [
+         "ins",
+         "",
+         "4, "
+        ],
+        [
+         "eq",
+         "deve ser comunicada ao administrador com 15 dias de antecedência.",
+         "deve ser comunicada ao administrador com 15 dias de antecedência."
+        ]
+       ]
+      },
+      {
+       "kind": "moved",
+       "old": {
+        "key": "/n-7",
+        "kind": "numero",
+        "label": "n.º 7",
+        "text": "Nas partes comuns do edifício não são permitidas inovações capazes de prejudicar a utilização, por parte de algum dos condóminos, tanto das coisas próprias como das comuns.",
+        "revoked": false
+       },
+       "new": {
+        "key": "/n-8",
+        "kind": "numero",
+        "label": "n.º 8",
+        "text": "Nas partes comuns do edifício não são permitidas inovações capazes de prejudicar a utilização, por parte de algum dos condóminos, tanto das coisas próprias como das comuns.",
+        "revoked": false
+       },
+       "revoked_now": false,
+       "segs": [
+        [
+         "eq",
+         "Nas partes comuns do edifício não são permitidas inovações capazes de prejudicar a utilização, por parte de algum dos condóminos, tanto das coisas próprias como das comuns.",
+         "Nas partes comuns do edifício não são permitidas inovações capazes de prejudicar a utilização, por parte de algum dos condóminos, tanto das coisas próprias como das comuns."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "articles_added": [],
+   "not_attributed": [],
+   "citations": [
+    {
+     "class": "left_behind",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1426/n-5",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1426",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1426.º",
+      "unit": "n.º 5",
+      "before": "5 - Qualquer condómino pode a todo o tempo participar nas vantagens da colocação de plataformas elevatórias, efetuada nos termos do",
+      "quote": "n.º 3 do artigo anterior",
+      "after": ", mediante o pagamento da parte que lhe compete nas despesas de execução e manutenção da obra.",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-3",
+      "unit": "n.º 3",
+      "text_before": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+      "text_after": "Havendo pelo menos duas frações autónomas, dependem da aprovação por maioria simples dos condóminos a instalação de equipamento e exploração de unidades de produção para autoconsumo (UPAC) a partir de fontes renováveis."
+     },
+     "suggestion": {
+      "key": "/n-4",
+      "unit": "n.º 4",
+      "article": "Artigo 1425.º",
+      "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "8259c38e55"
+    },
+    {
+     "class": "not_checked",
+     "reason": "relative_reference",
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-5",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 5",
+      "before": "5 - As inovações previstas nas",
+      "quote": "alíneas a) e b) do número anterior",
+      "after": "podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-4/al-a",
+      "unit": "n.º 4, alínea a)",
+      "text_before": "O possam fazer sem detrimento do edifício; e",
+      "text_after": "Colocação de rampas de acesso;"
+     },
+     "suggestion": {
+      "key": "/n-5/al-a",
+      "unit": "n.º 5, alínea a)",
+      "article": "Artigo 1425.º",
+      "text": "O possam fazer sem detrimento do edifício; e"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "e4944e9175"
+    },
+    {
+     "class": "not_checked",
+     "reason": "relative_reference",
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-5",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 5",
+      "before": "5 - As inovações previstas nas",
+      "quote": "alíneas a) e b) do número anterior",
+      "after": "podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-4/al-b",
+      "unit": "n.º 4, alínea b)",
+      "text_before": "Exista acordo entre eles.",
+      "text_after": "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas."
+     },
+     "suggestion": {
+      "key": "/n-5/al-b",
+      "unit": "n.º 5, alínea b)",
+      "article": "Artigo 1425.º",
+      "text": "Exista acordo entre eles."
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "dbd713d232"
+    },
+    {
+     "class": "updated_by_act",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-6",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 6",
+      "before": "6 - Quando as inovações previstas no n.º 3 e nas",
+      "quote": "alíneas a) e b) do n.º 4",
+      "after": "não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculado segundo as regras do enriquec",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-4/al-a",
+      "unit": "n.º 4, alínea a)",
+      "text_before": "O possam fazer sem detrimento do edifício; e",
+      "text_after": "Colocação de rampas de acesso;"
+     },
+     "suggestion": {
+      "key": "/n-5/al-a",
+      "unit": "n.º 5, alínea a)",
+      "article": "Artigo 1425.º",
+      "text": "O possam fazer sem detrimento do edifício; e"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "9e85f1e6f1"
+    },
+    {
+     "class": "updated_by_act",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-6",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 6",
+      "before": "6 - Quando as inovações previstas no n.º 3 e nas",
+      "quote": "alíneas a) e b) do n.º 4",
+      "after": "não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculado segundo as regras do enriquec",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-4/al-b",
+      "unit": "n.º 4, alínea b)",
+      "text_before": "Exista acordo entre eles.",
+      "text_after": "Colocação de plataformas elevatórias, quando não exista ascensor com porta e cabina de dimensões que permitam a sua utilização por uma pessoa em cadeira de rodas."
+     },
+     "suggestion": {
+      "key": "/n-5/al-b",
+      "unit": "n.º 5, alínea b)",
+      "article": "Artigo 1425.º",
+      "text": "Exista acordo entre eles."
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "35083d653d"
+    },
+    {
+     "class": "updated_by_act",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-6",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 6",
+      "before": "6 - Quando as inovações previstas no",
+      "quote": "n.º 3",
+      "after": "e nas alíneas a) e b) do n.º 4 não possam ser levantadas, o condómino terá direito a receber o respetivo valor, calculad",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-3",
+      "unit": "n.º 3",
+      "text_before": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+      "text_after": "Havendo pelo menos duas frações autónomas, dependem da aprovação por maioria simples dos condóminos a instalação de equipamento e exploração de unidades de produção para autoconsumo (UPAC) a partir de fontes renováveis."
+     },
+     "suggestion": {
+      "key": "/n-4",
+      "unit": "n.º 4",
+      "article": "Artigo 1425.º",
+      "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "b47119f307"
+    },
+    {
+     "class": "updated_by_act",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-7",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 7",
+      "before": "7 - A intenção de proceder ao levantamento das inovações previstas nos",
+      "quote": "n.os 3 e 4",
+      "after": ", bem como de efetuar as inovações previstas no n.º 4, deve ser comunicada ao administrador com 15 dias de antecedência.",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-3",
+      "unit": "n.º 3",
+      "text_before": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:",
+      "text_after": "Havendo pelo menos duas frações autónomas, dependem da aprovação por maioria simples dos condóminos a instalação de equipamento e exploração de unidades de produção para autoconsumo (UPAC) a partir de fontes renováveis."
+     },
+     "suggestion": {
+      "key": "/n-4",
+      "unit": "n.º 4",
+      "article": "Artigo 1425.º",
+      "text": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "bce97d4dd4"
+    },
+    {
+     "class": "updated_by_act",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-7",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 7",
+      "before": "7 - A intenção de proceder ao levantamento das inovações previstas nos",
+      "quote": "n.os 3 e 4",
+      "after": ", bem como de efetuar as inovações previstas no n.º 4, deve ser comunicada ao administrador com 15 dias de antecedência.",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-4",
+      "unit": "n.º 4",
+      "text_before": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
+      "text_after": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
+     },
+     "suggestion": {
+      "key": "/n-5",
+      "unit": "n.º 5",
+      "article": "Artigo 1425.º",
+      "text": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "8433b51bba"
+    },
+    {
+     "class": "updated_by_act",
+     "reason": null,
+     "what_happened": "moved",
+     "citing": {
+      "provision": "pt/dec-lei/47344/1966#b1/art-1425/n-7",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "instrument": "Código Civil - CC",
+      "article": "Artigo 1425.º",
+      "unit": "n.º 7",
+      "before": "7 - A intenção de proceder ao levantamento das inovações previstas nos n.os 3 e 4, bem como de efetuar as inovações previstas no",
+      "quote": "n.º 4",
+      "after": ", deve ser comunicada ao administrador com 15 dias de antecedência.",
+      "version_qualifiers": []
+     },
+     "target": {
+      "code": "cc",
+      "article_id": "pt/dec-lei/47344/1966#b1/art-1425",
+      "article": "Artigo 1425.º",
+      "designation": "1425",
+      "body": 1,
+      "key": "/n-4",
+      "unit": "n.º 4",
+      "text_before": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:",
+      "text_after": "No caso de um dos membros do respetivo agregado familiar ser uma pessoa com mobilidade condicionada, qualquer condómino pode, mediante prévia comunicação nesse sentido ao administrador e observando as normas técnicas de acessibilidade previstas em legislação específica, efetuar as seguintes inovações:"
+     },
+     "suggestion": {
+      "key": "/n-5",
+      "unit": "n.º 5",
+      "article": "Artigo 1425.º",
+      "text": "As inovações previstas nas alíneas a) e b) do número anterior podem ser levantadas pelos condóminos que as tenham efetuado ou que tenham pago a parte que lhes compete nas despesas de execução e manutenção da obra, desde que:"
+     },
+     "repo_status": "resolved",
+     "repo_reference_uid": "571265779b"
+    }
+   ]
+  }
+ ]
+}

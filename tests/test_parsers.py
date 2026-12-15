@@ -152,6 +152,15 @@ class Citations(unittest.TestCase):
         # Decreto-Lei n.º 265/72, artigo 244.º: "sob" before a citation.
         self.assertEqual(cite("As licenças indicadas sob os n.os 1) e 2) da alínea ss) do n.º 1 do artigo 10.º apenas são concedidas")[0]["artigo"], ["10"])
 
+    def test_street_numbers_are_not_citations(self):
+        # Decreto-Lei n.º 43-B/2024, artigo 16.º; Lei n.º 37/97, artigo 4.º, n.º 6.
+        self.assertEqual(cite("O edifício sito na Avenida João XXI, n.º 63, em Lisboa, tem a denominação de «Campus XXI»."), [])
+        self.assertEqual(cite("seguindo pelo norte a Rua do Dr. Azevedo Neves até ao n.º 90, depois inflecte para norte"), [])
+        # Keep a bare Roman numeral outside addresses and an explicit article after a street name.
+        self.assertEqual(cite("anexo XXI, n.º 3"), [{"numero": ["3"]}])
+        self.assertEqual(cite("Avenida João XXI, n.º 3 do artigo 5.º"), [{"artigo": ["5"], "numero": ["3"]}])
+        self.assertEqual(cite("Rua do Dr. Azevedo Neves até ao n.º 2 do artigo 5.º"), [{"artigo": ["5"], "numero": ["2"]}])
+
     def test_offsets_give_back_the_exact_words(self):
         text = "É correspondentemente aplicável o disposto no n.º 4 do artigo 256.º"
         citation = build_citations(text, tokenize(text))[0]

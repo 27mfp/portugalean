@@ -48,6 +48,10 @@ Rules that keep false positives out, each found by reading real cases:
 
 - **Not ingested is not broken.** Only references into one of the ingested instruments can
   be `target_missing` or `resolved_revoked`. A test enforces this.
+- **Keep the whole act number.** In `Decreto-Lei n.º 519-F2/79`, the number is `519-F2`.
+  An explicit series (`Portaria n.º 328/2024/1`) or region (`4/2007/M`) must match both
+  for resolution and for catalogue suggestions. If the series is omitted and both series
+  match, the reference is `ambiguous`.
 - **Any other plausible reading means `ambiguous`**: an article number that may belong to
   an instrument named later in the sentence, an alínea that may belong to a provision cited
   just before, an enumeration that ends in an instrument, a possessive (`na sua alínea b)`),

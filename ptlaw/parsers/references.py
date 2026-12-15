@@ -49,9 +49,11 @@ _ART = re.compile(
 )
 _ART_UNICO = re.compile(r"\bartigo\s+único\b", re.IGNORECASE)
 
+# Keep the digit in "519-F2/79" with the act number (Decreto-Lei n.º 116/2008, artigo 27.º).
+_ACT_SUFFIX = r"-[A-Z]{1,2}\d*"
 # Not a número: "n.º 35/2014" (an act), "n.os 22-A/2007" (acts in a plural list: "Leis
 # n.os 22-A/2007, de 29 de Junho, 66-A/2007 ..."), "n.º 7.3" (a decimal label: "ação n.º 7.3").
-_NUMVAL = r"\d{1,3}(?:\.[ºo°])?\)?(?![\d/]|-[A-Z]\b|\.\d|\s?\d{3}\b)"
+_NUMVAL = rf"\d{{1,3}}(?:\.[ºo°])?\)?(?![\d/]|{_ACT_SUFFIX}\b|\.\d|\s?\d{{3}}\b)"
 # A noun right before "n.º" owns the number: "2.ª série, n.º 43", "medida n.º 7", "verba
 # n.º 26 da Tabela", "declaração modelo n.º 3", "Decretos-Leis n.os 93-A/76", "Eixo
 # prioritário n.º 1", "Diário do Governo, n.º 122". Every word here was read in a sentence
@@ -161,7 +163,8 @@ ACT_TYPES = (
 _ACT_TYPE_ALT = "|".join(re.escape(name).replace(r"\ ", r"\s+") for name, _ in ACT_TYPES)
 _ACT = re.compile(
     rf"\b(?P<type>{_ACT_TYPE_ALT})\s+n\.\s?[ºo°]\s*"
-    rf"(?P<number>(?:\d{{1,3}}[ .]\d{{3}}|\d{{1,6}})(?:-[A-Z]{{1,2}})?)(?:/(?P<year>\d{{2,4}}))?(?:/(?P<region>[AM]))?(?![\d/])"
+    rf"(?P<number>(?:\d{{1,3}}[ .]\d{{3}}|\d{{1,6}})(?:{_ACT_SUFFIX})?)"
+    r"(?:/(?P<year>\d{2,4})(?:/(?P<region>[AM])|/(?P<series>[12]))?)?(?![\w/]|-[A-Z])"
     + _DATE,
     re.IGNORECASE,
 )
@@ -437,6 +440,7 @@ def _act_info(match: re.Match) -> dict:
         "class": "act", "type": acronym, "number": number, "year": int(year) if year else None,
         # Açores and Madeira number their decrees independently: "n.º 12/2014/A".
         "region": (match.group("region") or "").lower(),
+        "series": match.group("series") or "",
         "text": match.group(0),
     }  # fmt: skip
 

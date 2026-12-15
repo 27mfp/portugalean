@@ -28,7 +28,7 @@ from ptlaw import paths
 from ptlaw.analysis import model as M
 from ptlaw.corpus import BY_SLUG, CORPUS, NUMBERING_SINCE
 from ptlaw.db import connect
-from ptlaw.parsers.references import _ACT, LEVELS, Citation, Token, _act_info, build_citations, fold, known_names_pattern, name_at, tokenize
+from ptlaw.parsers.references import _ACT, _ACT_SUFFIX, LEVELS, Citation, Token, _act_info, build_citations, fold, known_names_pattern, name_at, tokenize
 
 _SENTENCE_END = re.compile(r"(?<=[\wÀ-ÿ\)»º])[.;]\s+(?=[A-ZÀ-Ý«])")
 _UNIT_KEY = {"numero": "n", "alinea": "al", "subalinea": "sub", "item": "item"}
@@ -167,16 +167,15 @@ _REPUBLISHES = re.compile(r"\bÉ\s+republicad[oa]\b[^\n]{0,500}")
 # n.º 17/2009/A, art. 23.º); "O Decreto-Lei n.º 168/97, de 4 de Julho, é republicado em anexo com
 # as devidas alterações" (Decreto-Lei n.º 57/2002, art. 5.º). There the text of the annex decides.
 _REPUBLISHED = re.compile(r"\b(?:é|são)\s+republicad[oa]s?\b", re.IGNORECASE)
-_ACT_NUMBER = re.compile(r"(?<![\d/])(\d{1,4}(?:-[A-Z]{1,2})?)/(\d{4}|\d{2})(?:/([AM]))?(?![\d/])")
+_ACT_NUMBER = re.compile(rf"(?<![\w/])(\d{{1,4}}(?:{_ACT_SUFFIX})?)/(\d{{4}}|\d{{2}})(?:/([AM12]))?(?![\w/])", re.IGNORECASE)
 _READ_AS = re.compile(r"\b(?:consideram|entendem|têm|reportam)-se\b|\bdevem\s+(?:considerar|entender|ter)-se\b|\bpassam\s+a\s+(?:considerar|entender)-se\b", re.IGNORECASE)
 
 
 def _act_number(numero: str | None) -> tuple[str, str]:
-    """DRE's number field as (number, region): "82-E/2014" -> ("82-e", ""),
-    "12/2014/M" -> ("12", "m"), "47344" -> ("47344", "")."""
+    """DRE's number field as (number, region or series): "519-F2/79" -> ("519-f2", ""),
+    "12/2014/M" -> ("12", "m"), "328/2024/1" -> ("328", "1")."""
     parts = (numero or "").strip().lower().split("/")
-    region = parts[2] if len(parts) == 3 and parts[2] in ("a", "m") else ""
-    return re.sub(r"[ .]", "", parts[0]), region
+    return re.sub(r"[ .]", "", parts[0]), parts[2] if len(parts) == 3 else ""
 
 
 # "Aprova o Código de Procedimento e de Processo Tributário" (sumário of Decreto-Lei
@@ -374,8 +373,10 @@ class Corpus:
         numbered: dict[tuple[str, int, str], list[str]] = defaultdict(list)
         for inst in self.instruments.values():
             if inst["numero"] and inst["ano"]:
-                number, region = _act_number(inst["numero"])
-                numbered[(number, inst["ano"], region)].append(inst["id"])
+                number, qualifier = _act_number(inst["numero"])
+                numbered[(number, inst["ano"], qualifier)].append(inst["id"])
+                if qualifier in ("1", "2"):
+                    numbered[(number, inst["ano"], "")].append(inst["id"])
         opening = lambda art: re.sub(r"\W+", "", (self.prov[art]["text"] or "").lower())[:60]
         latest = lambda arts: max((self.prov[art]["version_date"] or "" for art in arts), default="")
         for inst_id, bodies in list(self.bodies.items()):
@@ -386,9 +387,9 @@ class Corpus:
             for art in self.articles[(inst_id, 0)]:
                 for sentence in _SENTENCE_END.split(self.prov[art]["text"] or ""):
                     if _REPUBLISHED.search(sentence):
-                        for number, year, region in _ACT_NUMBER.findall(sentence):
+                        for number, year, qualifier in _ACT_NUMBER.findall(sentence):
                             year = int(year) + 1900 if len(year) == 2 else int(year)
-                            named.update(numbered.get((number.lower(), year, (region or "").lower()), []))
+                            named.update(numbered.get((number.lower(), year, qualifier.lower()), []))
             named.discard(inst_id)
             homes = {home: [art for body in self.bodies[home] for art in self.articles[(home, body)]] for home in named}
             for body in annexes:
@@ -1311,13 +1312,23 @@ def approving_act(text: str, pos: int) -> dict | None:
     return _act_info(act) if act else None
 
 
+def _matches_act(row: dict | sqlite3.Row, info: dict) -> bool:
+    # Without a year only an act numbered without one can be meant ("Decreto-Lei n.º 47344").
+    if info["year"] is None:
+        return "/" not in row["numero"]
+    if row["ano"] != info["year"]:
+        return False
+    # Portaria n.º 108/2025/1, artigo 2.º, specifies "328/2024/1". An omitted
+    # series leaves both series possible, but never implies Açores or Madeira.
+    qualifier = _act_number(row["numero"])[1]
+    written = info.get("region") or info.get("series")
+    return qualifier == written if written else qualifier in ("", "1", "2")
+
+
 def _acts_numbered(corpus: Corpus, info: dict) -> list[dict]:
     """The ingested instruments that an act citation ("Lei n.º 7/2009") can mean."""
-    candidates = [inst for inst in corpus.by_number.get((info["type"], info["number"]), []) if _act_number(inst["numero"])[1] == info.get("region", "")]
-    if info["year"] is not None:
-        return [inst for inst in candidates if inst["ano"] == info["year"]]
-    # Without a year only an act numbered without one can be meant ("Decreto-Lei n.º 47344").
-    return [inst for inst in candidates if "/" not in inst["numero"]]
+    candidates = corpus.by_number.get((info["type"], info["number"]), [])
+    return [inst for inst in candidates if _matches_act(inst, info)]
 
 
 def _instrument_by_number(corpus: Corpus, info: dict) -> dict:
@@ -1327,7 +1338,7 @@ def _instrument_by_number(corpus: Corpus, info: dict) -> dict:
         return candidates[0]
     if len(candidates) > 1:
         raise _Stop(M.AMBIGUOUS, "several instruments carry this number", ref_type="external")
-    in_catalog = [row for row in corpus.catalog.get(key, []) if info["year"] is None or row["ano"] == info["year"]]
+    in_catalog = [row for row in corpus.catalog.get(key, []) if _matches_act(row, info)]
     note = "act not in the corpus"
     if in_catalog:
         note += f"; DRE consolidates it as {in_catalog[0]['tipo']}/{in_catalog[0]['key']}"

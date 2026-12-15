@@ -1,0 +1,16 @@
+{
+ "finding": "F-a992dc703a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º do Decreto-Lei n.º 198/2012 republica em anexo o regime de bens em circulação aprovado pelo Decreto-Lei n.º 147/2003. É nesse regime que se encontram tanto o artigo 14.º, n.º 2 como o n.º 4 do artigo 4.º citado, ambos impressos no anexo. A pesquisa no articulado principal do Decreto-Lei n.º 198/2012 escolheu o diploma errado. A Lei n.º 83-C/2013 voltou a intervir nesse regime nos artigos 187.º e 188.º.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404"
+ ]
+}

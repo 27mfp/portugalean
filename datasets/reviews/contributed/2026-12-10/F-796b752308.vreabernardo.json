@@ -1,0 +1,16 @@
+{
+ "finding": "F-796b752308",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 11.º, n.º 1, do Decreto-Lei n.º 111-B/2017 republica o Código dos Contratos Públicos no anexo III. No artigo 28.º, a menção à alínea b) do n.º 1 do artigo anterior segue o artigo 27.º-A, sem essa subdivisão. A questão subsiste no próprio Código, como se vê na republicação pelo Decreto-Lei n.º 177/2026. Rejeito apenas a imputação autónoma desta cópia ao diploma de 2017.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"
+ ]
+}

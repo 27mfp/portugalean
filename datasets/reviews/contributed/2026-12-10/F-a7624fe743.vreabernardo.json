@@ -1,0 +1,16 @@
+{
+ "finding": "F-a7624fe743",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 12.º, n.º 2, da Lei n.º 118/2019 identifica o anexo III como republicação do Código de Processo nos Tribunais Administrativos. A referência ao artigo 476.º, n.º 5, do Código dos Contratos Públicos está no artigo 180.º, n.º 3, alínea b), do primeiro Código. A republicação do segundo pelo Decreto-Lei n.º 177/2026 mostra o artigo 476.º revogado. A questão cabe no Código que remete, não separadamente no anexo de 2019.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"
+ ]
+}

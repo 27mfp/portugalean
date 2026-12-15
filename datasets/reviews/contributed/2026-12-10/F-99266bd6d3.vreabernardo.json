@@ -1,0 +1,15 @@
+{
+ "finding": "F-99266bd6d3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo único do anexo II da Portaria n.º 268/2025/1 republica o regulamento publicado em anexo à Portaria n.º 325/2023. No artigo 25.º, a alínea j) do n.º 1, imediatamente antes do n.º 2, prevê o subsídio de alojamento e o respetivo limite. A expressão «alínea anterior» do n.º 2 tem assim um referente identificável, embora o n.º 2 não seja uma alínea.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/268-2025-924866617"
+ ]
+}

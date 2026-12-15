@@ -1,0 +1,16 @@
+{
+ "finding": "F-281a698446",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 12.º, n.º 1, da Lei n.º 118/2019 republica o Código de Procedimento e de Processo Tributário no anexo II. O artigo 192.º, n.º 1, remetia para o n.º 5 do artigo 191.º, que o anexo já assinalava como revogado. A redação dada pela Lei n.º 7/2021 ao artigo 192.º, n.º 1, eliminou essa referência. O anexo conserva o texto de 2019.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"
+ ]
+}

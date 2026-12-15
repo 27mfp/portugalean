@@ -1,0 +1,15 @@
+{
+ "finding": "F-74ba8585e1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 6.º do Decreto Legislativo Regional n.º 15/2025/A republica o Decreto Legislativo Regional n.º 41/2008/A. É neste que o artigo 45.º, n.º 5 continua a remeter para o artigo 68.º, expressamente revogado pelo artigo 5.º do diploma de 2025 e marcado como revogado no anexo. A incoerência deve ser apreciada no regime republicado, sem contar a cópia como uma segunda remissão.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"
+ ]
+}

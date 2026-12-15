@@ -62,26 +62,26 @@ this output; an AI agent read three samples of it. It is published so that it ca
 |---|---:|
 | Instruments | 6,068 |
 | Provisions | 1,094,953 |
-| References extracted | 405,000 |
-| Resolved to a provision in force | 225,204 |
-| Theorems checked by the Lean kernel | 51,143 |
-| Defect candidates | 2,628 |
-| of which the citing words were found in an act as published | 2,231 |
-| of which read by anyone | the 34 above, and 487 by AI agents |
+| References extracted | 405,778 |
+| Resolved to a provision in force | 225,764 |
+| Theorems checked by the Lean kernel | 51,142 |
+| Defect candidates | 2,627 |
+| of which the citing words were found in an act as published | 2,230 |
+| of which read by anyone | the 34 above, and 486 by AI agents |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and
 rejected 196. In the two larger samples, each 200 drawn from the whole board as it stood,
 80 and then 98 were rejected: between two candidates in five and one in two. The readings
-of the 394 that are still on the board:
+of the 393 that are still on the board:
 
 | Kind of candidate | On the board | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|---:|
 | Cites a provision that does not exist | 783 | 127 | 76 | 3 | 48 |
-| Cites a repealed provision | 1,157 | 168 | 62 | 46 | 60 |
+| Cites a repealed provision | 1,156 | 167 | 62 | 46 | 59 |
 | Cites an act with no article left in force | 688 | 99 | 46 | 21 | 32 |
 
-The other 56 rejected were false alarms of kinds the program now recognises, and are no
+The other 57 rejected were false alarms of kinds the program now recognises, and are no
 longer on the board. Those that remain are mostly provisions that did their work once or
 were made for one occasion, errors of DRE's consolidated text (an act repealed as a whole
 with articles left in force, an amendment or a rectification never entered), which are not

@@ -50,43 +50,44 @@ candidates are those of the nine codes.
 | | |
 |---|---:|
 | Instruments / provisions / articles | 6,068 / 1,094,953 / 187,457 |
-| References | 405,000 |
-| resolved | 225,204 |
-| unsupported | 70,167 |
-| historical | 48,460 |
-| ambiguous | 32,580 |
-| external_named / not_ingested / eu | 13,220 / 6,872 / 5,139 |
-| resolved_revoked | 1,845 |
+| References | 405,778 |
+| resolved | 225,764 |
+| unsupported | 70,185 |
+| historical | 48,521 |
+| ambiguous | 32,694 |
+| external_named / not_ingested / eu | 13,241 / 6,878 / 5,141 |
+| resolved_revoked | 1,844 |
 | target_missing | 783 |
-| unverifiable_structure | 730 |
-| Defect candidates | 2,628 (24 verified, 2,604 potential; 2,585 with a kernel-checked theorem) |
-| by kind | 783 missing targets, 1,157 repealed targets, 688 targets in an act with no article in force |
-| citing words found in an act as published | 2,231 |
-| Read | 34 by the project's review (the nine codes), 487 contributed readings by AI agents: 394 of the samples, 93 of sets chosen by two contributors |
+| unverifiable_structure | 727 |
+| Defect candidates | 2,627 (24 verified, 2,603 potential; 2,584 with a kernel-checked theorem) |
+| by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
+| citing words found in an act as published | 2,230 |
+| Read | 34 by the project's review (the nine codes), 486 contributed readings by AI agents: 393 of the samples, 93 of sets chosen by two contributors |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
-| Lean | 1,035,359 provisions encoded, 51,143 theorems audited, the same three axioms |
+| Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
 
 The candidates were 4,502 on 2026-12-10, 2,933 after the first sample was read, 2,817
-after the second, 2,654 after the third, 2,629 after a rule that came in a pull request and
-2,628 after five more parser and resolver changes from pull requests (17 left, 16 came).
+after the second, 2,654 after the third, 2,629 after a rule that came in a pull request,
+2,628 after five more parser and resolver changes from pull requests (17 left, 16 came)
+and 2,627 after two more (#18, #19: 3 left, 2 came).
 They fell as each class of false alarm found by reading was given a rule (below); no rule
 was added without reading the references it moved.
 
 **The samples.** For each kind, the candidates with the smallest `sha256("reading-1|" + uid)`
 were read against the acts as published. First 50: 20 missing targets, 20 repealed targets,
 10 targets in a repealed act. Then the next 200 that nobody had read, in proportion to the
-kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of the 450, 56
+kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of the 450, 57
 were false alarms of kinds that then became rules, and left the board: 9 of the first
-sample, 27 of the second, 20 of the third. Two confirmed readings of the first sample were
+sample, 27 of the second, 21 of the third. Two confirmed readings of the first sample were
 of a copy, in a republication, of a citation that is a candidate in the act republished;
-they are now recorded there. The 394 readings are in
+they are now recorded there. The 393 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
 | missing target | 127 | 76 | 3 | 48 |
-| repealed target | 168 | 62 | 46 | 60 |
+| repealed target | 167 | 62 | 46 | 59 |
 | target in an act with no article in force | 99 | 46 | 21 | 32 |
 
 The second and third samples are the better measure, because each was drawn from the whole
@@ -119,7 +120,10 @@ a whole that DRE shows in force, 8 are sentences the program misreads, 2 are in 
 republication and 2 cite a repealed provision on purpose. The budget rule that came later
 removed 2 of the second sample's and 3 of the third's, all five in budget acts. A rule from a
 pull request (#16), that a numbered point of another act is not a número of the citing
-article, removed 2 more of the second sample's and 1 of the third's.
+article, removed 2 more of the second sample's and 1 of the third's. Another (#18) reads
+the lists of números whose abbreviation DRE prints in superscript, and with them a sentence
+that cites números only while another provision keeps them in force (Decreto-Lei
+n.º 54/2024, art. 27.º, n.º 2): 1 more of the third's.
 docs/limitations.md describes those that stay.
 
 Of the first sample's 9 rejected, 6 are errors of DRE's consolidated text: an act repealed

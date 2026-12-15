@@ -96,13 +96,13 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,628 candidates, 34 have the
-  project's review and 487 a contributed reading by an AI agent, 93 of them chosen by two
+- **Most of it was not read, and none of it by a lawyer.** Of 2,627 candidates, 34 have the
+  project's review and 486 a contributed reading by an AI agent, 93 of them chosen by two
   contributors and so no measure of the rate. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
   uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and
-  one in two were false alarms, and the rules written since remove 47 of those 178. Among
-  the sample readings on the board, 76 of 127 missing targets are confirmed, 62 of 168
+  one in two were false alarms, and the rules written since remove 48 of those 178. Among
+  the sample readings on the board, 76 of 127 missing targets are confirmed, 62 of 167
   repealed targets and 46 of 99 targets in an act with no article in force. A confirmed
   reading says that the acts as published show what the program says, not that a lawyer
   would call it a defect.
@@ -162,7 +162,7 @@ nine codes applies there, and more:
   DRE notes as a change of the article, before the article itself went, the day is too
   late, and a rule that asks whether the cited text was still in force on some day (the
   budget, a state of emergency, a time limit) may answer yes when it was not.
-- **The cross-check found the citing words in an act as published for 2,231 candidates.**
+- **The cross-check found the citing words in an act as published for 2,230 candidates.**
   For the other 397 the acts named in DRE's amendment notes do not print the sentence as the
   consolidated text has it; nobody looked further.
 - **The reference sample is 60.** 59 resolved references of 60 point at the provision the
@@ -200,7 +200,7 @@ nine codes applies there, and more:
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
   matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,359
-  provisions, 51,143 theorems). There 43 candidates have no theorem, all of them relative
+  provisions, 51,142 theorems). There 43 candidates have no theorem, all of them relative
   citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
   has neither a target key nor a proof on the citing side.
 

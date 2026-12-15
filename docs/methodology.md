@@ -149,8 +149,12 @@ Rules that keep false positives out, each found by reading real cases:
   (Decreto-Lei n.º 312/90, art. 14.º). Or it belongs to the very act that repeals what it
   cites, as a rule of transition or a statement of what the act does: `mantêm-se as previstas
   nos artigos 18.º e 20.º do Decreto-Lei n.º 73/2013` (Decreto-Lei n.º 45/2019, art. 38.º,
-  whose art. 41.º repeals that decree). All three are `historical`. The last is known from
-  DRE's note on the repealed article, which names the repealing act.
+  whose art. 41.º repeals that decree). Or it cites a list of números only for as long as
+  another provision keeps them in force: `nos n.os 4 a 8 do artigo 5.º do Decreto-Lei
+  n.º 10-A/2020, de 13 de março, enquanto estes vigorarem por força do n.º 3 do artigo 3.º do
+  Decreto-Lei n.º 15/2024` (Decreto-Lei n.º 54/2024, art. 27.º, n.º 2). All four are
+  `historical`. The third is known from DRE's note on the repealed article, which names the
+  repealing act.
 - **A name may be followed by the act that approved the thing named.** `artigo 27.º da Lei
   Orgânica de Bases da Organização das Forças Armadas (LOBOFA), aprovada pela Lei Orgânica
   n.º 2/2021` (Decreto-Lei n.º 187/2014, art. 2.º): the name is also that of the law of 2009,
@@ -295,7 +299,7 @@ marked 10 uncertain and rejected none. The cross-check found the citing words fo
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,231 of the 2,628 on the board. Nobody has read that evidence, except for three
+were found: 2,230 of the 2,627 on the board. Nobody has read that evidence, except for three
 samples, 450 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 

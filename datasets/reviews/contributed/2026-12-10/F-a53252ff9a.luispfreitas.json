@@ -1,0 +1,19 @@
+{
+ "finding": "F-a53252ff9a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 453/99, artigo 2.º, n.º 1, alínea c) (in the annex to Lei n.º 69/2019, and left unchanged by Decreto-Lei n.º 103/2025 and Decreto-Lei n.º 77/2026), defines 'Patrocinadores' by reference to 'uma empresa de investimento, prevista no n.º 2 do artigo 293.º do Código dos Valores Mobiliários'. Decreto-Lei n.º 109-H/2021, artigo 20.º, alínea e), repealed 'o n.º 2 do artigo 293.º do Código dos Valores Mobiliários', but its artigo 21.º ('Remissões') provides: 'As remissões para preceitos revogados pelo presente decreto-lei consideram-se efetuadas para as correspondentes disposições do Regime das Empresas de Investimento, salvo se do contexto resultar interpretação diferente.' The reference is therefore redirected by the repealing act itself to the Regime das Empresas de Investimento (annex I, artigo 1.º, defines investment firms), so this is a redirecting clause, not a broken citation. Decreto-Lei n.º 144/2019 had only repealed alíneas b) and d) of n.º 1 of that article, leaving n.º 2 in place.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2026-1071208828",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020"
+ ]
+}

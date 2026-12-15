@@ -1,0 +1,19 @@
+{
+ "finding": "F-2187b8b3e7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto dos Benefícios Fiscais (text republished in the annex to Decreto-Lei n.º 108/2008), artigo 62.º, n.º 7, alínea c), still provides 140 % 'quando atribuídos às creches, lactários e jardins-de-infância previstos na alínea g) e para as entidades referidas na alínea i) do número anterior'. Lei n.º 82-B/2014, artigo 219.º expressly revoked 'a alínea i) do n.º 6 do artigo 62.º do EBF', and its artigo 217.º printed 'i) (Revogada.)' in the amended article 62.º; it has no transitional or redirecting clause. Lei n.º 114/2017, Lei n.º 75-B/2020 and Decreto-Lei n.º 167/2026 amend article 62.º but leave n.º 7, alínea c) unchanged, so the live provision continues to cite a repealed subparagraph. Confirmed: the structural reference points at a repealed provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2026-1159105698"
+ ]
+}

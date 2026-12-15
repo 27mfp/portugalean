@@ -1,0 +1,16 @@
+{
+ "finding": "F-863286ec60",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Legislativo Regional n.º 28/2006/M, artigo 54.º, n.º 1, is a transitional rule that keeps the named technicians in chefia das secções de tesouraria 'aplicando-se o regime previsto no artigo 11.º do presente diploma'. Decreto Legislativo Regional n.º 4/2021/M, artigo 46.º, expressly repeals artigo 11.º of the 2006 diploma, but also provides 'mantendo-se em vigor todos os demais artigos que não contrariem o disposto no presente diploma', leaving artigo 54.º formally in force. The 2021 diploma creates a new substitution regime in artigo 30.º ('Designação em substituição'), so one reading is that artigo 11.º is dead and the 2006 transitional reference is inoperative, while another is that surviving artigo 54.º continues to apply the old article 11.º regime to those specific workers.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2006-537579",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823"
+ ]
+}

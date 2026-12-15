@@ -1,0 +1,17 @@
+{
+ "finding": "F-e19498a885",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 215/2020, artigo 1.º, as published, cites 'alínea c) do n.º 1 do artigo 30.º do Regime do IVA nas Transações Intracomunitárias'. In the RITI republished with Decreto-Lei n.º 102/2008, Anexo V, Capítulo VI, artigo 30.º is 'Anexo recapitulativo' and its n.º 1 reads 'O anexo recapitulativo referido na alínea c) do artigo 23.º deve ser enviado...', with no alíneas; the operative obligation is artigo 23.º, n.º 1, alínea c), which the portaria's own preamble cites. The original Decreto-Lei n.º 290/92, artigo 30.º, n.º 1 also has no alínea c). No later act or transitional rule corrects or preserves the reference; confirmed: the citation points at a nonexistent alínea c) of artigo 30.º, n.º 1.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/215-2020-142487105",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1992-621714"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-1d9a068791",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citation is in Portaria n.º 275-B/2011, as amended by Portaria n.º 278-B/2014, artigo 3.º (new artigo 2.º, n.º 4), whose sole object is the procedure for the apoio social extraordinário ao consumidor de energia created by Decreto-Lei n.º 102/2011. Lei n.º 7-A/2016, artigo 215.º, n.º 1, alínea l), repealed Decreto-Lei n.º 102/2011, and its artigo 201.º, n.º 2, finances only 'os apoios atribuídos até à revogação'; the portaria is therefore a spent provision even though it cites n.º 2 do artigo 2.º do Decreto-Lei n.º 138-A/2010 (later repealed as a whole by Decreto-Lei n.º 15/2022, artigo 305.º, alínea h)). A citation in a provision that has nothing left to apply to is not a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-b-2014-66006093",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

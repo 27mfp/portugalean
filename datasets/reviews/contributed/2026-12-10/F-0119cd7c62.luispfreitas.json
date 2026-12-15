@@ -1,0 +1,20 @@
+{
+ "finding": "F-0119cd7c62",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 318-A/2023, artigo 1.º, n.º 1, alínea a), as published, cites 'alínea a) do artigo 2.º da Lei n.º 30/2021, de 21 de maio'; that alínea existed in Lei n.º 30/2021 as published. Decreto-Lei n.º 78/2022, artigo 8.º, alínea a), only revoked alínea d) of artigo 2.º, leaving alínea a) in place. Decreto-Lei n.º 177/2026, artigo 8.º, alínea b), expressly repeals articles 2.º to 16.º of Lei n.º 30/2021, effective 1 October 2026 (artigo 11.º); its transitional rules on the CCP amendments do not keep artigo 2.º of Lei n.º 30/2021 alive. Declaração de Retificação n.º 33-A/2023 corrected articles 4.º, 9.º, 12.º and the annexes of Portaria n.º 318-A/2023 but not the citation in artigo 1.º, n.º 1, alínea a), and Declaração de Retificação n.º 39-A/2026/1 does not alter the repeal of Lei n.º 30/2021 relied on.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/318-a-2023-223338606",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-a-2023-835674276",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2022-203083713",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://files.diariodarepublica.pt/1s/2026/11/21301/0000200012.pdf"
+ ]
+}

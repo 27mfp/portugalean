@@ -1,0 +1,17 @@
+{
+ "finding": "F-49ddacdda0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 164/2026 (in force 1 December 2026) rewrote artigo 78.º of the CPTA: it inserted a new n.º 3 ('Para o efeito do disposto na alínea b) do número anterior, aplica-se o disposto nos n.os 2, 3, 4, 5 e 13 do artigo 552.º do Código de Processo Civil') and moved the former n.º 3, which began 'Para o efeito do disposto na alínea b) do número anterior, a indicação como parte demandada do órgão ...', to n.º 4 ('4 - [Anterior n.º 3.]'); that former n.º 3 was printed with that wording in Lei n.º 118/2019. In the new numbering the 'número anterior' of n.º 4 is n.º 3, which has no alíneas at all, so the alínea b) it cites does not exist; the intended reference is now to alínea b) of n.º 2. No later act or transitional rule changes this.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254",
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920"
+ ]
+}

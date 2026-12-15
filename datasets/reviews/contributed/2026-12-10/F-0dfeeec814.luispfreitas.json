@@ -1,0 +1,16 @@
+{
+ "finding": "F-0dfeeec814",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program read 'n.º 8 deste artigo' in artigo 3.º, n.º 1, of Decreto-Lei n.º 130/2019 as a número of artigo 3.º. The sentence is the transitional rule for the declaration provided in n.º 6 of artigo 8.º of Decreto-Lei n.º 193/95, as worded by Decreto-Lei n.º 130/2019, and the list it mentions is the list in n.º 8 of that artigo 8.º, republished in the annex to Decreto-Lei n.º 130/2019 ('lista atualizada de entidades comunicantes'). Decreto-Lei n.º 45/2022 replaced only n.º 2 of artigo 3.º.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2022-185838982"
+ ]
+}

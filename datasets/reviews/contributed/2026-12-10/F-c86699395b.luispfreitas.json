@@ -1,0 +1,15 @@
+{
+ "finding": "F-c86699395b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 302/2020 amends and republishes Portaria n.º 82-C/2020, a COVID-19 measure 'de natureza temporária e excecional'. Its artigo 3.º, n.º 1, cites artigo 25.º-A of Decreto-Lei n.º 10-A/2020, but the republished Portaria n.º 82-C/2020, artigo 10.º, n.º 1, says it 'produz efeitos até 30 de junho de 2021' (and artigo 3.º, n.º 2, of Portaria n.º 302/2020 repeats that limit for the extraordinary regime). The provision is spent; the later revocation of the target does not make it a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/302-2020-152197940"
+ ]
+}

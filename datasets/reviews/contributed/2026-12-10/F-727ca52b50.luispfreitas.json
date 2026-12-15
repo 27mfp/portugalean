@@ -1,0 +1,17 @@
+{
+ "finding": "F-727ca52b50",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 17/2024 'estabelece as normas de execução do Orçamento do Estado para 2024': an act made for one year, which is over. Its artigo 122.º, n.º 3, refers to alínea c) do n.º 9 do artigo 109.º da Lei n.º 62/2007. In 2024 that alínea existed: Lei n.º 62/2007 as published had n.º 9 alínea c) ('Pode ser de até 100 % quando se destine exclusivamente...'). It is missing only since Lei n.º 32/2026, artigo 6.º, rewrote artigo 109.º, whose n.º 9 now has no alíneas.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695"
+ ]
+}

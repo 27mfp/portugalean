@@ -1,0 +1,16 @@
+{
+ "finding": "F-19e0f9e2fc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An act made for one year. Lei n.º 75-B/2020 (Orçamento do Estado para 2021), artigo 365.º, is an interpretive rule about the amendments made by that same law to alíneas a), b), c) and d) of n.º 7 and to n.º 8 of artigo 10.º of the Código do IRS. The new wording of artigo 10.º, n.º 7, printed in the same law, has that alínea d) (on the duration of the regular periodic payment). The 2021 budget law is spent and its interpretation concerns the wording it introduced; later changes to the IRS code do not make artigo 365.º a broken citation.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085"
+ ]
+}

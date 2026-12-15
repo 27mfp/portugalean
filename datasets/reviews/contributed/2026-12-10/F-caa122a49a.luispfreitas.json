@@ -1,0 +1,15 @@
+{
+ "finding": "F-caa122a49a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 118/2019, artigo 19.º ('Norma transitória'), n.º 1, as published, begins 'Sem prejuízo do disposto no número anterior'. N.º 1 is the first número of artigo 19.º, which has only n.os 1 and 2, and the preceding artigo 18.º ('Regiões Autónomas') is a single unnumbered paragraph. 'Número anterior' therefore cites nothing; no later act prints or corrects it. The slip is in an official act and no transitional rule supplies the missing número.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2019-124097548"
+ ]
+}

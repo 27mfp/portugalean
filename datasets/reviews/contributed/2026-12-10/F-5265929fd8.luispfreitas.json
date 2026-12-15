@@ -1,0 +1,19 @@
+{
+ "finding": "F-5265929fd8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Wording in time. The sentence, printed in Decreto-Lei n.º 266-C/2012 and reprinted unchanged by Lei n.º 79/2014, cites the n.º 7 of artigo 36.º of Lei n.º 6/2006 'na redação que lhe foi conferida pela Lei n.º 31/2012'. Lei n.º 31/2012's artigo 36.º, n.º 7, alínea b), provides the five-year period the sentence refers to ('O valor da renda vigora por um período de cinco anos'). Lei n.º 56/2023 later repealed n.º 7 of artigo 36.º, but the citation is expressly to the 2012 wording and does not presuppose its current force.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-c-2012-632429",
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

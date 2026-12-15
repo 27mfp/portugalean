@@ -1,0 +1,17 @@
+{
+ "finding": "F-08f39e05f3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Estatuto dos Benefícios Fiscais, artigo 36.º, n.º 1 (wording of Lei n.º 75-A/2014, artigo 24.º), refers to the conditions in n.º 1 of artigo 33.º. Lei n.º 64-B/2011, artigo 146.º, n.º 1, repealed n.os 1 to 3 of artigo 33.º, but n.º 4 of the same artigo 146.º expressly provides: 'A remissão para o n.º 1 do artigo 33.º do EBF constante do n.º 1 do artigo 36.º do mesmo Estatuto considera-se efectuada para a redacção daquela disposição em vigor em 31 de Dezembro de 2011.' The citation is redirected to the historical wording on purpose; it is not broken.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-025027613d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program resolved 'artigo 4.º' to Decreto Legislativo Regional n.º 37/2006/M, but that diploma only adapts Decreto-Lei n.º 555/99 to Madeira and its article references are to the national RJUE. Decreto Legislativo Regional n.º 7/2011/M added artigo 1.º-B redirecting references to Decreto-Lei n.º 380/99 made in alínea c) of n.º 2 and alínea c) of n.º 4 of artigo 4.º, n.º 5 of artigo 7.º and artigo 12.º-A of Decreto-Lei n.º 555/99 to Decreto Legislativo Regional n.º 43/2008/M. The cited alíneas exist in Decreto-Lei n.º 555/99 in the wording published by Decreto-Lei n.º 26/2010, and the provision is a redirecting clause, not a broken citation.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2011-278213",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/37-2006-538807",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-194031a8ca",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Legislativo Regional n.º 11/2020/M, artigo 23.º, n.º 3 (transitional regime for pupils then covered by the extinct currículo específico individual), cites artigo 24.º of Decreto-Lei n.º 54/2018 ('Programa educativo individual'). Decreto-Lei n.º 208/2026, artigo 6.º, revokes that artigo 24.º and replaces the regime with the Plano de Desenvolvimento Integral (artigos 21.º-22.º); its artigo 8.º says it enters into force the day after publication but produces effects only on 1 January 2027, and artigo 4.º, n.os 5 and 6, keeps the documents previously drawn up until the end of school year 2026/2027 and integrates the Programa Educativo Individual progressively into the PDI. The reference is therefore not yet broken on the snapshot date and falls under a transition; whether it survives after 2026/2027 in Madeira is uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2026-1190370815"
+ ]
+}

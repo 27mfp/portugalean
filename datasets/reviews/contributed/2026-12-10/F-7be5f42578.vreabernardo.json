@@ -1,0 +1,19 @@
+{
+ "finding": "F-7be5f42578",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 6.º, alínea b) da Portaria n.º 102-A/2021 cita o artigo 4.º do Decreto-Lei n.º 46-A/2020 para identificar um dos apoios recebidos no primeiro trimestre de 2021 para acesso ao incentivo à normalização. O Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ll), incluiu o diploma citado na revogação, preservando no artigo 5.º, n.º 2, os efeitos futuros de factos ocorridos durante a sua vigência. A remissão identifica um facto passado.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-a-2020-139209038",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2022-177160323",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

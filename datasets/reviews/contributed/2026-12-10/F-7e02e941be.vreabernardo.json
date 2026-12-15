@@ -1,0 +1,18 @@
+{
+ "finding": "F-7e02e941be",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 11.º, n.º 1 do Decreto Legislativo Regional n.º 12/2010/M (comissão de serviço) cita o n.º 1 do artigo 3.º do Decreto Legislativo Regional n.º 13/2010/M. O Decreto Legislativo Regional n.º 15/2021/M revogou este último no artigo 3.º, mas o artigo 61.º do regime que aprovou manda ler as remissões como feitas para as disposições equivalentes. Os artigos 4.º e 8.º do novo regime tratam das empresas públicas regionais e da influência dominante.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2010-333368",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-225de8d834",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 247.º, alínea b) do Código dos Valores Mobiliários remete para o n.º 4 do artigo 245.º ao tratar dos documentos a apresentar. A passagem consta do texto retificado pela Declaração de Rectificação n.º 117-A/2007. O artigo 21.º, alínea g), da Lei n.º 99-A/2021 revogou os artigos 243.º a 248.º-B do Código. A revogação abrange a própria disposição citante e o destino da remissão.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

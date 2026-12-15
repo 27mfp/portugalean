@@ -1,0 +1,18 @@
+{
+ "finding": "F-455617157f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 508.º-C, n.º 8 do Código das Sociedades Comerciais, na redação do artigo 3.º do Decreto-Lei n.º 185/2009, cita a alínea m) do n.º 1 do artigo 245.º-A do Código dos Valores Mobiliários. A Lei n.º 99-A/2021, artigo 21.º, alínea g), revogou os artigos 243.º a 248.º-B deste último Código. O artigo 29.º-H, n.º 1, alínea l), passou a tratar dos sistemas de controlo interno e de gestão de risco. A remissão continua a indicar a antiga alínea m).",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

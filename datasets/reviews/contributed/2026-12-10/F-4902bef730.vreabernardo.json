@@ -1,0 +1,17 @@
+{
+ "finding": "F-4902bef730",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 24.º, n.º 4 do Decreto Legislativo Regional n.º 12/2010/M (indicadores do contrato de gestão) cita o artigo 11.º do Decreto Legislativo Regional n.º 13/2010/M. O Decreto Legislativo Regional n.º 15/2021/M revogou este último no artigo 3.º, mas o artigo 61.º do regime que aprovou manda ler as remissões como feitas para as disposições equivalentes. O artigo 23.º do novo regime trata das orientações estratégicas e setoriais e da sua força vinculativa.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2010-333368",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+ ]
+}

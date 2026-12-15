@@ -11,7 +11,7 @@ Last updated 2026-12-14. The repository was made public on 2026-12-10.
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
 | 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
-| 6 | Lean 4 verification | done: 27,205 provisions, 117 theorems, axiom audit clean |
+| 6 | Lean 4 verification | done: 27,205 provisions, 119 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, 33 reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 450 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first step exists: a second snapshot (2026-12-11) and `ptlaw diff` |
 | 9 | Tests, CI, documented commands | 67 tests; CI runs them, the Lean check and the schema checks on every push |
@@ -25,7 +25,7 @@ From `reports/2026-12-10/report.json`.
 |---|---:|
 | Instruments / provisions / articles | 9 / 28,467 / 6,065 |
 | References | 12,813 |
-| resolved | 9,403 |
+| resolved | 9,402 |
 | unsupported | 2,138 |
 | ambiguous | 811 |
 | external_named / not_ingested / eu | 235 / 88 / 18 |
@@ -35,57 +35,57 @@ From `reports/2026-12-10/report.json`.
 | unverifiable_structure | 1 |
 | parser_error | 0 |
 | Defect candidates | 34 |
-| verified structural defects | 23 (7 missing targets, 16 repealed targets) |
-| potential defects | 11 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words, 1 not encodable in Lean, 1 awaiting review) |
+| verified structural defects | 24 (8 missing targets, 16 repealed targets) |
+| potential defects | 10 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words, 1 awaiting review) |
 | Review verdicts | 24 confirmed, 9 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
-| Lean | 117 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
+| Lean | 119 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 
-From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. This report predates
-the change to article lists across instruments. The 23 verified candidates are those of
-the nine codes.
+From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. The 24 verified
+candidates are those of the nine codes.
 
 | | |
 |---|---:|
 | Instruments / provisions / articles | 6,068 / 1,094,953 / 187,457 |
-| References | 404,730 |
-| resolved | 224,914 |
-| unsupported | 70,164 |
-| historical | 48,407 |
-| ambiguous | 32,583 |
-| external_named / not_ingested / eu | 13,238 / 6,921 / 5,139 |
-| resolved_revoked | 1,837 |
-| target_missing | 792 |
-| unverifiable_structure | 735 |
-| Defect candidates | 2,629 (23 verified, 2,606 potential; 2,497 with a kernel-checked theorem) |
-| by kind | 792 missing targets, 1,149 repealed targets, 688 targets in an act with no article in force |
-| citing words found in an act as published | 2,238 |
-| Read | 33 by the project's review (the nine codes), 447 contributed readings by AI agents: 397 of the samples, 50 of a set chosen by a contributor |
+| References | 405,000 |
+| resolved | 225,204 |
+| unsupported | 70,167 |
+| historical | 48,460 |
+| ambiguous | 32,580 |
+| external_named / not_ingested / eu | 13,220 / 6,872 / 5,139 |
+| resolved_revoked | 1,845 |
+| target_missing | 783 |
+| unverifiable_structure | 730 |
+| Defect candidates | 2,628 (24 verified, 2,604 potential; 2,585 with a kernel-checked theorem) |
+| by kind | 783 missing targets, 1,157 repealed targets, 688 targets in an act with no article in force |
+| citing words found in an act as published | 2,231 |
+| Read | 33 by the project's review (the nine codes), 483 contributed readings by AI agents: 394 of the samples, 89 of sets chosen by two contributors |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
-| Lean | 1,035,294 provisions encoded, 51,059 theorems audited, the same three axioms |
+| Lean | 1,035,359 provisions encoded, 51,143 theorems audited, the same three axioms |
 
 The candidates were 4,502 on 2026-12-10, 2,933 after the first sample was read, 2,817
-after the second, 2,654 after the third and 2,629 after a rule that came in a pull request.
+after the second, 2,654 after the third, 2,629 after a rule that came in a pull request and
+2,628 after five more parser and resolver changes from pull requests (17 left, 16 came).
 They fell as each class of false alarm found by reading was given a rule (below); no rule
 was added without reading the references it moved.
 
 **The samples.** For each kind, the candidates with the smallest `sha256("reading-1|" + uid)`
 were read against the acts as published. First 50: 20 missing targets, 20 repealed targets,
 10 targets in a repealed act. Then the next 200 that nobody had read, in proportion to the
-kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of the 450, 53
+kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of the 450, 56
 were false alarms of kinds that then became rules, and left the board: 9 of the first
-sample, 25 of the second, 19 of the third. Two confirmed readings of the first sample were
+sample, 27 of the second, 20 of the third. Two confirmed readings of the first sample were
 of a copy, in a republication, of a citation that is a candidate in the act republished;
-they are now recorded there. The 397 readings are in
+they are now recorded there. The 394 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
-| missing target | 130 | 76 | 3 | 51 |
+| missing target | 127 | 76 | 3 | 48 |
 | repealed target | 168 | 62 | 46 | 60 |
 | target in an act with no article in force | 99 | 46 | 21 | 32 |
 
@@ -117,7 +117,9 @@ occasion or in a provision that has done its work, 16 are errors of DRE's consol
 text, 9 cite what another act says how to read, 8 cite from an act repealed or replaced as
 a whole that DRE shows in force, 8 are sentences the program misreads, 2 are in a
 republication and 2 cite a repealed provision on purpose. The budget rule that came later
-removed 2 of the second sample's and 3 of the third's, all five in budget acts.
+removed 2 of the second sample's and 3 of the third's, all five in budget acts. A rule from a
+pull request (#16), that a numbered point of another act is not a número of the citing
+article, removed 2 more of the second sample's and 1 of the third's.
 docs/limitations.md describes those that stay.
 
 Of the first sample's 9 rejected, 6 are errors of DRE's consolidated text: an act repealed
@@ -136,8 +138,17 @@ repealed; 12 numbers or articles that are not the citing act's own; 5 clauses on
 that have done their work. All 50 were rejected, and 49 were merged as they came. The
 fiftieth is a stale reference: Decreto-Lei n.º 83/2005 moved alínea f) of art. 5.º, n.º 1,
 of Decreto-Lei n.º 229/2000 to alínea d), and art. 6.º, n.º 1, still cites alínea f); it is
-recorded as confirmed (#7). A chosen sample says nothing about the rate of false alarms,
-and is kept out of the figures above.
+recorded as confirmed (#7). Two of the 49 have since left the board: door numbers in a
+street address, which the parser no longer reads as números (#8).
+
+A second contributor's agent (luispfreitas, DeepSeek V4.1 Flash 1214, #10, #12, #13) read
+46 candidates that were not drawn by the hash. Each was checked against the acts as
+published: 41 are recorded as they came (12 confirmed, 5 uncertain, 24 rejected), one left
+the board with #16, and four follow with a corrected reading in a pull request of their
+own, two for the verdict and two for a note that names the wrong act.
+
+A chosen sample says nothing about the rate of false alarms, and is kept out of the
+figures above.
 
 **Two days.** The corpus was fetched again on 2026-12-11 and compared with `ptlaw diff`
 (docs/limitations.md has the result).
@@ -242,7 +253,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 33 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 2,149 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 2,112 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

@@ -6,9 +6,9 @@
   "instruments": 9,
   "provisions": 28467,
   "articles": 6065,
-  "references": 12812,
+  "references": 12813,
   "resolved": 9402,
-  "resolved_to_a_repealed_or_suspended_provision": 25,
+  "resolved_to_a_repealed_or_suspended_provision": 26,
   "target_missing": 8,
   "ambiguous": 811,
   "unresolved": 2480,
@@ -20,7 +20,7 @@
    "external_named": 235,
    "not_ingested": 88,
    "historical": 86,
-   "resolved_revoked": 25,
+   "resolved_revoked": 26,
    "eu": 18,
    "target_missing": 8,
    "unverifiable_structure": 1
@@ -32,7 +32,7 @@
    "missing_source_data": 89,
    "valid_historical_reference": 86,
    "verified_structural_defect": 24,
-   "potential_defect": 9
+   "potential_defect": 10
   },
   "data_anomalies": {
    "identifier_format": 154,
@@ -45,13 +45,13 @@
    "malformed_eli": 1,
    "unreadable_article_label": 1
   },
-  "defect_candidates": 33,
+  "defect_candidates": 34,
   "defect_candidates_by_rule": {
-   "repealed_target": 25,
+   "repealed_target": 26,
    "nonexistent_target": 8
   },
   "verified_structural_defects": 24,
-  "mechanically_verified_findings": 33,
+  "mechanically_verified_findings": 34,
   "resolved_references_whose_target_article_changed_after_the_citing_article": 1558,
   "resolved_references_to_a_provision_whose_repeal_is_published": 0
  },
@@ -122,7 +122,7 @@
     "lean": {
      "namespace": "PtLaw.Data.Cirs",
      "provisions_encoded": 1716,
-     "references_checked": 1087,
+     "references_checked": 1088,
      "theorems": 19
     }
    },
@@ -139,13 +139,13 @@
     "provisions": 1471,
     "articles": 167,
     "articles_in_force": 165,
-    "references": 1697,
+    "references": 1698,
     "resolved": 894,
     "lean": {
      "namespace": "PtLaw.Data.Civa",
      "provisions_encoded": 1423,
      "references_checked": 898,
-     "theorems": 12
+     "theorems": 13
     }
    },
    {
@@ -262,9 +262,9 @@
  },
  "lean": {
   "toolchain": "leanprover/lean4:v4.36.0",
-  "version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "version": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
   "build_and_audit_passed": true,
-  "theorems_audited": 118,
+  "theorems_audited": 119,
   "axioms": [
    "Classical.choice",
    "Quot.sound",
@@ -274,7 +274,7 @@
   "provisions_not_encoded": 1262,
   "provisions_not_encodable": 0,
   "references_not_encodable": [],
-  "manifest_sha256": "75e33816a54ab9c0e2c84ce13ed0e4ecf632a13c4580c621282107edd46c6238"
+  "manifest_sha256": "f6779397306fad30ed19d441526f003283d4f32809c8ca9fbbfc0b3f8fa4c1e8"
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",
@@ -311,7 +311,7 @@
  },
  "graph": {
   "articles_with_outgoing_references": 1995,
-  "article_to_article_edges": 3995,
+  "article_to_article_edges": 3996,
   "mutual_pairs": 90,
   "mutual_pairs_sample": [
    [
@@ -2512,6 +2512,75 @@
   },
   {
    "rank": 25,
+   "id": "F-fb2d6bf121",
+   "classification": "potential_defect",
+   "rule": "repealed_target",
+   "source": {
+    "article_version": "2008-06-20",
+    "instrument": "Código do IVA - Código do Imposto sobre o Valor Acrescentado",
+    "path": "Diploma > Anexo IV > Capítulo VI > Artigo 87.º > n.º 4",
+    "provision": "pt/dec-lei/102/2008#b1/art-87/n-4",
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
+   },
+   "quote": "c) do n.º 1 do artigo 67.º",
+   "context": "4 - Se for demonstrado, sem margem para dúvidas, que foram praticadas omissões ou inexactidões no registo e na declaração a que se referem, respectivamente, as alíneas a) do n.º 2 do artigo 65.º e ⟦c) do n.º 1 do artigo 67.º⟧, procede-se à tributação do ano em causa com base nas operações que o sujeito passivo presumivelmente efectuou, sem ter em conta o disposto no n.º 1 do artigo",
+   "expected_target": {
+    "alinea": "c",
+    "artigo": "67",
+    "body": 1,
+    "instrument": "pt/dec-lei/102/2008",
+    "instrument_as_written": null,
+    "numero": "1",
+    "sub": null,
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
+   },
+   "resolution": {
+    "confidence": "high",
+    "method": "implicit_same_instrument",
+    "note": "",
+    "status": "resolved_revoked",
+    "target": "pt/dec-lei/102/2008#b1/art-67/n-1/al-c",
+    "nearest_existing_provision": {
+     "path": "Diploma > Anexo IV > Capítulo V > Secção IV > Subsecção III > Artigo 67.º > n.º 1 > alínea c)",
+     "status": "revoked"
+    }
+   },
+   "temporal": {
+    "citing_article_version": "2008-06-20",
+    "order": "target changed after the citing article was last amended",
+    "target_article_version": "2025-03-27"
+   },
+   "explanation": "Artigo 87.º, n.º 4 cites \"c) do n.º 1 do artigo 67.º\"; the provision it points at (alínea c)) is repealed.",
+   "formal": {
+    "kernel_checked": true,
+    "theorem": "PtLaw.Data.Civa.repealed_fb2d6bf121"
+   },
+   "review": null,
+   "as_published": {
+    "citing_words_found_in": {
+     "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+     "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf"
+    },
+    "later_acts_print_the_citing_numero_as": [],
+    "target": [
+     {
+      "act": "Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+      "pdf": "https://files.diariodarepublica.pt/1s/2025/03/06100/0003800062.pdf",
+      "printed_as_repealed": [
+       "c) (Revogada.)"
+      ],
+      "repeal_clauses": [
+       "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
+      ],
+      "transitional_clauses": []
+     }
+    ]
+   }
+  },
+  {
+   "rank": 26,
    "id": "F-0062c1fd4d",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2627,7 +2696,7 @@
    }
   },
   {
-   "rank": 26,
+   "rank": 27,
    "id": "F-1da97549cd",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2758,7 +2827,7 @@
    }
   },
   {
-   "rank": 27,
+   "rank": 28,
    "id": "F-30559bec94",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2838,7 +2907,7 @@
    }
   },
   {
-   "rank": 28,
+   "rank": 29,
    "id": "F-3a286b1821",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2904,7 +2973,7 @@
    }
   },
   {
-   "rank": 29,
+   "rank": 30,
    "id": "F-494664459c",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3008,7 +3077,7 @@
    }
   },
   {
-   "rank": 30,
+   "rank": 31,
    "id": "F-5694c3d251",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3139,7 +3208,7 @@
    }
   },
   {
-   "rank": 31,
+   "rank": 32,
    "id": "F-848a2a8a6b",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3260,7 +3329,7 @@
    }
   },
   {
-   "rank": 32,
+   "rank": 33,
    "id": "F-d1009dbe49",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3373,7 +3442,7 @@
    }
   },
   {
-   "rank": 33,
+   "rank": 34,
    "id": "F-ecf88700db",
    "classification": "potential_defect",
    "rule": "repealed_target",

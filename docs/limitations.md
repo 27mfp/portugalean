@@ -96,13 +96,13 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,629 candidates, 33 have the
-  project's review and 447 a contributed reading by an AI agent, 50 of them chosen by a
-  contributor as likely false alarms and so no measure of the rate. Twice, 200 were drawn
+- **Most of it was not read, and none of it by a lawyer.** Of 2,628 candidates, 33 have the
+  project's review and 483 a contributed reading by an AI agent, 89 of them chosen by two
+  contributors and so no measure of the rate. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
   uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and
-  one in two were false alarms, and the rules written since remove 44 of those 178. Among
-  the sample readings on the board, 76 of 130 missing targets are confirmed, 62 of 168
+  one in two were false alarms, and the rules written since remove 47 of those 178. Among
+  the sample readings on the board, 76 of 127 missing targets are confirmed, 62 of 168
   repealed targets and 46 of 99 targets in an act with no article in force. A confirmed
   reading says that the acts as published show what the program says, not that a lawyer
   would call it a defect.
@@ -162,8 +162,8 @@ nine codes applies there, and more:
   DRE notes as a change of the article, before the article itself went, the day is too
   late, and a rule that asks whether the cited text was still in force on some day (the
   budget, a state of emergency, a time limit) may answer yes when it was not.
-- **The cross-check found the citing words in an act as published for 2,238 candidates.**
-  For the other 391 the acts named in DRE's amendment notes do not print the sentence as the
+- **The cross-check found the citing words in an act as published for 2,231 candidates.**
+  For the other 397 the acts named in DRE's amendment notes do not print the sentence as the
   consolidated text has it; nobody looked further.
 - **The reference sample is 60.** 59 resolved references of 60 point at the provision the
   sentence means. The one that does not is a citation of an EU regulation's article read as
@@ -199,10 +199,10 @@ nine codes applies there, and more:
 - A clean Lean build of the nine codes takes about 15 seconds of wall time (67 seconds of
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
-  matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,294
-  provisions, 51,059 theorems in the published snapshot). That run used a smaller key
-  bound. It omitted 67 provisions and 133 references, including 132 candidates and
-  one resolved reference to alínea `viii)` in Portaria n.º 8/2014, art. 13.º.
+  matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,359
+  provisions, 51,143 theorems). There 43 candidates have no theorem, all of them relative
+  citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
+  has neither a target key nor a proof on the citing side.
 
 ## The tooling
 

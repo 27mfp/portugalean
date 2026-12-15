@@ -262,7 +262,7 @@ Other analyses in the report:
 - **Circular references**: strongly connected components of the article graph. Reported as
   measurements; mutual citation is ordinary drafting.
 - **References affected by amendments**: resolved references whose target article has a
-  newer wording than the citing article (1,559 in the current run). A review queue, not a
+  newer wording than the citing article (1,558 in the current run). A review queue, not a
   list of defects.
 
 ## 4. Cross-check against the acts as published
@@ -295,7 +295,7 @@ marked 9 uncertain and rejected none. The cross-check found the citing words for
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,238 of the 2,629 on the board. Nobody has read that evidence, except for three
+were found: 2,231 of the 2,628 on the board. Nobody has read that evidence, except for three
 samples, 450 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 
@@ -388,7 +388,7 @@ Not checked by Lean, and therefore trusted:
 1. a source guard: no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `opaque`,
    `implemented_by`, `extern`, `partial` or `csimp` anywhere under `verification/`;
 2. `lake build` with the pinned toolchain (`leanprover/lean4:v4.36.0`, no dependencies);
-3. `#print axioms` for all 117 theorems: only `propext`, `Classical.choice` and `Quot.sound`
+3. `#print axioms` for all 119 theorems: only `propext`, `Classical.choice` and `Quot.sound`
    may appear, which are the axioms `decide` and `omega` rely on.
 
 Data theorems are closed by `decide +kernel`, which evaluates in the kernel itself and

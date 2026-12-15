@@ -27,13 +27,13 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Instruments | 9 (Constituição, Código Civil, Código Penal, Código do Trabalho, CPC, CPP, CIRS, CIRC, CIVA) |
 | Provisions | 28,467 |
 | References extracted | 12,813 |
-| Resolved to a provision in force | 9,403 |
+| Resolved to a provision in force | 9,402 |
 | Ambiguous | 811 |
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 34 |
-| Verified structural defects | 23 |
-| Potential defects left for legal review | 11 |
+| Verified structural defects | 24 |
+| Potential defects left for legal review | 10 |
 
 All 34 candidates are listed with their evidence in
 [`reports/2026-12-10/report.md`](reports/2026-12-10/report.md). Three examples:
@@ -55,40 +55,43 @@ the project needs most. Pode escrever em português.
 
 ## Every consolidated act, not reviewed
 
-The full run predates the fix for lists of alíneas and subalíneas. The board also shows
-the new CIVA candidate from the nine codes. An AI agent read three samples of the full run.
+The same pipeline was then run on every consolidated diploma DRE lists. No person has read
+this output; an AI agent read three samples of it. It is published so that it can be checked, not as a result.
 
 | | |
 |---|---:|
 | Instruments | 6,068 |
 | Provisions | 1,094,953 |
-| References extracted | 404,730 |
-| Resolved to a provision in force | 224,914 |
-| Theorems checked by the Lean kernel | 51,059 |
-| Defect candidates | 2,629 |
-| of which the citing words were found in an act as published | 2,238 |
-| of which read by anyone | the 33 above, and 447 by AI agents |
+| References extracted | 405,000 |
+| Resolved to a provision in force | 225,204 |
+| Theorems checked by the Lean kernel | 51,143 |
+| Defect candidates | 2,628 |
+| of which the citing words were found in an act as published | 2,231 |
+| of which read by anyone | the 33 above, and 483 by AI agents |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and
 rejected 196. In the two larger samples, each 200 drawn from the whole board as it stood,
 80 and then 98 were rejected: between two candidates in five and one in two. The readings
-of the 397 that are still on the board:
+of the 394 that are still on the board:
 
 | Kind of candidate | On the board | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|---:|
-| Cites a provision that does not exist | 792 | 130 | 76 | 3 | 51 |
-| Cites a repealed provision | 1,149 | 168 | 62 | 46 | 60 |
+| Cites a provision that does not exist | 783 | 127 | 76 | 3 | 48 |
+| Cites a repealed provision | 1,157 | 168 | 62 | 46 | 60 |
 | Cites an act with no article left in force | 688 | 99 | 46 | 21 | 32 |
 
-The other 53 rejected were false alarms of kinds the program now recognises, and are no
+The other 56 rejected were false alarms of kinds the program now recognises, and are no
 longer on the board. Those that remain are mostly provisions that did their work once or
 were made for one occasion, errors of DRE's consolidated text (an act repealed as a whole
 with articles left in force, an amendment or a rectification never entered), which are not
 errors of the law, citations that another act says how to read, and sentences the program
 misreads. The reader was not a lawyer. A contributor's agent read 50 more, chosen as likely
 false alarms, and rejected them all; checked against the acts, 49 stand and one is a stale
-reference. A chosen sample says nothing about the rate, and they are not in the table.
+reference. Another contributor's agent read 46 that were not drawn by the hash: 41 are
+recorded as they came (12 confirmed, 5 uncertain, 24 rejected), four await a corrected
+reading and one has left the board. A chosen sample says nothing about the rate, and these
+are not in the table.
 
 The candidates are on the [board](https://microchipgnu.github.io/portugalean/quadro.html) and, with their evidence, in
 `reports/2026-12-10-all/report.json.gz`. A reading by a person or by an AI agent is recorded

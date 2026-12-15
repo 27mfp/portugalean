@@ -67,7 +67,7 @@ this output; an AI agent read three samples of it. It is published so that it ca
 | Theorems checked by the Lean kernel | 51,142 |
 | Defect candidates | 2,627 |
 | of which the citing words were found in an act as published | 2,230 |
-| of which read by anyone | the 34 above, and 639 by AI agents |
+| of which read by anyone | the 34 above, and 674 by AI agents |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and
@@ -93,7 +93,10 @@ recorded as they came (12 confirmed, 5 uncertain, 24 rejected), four have a seco
 another model, which changes two verdicts, and one has left the board. Three more were read
 when a parser change brought two of them to the board. The first contributor's agent then
 read 150 more in three chosen sets: 134 rejected and 16 confirmed, checked against the acts
-as published and recorded as they came. A chosen sample says nothing about
+as published and recorded as they came. The second contributor's agents, four models, read
+36 more, twelve of each kind and not drawn by the hash: 20 confirmed, 4 uncertain and 12
+rejected, checked the same way and recorded as they came. One of the 36 is a second reading
+of a candidate already read, and agrees with the first. A chosen sample says nothing about
 the rate, and these are not in the table.
 
 The candidates are on the [board](https://microchipgnu.github.io/portugalean/quadro.html) and, with their evidence, in

@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
-| Read | 34 by the project's review (the nine codes), 639 contributed readings by AI agents: 393 of the samples, 246 chosen (243 in sets chosen by two contributors, 3 read when #18 brought them to the board) |
+| Read | 34 by the project's review (the nine codes), 675 contributed readings by AI agents, of 674 candidates: 393 of the samples, 282 chosen (279 in sets chosen by two contributors, 3 read when #18 brought them to the board) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
@@ -169,6 +169,24 @@ citations in the Código das Sociedades Comerciais of art. 245.º-A of the Códi
 Mobiliários, repealed by Lei n.º 99-A/2021, as the project's readings of three sibling
 citations had found. For each of the 22 citing acts the deciding provision was read in the
 act as published; all 150 are recorded as they came.
+
+The second contributor's agents read 36 more (#24), twelve of each kind and not drawn by the
+hash. Four models took nine each (DeepSeek V4.1 Flash 1214, Muse Ember 1.1 Free, SubQ Savant
+1.4 Free, MiMo-V2.6-Flash Free): 20 confirmed, 4 uncertain, 12 rejected. The deciding
+provision of each was read in the act as published, and all 36 are recorded as they came.
+Of the confirmed, 8 cite a número, an alínea or an article that is not there, 9 a provision
+repealed by name with no word on what cites it, and 3 an act repealed as a whole. The
+rejected are in acts made for one occasion or in provisions that have done their work, or
+are sentences the program misreads: "alínea i) da alínea a) do artigo 54.º", where the
+first alínea is a subalínea (Portaria n.º 196/98, art. 55.º), and "artigo 37.º do mesmo
+estatuto", where the statute is the one the sentence has just abbreviated (Decreto-Lei
+n.º 15/2018, art. 10.º, n.º 3). Two things to know. One confirmed reading is of a slip in
+an incentive scheme that supported projects completed by 30 September 2000 (Despacho
+Normativo n.º 61-A/95, arts. 10.º and 15.º); the project has rejected a slip of that kind as
+spent (Portaria n.º 1215/2002) and confirmed another (Portaria n.º 53/2001), so the verdict
+stays as the reader gave it. And one is the second reading of a candidate (Código das
+Sociedades Comerciais, art. 451.º, n.º 5), by another contributor's model; it agrees with
+the first.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above.
@@ -281,7 +299,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 1,954 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,919 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

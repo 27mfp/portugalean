@@ -21,9 +21,10 @@ def diff(old_path: Path, new_path: Path) -> dict:
     for path in (old_path, new_path):
         if not Path(path).exists():
             raise FileNotFoundError(path)
-    conn = sqlite3.connect(f"file:{old_path}?mode=ro", uri=True)
+    # Encode literal URI characters in filenames before adding the read-only option.
+    conn = sqlite3.connect(Path(old_path).absolute().as_uri() + "?mode=ro", uri=True)
     conn.row_factory = sqlite3.Row
-    conn.execute("ATTACH DATABASE ? AS new", (f"file:{new_path}?mode=ro",))
+    conn.execute("ATTACH DATABASE ? AS new", (Path(new_path).absolute().as_uri() + "?mode=ro",))
 
     def rows(sql: str, *params) -> list[dict]:
         return [dict(row) for row in conn.execute(sql, params)]

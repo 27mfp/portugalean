@@ -67,7 +67,7 @@ this output; an AI agent read three samples of it. It is published so that it ca
 | Theorems checked by the Lean kernel | 51,059 |
 | Defect candidates | 2,629 |
 | of which the citing words were found in an act as published | 2,238 |
-| of which read by anyone | the 33 above, and 446 by AI agents |
+| of which read by anyone | the 33 above, and 447 by AI agents |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and
@@ -86,9 +86,9 @@ longer on the board. Those that remain are mostly provisions that did their work
 were made for one occasion, errors of DRE's consolidated text (an act repealed as a whole
 with articles left in force, an amendment or a rectification never entered), which are not
 errors of the law, citations that another act says how to read, and sentences the program
-misreads. The reader was not a lawyer. A contributor's agent read 49 more, chosen as likely
-false alarms, and rejected them all; a chosen sample says nothing about the rate, and they
-are not in the table.
+misreads. The reader was not a lawyer. A contributor's agent read 50 more, chosen as likely
+false alarms, and rejected them all; checked against the acts, 49 stand and one is a stale
+reference. A chosen sample says nothing about the rate, and they are not in the table.
 
 The candidates are on the [board](https://microchipgnu.github.io/portugalean/quadro.html) and, with their evidence, in
 `reports/2026-12-10-all/report.json.gz`. A reading by a person or by an AI agent is recorded

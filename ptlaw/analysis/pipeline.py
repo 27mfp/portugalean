@@ -70,6 +70,11 @@ _PINNED_WORDING = re.compile(
 # junho, [...] revogados pelo n.º 1 do artigo 130.º da Lei n.º 55-A/2010" (Lei n.º 83-C/2013,
 # art. 225.º): the sentence revives what it cites, because it is repealed.
 _REVIVES = re.compile(r"\brepristinad[oa]s?\b", re.IGNORECASE)
+# DL 54/2024, art. 27.º: "n.os 4 a 8 do artigo 5.º ..., enquanto estes
+# vigorarem por força do n.º 3 do artigo 3.º". The pronoun matters:
+# "enquanto vigorarem as tarifas reguladas" (DL 140/2006, art. 40.º)
+# limits the tariffs, not the provisions just cited.
+_KEPT_IN_FORCE = re.compile(r"\s*,\s*enquanto\s+(?:estes|esses)\s+vigorarem\s+por\s+força\s+d[oa]s?\b", re.IGNORECASE)
 # "O disposto nos artigos 3.º a 11.º entra em vigor 60 dias após a data de publicação do presente
 # diploma." (Decreto-Lei n.º 312/90, art. 14.º, with no heading): the clause did its work when
 # those articles began to apply, eleven years before they were repealed. So did "exceptuados os
@@ -775,6 +780,9 @@ def _speaks_of_the_past(ctx: ArticleContext, citation: Citation, unit: Unit | No
         return "the citation names a wording in time, not today's text"
     if _CALLED_REPEALED.search(ctx.text, max(0, citation.start - 30), citation.start):
         return "the text itself calls what it cites repealed"
+    if target.status == M.RESOLVED_REVOKED and citation.numero and len(citation.numero.items) > 1:
+        if _KEPT_IN_FORCE.match(ctx.text, citation.end):
+            return "the clause applies only while another provision keeps the cited números in force"
     lo, hi = ctx.sentence_of(citation.start, unit)
     if _REFERENCES_TO.search(ctx.text, lo, citation.start) and _READ_AS.search(ctx.text, citation.end, hi):
         return "a clause that says how references to what it cites are to be read"

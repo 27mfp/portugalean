@@ -117,10 +117,48 @@ class Citations(unittest.TestCase):
         self.assertEqual([found["alinea"][0], found["alinea"][-2], found["alinea"][-1]], ["a", "p", "q"])
         self.assertIn("j", found["alinea"])
 
+    def test_superscript_numeros_keep_their_source_offsets(self):
+        # Decreto-Lei n.º 108/2026, annex, art. 6.º and Lei n.º 41/2024, annex, art. 7.º.
+        for head in ("n.<sup>os </sup>", "n.<sup>os</sup> ", "n.<sup>os</sup><sup> </sup>"):
+            with self.subTest(head=head):
+                text = "prevista nos " + head + "2 e 3 do artigo 89.º, limitando-se"
+                (citation,) = build_citations(text, tokenize(text))
+                self.assertEqual(shape(citation), {"numero": ["2", "3"], "artigo": ["89"]})
+                self.assertEqual(text[citation.start : citation.end], head + "2 e 3 do artigo 89.º")
+                self.assertEqual([text[i.start : i.end] for i in citation.numero.items], ["2", "3"])
+
+    def test_superscript_range_ends_at_the_article(self):
+        # Decreto-Lei n.º 108/2026, annex, art. 57.º
+        text = "nos n.<sup>os </sup>1 a 3 do artigo 44.º e no artigo 45.º"
+        first, second = build_citations(text, tokenize(text))
+        self.assertEqual(shape(first), {"numero": ["1", "3"], "artigo": ["44"]})
+        self.assertEqual([i.range_role for i in first.numero.items], ["start", "end"])
+        self.assertEqual(text[second.start : second.end], "artigo 45.º")
+
+    def test_superscript_numbers_of_acts_and_tables_are_not_provisions(self):
+        # Decreto-Lei n.º 108/2026, annex, art. 49.º
+        self.assertEqual(cite("ao abrigo dos Decretos-Leis n.<sup>os </sup>289/73, de 6 de junho, e 400/84"), [])
+        self.assertEqual(cite("de acordo com os n.<sup>os </sup>3, 8 e 9 do quadro I."), [])
+
+    def test_superscript_does_not_make_another_acts_article_local(self):
+        # Decreto Regulamentar Regional n.º 26/2024/M, art. 26.º
+        text = ("São repristinados os artigos 1.º, 5.º, 6.º a 9.º, 11.º, 12.º, n.<sup>os </sup>2 a 4, "
+                "e 13.º e os anexos iv e v do Decreto Regulamentar Regional n.º 11/2022/M, de 4 de julho.")
+        citations = build_citations(text, tokenize(text))
+        self.assertIn("12", shape(citations[0])["artigo"])
+        self.assertFalse(any(c.inst is None and "13" in shape(c).get("artigo", []) for c in citations))
+
+    def test_first_number_can_have_a_plain_letter_ordinal(self):
+        for head in ("n.os ", "n.<sup>os</sup> "):
+            self.assertEqual(cite(head + "2.o e 3.o do artigo 5.º"), [{"numero": ["2", "3"], "artigo": ["5"]}])
+
     def test_number_list_stops_at_an_article(self):
         # "n.os 2 e 3, e 136.º": 136.º is an article, not a third número.
-        found = cite("o disposto nos artigos 133.º, n.os 2 e 3, e 136.º")
-        self.assertNotIn("136", [value for citation in found for value in citation.get("numero", [])])
+        for head in ("n.os ", "n.<sup>os </sup>"):
+            found = cite("o disposto nos artigos 133.º, " + head + "2 e 3, e 136.º")
+            self.assertEqual(found, [{"artigo": ["133"], "numero": ["2", "3"]}, {"artigo": ["136"]}])
+            found = cite("os artigos 120.º, " + head + "2 e 3, e 121.º-B, n.º 4")
+            self.assertEqual(found, [{"artigo": ["120"], "numero": ["2", "3"]}, {"artigo": ["121-B"], "numero": ["4"]}])
 
     def test_each_article_names_its_own_code(self):
         # Código do IVA, artigo 78.º, n.º 16

@@ -1,0 +1,20 @@
+{
+ "finding": "F-bffdd0be07",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º, n.º 1 do Decreto-Lei n.º 57-A/2024 cita o artigo 9.º («Preferências») do Decreto-Lei n.º 32-A/2023 para a manifestação de preferências na mobilidade interna. O concurso do capítulo II é o de 2024-2025 (artigo 1.º, n.º 1). O prazo até 31 de julho de 2027 respeita ao apoio do capítulo III (artigo 18.º, n.º 2). A revogação pelo artigo 28.º do Decreto-Lei n.º 209/2026 é posterior a esse concurso e o artigo 27.º, n.º 2, ressalva os procedimentos de 2026/2027 e os seus efeitos.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2024-887747449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2025-935913495",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430",
+  "https://diariodarepublica.pt/dr/detalhe/lei/38-2025-913048482",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+ ]
+}

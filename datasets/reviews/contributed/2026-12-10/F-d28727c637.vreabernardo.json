@@ -1,0 +1,16 @@
+{
+ "finding": "F-d28727c637",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 250.º, n.º 1 do Código dos Valores Mobiliários, na redação da Lei n.º 28/2017, inclui o artigo 246.º-A entre as exceções à dispensa de divulgação de informação. O artigo 21.º, alínea g), da Lei n.º 99-A/2021 revogou os artigos 243.º a 248.º-B e 249.º a 251.º-E do Código. A revogação abrange a própria disposição citante e o destino da remissão.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

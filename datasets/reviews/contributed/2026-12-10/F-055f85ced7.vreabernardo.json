@@ -1,0 +1,17 @@
+{
+ "finding": "F-055f85ced7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 15.º, n.º 3, alínea a), subalínea ii) do Decreto-Lei n.º 185/2005 cita o artigo 6.º para delimitar a exceção em matéria de importações. O artigo 131.º, n.º 1, alínea h), do Decreto-Lei n.º 148/2008 revogou expressamente os artigos 6.º e 11.º sem redirecionar as remissões. O Decreto-Lei n.º 146/2009 alterou os artigos 3.º e 4.º e aditou o artigo 6.º-A, deixando esta referência por atualizar.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2005-583786",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2009-491973"
+ ]
+}

@@ -15,7 +15,11 @@ classified:
     fine             the cited unit still holds the same text under the same number
     left_behind      the cited unit was repealed or no longer exists, or its text now
                      sits under another number (the new number is a suggestion)
-    not_checked      the citing text cannot be compared with the act (see REASONS)
+    not_checked      the citing text cannot be compared with the act, or the cited article
+                     has changed since the act (see REASONS)
+
+The verdict is about the day of the act. The database is later, so a citation of an article that
+is no longer the text the act left is not_checked (cited_changed_later), not fine or left behind.
 
 No language model is involved; the result is deterministic given the cache and the database.
 The command is ``python -m ptlaw left-behind``; its limits are in docs/limitations.md.
@@ -67,6 +71,7 @@ REASONS = {
     "relative_reference": "the citation is relative to its own unit (\"número anterior\") and moves with it",
     "citing_written_after_act": "the citing act was published on or after the day of the amending act",
     "citing_changed_later": "the citing article was changed after the amending act, or its wording is in neither version",
+    "cited_changed_later": "the cited article was changed after the amending act, so the verdict about the day of the act may no longer hold",
 }
 CLASSES = ("updated_by_act", "fine", "left_behind", "not_checked")
 
@@ -524,6 +529,18 @@ def classify_citations(db: sqlite3.Connection, act_day: str | None, results: dic
             inst_cache[iid] = db.execute("SELECT id,name,publication_date FROM instrument WHERE id = ?", (iid,)).fetchone()
         return inst_cache[iid]
 
+    later: dict[tuple, bool] = {}
+
+    def cited_changed_later(iid: str, after: Article) -> bool:
+        """The cited article in the database is not the text the act left (or is gone), by text and repeal, whitespace aside."""
+        k = (iid, after.body, after.designation)
+        if k not in later:
+            row = db.execute("SELECT text, status FROM provision WHERE instrument_id = ? AND kind = 'artigo' AND body = ? AND designation = ? ORDER BY ord",
+                             (iid, after.body, after.designation)).fetchone()
+            now = clean(row["text"]) if row else None
+            later[k] = row is None or now != clean(after.text) or (row["status"] == "revoked" or bool(_REVOKED_TEXT.fullmatch(now))) != after.revoked
+        return later[k]
+
     note_titles: dict[str, list[str]] = {}
 
     def notes(pid: str) -> list[str]:
@@ -558,7 +575,9 @@ def classify_citations(db: sqlite3.Connection, act_day: str | None, results: dic
             line_end = text.find("\n", r["end"])
             line_end = len(text) if line_end < 0 else line_end
             sentence = clean(text[line_start:line_end])
-            context = clean(text[max(line_start, r["start"] - 100):min(line_end, r["end"] + 100)])
+            # The citing words without the número's marker: the marker changes when the act only renumbers the unit.
+            lead = re.match(r"\s*(?:\d{1,3}\s*(?:\.|-|–|—)|[a-z]{1,4}\)|\d{1,3}\))\s*", text[line_start:line_end])
+            context = clean(text[max(line_start + (lead.end() if lead else 0), r["start"] - 100):min(line_end, r["end"] + 100)])
             src_inst = instrument(art_row["instrument_id"])
             cls, reason = None, None
             if RELATIVE.search(r["quote"]) and not RELATIVE_ARTICLE.search(r["quote"]):
@@ -574,7 +593,16 @@ def classify_citations(db: sqlite3.Connection, act_day: str | None, results: dic
                     ao, an = find(cres["old"]), find(cres["new"])
                     in_old = ao is not None and context in clean(ao.text)
                     in_new = an is not None and context in clean(an.text)
-                    if in_new and not in_old:
+                    place = r["source_id"].partition("/art-")[2].partition("/")[2]  # "n-15/al-a": the citing unit's key in the article
+                    unit = next((u for u in an.units if u.key == (f"/{place}" if place else "") and context in u.text), None) if in_new and (art_row["body"], an.designation) in cres["changed"] else None
+                    if unit is not None:
+                        # The act changed the citing article: the sentence is the act's own unless the unit's partner in the old
+                        # version (under the same number or another) already held these words.
+                        d = cres["changed"][(art_row["body"], an.designation)]["diff"]
+                        partner = next((d["old"][i] for i, j, _ in d["pairs"] if d["new"][j] is unit), None)
+                        if partner is None or context not in partner.text:
+                            cls = "updated_by_act"
+                    elif in_new and not in_old:
                         cls = "updated_by_act"
                     elif not in_new and not in_old:
                         cls, reason = "not_checked", "citing_changed_later"
@@ -583,6 +611,10 @@ def classify_citations(db: sqlite3.Connection, act_day: str | None, results: dic
                     cls = "updated_by_act"
                 elif art_row["version_date"] and act_day and art_row["version_date"] > act_day:
                     cls, reason = "not_checked", "citing_changed_later"
+            if cls is None and cited_changed_later(iid, art["new"]):
+                cls, reason = "not_checked", "cited_changed_later"
+            if cls == "updated_by_act":
+                verdict, moved_to = None, None  # the act wrote the sentence: what became of the old text is not the question
             if cls is None:
                 cls = "left_behind" if verdict else "fine"
             if cls == "not_checked" and verdict is None:
@@ -686,7 +718,7 @@ def check_act(
 ) -> dict:
     """The whole check. By act: its publication day and the codes it amended come from the amendment
     notes of the database; by code and two days: those. Fetches (and caches) what is missing."""
-    db = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
+    db = sqlite3.connect(Path(db_path).absolute().as_uri() + "?mode=ro", uri=True)
     db.row_factory = sqlite3.Row
     try:
         if act is not None:

@@ -37,7 +37,7 @@ CC_2192_AFTER = """1 - É nula a disposição feita por maior acompanhado a favo
 
 
 def article(designation, text):
-    return A.Article(designation, 1, f"Artigo {designation}.º", "", False, None, None, A.units_of(text), [])
+    return A.Article(designation, 1, f"Artigo {designation}.º", "", False, None, None, A.units_of(text), [], id=f"pt/dec-lei/47344/1966#b1/art-{designation}", text=text)
 
 
 def fate(before, after, key):
@@ -160,54 +160,152 @@ class Qualifier(unittest.TestCase):
         self.assertFalse(A.RELATIVE_ARTICLE.search("alíneas a) e b) do número anterior"))
 
 
-class Classification(unittest.TestCase):
-    """A database of one code and two citing articles, in memory: the citation of the moved número is
-    left behind, the one the act rewrote is not."""
-
-    def test_the_citation_the_act_did_not_rewrite_is_left_behind(self):
-        conn = sqlite3.connect(":memory:")
-        conn.row_factory = sqlite3.Row
-        conn.executescript(SCHEMA)
-        inst = "pt/dec-lei/47344/1966"
-        columns = [r[1] for r in conn.execute("PRAGMA table_info(instrument)")]
-        row = {c: None for c in columns} | {"id": inst, "slug": "cc", "name": "Código Civil", "dre_key": "1966-34509075", "principal_body": 1,
-                                             "as_of": "2026-12-10", "publication_date": "1966-11-25", "bodies": "[]", "ano": 1966,
-                                             "tipo_diploma": "x", "retrieved_at": "x", "raw_sha256": "x", "content_hash": "x", "source_url": "x", "dre_tipo": "decreto-lei"}
-        conn.execute(f"INSERT INTO instrument ({','.join(row)}) VALUES ({','.join('?' * len(row))})", list(row.values()))
-        pcols = [r[1] for r in conn.execute("PRAGMA table_info(provision)")]
-
-        def provision(pid, label, text, designation, frag):
-            r = {c: None for c in pcols} | {"id": pid, "instrument_id": inst, "kind": "artigo", "body": 1, "label": label, "designation": designation,
-                                           "text": text, "path": label, "ord": len(conn.execute("SELECT id FROM provision").fetchall()), "level": 1,
-                                           "status": "in_force", "dre_fragment_id": frag, "article_id": pid, "provenance": "dre:fragment", "structure_ok": 1,
-                                           "content_hash": "x"}
-            conn.execute(f"INSERT INTO provision ({','.join(r)}) VALUES ({','.join('?' * len(r))})", list(r.values()))
-
-        citing = "5 - O disposto no n.º 3 do artigo anterior aplica-se com as necessárias adaptações."
-        provision(f"{inst}#b1/art-1425", "Artigo 1425.º", CC_1425_AFTER, "1425", 1)
-        provision(f"{inst}#b1/art-1426", "Artigo 1426.º", citing, "1426", 2)
-        start = citing.index("n.º 3 do artigo anterior")
-        rcols = [r[1] for r in conn.execute("PRAGMA table_info(reference)")]
+def database(entry, inst, articles, refs):
+    """An in-memory database of one code: `articles` by designation as the database holds them, and `refs`, each
+    (the citing article, or "article/n-15" for a número of it, quote, designation of the cited article, número cited)."""
+    conn = sqlite3.connect(":memory:")
+    conn.row_factory = sqlite3.Row
+    conn.executescript(SCHEMA)
+    columns = [r[1] for r in conn.execute("PRAGMA table_info(instrument)")]
+    row = {c: None for c in columns} | {"id": inst, "slug": entry.slug, "name": entry.name, "dre_key": entry.key, "principal_body": 1,
+                                         "as_of": "2026-12-10", "publication_date": "1966-11-25", "bodies": "[]", "ano": 1966,
+                                         "tipo_diploma": "x", "retrieved_at": "x", "raw_sha256": "x", "content_hash": "x", "source_url": "x", "dre_tipo": "decreto-lei"}
+    conn.execute(f"INSERT INTO instrument ({','.join(row)}) VALUES ({','.join('?' * len(row))})", list(row.values()))
+    pcols = [r[1] for r in conn.execute("PRAGMA table_info(provision)")]
+    for n, (designation, text) in enumerate(articles.items()):
+        pid = f"{inst}#b1/art-{designation}"
+        r = {c: None for c in pcols} | {"id": pid, "instrument_id": inst, "kind": "artigo", "body": 1, "label": f"Artigo {designation}.º", "designation": designation,
+                                       "text": text, "path": designation, "ord": n, "level": 1, "status": "in_force", "dre_fragment_id": n + 1,
+                                       "article_id": pid, "provenance": "dre:fragment", "structure_ok": 1, "content_hash": "x"}
+        conn.execute(f"INSERT INTO provision ({','.join(r)}) VALUES ({','.join('?' * len(r))})", list(r.values()))
+    rcols = [r[1] for r in conn.execute("PRAGMA table_info(reference)")]
+    for n, (citing, quote, cited, numero) in enumerate(refs):
+        article_, _, unit = citing.partition("/")
+        text = articles[article_]
+        start = text.index(quote, text.index(unit[2:] + " - ") if unit else 0)
+        if unit:  # the citing número, as the pipeline stores it
+            r = {c: None for c in pcols} | {"id": f"{inst}#b1/art-{citing}", "instrument_id": inst, "kind": "numero", "body": 1, "label": f"n.º {unit[2:]}", "text": text,
+                                           "path": citing, "ord": 100 + n, "level": 2, "status": "in_force", "parent_id": f"{inst}#b1/art-{article_}",
+                                           "article_id": f"{inst}#b1/art-{article_}", "provenance": "derived", "structure_ok": 1, "content_hash": "x"}
+            conn.execute(f"INSERT OR IGNORE INTO provision ({','.join(r)}) VALUES ({','.join('?' * len(r))})", list(r.values()))
         ref = {c: None for c in rcols} | {
-            "uid": "u1", "source_id": f"{inst}#b1/art-1426", "source_article_id": f"{inst}#b1/art-1426", "quote": "n.º 3 do artigo anterior",
-            "start": start, "end": start + len("n.º 3 do artigo anterior"), "target_instrument": inst, "target_body": 1, "target_article": "1425",
-            "target_numero": "3", "status": "resolved", "method": "t", "source_scope": "principal", "ref_type": "relative", "confidence": "high"}
+            "uid": f"u{n}", "source_id": f"{inst}#b1/art-{citing}", "source_article_id": f"{inst}#b1/art-{article_}", "quote": quote,
+            "start": start, "end": start + len(quote), "target_instrument": inst, "target_body": 1, "target_article": cited,
+            "target_numero": numero, "status": "resolved", "method": "t", "source_scope": "principal", "ref_type": "relative", "confidence": "high"}
         ref = {k: v for k, v in ref.items() if v is not None}
         conn.execute(f"INSERT INTO reference ({','.join(ref)}) VALUES ({','.join('?' * len(ref))})", list(ref.values()))
+    return conn
 
-        a_old, a_new = article("1425", CC_1425_BEFORE), article("1425", CC_1425_AFTER)
-        a_new.id = f"{inst}#b1/art-1425"
-        a_citing = article("1426", citing)  # in both versions, unchanged: the act did not write the sentence
-        a_citing.text = citing
-        a_old.text, a_new.text = CC_1425_BEFORE, CC_1425_AFTER
-        entry = A.BY_SLUG["cc"]
-        results = {"cc": {"entry": entry, "instrument": {"principal_body": 1}, "act": "Lei n.º 29/2026", "old": {"a": a_old, "b": a_citing}, "new": {"a": a_new, "b": a_citing},
-                          "changed": {(1, "1425"): {"old": a_old, "new": a_new, "diff": A.diff_article(a_old, a_new), "other_acts": []}}}}
-        records = A.classify_citations(conn, "2026-06-23", results)["cc"]
+
+def results(entry, changes, same=None):
+    """compare_code's result for `entry`: `changes` {designation: (text before, text after)}, `same` {designation: text} unchanged."""
+    old, new, changed = {}, {}, {}
+    for designation, (before, after) in changes.items():
+        old[designation], new[designation] = article(designation, before), article(designation, after)
+        changed[(1, designation)] = {"old": old[designation], "new": new[designation], "diff": A.diff_article(old[designation], new[designation]), "other_acts": []}
+    for designation, text in (same or {}).items():
+        old[designation] = new[designation] = article(designation, text)
+    return {"entry": entry, "instrument": {"principal_body": 1}, "act": "Lei n.º 29/2026", "old": old, "new": new, "changed": changed}
+
+
+class Classification(unittest.TestCase):
+    """The citation the act did not rewrite is left behind, the one it wrote is not."""
+
+    def test_the_citation_the_act_did_not_rewrite_is_left_behind(self):
+        entry, inst = A.BY_SLUG["cc"], "pt/dec-lei/47344/1966"
+        citing = "5 - O disposto no n.º 3 do artigo anterior aplica-se com as necessárias adaptações."
+        conn = database(entry, inst, {"1425": CC_1425_AFTER, "1426": citing}, [("1426", "n.º 3 do artigo anterior", "1425", "3")])
+        self.addCleanup(conn.close)
+        # the citing article is in both versions, unchanged: the act did not write the sentence
+        records = A.classify_citations(conn, "2026-06-23", {"cc": results(entry, {"1425": (CC_1425_BEFORE, CC_1425_AFTER)}, {"1426": citing})})["cc"]
         self.assertEqual([r["class"] for r in records], ["left_behind"])
         self.assertEqual(records[0]["what_happened"], "moved")
         self.assertEqual(records[0]["suggestion"]["unit"], "n.º 4")
         self.assertEqual(records[0]["citing"]["quote"], "n.º 3 do artigo anterior")
+
+
+# Código do IRS, art. 10.º, before and after Decreto-Lei n.º 97/2026 (shortened): two números come in at 10 and 11, so the
+# old n.os 10, 11 and 12 become 13, 14 and 15 with the same words. The old n.º 12 cites the old n.os 10 and 11.
+CIRS_10_BEFORE = """10 - No caso de se verificar uma permuta de partes sociais nas condições mencionadas no n.º 5 do artigo 73.º e n.º 2 do artigo 77.º do Código do IRC, a atribuição, em resultado dessa permuta, dos títulos representativos do capital social não é considerada rendimento.
+11 - Nos casos de fusão ou cisão de sociedades a que seja aplicável o artigo 74.º do Código do IRC, não há lugar à tributação dos sócios das sociedades fundidas ou cindidas.
+12 - O disposto nos n.os 10 e 11 não prejudica a tributação dos sócios relativamente às importâncias em dinheiro que lhes sejam eventualmente atribuídas."""
+CIRS_10_NEW_NUMEROS = """10 - Os ganhos previstos no n.º 5 são igualmente excluídos de tributação, desde que verificadas, cumulativamente, as seguintes condições:
+11 - Não há lugar ao benefício referido no número anterior se o reinvestimento não for efetuado no prazo referido na alínea c)."""
+CIRS_10_AFTER = (CIRS_10_NEW_NUMEROS + "\n" + "\n".join(f"{int(l[:2]) + 3} - {l[5:]}" for l in CIRS_10_BEFORE.split("\n")))
+CITING = "O disposto nos n.os 10 e 11 não prejudica a tributação dos sócios relativamente às importâncias em dinheiro que lhes sejam eventualmente atribuídas."
+
+
+class Renumbered(unittest.TestCase):
+    """Citations inside a número the act only renumbered (12 -> 15): the marker is not part of the citing words."""
+
+    entry, inst = A.BY_SLUG["cirs"], "pt/dec-lei/442-a/1988"
+
+    def classify(self, after, refs):
+        conn = database(self.entry, self.inst, {"10": after}, refs)
+        self.addCleanup(conn.close)
+        return A.classify_citations(conn, "2026-05-20", {"cirs": results(self.entry, {"10": (CIRS_10_BEFORE, after)})})["cirs"]
+
+    def test_the_new_text_has_the_numbers_this_test_assumes(self):
+        self.assertIn(f"15 - {CITING}", CIRS_10_AFTER)
+
+    def test_a_citation_in_a_renumbered_unit_is_left_behind_with_the_new_numbers_suggested(self):
+        records = self.classify(CIRS_10_AFTER, [("10/n-15", "n.os 10 e 11", "10", "10"), ("10/n-15", "n.os 10 e 11", "10", "11")])
+        self.assertEqual([(r["class"], r["target"]["key"], r["suggestion"]["key"]) for r in records], [("left_behind", "/n-10", "/n-13"), ("left_behind", "/n-11", "/n-14")])
+
+    def test_a_citation_the_act_rewrote_in_a_renumbered_unit_is_still_updated(self):
+        # The old n.º 12 said "n.os 10 e 11"; the act wrote "n.os 13 e 14" in the unit that is now n.º 15.
+        after = CIRS_10_AFTER.replace(CITING, CITING.replace("n.os 10 e 11", "n.os 13 e 14"))
+        records = self.classify(after, [("10/n-15", "n.os 13 e 14", "10", "10")])
+        self.assertEqual([r["class"] for r in records], ["updated_by_act"])
+
+    def test_a_unit_the_act_added_is_updated_and_says_nothing_of_what_became_of_the_old_text(self):
+        # The same words in a número with no partner in the old version: the act wrote them, even if they name a moved número.
+        after = CIRS_10_AFTER + "\n18 - " + CITING
+        records = self.classify(after, [("10/n-18", "n.os 10 e 11", "10", "10")])
+        self.assertEqual([(r["class"], r["what_happened"], r["suggestion"]) for r in records], [("updated_by_act", None, None)])
+
+    def test_an_edit_elsewhere_in_the_unit_does_not_make_the_citation_the_acts(self):
+        # A sentence added at the end of the unit, further than the citing window from the citation.
+        after = CIRS_10_AFTER.replace(CITING, CITING + " Para efeitos deste número, a opção é feita na declaração anual.")
+        records = self.classify(after, [("10/n-15", "n.os 10 e 11", "10", "10")])
+        self.assertEqual([r["class"] for r in records], ["left_behind"])
+
+
+class CitedChangedLater(unittest.TestCase):
+    """The verdict is about the day of the act; the database is later."""
+
+    entry, inst = A.BY_SLUG["cc"], "pt/dec-lei/47344/1966"
+    citing = "5 - O disposto no n.º 3 do artigo anterior aplica-se com as necessárias adaptações."
+    ref = [("1426", "n.º 3 do artigo anterior", "1425", "3")]
+
+    def classify(self, cited_in_db):
+        articles = {"1426": self.citing} | ({} if cited_in_db is None else {"1425": cited_in_db})
+        conn = database(self.entry, self.inst, articles, self.ref)
+        self.addCleanup(conn.close)
+        return A.classify_citations(conn, "2026-06-23", {"cc": results(self.entry, {"1425": (CC_1425_BEFORE, CC_1425_AFTER)}, {"1426": self.citing})})["cc"]
+
+    def test_a_cited_article_that_changed_after_the_act_is_not_checked_but_keeps_what_happened(self):
+        (record,) = self.classify(CC_1425_AFTER + "\n5 - Um número escrito mais tarde.")
+        self.assertEqual((record["class"], record["reason"], record["what_happened"]), ("not_checked", "cited_changed_later", "moved"))
+
+    def test_whitespace_alone_is_not_a_change(self):
+        (record,) = self.classify(CC_1425_AFTER.replace("\n", "\n  ").replace("2 - Havendo", "2  -  Havendo"))
+        self.assertEqual(record["class"], "left_behind")
+
+    def test_a_cited_article_repealed_after_the_act_is_not_checked(self):
+        (record,) = self.classify("(Revogado.)")
+        self.assertEqual((record["class"], record["reason"]), ("not_checked", "cited_changed_later"))
+
+    def test_a_cited_article_gone_from_the_database_is_not_checked(self):
+        (record,) = self.classify(None)
+        self.assertEqual((record["class"], record["reason"]), ("not_checked", "cited_changed_later"))
+
+    def test_a_citation_already_not_checked_keeps_its_reason(self):
+        conn = database(self.entry, self.inst, {"1426": self.citing, "1425": "outro texto"}, [("1426", "n.º 3 do artigo anterior", "1425", "3")])
+        self.addCleanup(conn.close)
+        conn.execute("UPDATE instrument SET publication_date = '2026-06-23'")
+        (record,) = A.classify_citations(conn, "2026-06-23", {"cc": results(self.entry, {"1425": (CC_1425_BEFORE, CC_1425_AFTER)}, {"1426": self.citing})})["cc"]
+        self.assertEqual(record["reason"], "citing_written_after_act")
 
 
 class Committed(unittest.TestCase):

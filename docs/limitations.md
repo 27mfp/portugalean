@@ -234,6 +234,14 @@ are marked on the portal as "sugestão automática — por verificar".
   comparison is of the day before and the day of publication, and a change is attributed to the
   act by the amendment notes. Entry into force can be later; changes of other acts published
   on the same day are listed apart and not attributed.
+- **The verdict is about the day of the act.** The check compares the day before the act with
+  the day of its publication, but the citations come from a later database. A citation of an
+  article whose text or repeal status in the database differs from the act's version, or that
+  is gone, is counted as not checked (`cited_changed_later`), not as fine or left behind. A
+  citation already updated by the act, or not checked for another reason, keeps that class.
+- **The amending act is not read.** The check never opens the act itself, so a clause in it that
+  says how references to the old numbers are to be read goes unseen. Decreto-Lei n.º 97/2026,
+  art. 14.º ("Referências legais"), is an example; it covers other references only.
 - **Not covered.** Section headings (Livro, Título, Capítulo) are not compared. A citation of
   a whole article is checked only for repeal. Relative citations ("número anterior") are not
   checked, since they move with their unit.

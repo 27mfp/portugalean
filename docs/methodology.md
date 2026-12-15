@@ -292,8 +292,8 @@ A reviewer then reads that evidence and records a verdict in `datasets/reviews/<
 | `uncertain` | the structural fact holds, but the repealing act keeps the repealed rule applicable to some cases, or does not name the provision it is taken to repeal, so the reference may still be doing its job |
 | `rejected` | the finding is wrong: the sentence was misread, it cites the provision on purpose, or the consolidated text is wrong where the act as published is right |
 
-For snapshot 2026-12-10 an AI agent reviewed the 34 candidates. It confirmed 24,
-marked 10 uncertain and rejected none. The cross-check found the citing words for all
+For snapshot 2026-12-10 an AI agent reviewed the 34 candidates. It confirmed 22,
+marked 12 uncertain and rejected none. The cross-check found the citing words for all
 34 in acts as published. Each verdict in
 `scripts/make_reviews.py` has a paragraph of reasons.
 

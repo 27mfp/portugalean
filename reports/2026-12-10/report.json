@@ -31,8 +31,8 @@
    "external_reference": 253,
    "missing_source_data": 89,
    "valid_historical_reference": 86,
-   "verified_structural_defect": 24,
-   "potential_defect": 10
+   "verified_structural_defect": 22,
+   "potential_defect": 12
   },
   "data_anomalies": {
    "identifier_format": 154,
@@ -50,7 +50,7 @@
    "repealed_target": 26,
    "nonexistent_target": 8
   },
-  "verified_structural_defects": 24,
+  "verified_structural_defects": 22,
   "mechanically_verified_findings": 34,
   "resolved_references_whose_target_article_changed_after_the_citing_article": 1558,
   "resolved_references_to_a_provision_whose_repeal_is_published": 0
@@ -280,8 +280,8 @@
   "file": "datasets/reviews/2026-12-10.json",
   "findings_reviewed": 34,
   "verdicts": {
-   "uncertain": 10,
-   "confirmed": 24
+   "uncertain": 12,
+   "confirmed": 22
   },
   "reviewers": [
    "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer"
@@ -1672,87 +1672,6 @@
   },
   {
    "rank": 16,
-   "id": "F-f7d695ec87",
-   "classification": "verified_structural_defect",
-   "rule": "repealed_target",
-   "source": {
-    "article_version": "2008-06-20",
-    "instrument": "Código do IVA - Código do Imposto sobre o Valor Acrescentado",
-    "path": "Diploma > Anexo IV > Capítulo VI > Artigo 87.º > n.º 4",
-    "provision": "pt/dec-lei/102/2008#b1/art-87/n-4",
-    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
-   },
-   "quote": "alíneas a) do n.º 2 do artigo 65.º",
-   "context": "4 - Se for demonstrado, sem margem para dúvidas, que foram praticadas omissões ou inexactidões no registo e na declaração a que se referem, respectivamente, as ⟦alíneas a) do n.º 2 do artigo 65.º⟧ e c) do n.º 1 do artigo 67.º, procede-se à tributação do ano em causa com base nas operações que o sujeito passivo presumivelmente efectuou, sem ter em conta o",
-   "expected_target": {
-    "alinea": "a",
-    "artigo": "65",
-    "body": 1,
-    "instrument": "pt/dec-lei/102/2008",
-    "instrument_as_written": null,
-    "numero": "2",
-    "sub": null,
-    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
-   },
-   "resolution": {
-    "confidence": "high",
-    "method": "implicit_same_instrument",
-    "note": "alínea a) of n.º 2 not found: n.º 2 is repealed",
-    "status": "resolved_revoked",
-    "target": "pt/dec-lei/102/2008#b1/art-65/n-2",
-    "nearest_existing_provision": {
-     "path": "Diploma > Anexo IV > Capítulo V > Secção IV > Subsecção III > Artigo 65.º > n.º 2",
-     "status": "revoked"
-    }
-   },
-   "temporal": {
-    "citing_article_version": "2008-06-20",
-    "order": "target changed after the citing article was last amended",
-    "target_article_version": "2025-03-27"
-   },
-   "explanation": "Artigo 87.º, n.º 4 cites \"alíneas a) do n.º 2 do artigo 65.º\"; the provision it points at (n.º 2) is repealed (alínea a) of n.º 2 not found: n.º 2 is repealed).",
-   "formal": {
-    "kernel_checked": true,
-    "theorem": "PtLaw.Data.Civa.repealed_f7d695ec87"
-   },
-   "review": {
-    "checked_against": [
-     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
-     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
-     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548"
-    ],
-    "citing_words_found_in_an_act": true,
-    "date": "2026-12-10",
-    "finding": "F-f7d695ec87",
-    "note": "Código do IVA art. 87.º n.º 4 cites 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008. Decreto-Lei n.º 49/2025 repealed art. 65.º n.º 2 (repeal clause and '2 - (Revogado.)').",
-    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
-    "verdict": "confirmed"
-   },
-   "as_published": {
-    "citing_words_found_in": {
-     "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
-     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
-     "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf"
-    },
-    "later_acts_print_the_citing_numero_as": [],
-    "target": [
-     {
-      "act": "Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27",
-      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
-      "pdf": "https://files.diariodarepublica.pt/1s/2025/03/06100/0003800062.pdf",
-      "printed_as_repealed": [
-       "2 - (Revogado.)"
-      ],
-      "repeal_clauses": [
-       "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
-      ],
-      "transitional_clauses": []
-     }
-    ]
-   }
-  },
-  {
-   "rank": 17,
    "id": "F-ff76cf04cd",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1831,7 +1750,7 @@
    }
   },
   {
-   "rank": 18,
+   "rank": 17,
    "id": "F-0532df0083",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1918,7 +1837,7 @@
    }
   },
   {
-   "rank": 19,
+   "rank": 18,
    "id": "F-0a62535224",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -1997,7 +1916,7 @@
    }
   },
   {
-   "rank": 20,
+   "rank": 19,
    "id": "F-234249c1d0",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2086,7 +2005,7 @@
    }
   },
   {
-   "rank": 21,
+   "rank": 20,
    "id": "F-4b178a6e73",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2165,128 +2084,7 @@
    }
   },
   {
-   "rank": 22,
-   "id": "F-8904c51fbd",
-   "classification": "verified_structural_defect",
-   "rule": "repealed_target",
-   "source": {
-    "article_version": "2014-12-31",
-    "instrument": "Código do IVA - Código do Imposto sobre o Valor Acrescentado",
-    "path": "Diploma > Anexo IV > Capítulo V > Secção V > Artigo 78.º > n.º 6",
-    "provision": "pt/dec-lei/102/2008#b1/art-78/n-6",
-    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
-   },
-   "quote": "alíneas b) e c) do n.º 1 do artigo 67.º",
-   "context": "6 - A correcção de erros materiais ou de cálculo no registo a que se referem os artigos 44.º a 51.º e 65.º, nas declarações mencionadas no artigo 41.º e nas guias ou declarações mencionadas nas ⟦alíneas b) e c) do n.º 1 do artigo 67.º⟧ é facultativa quando resultar imposto a favor do sujeito passivo, mas só pode ser efectuada no prazo de dois anos, que, no caso do exercício do direito à deduç",
-   "expected_target": {
-    "alinea": "c",
-    "artigo": "67",
-    "body": 1,
-    "instrument": "pt/dec-lei/102/2008",
-    "instrument_as_written": null,
-    "numero": "1",
-    "sub": null,
-    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
-   },
-   "resolution": {
-    "confidence": "high",
-    "method": "implicit_same_instrument",
-    "note": "",
-    "status": "resolved_revoked",
-    "target": "pt/dec-lei/102/2008#b1/art-67/n-1/al-c",
-    "nearest_existing_provision": {
-     "path": "Diploma > Anexo IV > Capítulo V > Secção IV > Subsecção III > Artigo 67.º > n.º 1 > alínea c)",
-     "status": "revoked"
-    }
-   },
-   "temporal": {
-    "citing_article_version": "2014-12-31",
-    "order": "target changed after the citing article was last amended",
-    "target_article_version": "2025-03-27"
-   },
-   "explanation": "Artigo 78.º, n.º 6 cites \"alíneas b) e c) do n.º 1 do artigo 67.º\"; the provision it points at (alínea c)) is repealed.",
-   "formal": {
-    "kernel_checked": true,
-    "theorem": "PtLaw.Data.Civa.repealed_8904c51fbd"
-   },
-   "review": {
-    "checked_against": [
-     "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
-     "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
-     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548",
-     "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990",
-     "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
-     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
-     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926"
-    ],
-    "citing_words_found_in_an_act": true,
-    "date": "2026-12-10",
-    "finding": "F-8904c51fbd",
-    "note": "Código do IVA art. 78.º n.º 6 cites 'alíneas b) e c) do n.º 1 do artigo 67.º'. Printed so in the republication by Decreto-Lei n.º 102/2008; five later acts print n.º 6 as unchanged. Decreto-Lei n.º 49/2025 repealed alínea c). Alínea b) remains.",
-    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
-    "verdict": "confirmed"
-   },
-   "as_published": {
-    "citing_words_found_in": {
-     "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
-     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
-     "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf"
-    },
-    "later_acts_print_the_citing_numero_as": [
-     {
-      "act": "Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31",
-      "url": "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
-      "printed": [
-       "6 - ..."
-      ]
-     },
-     {
-      "act": "Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31",
-      "url": "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
-      "printed": [
-       "6 - ..."
-      ]
-     },
-     {
-      "act": "Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24",
-      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548",
-      "printed": [
-       "6 - ..."
-      ]
-     },
-     {
-      "act": "Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28",
-      "url": "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990",
-      "printed": [
-       "6 - ..."
-      ]
-     },
-     {
-      "act": "Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31",
-      "url": "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
-      "printed": [
-       "6 - ..."
-      ]
-     }
-    ],
-    "target": [
-     {
-      "act": "Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27",
-      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
-      "pdf": "https://files.diariodarepublica.pt/1s/2025/03/06100/0003800062.pdf",
-      "printed_as_repealed": [
-       "c) (Revogada.)"
-      ],
-      "repeal_clauses": [
-       "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
-      ],
-      "transitional_clauses": []
-     }
-    ]
-   }
-  },
-  {
-   "rank": 23,
+   "rank": 21,
    "id": "F-bf3e00b0f3",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2390,7 +2188,7 @@
    }
   },
   {
-   "rank": 24,
+   "rank": 22,
    "id": "F-e27f3b59f9",
    "classification": "verified_structural_defect",
    "rule": "repealed_target",
@@ -2511,7 +2309,88 @@
    }
   },
   {
-   "rank": 25,
+   "rank": 23,
+   "id": "F-f7d695ec87",
+   "classification": "potential_defect",
+   "rule": "repealed_target",
+   "source": {
+    "article_version": "2008-06-20",
+    "instrument": "Código do IVA - Código do Imposto sobre o Valor Acrescentado",
+    "path": "Diploma > Anexo IV > Capítulo VI > Artigo 87.º > n.º 4",
+    "provision": "pt/dec-lei/102/2008#b1/art-87/n-4",
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
+   },
+   "quote": "alíneas a) do n.º 2 do artigo 65.º",
+   "context": "4 - Se for demonstrado, sem margem para dúvidas, que foram praticadas omissões ou inexactidões no registo e na declaração a que se referem, respectivamente, as ⟦alíneas a) do n.º 2 do artigo 65.º⟧ e c) do n.º 1 do artigo 67.º, procede-se à tributação do ano em causa com base nas operações que o sujeito passivo presumivelmente efectuou, sem ter em conta o",
+   "expected_target": {
+    "alinea": "a",
+    "artigo": "65",
+    "body": 1,
+    "instrument": "pt/dec-lei/102/2008",
+    "instrument_as_written": null,
+    "numero": "2",
+    "sub": null,
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
+   },
+   "resolution": {
+    "confidence": "high",
+    "method": "implicit_same_instrument",
+    "note": "alínea a) of n.º 2 not found: n.º 2 is repealed",
+    "status": "resolved_revoked",
+    "target": "pt/dec-lei/102/2008#b1/art-65/n-2",
+    "nearest_existing_provision": {
+     "path": "Diploma > Anexo IV > Capítulo V > Secção IV > Subsecção III > Artigo 65.º > n.º 2",
+     "status": "revoked"
+    }
+   },
+   "temporal": {
+    "citing_article_version": "2008-06-20",
+    "order": "target changed after the citing article was last amended",
+    "target_article_version": "2025-03-27"
+   },
+   "explanation": "Artigo 87.º, n.º 4 cites \"alíneas a) do n.º 2 do artigo 65.º\"; the provision it points at (n.º 2) is repealed (alínea a) of n.º 2 not found: n.º 2 is repealed).",
+   "formal": {
+    "kernel_checked": true,
+    "theorem": "PtLaw.Data.Civa.repealed_f7d695ec87"
+   },
+   "review": {
+    "checked_against": [
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548"
+    ],
+    "citing_words_found_in_an_act": true,
+    "date": "2026-12-15",
+    "finding": "F-f7d695ec87",
+    "note": "Código do IVA art. 87.º n.º 4 cites 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008 and not amended since. Decreto-Lei n.º 49/2025 repealed art. 65.º n.º 2 (art. 17.º b), and '2 - (Revogado.)'). Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, the ones art. 87.º n.º 4 serves to assess. Recorded as confirmed until 2026-12-15, when the transitional rule was read with F-fb2d6bf121, the other citation of the same sentence.",
+    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
+    "verdict": "uncertain"
+   },
+   "as_published": {
+    "citing_words_found_in": {
+     "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+     "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf"
+    },
+    "later_acts_print_the_citing_numero_as": [],
+    "target": [
+     {
+      "act": "Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+      "pdf": "https://files.diariodarepublica.pt/1s/2025/03/06100/0003800062.pdf",
+      "printed_as_repealed": [
+       "2 - (Revogado.)"
+      ],
+      "repeal_clauses": [
+       "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
+      ],
+      "transitional_clauses": []
+     }
+    ]
+   }
+  },
+  {
+   "rank": 24,
    "id": "F-fb2d6bf121",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2591,7 +2470,7 @@
    }
   },
   {
-   "rank": 26,
+   "rank": 25,
    "id": "F-0062c1fd4d",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2707,7 +2586,7 @@
    }
   },
   {
-   "rank": 27,
+   "rank": 26,
    "id": "F-1da97549cd",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2838,7 +2717,7 @@
    }
   },
   {
-   "rank": 28,
+   "rank": 27,
    "id": "F-30559bec94",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2918,7 +2797,7 @@
    }
   },
   {
-   "rank": 29,
+   "rank": 28,
    "id": "F-3a286b1821",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -2984,7 +2863,7 @@
    }
   },
   {
-   "rank": 30,
+   "rank": 29,
    "id": "F-494664459c",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3088,7 +2967,7 @@
    }
   },
   {
-   "rank": 31,
+   "rank": 30,
    "id": "F-5694c3d251",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3219,7 +3098,7 @@
    }
   },
   {
-   "rank": 32,
+   "rank": 31,
    "id": "F-848a2a8a6b",
    "classification": "potential_defect",
    "rule": "repealed_target",
@@ -3333,6 +3212,127 @@
       "printed_as_repealed": [],
       "repeal_clauses": [
        "São revogados o n.º 4 do artigo 28.º-C, a alínea d) do n.º 3 do artigo 75.º e o n.º 7 do artigo 90.º do Código do IRC."
+      ],
+      "transitional_clauses": []
+     }
+    ]
+   }
+  },
+  {
+   "rank": 32,
+   "id": "F-8904c51fbd",
+   "classification": "potential_defect",
+   "rule": "repealed_target",
+   "source": {
+    "article_version": "2014-12-31",
+    "instrument": "Código do IVA - Código do Imposto sobre o Valor Acrescentado",
+    "path": "Diploma > Anexo IV > Capítulo V > Secção V > Artigo 78.º > n.º 6",
+    "provision": "pt/dec-lei/102/2008#b1/art-78/n-6",
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
+   },
+   "quote": "alíneas b) e c) do n.º 1 do artigo 67.º",
+   "context": "6 - A correcção de erros materiais ou de cálculo no registo a que se referem os artigos 44.º a 51.º e 65.º, nas declarações mencionadas no artigo 41.º e nas guias ou declarações mencionadas nas ⟦alíneas b) e c) do n.º 1 do artigo 67.º⟧ é facultativa quando resultar imposto a favor do sujeito passivo, mas só pode ser efectuada no prazo de dois anos, que, no caso do exercício do direito à deduç",
+   "expected_target": {
+    "alinea": "c",
+    "artigo": "67",
+    "body": 1,
+    "instrument": "pt/dec-lei/102/2008",
+    "instrument_as_written": null,
+    "numero": "1",
+    "sub": null,
+    "url": "https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675"
+   },
+   "resolution": {
+    "confidence": "high",
+    "method": "implicit_same_instrument",
+    "note": "",
+    "status": "resolved_revoked",
+    "target": "pt/dec-lei/102/2008#b1/art-67/n-1/al-c",
+    "nearest_existing_provision": {
+     "path": "Diploma > Anexo IV > Capítulo V > Secção IV > Subsecção III > Artigo 67.º > n.º 1 > alínea c)",
+     "status": "revoked"
+    }
+   },
+   "temporal": {
+    "citing_article_version": "2014-12-31",
+    "order": "target changed after the citing article was last amended",
+    "target_article_version": "2025-03-27"
+   },
+   "explanation": "Artigo 78.º, n.º 6 cites \"alíneas b) e c) do n.º 1 do artigo 67.º\"; the provision it points at (alínea c)) is repealed.",
+   "formal": {
+    "kernel_checked": true,
+    "theorem": "PtLaw.Data.Civa.repealed_8904c51fbd"
+   },
+   "review": {
+    "checked_against": [
+     "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+     "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548",
+     "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990",
+     "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926"
+    ],
+    "citing_words_found_in_an_act": true,
+    "date": "2026-12-15",
+    "finding": "F-8904c51fbd",
+    "note": "Código do IVA art. 78.º n.º 6 cites 'alíneas b) e c) do n.º 1 do artigo 67.º'. Printed so in the republication by Decreto-Lei n.º 102/2008; five later acts print n.º 6 as unchanged. Decreto-Lei n.º 49/2025 repealed alínea c) (art. 17.º b), and 'c) (Revogada.)'). Alínea b) remains. Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, and art. 78.º n.º 6 lets errors in their declarations be corrected for two years. Recorded as confirmed until 2026-12-15, when the transitional rule was read.",
+    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
+    "verdict": "uncertain"
+   },
+   "as_published": {
+    "citing_words_found_in": {
+     "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
+     "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+     "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf"
+    },
+    "later_acts_print_the_citing_numero_as": [
+     {
+      "act": "Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+      "printed": [
+       "6 - ..."
+      ]
+     },
+     {
+      "act": "Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+      "printed": [
+       "6 - ..."
+      ]
+     },
+     {
+      "act": "Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548",
+      "printed": [
+       "6 - ..."
+      ]
+     },
+     {
+      "act": "Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990",
+      "printed": [
+       "6 - ..."
+      ]
+     },
+     {
+      "act": "Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31",
+      "url": "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+      "printed": [
+       "6 - ..."
+      ]
+     }
+    ],
+    "target": [
+     {
+      "act": "Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27",
+      "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+      "pdf": "https://files.diariodarepublica.pt/1s/2025/03/06100/0003800062.pdf",
+      "printed_as_repealed": [
+       "c) (Revogada.)"
+      ],
+      "repeal_clauses": [
+       "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
       ],
       "transitional_clauses": []
      }

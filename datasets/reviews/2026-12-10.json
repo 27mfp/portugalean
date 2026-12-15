@@ -248,10 +248,10 @@
   },
   "8904c51fbd": {
    "finding": "F-8904c51fbd",
-   "verdict": "confirmed",
-   "note": "Código do IVA art. 78.º n.º 6 cites 'alíneas b) e c) do n.º 1 do artigo 67.º'. Printed so in the republication by Decreto-Lei n.º 102/2008; five later acts print n.º 6 as unchanged. Decreto-Lei n.º 49/2025 repealed alínea c). Alínea b) remains.",
+   "verdict": "uncertain",
+   "note": "Código do IVA art. 78.º n.º 6 cites 'alíneas b) e c) do n.º 1 do artigo 67.º'. Printed so in the republication by Decreto-Lei n.º 102/2008; five later acts print n.º 6 as unchanged. Decreto-Lei n.º 49/2025 repealed alínea c) (art. 17.º b), and 'c) (Revogada.)'). Alínea b) remains. Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, and art. 78.º n.º 6 lets errors in their declarations be corrected for two years. Recorded as confirmed until 2026-12-15, when the transitional rule was read.",
    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
     "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
@@ -436,10 +436,10 @@
   },
   "f7d695ec87": {
    "finding": "F-f7d695ec87",
-   "verdict": "confirmed",
-   "note": "Código do IVA art. 87.º n.º 4 cites 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008. Decreto-Lei n.º 49/2025 repealed art. 65.º n.º 2 (repeal clause and '2 - (Revogado.)').",
+   "verdict": "uncertain",
+   "note": "Código do IVA art. 87.º n.º 4 cites 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008 and not amended since. Decreto-Lei n.º 49/2025 repealed art. 65.º n.º 2 (art. 17.º b), and '2 - (Revogado.)'). Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, the ones art. 87.º n.º 4 serves to assess. Recorded as confirmed until 2026-12-15, when the transitional rule was read with F-fb2d6bf121, the other citation of the same sentence.",
    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",

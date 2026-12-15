@@ -32,8 +32,8 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 34 |
-| Verified structural defects | 24 |
-| Potential defects left for legal review | 10 |
+| Verified structural defects | 22 |
+| Potential defects left for legal review | 12 |
 
 All 34 candidates are listed with their evidence in
 [`reports/2026-12-10/report.md`](reports/2026-12-10/report.md). Three examples:

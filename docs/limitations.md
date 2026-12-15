@@ -80,9 +80,9 @@ What the results do not show, and what a reader should check before relying on t
 
 - **"Repealed target" is a statement about text.** Repealing acts often keep the repealed
   rule applicable to earlier facts. Where the cross-check or the reader found such a clause the verdict
-  is `uncertain` (8 findings). Where none was found, there may still be one in an act that
+  is `uncertain` (10 findings). Where none was found, there may still be one in an act that
   was not fetched.
-- **"Structural defect" is not "legal defect".** Most of the 24 are stale cross-references
+- **"Structural defect" is not "legal defect".** Most of the 22 are stale cross-references
   that any practitioner reads past. A few change what the sentence says on its face.
 - **The reviewer was an AI agent.** It read the official texts and wrote down its reasons,
   one paragraph per finding (`scripts/make_reviews.py`). No lawyer has reviewed the verdicts.

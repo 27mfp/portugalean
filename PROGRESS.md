@@ -35,16 +35,16 @@ From `reports/2026-12-10/report.json`.
 | unverifiable_structure | 1 |
 | parser_error | 0 |
 | Defect candidates | 34 |
-| verified structural defects | 24 (8 missing targets, 16 repealed targets) |
-| potential defects | 10 (8 that the repealing act keeps applicable to some cases, 2 whose repeal no act states in words) |
-| Review verdicts | 24 confirmed, 10 uncertain, 0 rejected |
+| verified structural defects | 22 (8 missing targets, 14 repealed targets) |
+| potential defects | 12 (10 that the repealing act keeps applicable to some cases, 2 whose repeal no act states in words) |
+| Review verdicts | 22 confirmed, 12 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
 | Lean | 119 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 
-From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. The 24 verified
+From `reports/2026-12-10-all/report.json.gz`, produced by `make full`. The 22 verified
 candidates are those of the nine codes.
 
 | | |
@@ -59,7 +59,7 @@ candidates are those of the nine codes.
 | resolved_revoked | 1,844 |
 | target_missing | 783 |
 | unverifiable_structure | 727 |
-| Defect candidates | 2,627 (24 verified, 2,603 potential; 2,584 with a kernel-checked theorem) |
+| Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
 | Read | 34 by the project's review (the nine codes), 486 contributed readings by AI agents: 393 of the samples, 93 of sets chosen by two contributors |
@@ -251,6 +251,12 @@ the neighbouring-reference query.
 - Lists headed by “alíneas” or “subalíneas” can give each group a different parent.
   In CIRS art. 119.º n.º 7 b) the second group cites n.º 2 b). In CIVA art. 87.º n.º 4 it
   cites art. 67.º n.º 1 c), a repealed alínea (F-fb2d6bf121, read as uncertain).
+- A verdict is changed when an act shows it wrong. Decreto-Lei n.º 49/2025, art. 18.º, n.º 2,
+  applies the new wording of arts. 65.º and 67.º of the Código do IVA to operations from
+  1 July 2025 only. The cross-check does not recognise that wording as a transitional
+  rule; it was found on reading the act for F-fb2d6bf121. Two findings recorded as
+  confirmed since 2026-12-10 rest on the same repeal and are uncertain since 2026-12-15
+  (F-f7d695ec87, F-8904c51fbd).
 
 ## Open, in order of value
 

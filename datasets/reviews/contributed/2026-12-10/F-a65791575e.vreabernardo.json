@@ -1,0 +1,19 @@
+{
+ "finding": "F-a65791575e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º, n.º 5 da Portaria n.º 278-C/2014 cita o n.º 2 do artigo 2.º do Decreto-Lei n.º 138-A/2010. Os artigos 12.º e 13.º da Portaria n.º 178-B/2016 revogaram a portaria citante com efeitos a 1 de julho de 2016. Quando o artigo 305.º, alínea h), do Decreto-Lei n.º 15/2022 revogou o diploma citado, a remissão já não estava em vigor.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-c-2014-66006094",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

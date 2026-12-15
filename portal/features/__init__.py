@@ -38,6 +38,7 @@ MODULES = [
     "contribute",  # ways for readers to send corrections and additions
     "tools",       # full-text search, citation copy, working folder, command palette
     "lawyer",      # timeline, recent changes, feeds, definitions, see also, time limits
+    "amendments",  # what an amending act did to a code, and the citations it left behind
     "site",        # home, method and API pages, review queue, check export
 ]
 

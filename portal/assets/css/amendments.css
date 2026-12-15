@@ -1,0 +1,66 @@
+/* What an amending act did to a code: the citations it left behind, then the redline of each
+   article. Every rule is scoped to .am so nothing else on the portal changes. */
+.am .summary { font: 19px/1.5 var(--serif); margin: 20px 0 6px; }
+.am .sub-summary { font-size: 13px; color: var(--muted); margin: 0 0 22px; }
+.am .imp { background: #fbf0d9; border-radius: 10px; padding: 16px 18px 6px; margin: 0 0 28px; }
+.am .imp h2 { font: 600 13px var(--sans); letter-spacing: .04em; text-transform: uppercase; color: #8a5a00; margin: 0 0 4px; }
+.am .imp .intro { font-size: 14px; margin: 0 0 10px; }
+.am .cite { background: #fff; border-radius: 8px; padding: 12px 14px; margin: 0 0 12px; }
+.am .cite .where { font-size: 13px; color: var(--muted); margin: 0 0 4px; }
+.am .cite .where a, .am .cite dd a { color: var(--link); }
+.am .cite blockquote { margin: 0 0 8px; font: 16px/1.55 var(--serif); }
+.am .cite dl { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 3px 12px; margin: 0; font-size: 14px; }
+.am .cite dt { color: var(--muted); }
+.am .cite dd { margin: 0; }
+.am .sug { font-weight: 500; }
+.am .sug small { font-weight: 400; color: var(--muted); }
+.am .chip.warn { background: #fbf0d9; color: #8a5a00; }
+.am .chip.soft { background: var(--soft); color: var(--muted); }
+.am .bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; margin: 28px 0 4px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.am .bar[hidden] { display: none; }
+.am .bar .seg { display: inline-flex; border: 1px solid #dad9d5; border-radius: 7px; overflow: hidden; }
+.am .bar button { font: 500 13px var(--sans); padding: 6px 12px; border: 0; background: #fff; color: var(--ink); cursor: pointer; min-height: 32px; }
+.am .bar button[aria-pressed=true] { background: var(--ink); color: #fff; }
+.am .bar button:focus-visible { outline: 2px solid var(--link); outline-offset: -2px; }
+.am .card { padding: 18px 0 22px; border-top: 1px solid var(--line); }
+.am .card h4 { font: 600 17px/1.35 var(--serif); margin: 0 0 2px; }
+.am .card .epi { font: 16px/1.4 var(--serif); color: #4a4944; margin: 0 0 6px; }
+.am .card .cm { font-size: 12.5px; color: var(--muted); margin: 0 0 10px; }
+.am .u { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 2px 12px; padding: 7px 0; }
+.am .u .ul { font-size: 12.5px; color: var(--muted); padding-top: 3px; }
+.am .u .ut { font: 16px/1.6 var(--serif); overflow-wrap: anywhere; }
+.am .u.removed .ut, .am .u.rev .ut { color: var(--muted); }
+.am .u .lbl2 { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; margin-top: 3px; }
+.am .u .ul .chip { white-space: normal; }
+.am .ort { color: var(--muted); opacity: .7; border-bottom: 1px dotted #aaa; cursor: help; }
+.am del { color: var(--bad); background: #fdf1f0; text-decoration: line-through; text-decoration-color: #d9928d; }
+.am ins { color: #17543f; background: transparent; text-decoration: underline; text-decoration-color: #6fb598; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.am .mv { display: inline-block; font: 500 12.5px var(--sans); padding: 1px 7px; border-radius: 4px; background: #e8f0fa; color: #1f4f87; margin-top: 2px; }
+.am .sp { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.am .sp > div { padding: 8px 10px; border-radius: 6px; background: var(--soft); font: 15px/1.55 var(--serif); }
+.am .sp .c { font: 500 11px var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: 2px; }
+.am .sp .none { color: var(--muted); font-style: italic; }
+.am details.am-same { margin: 2px 0; }
+.am details.am-same summary { cursor: pointer; font-size: 13px; color: var(--muted); padding: 5px 0 5px 116px; list-style: none; }
+.am details.am-same summary::-webkit-details-marker { display: none; }
+.am details.am-same summary::before { content: "+ "; }
+.am details.am-same[open] summary::before { content: "\2212  "; }
+.am details.am-same summary:focus-visible { outline: 2px solid var(--link); }
+.am details.am-same .u .ut { color: #4a4944; }
+.am .v-split { display: none; }
+body[data-view=split] .am .v-split { display: block; }
+body[data-view=split] .am .v-red { display: none; }
+.am .other { margin: 40px 0 0; padding: 16px 18px; background: var(--soft); border-radius: 10px; font-size: 14px; }
+.am .other h2 { font: 600 13px var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.am .other ul { margin: 6px 0 0; padding-left: 20px; }
+.am-list li { padding: 6px 0; }
+@media (max-width: 640px) {
+  .am .u { grid-template-columns: 1fr; }
+  .am .u .ul { padding-top: 0; }
+  .am .sp { grid-template-columns: 1fr; }
+  .am details.am-same summary { padding-left: 0; }
+  .am .cite dl { grid-template-columns: 1fr; }
+  .am .cite dt { margin-top: 4px; }
+  .am .summary { font-size: 17px; }
+}
+@media (prefers-contrast: more) { .am .meta, .am .u .ul, .am .card .cm { color: #4a4944; } }

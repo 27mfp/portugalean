@@ -791,6 +791,14 @@ class Snapshots(unittest.TestCase):
             self.assertEqual(result["references"]["status_changed"], [{"was": "resolved", "is": "resolved_revoked", "count": 1}])
             self.assertIn(f"F-{uid}", text(result))
             self.assertEqual(diff(paths.DB_PATH, paths.DB_PATH)["provisions"]["status_changed"], [])
+            # SQLite URI syntax must not reinterpret literal characters in either filename.
+            old_named = ws.root / "old snapshot #%.sqlite"
+            new_named = ws.root / "new snapshot %23.sqlite"
+            shutil.copy(paths.DB_PATH, old_named)
+            shutil.copy(later, new_named)
+            for old, new in ((old_named, later), (paths.DB_PATH, new_named), (old_named, new_named)):
+                with self.subTest(old=old.name, new=new.name):
+                    self.assertEqual(diff(old, new), result)
 
 
 class Schema(unittest.TestCase):

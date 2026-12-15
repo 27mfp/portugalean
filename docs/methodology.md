@@ -55,6 +55,10 @@ Rules that keep false positives out, each found by reading real cases:
   estabelecidos na alínea a), na subalínea i) da alínea b) e na alínea c) do n.º 4 do artigo
   anterior`, Portaria n.º 64/2009, art. 5.º: the first alínea is of that n.º 4 too).
 - **A shared head lowers confidence**, unless the target is missing under both readings.
+- **A local article cannot anchor a citation in a different instrument or numbering body.**
+  In Decreto-Lei n.º 157/2019, art. 10.º, “n.º 3 da Resolução do Conselho de Ministros
+  n.º 13-A/2013” stays ambiguous even though art. 10.º has a n.º 3. An article explicitly
+  shared by several números still anchors the whole list.
 - **Quoted text is not the law speaking.** Citations inside «…» (amending text quoted by an
   approving law) are `unsupported`. So is what follows an article heading printed inside an
   article, which is the new wording of another act given without quotation marks (`Artigo

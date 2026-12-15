@@ -996,6 +996,12 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
             if ctx.article_cited_before(citation, unit, wide=True) is not None:
                 target.confidence = "medium"
                 target.note = "an article is cited in the opening words of the enclosing provision; read as this article"
+
+    # DL 157/2019, art. 10.º: "n.º 3 da Resolução do Conselho de Ministros
+    # n.º 13-A/2013" cannot use the decree's own art. 10.º as its parent.
+    if (art_token is None or art_token.kind == "rel") and (not same_instrument or from_decree):
+        raise _Stop(M.AMBIGUOUS, "no article identified in the other instrument or numbering body")
+    if art_token is None:
         article_id = article["id"]
         target.ref_type = "relative"
         if target.method == "explicit":

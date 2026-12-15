@@ -49,6 +49,7 @@ from ptlaw.analysis.pipeline import (
     _relative_unit,
     extract_and_resolve,
     reference_uid,
+    resolve_citation,
 )
 from ptlaw.ingestion.dre import DreError
 from ptlaw.ingestion.export import download_snapshot, export_snapshot, import_snapshot
@@ -72,6 +73,41 @@ class Pipeline(unittest.TestCase):
     def test_relative_citation_resolves(self):
         ref = self.ws.reference("b1/art-463/n-2", "alínea e) do número anterior")
         self.assertEqual((ref["status"], ref["target_id"]), (M.RESOLVED, f"{CT}#b1/art-463/n-1/al-e"))
+
+    def test_another_instrument_cannot_borrow_the_citing_article(self):
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def targets(text):
+            article = dict(corpus.prov[f"{CT}#b1/art-285"], text=text)
+            ctx = ArticleContext(corpus, article)
+            return [r for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
+
+        # DL 157/2019, art. 10.º n.º 1. Register the cited resolution in the fixture.
+        act = "pt/resolconsmin/13-a/2013"
+        corpus.by_number[("resolconsmin", "13-a")].append({
+            "id": act, "numero": "13-A/2013", "ano": 2013, "publication_date": "2013-03-08",
+            "slug": "resolucao-conselho-ministros/2013-839652901",
+        })
+        ref, = targets("o registo das entidades inscritas como fundações no RNPC referidas no "
+                       "n.º 3 da Resolução do Conselho de Ministros n.º 13-A/2013, de 8 de março.")
+        self.assertEqual((ref.status, ref.instrument, ref.target_id), (M.AMBIGUOUS, act, None))
+
+        # CT art. 285.º has n.º 2, but no n.º 900. Neither fact tells us
+        # where to find a numbered point of a different instrument.
+        refs = targets("Nos n.os 2 e 900 da Lei n.º 41/2013, de 26 de junho.")
+        self.assertEqual([(r.status, r.instrument, r.target_id) for r in refs], [(M.AMBIGUOUS, CPC, None)] * 2)
+        for text in ("No n.º 1 do Código Civil.", "No artigo anterior da Lei n.º 41/2013.",
+                     "No n.º 3 da Lei n.º 7/2009."):  # the approving law, outside the code
+            ref, = targets(text)
+            self.assertEqual((ref.status, ref.target_id), (M.AMBIGUOUS, None), text)
+
+        # The article named at the end of a shared head anchors both números.
+        refs = targets("No n.º 1 e no n.º 2 do artigo 248.º do Código de Processo Civil.")
+        self.assertEqual([r.target_id for r in refs], [f"{CPC}#b1/art-248/n-1", f"{CPC}#b1/art-248/n-2"])
+        for text in ("No n.º 2.", "No n.º 2 do presente Código."):
+            self.assertEqual(targets(text)[0].target_id, f"{CT}#b1/art-285/n-2", text)
 
     def test_alinea_that_does_not_exist(self):
         # N.º 3 says the same words as n.º 2, but its "número anterior" has no alíneas.

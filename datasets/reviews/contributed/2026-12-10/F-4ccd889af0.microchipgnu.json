@@ -1,0 +1,20 @@
+{
+ "finding": "F-4ccd889af0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 199/96, annex, artigo 3.º, n.º 1, alínea b), as published in 1996: the margin scheme covers goods bought from another taxable person whose own sale was exempt 'ao abrigo do n.º 33 do artigo 9.º do Código do Imposto sobre o Valor Acrescentado'. That is the numbering of 1996. Decreto-Lei n.º 102/2008 renumbered the Code: the table in its anexo I maps the old '9.º, n.º 33' to '9.º, n.º 32' and the old '9.º, n.º 36' to '9.º, n.º 33', and artigo 6.º, n.º 4, says that references to the earlier wording 'consideram-se efectuadas para as disposições correspondentes resultantes da nova redacção'. The republication printed the números of artigo 9.º one too low from n.º 28 on; Declaração de Rectificação n.º 44-A/2008 corrected them, and n.º 32 reads 'As transmissões de bens afectos exclusivamente a uma actividade isenta'. The citation is therefore read as n.º 32, which the consolidated text shows in force. The n.º 33 that Lei n.º 66-B/2012, artigo 199.º, n.º 1, repealed is the former n.º 36, the farm exemption, whose anexos A and B the same article repeals in n.º 2. Decreto-Lei n.º 33/2025 amended artigo 3.º and printed '1 - [...]'. A renumbering with a clause on references, not a citation of a repealed provision; the number printed is out of date all the same.",
+ "reviewer": {
+  "github": "microchipgnu",
+  "kind": "ai_agent",
+  "model": "Claude Fable 5.2"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-1996-226202",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+  "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-a-2008-495154",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2025-912066242"
+ ]
+}

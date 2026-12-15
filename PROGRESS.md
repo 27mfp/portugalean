@@ -11,8 +11,8 @@ Last updated 2026-12-14. The repository was made public on 2026-12-10.
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
 | 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
-| 6 | Lean 4 verification | done: 27,205 provisions, 116 theorems, axiom audit clean |
-| 7 | Reports (JSON and Markdown) and manual cross-check | done: 33 of 33 candidates cross-checked, 40 resolved references sampled (and 60 of the whole corpus); for the whole corpus the evidence was gathered for every candidate and three samples, 450 in all, were read |
+| 6 | Lean 4 verification | done: 27,205 provisions, 117 theorems, axiom audit clean |
+| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, 33 reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 450 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first step exists: a second snapshot (2026-12-11) and `ptlaw diff` |
 | 9 | Tests, CI, documented commands | 67 tests; CI runs them, the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
@@ -30,17 +30,17 @@ From `reports/2026-12-10/report.json`.
 | ambiguous | 811 |
 | external_named / not_ingested / eu | 235 / 88 / 18 |
 | historical | 86 |
-| resolved_revoked | 25 |
+| resolved_revoked | 26 |
 | target_missing | 8 |
 | unverifiable_structure | 1 |
 | parser_error | 0 |
-| Defect candidates | 33 |
+| Defect candidates | 34 |
 | verified structural defects | 23 (7 missing targets, 16 repealed targets) |
-| potential defects | 10 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words, 1 not encodable in Lean) |
+| potential defects | 11 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words, 1 not encodable in Lean, 1 awaiting review) |
 | Review verdicts | 24 confirmed, 9 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
-| Lean | 116 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
+| Lean | 117 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 
@@ -233,6 +233,10 @@ the neighbouring-reference query.
   the board links to it.
 - Manifest hashes of dataset files are taken over the uncompressed content: gzip output
   differs between Python builds (found by running the tests on two versions).
+- Lists headed by “alíneas” or “subalíneas” can give each group a different parent.
+  In CIRS art. 119.º n.º 7 b) the second group cites n.º 2 b). In CIVA art. 87.º n.º 4 it
+  cites art. 67.º n.º 1 c), a repealed alínea (F-fb2d6bf121, awaiting review). The full
+  run above predates this change.
 
 ## Open, in order of value
 
@@ -243,8 +247,8 @@ the neighbouring-reference query.
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.
 4. **Measure recall** of the reference grammar on a hand-annotated sample of articles.
-5. **Resolve the alíneas of lists that follow a shared head**, references to chapters,
-   sections and annexes, and citations made from articles kept under a fragment id.
+5. **Resolve references to chapters, sections and annexes**, and citations made from
+   articles kept under a fragment id.
 6. **A snapshot every day**, compared with the one before: the rest of the monitoring design.
 7. Add a linter.
 

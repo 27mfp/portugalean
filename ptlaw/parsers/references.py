@@ -126,6 +126,14 @@ _AL = re.compile(
 _SUBVAL = r"(?:[ivxl]{1,6}|\d{1,2})\)"
 _SUB = re.compile(rf"\b(?P<head>subalíneas?)\s+(?P<list>{_SUBVAL}(?:{_LIST_SEP}{_SUBVAL})*)", re.IGNORECASE)
 
+# Between two explicit parents, the second list need not repeat "alíneas"
+# (CIVA art. 87.º n.º 4: "alíneas a) do n.º 2 do artigo 65.º e c) do n.º 1 do artigo 67.º").
+_NEXT_GROUP = r"(?:\s*,\s*(?:(?:e|ou)\s+)?|\s+(?:e|ou)\s+)"
+_CONTINUATION = {
+    "alinea": re.compile(rf"{_NEXT_GROUP}(?P<list>{_ALVAL}(?:{_LIST_SEP}{_ALVAL})*)\s+dos?\s+", re.IGNORECASE),
+    "sub": re.compile(rf"{_NEXT_GROUP}(?P<list>{_SUBVAL}(?:{_LIST_SEP}{_SUBVAL})*)\s+das?\s+", re.IGNORECASE),
+}
+
 # "artigo anterior", "números anteriores", "alínea seguinte"
 _REL_POS = re.compile(
     r"\b(?P<level>artigos?|números?|n\.\s?[ºo°]s?|alíneas?)\s+(?P<which>anterior(?:es)?|seguintes?|precedentes?|antecedentes?|subsequentes?)\b",
@@ -386,10 +394,11 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
         if _NORM_NUMBER.search(text, max(0, match.start() - 12), match.start()):
             continue
         items = _items(match.group("list"), match.start("list"), _ALVAL, lambda raw: raw[:-1].lower())
-        found.append(Token("alinea", match.start(), match.end(), items, open_ended=bool(match.group("open"))))
+        plural = match["head"].lower().endswith("s")
+        found.append(Token("alinea", match.start(), match.end(), items, plural=plural, open_ended=bool(match.group("open"))))
     for match in _SUB.finditer(text):
         items = _items(match.group("list"), match.start("list"), _SUBVAL, lambda raw: raw[:-1].lower())
-        found.append(Token("sub", match.start(), match.end(), items))
+        found.append(Token("sub", match.start(), match.end(), items, plural=match["head"].lower().endswith("s")))
 
     for match in _REL_POS.finditer(text):
         level = _level_of(match.group("level"))
@@ -450,7 +459,39 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             # "n.º 7) da alínea b)", "n.º 7 da mesma alínea": a numbered item of an
             # alínea, not a número (alíneas do not contain números).
             token.kind = "sub"
-    return accepted
+    return _continue_lists(text, accepted)
+
+
+def _continue_lists(text: str, tokens: list[Token]) -> list[Token]:
+    """Keep a plural head across successive groups, each with its own parent."""
+    out: list[Token] = []
+    head = ""
+    for token in tokens:
+        if head:
+            previous = out[-1]
+            left, right = _token_level(previous), _token_level(token)
+            match = None
+            if head == "alinea" and left in ("numero", "artigo") and right in ("numero", "artigo"):
+                match = _CONTINUATION[head].fullmatch(text, previous.end, token.start)
+            elif head == "sub" and previous.kind == "alinea" and previous.items and not previous.plural and right == "alinea":
+                # "subalíneas iii) da alínea a) e vi) da alínea b)" (Decreto Regulamentar
+                # Regional n.º 18/2015/A, art. 2.º). The first alínea token may include
+                # "vi)" because it also fits the two-letter alínea pattern.
+                match = _CONTINUATION[head].fullmatch(text, previous.items[0].end, token.start)
+                if match:
+                    previous.items = previous.items[:1]
+                    previous.end = previous.items[0].end
+            if match:
+                pattern = _ALVAL if head == "alinea" else _SUBVAL
+                items = _items(match["list"].lower(), match.start("list"), pattern, lambda raw: raw[:-1])
+                # The omitted head is still plural, including on the third group.
+                out.append(Token(head, match.start("list"), match.end("list"), items, plural=True))
+            elif right == "inst" or LEVELS[right] <= LEVELS[left] or not _glue_is_of(text[previous.end:token.start], token):
+                head = ""
+        if token.kind in _CONTINUATION and token.plural and token.items and not token.open_ended:
+            head = token.kind
+        out.append(token)
+    return out
 
 
 def _level_of(word: str) -> str:
@@ -652,6 +693,11 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
         between = _INSOFAR.sub(" ", _PART.sub(" ", text[current.end : following.start]))
         if len(between) <= 24 and _COORD.fullmatch(between):
             current.coordinated_with_next = True
+            # "alíneas a) do n.º 2 e b) do artigo seguinte" (Decreto-Lei n.º 66/2011,
+            # art. 12.º n.º 6). The parents are at different levels. The first
+            # número may be local, so do not attach it to the following article.
+            if current.alinea and current.alinea.plural and current.numero and following.alinea and not following.numero:
+                continue
             goes_higher = LEVELS.get(following.highest(), 3) > LEVELS.get(current.highest(), 3)
             anchored = any(t.kind == "rel" for t in current.tokens)
             names_more = following.inst is not None and current.inst is None and not anchored

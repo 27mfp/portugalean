@@ -65,6 +65,7 @@ import PtLaw
 #print axioms PtLaw.Data.Civa.repealed_0a62535224
 #print axioms PtLaw.Data.Civa.repealed_8904c51fbd
 #print axioms PtLaw.Data.Civa.repealed_f7d695ec87
+#print axioms PtLaw.Data.Civa.repealed_fb2d6bf121
 #print axioms PtLaw.Data.Cp.tree_wf
 #print axioms PtLaw.Data.Cp.keys_unique
 #print axioms PtLaw.Data.Cp.tree_closed

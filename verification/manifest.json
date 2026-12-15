@@ -476,6 +476,20 @@
    "reference_id": 1417,
    "theorem": "PtLaw.Data.Civa.repealed_f7d695ec87"
   },
+  "fb2d6bf121": {
+   "file": "verification/PtLaw/Data/Civa.lean",
+   "key": [
+    1,
+    67,
+    0,
+    1,
+    3,
+    0,
+    0
+   ],
+   "reference_id": 1417,
+   "theorem": "PtLaw.Data.Civa.repealed_fb2d6bf121"
+  },
   "ff76cf04cd": {
    "file": "verification/PtLaw/Data/Cirs.lean",
    "key": [
@@ -570,7 +584,7 @@
    ]
   },
   "civa": {
-   "exceptions": 4,
+   "exceptions": 5,
    "file": "verification/PtLaw/Data/Civa.lean",
    "id": "pt/dec-lei/102/2008",
    "namespace": "PtLaw.Data.Civa",
@@ -589,7 +603,8 @@
     "repealed_0532df0083",
     "repealed_0a62535224",
     "repealed_8904c51fbd",
-    "repealed_f7d695ec87"
+    "repealed_f7d695ec87",
+    "repealed_fb2d6bf121"
    ]
   },
   "cp": {

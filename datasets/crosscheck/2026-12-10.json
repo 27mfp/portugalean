@@ -2175,9 +2175,70 @@
    "Alterado pelo/a Artigo 2.º do/a [L]Lei n.º 82-C/2014  - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31[/L], em vigor a partir de 2015-01-05"
   ]
  },
+ "fb2d6bf121": {
+  "finding": "F-fb2d6bf121",
+  "rank": 25,
+  "rule": "repealed_target",
+  "explanation": "Artigo 87.º, n.º 4 cites \"c) do n.º 1 do artigo 67.º\"; the provision it points at (alínea c)) is repealed.",
+  "quote": "c) do n.º 1 do artigo 67.º",
+  "window": "na declaração a que se referem, respectivamente, as alíneas a) do n.º 2 do artigo 65.º e c) do n.º 1 do artigo 67.º, procede-se à tributação do ano em causa com base nas opera",
+  "source_article": "pt/dec-lei/102/2008#b1/art-87",
+  "citing_text": [
+   {
+    "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+    "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf",
+    "found": true,
+    "citation_alone_found": true,
+    "printings_of_article": 2,
+    "citing_numero_as_printed": [
+     "4 - Se for demonstrado, sem margem para dúvidas, que foram praticadas omissões ou inexactidões no registo e na declaração a que se referem, respectivamente, as alíneas a) do n.º 2 do artigo 65.º e c) "
+    ],
+    "contexts": [
+     "nas instalações do sujeito passivo, através de exame dos seus elementos de escrita, bem como da verificação das existências físicas do estabelecimento. 4 - Se for demonstrado, sem margem para dúvidas, que foram praticadas omissões ou inexactidões no registo e na declaração a que se referem, respectivamente, as alíneas a) do n.º 2 do artigo 65.º e c) do n.º 1 do artigo 67.º, procede-se à tributação do ano em causa com base nas operações que o sujeito passivo presumivelmente efectuou, sem ter em conta o disposto no n.º 1 do artigo 60.º 5 - Quando as l"
+    ]
+   }
+  ],
+  "target_text": [
+   {
+    "act": "Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+    "pdf": "https://files.diariodarepublica.pt/1s/2025/03/06100/0003800062.pdf",
+    "amending_article": "Artigo 4.º",
+    "blocks": [
+     "Artigo 67.º\n\n[...]\n\n1 - [...]\n\na) [...]\n\nb) Confirmar, até ao dia 20 do 2.º mês seguinte a cada trimestre do ano civil, a declaração provisória disponibilizada no Portal das Finanças tendo por base os elementos informativos relevantes de que a Autoridade Tributária e Aduaneira disponha, e efetuar o correspondente pagamento nos locais de cobrança legalmente autorizados até ao dia 25 desse mês;\n\nc) (Revogada.)\n\n2 - [...]\n\n3 - [...]\n\n4 - [...]\n\n5 - [...]\n\n6 - (Revogado.)\n\n7 - (Revogado.)"
+    ],
+    "printed_as_repealed": [
+     "c) (Revogada.)"
+    ],
+    "repeal_clauses": [
+     "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
+    ],
+    "savings_clauses": []
+   },
+   {
+    "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",
+    "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+    "pdf": "https://files.diariodarepublica.pt/1s/2008/06/11800/0354203611.pdf",
+    "amending_article": null,
+    "blocks": [
+     "Artigo 67.º\n\n1 - ...\n\na) ...\n\nb) Pagar nos locais de cobrança legalmente autorizados, por meio de guia de modelo aprovado, e até ao dia 20 do 2.º mês seguinte a cada trimestre do ano civil, o imposto que se mostre devido; nos casos em que não haja imposto a pagar, deve ser apresentada, no serviço de finanças competente e no mesmo prazo, declaração adequada;\n\nc) Apresentar, no serviço de finanças competente, em triplicado e até ao último dia do mês de Março de cada ano, uma declaração relativa às aquisições efectuadas no ano civil anterior.\n\n2 - ...\n\n3 - Sempre que tenha sido fixado definitivamente um rendimento tributável em IRS baseado em volumes de compras superiores aos limites estabelecidos no artigo 60.º, o sujeito passivo deve apresentar a declaração a que se refere o artigo 31.º no prazo de 15 dias a contar daquela fixação.\n\n4 - ...\n\n5 - Sempre que o sujeito passivo passe a efectuar operações referidas no n.º 8 do artigo 60.º, ou passe a dispor, ou esteja obrigado a dispor, de contabilidade organizada para efeitos de IRS, deve proceder à entrega da declaração a que se refere o artigo 31.º, no prazo de 15 dias, ficando enquadrado no regime normal de tributação a partir do momento em que se verifique qualquer uma daquelas situações.\n\n6 - ...\n\n7 - No caso de passagem do regime especial de tributação prevista no artigo 60.º para o regime normal, a declaração a que se refere a alínea c) do n.º 1 deve ser apresentada no prazo previsto na alínea b) do mesmo número e reporta-se à parte do período anual em que o sujeito passivo esteve enquadrado no regime especial dos pequenos retalhistas.",
+     "Artigo 67.º\n\nObrigações declarativas e de pagamento do imposto\n\n1 - Os retalhistas sujeitos ao regime especial de tributação previsto no artigo 60.º são obrigados a:\n\na) Declarar o início, a alteração e a cessação da sua actividade nos termos dos artigos 31.º, 32.º e 33.º;\n\nb) Pagar nos locais de cobrança legalmente autorizados, por meio de guia de modelo aprovado, e até ao dia 20 do 2.º mês seguinte a cada trimestre do ano civil, o imposto que se mostre devido; nos casos em que não haja imposto a pagar, deve ser apresentada, no serviço de finanças competente e no mesmo prazo, declaração adequada;\n\nc) Apresentar, no serviço de finanças competente, em triplicado e até ao último dia do mês de Março de cada ano, uma declaração relativa às aquisições efectuadas no ano civil anterior.\n\n2 - No caso de alteração dos volumes de compras que obrigue o sujeito passivo à aplicação do regime normal do imposto, a declaração de alterações a que se refere o artigo 32.º deve ser apresentada durante o mês de Janeiro do ano civil seguinte àquele a que respeitam tais volumes de compras.\n\n3 - Sempre que tenha sido fixado definitivamente um rendimento tributável em IRS baseado em volumes de compras superiores aos limites estabelecidos no artigo 60.º, o sujeito passivo deve apresentar a declaração a que se refere o artigo 32.º no prazo de 15 dias a contar daquela fixação.\n\n4 - A aplicação do regime normal produz efeitos a partir do período de imposto seguinte àquele em que se torna obrigatória a entrega da declaração de alterações a que se referem os números anteriores.\n\n5 - Sempre que o sujeito passivo passe a efectuar operações referidas no n.º 8 do artigo 60.º, ou passe a dispor, ou esteja obrigado a dispor, de contabilidade organizada para efeitos do IRS, deve proceder à entrega da declaração a que se refere o artigo 32.º, no prazo de 15 dias, ficando enquadrado no regime normal de tributação a partir do momento em que se verifique qualquer daquelas situações.\n\n6 - No caso de cessação de actividade, o pagamento do imposto ou a apresentação da declaração a que se referem as alíneas b) e c) do n.º 1 devem ser efectuados no prazo de 30 dias a contar da data da cessação.\n\n7 - No caso de passagem do regime especial de tributação prevista no artigo 60.º para o regime normal, a declaração a que se refere a alínea c) do n.º 1 deve ser apresentada no prazo previsto na alínea b) do mesmo número e reporta-se à parte do período anual em que o sujeito passivo esteve enquadrado no regime especial dos pequenos retalhistas."
+    ],
+    "printed_as_repealed": [],
+    "repeal_clauses": [],
+    "savings_clauses": []
+   }
+  ],
+  "target_article": "pt/dec-lei/102/2008#b1/art-67",
+  "target_consolidated": "1 - Os retalhistas sujeitos ao regime especial de tributação previsto no artigo 60.º são obrigados a:\na) Declarar o início, a alteração e a cessação da sua actividade nos termos dos artigos 31.º, 32.º e 33.º;\nb) Confirmar, até ao dia 20 do 2.º mês seguinte a cada trimestre do ano civil, a declaração provisória disponibilizada no Portal das Finanças tendo por base os elementos informativos relevantes de que a Autoridade Tributária e Aduaneira disponha, e efetuar o correspondente pagamento nos locais de cobrança legalmente autorizados até ao dia 25 desse mês;\nc) (Revogada.)\n2 - No caso de alteração dos volumes de compras que obrigue o sujeito passivo à aplicação do regime normal do imposto, a declaração de alterações a que se refere o artigo 32.º deve ser apresentada durante o mês de Janeiro do ano civil seguinte àquele a que respeitam tais volumes de compras.\n3 - Sempre que tenha sido fixado definitivamente um rendimento tributável em IRS baseado em volumes de compras superiores aos limites estabelecidos no artigo 60.º, o sujeito passivo deve apresentar a declaração a que se refere o artigo 32.º no prazo de 15 dias a contar daquela fixação.\n4 - A aplicação do regime normal produz efeitos a partir do período de imposto seguinte àquele em que se torna obrigatória a entrega da declaração de alterações a que se referem os números anteriores.\n5 - Sempre que o sujeito passivo passe a efectuar operações referidas no n.º 8 do artigo 60.º, ou passe a dispor, ou esteja obrigado a dispor, de contabilidade organizada para efeitos do IRS, deve proceder à entrega da declaração a que se refere o artigo 32.º, no prazo de 15 dias, ficando enquadrado no regime normal de tributação a partir do momento em que se verifique qualquer daquelas situações.\n6 - (Revogado.)\n7 - (Revogado.)",
+  "target_notes": [
+   "Alterado pelo/a Artigo 4.º do/a [L]Decreto-Lei n.º 49/2025  - Diário da República n.º 61/2025, Série I de 2025-03-27[/L], em vigor a partir de 2025-07-01"
+  ]
+ },
  "0062c1fd4d": {
   "finding": "F-0062c1fd4d",
-  "rank": 25,
+  "rank": 26,
   "rule": "repealed_target",
   "explanation": "Artigo 72.º-A, n.º 1 cites \"n.os 3, 4, 6 e 10 do artigo 72.º\"; the provision it points at (n.º 10) is repealed.",
   "quote": "n.os 3, 4, 6 e 10 do artigo 72.º",
@@ -2288,7 +2349,7 @@
  },
  "1da97549cd": {
   "finding": "F-1da97549cd",
-  "rank": 26,
+  "rank": 27,
   "rule": "repealed_target",
   "explanation": "Artigo 72.º, n.º 13 cites \"n.os 9, 10 e 12\"; the provision it points at (n.º 10) is repealed.",
   "quote": "n.os 9, 10 e 12",
@@ -2433,7 +2494,7 @@
  },
  "30559bec94": {
   "finding": "F-30559bec94",
-  "rank": 27,
+  "rank": 28,
   "rule": "repealed_target",
   "explanation": "Artigo 999.º cites \"artigos 1776.º e 1777.º do Código Civil\"; the provision it points at (Artigo 1777.º) is repealed.",
   "quote": "artigos 1776.º e 1777.º do Código Civil",
@@ -2500,7 +2561,7 @@
  },
  "3a286b1821": {
   "finding": "F-3a286b1821",
-  "rank": 28,
+  "rank": 29,
   "rule": "repealed_target",
   "explanation": "Artigo 1531.º, n.º 1 cites \"artigos 1505.º e 1506.º\"; the provision it points at (Artigo 1505.º) is repealed.",
   "quote": "artigos 1505.º e 1506.º",
@@ -2563,7 +2624,7 @@
  },
  "494664459c": {
   "finding": "F-494664459c",
-  "rank": 29,
+  "rank": 30,
   "rule": "repealed_target",
   "explanation": "Artigo 81.º, n.º 10 cites \"n.os 1 e 8\"; the provision it points at (n.º 8) is repealed.",
   "quote": "n.os 1 e 8",
@@ -2668,7 +2729,7 @@
  },
  "5694c3d251": {
   "finding": "F-5694c3d251",
-  "rank": 30,
+  "rank": 31,
   "rule": "repealed_target",
   "explanation": "Artigo 72.º, n.º 13 cites \"n.os 9, 10 e 12\"; the provision it points at (n.º 12) is repealed.",
   "quote": "n.os 9, 10 e 12",
@@ -2813,7 +2874,7 @@
  },
  "848a2a8a6b": {
   "finding": "F-848a2a8a6b",
-  "rank": 31,
+  "rank": 32,
   "rule": "repealed_target",
   "explanation": "Artigo 90.º, n.º 9 cites \"alíneas a) a d) do n.º 2\"; the provision it points at (alínea d)) is repealed.",
   "quote": "alíneas a) a d) do n.º 2",
@@ -2942,7 +3003,7 @@
  },
  "d1009dbe49": {
   "finding": "F-d1009dbe49",
-  "rank": 32,
+  "rank": 33,
   "rule": "repealed_target",
   "explanation": "Artigo 101.º-B, n.º 4 cites \"n.os 4 a 6 do artigo 81.º\"; the provision it points at (n.º 6) is repealed.",
   "quote": "n.os 4 a 6 do artigo 81.º",
@@ -3059,7 +3120,7 @@
  },
  "ecf88700db": {
   "finding": "F-ecf88700db",
-  "rank": 33,
+  "rank": 34,
   "rule": "repealed_target",
   "explanation": "Artigo 1531.º, n.º 1 cites \"artigos 1505.º e 1506.º\"; the provision it points at (Artigo 1506.º) is repealed.",
   "quote": "artigos 1505.º e 1506.º",

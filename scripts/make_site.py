@@ -152,8 +152,8 @@ def page(title: str, body: str, script: str, here: str) -> str:
 
 
 def index(nine: dict, full: dict | None, read: dict) -> str:
-    counts, everything = nine["counts"], (full or nine)["counts"]
-    board_size = everything["defect_candidates"]
+    counts = nine["counts"]
+    board_size = len((full or nine)["defects"])
     by_lawyers = sum(1 for reviews in read.values() if any(review[0] == "lawyer" for review in reviews))
     figures = [
         (counts["references"], "remissões nos nove códigos", "cross-references in the nine codes"),
@@ -411,6 +411,11 @@ def main() -> None:
     nine = json.loads((ROOT / "reports" / args.as_of / "report.json").read_text(encoding="utf-8"))
     everything = ROOT / "reports" / f"{args.as_of}-all" / "report.json.gz"
     full = json.loads(gzip.decompress(everything.read_bytes())) if everything.exists() else None
+    if full:
+        # A parser fix can uncover a candidate in the nine codes before the next
+        # full run. Keep it on the board, with its own proof and review status.
+        listed = {d["id"] for d in full["defects"]}
+        full["defects"].extend(d for d in nine["defects"] if d["id"] not in listed)
     read = verdicts(nine, args.as_of)
     lines = theorem_lines()
     proofs = {}

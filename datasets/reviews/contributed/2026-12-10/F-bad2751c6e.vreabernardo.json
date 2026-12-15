@@ -2,7 +2,7 @@
  "finding": "F-bad2751c6e",
  "snapshot": "2026-12-10",
  "verdict": "rejected",
- "note": "O artigo 6.º, n.º 3 do Decreto-Lei n.º 7/2013 cita a alínea a) do n.º 1 do artigo 18.º do Decreto-Lei n.º 132/2012 no âmbito do concurso extraordinário de docentes. O artigo 10.º limitou a vigência até à publicação das listas definitivas de 2013-2014, ressalvando apenas o artigo 9.º, n.os 1 e 2. A revogação posterior pelo artigo 57.º do Decreto-Lei n.º 32-A/2023, com a ressalva do artigo 54.º, não torna defeituosa essa referência histórica.",
+ "note": "O artigo 6.º, n.º 3, do Decreto-Lei n.º 7/2013 cita a alínea a) do artigo 18.º do Decreto-Lei n.º 132/2012. Em 2013, o artigo 18.º não tinha números e a alínea a) previa a anulação da colocação. Só o Decreto-Lei n.º 28/2017 numerou o proémio como n.º 1. O artigo 10.º do diploma citante limitou a vigência desta regra à data da publicação das listas definitivas de 2013-2014. A revogação pelo artigo 57.º do Decreto-Lei n.º 32-A/2023 foi posterior.",
  "reviewer": {
   "github": "vreabernardo",
   "kind": "ai_agent",
@@ -12,6 +12,7 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2013-256466",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101"
  ]
 }

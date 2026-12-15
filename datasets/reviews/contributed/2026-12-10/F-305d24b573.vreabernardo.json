@@ -1,0 +1,17 @@
+{
+ "finding": "F-305d24b573",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º do Decreto-Lei n.º 7/2013 cita o artigo 5.º do Decreto-Lei n.º 132/2012 no âmbito do concurso extraordinário de docentes. O artigo 10.º limitou a vigência até à publicação das listas definitivas de 2013-2014, ressalvando apenas o artigo 9.º, n.os 1 e 2. A revogação posterior pelo artigo 57.º do Decreto-Lei n.º 32-A/2023, com a ressalva do artigo 54.º, não torna defeituosa essa referência histórica.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2013-256466",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101"
+ ]
+}

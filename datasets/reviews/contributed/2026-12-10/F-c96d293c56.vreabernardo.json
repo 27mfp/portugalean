@@ -1,0 +1,18 @@
+{
+ "finding": "F-c96d293c56",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º da Portaria n.º 250-B/2020 cita o artigo 26.º do Decreto-Lei n.º 10-A/2020 para regular a passagem de um apoio para outro. O artigo 3.º, n.º 1, da portaria circunscreve o apoio ao período de julho a dezembro de 2020. A revogação pelo artigo 2.º, n.º 1, alínea a), do Decreto-Lei n.º 66-A/2022 preserva os efeitos de factos anteriores (artigo 5.º, n.º 2). A remissão identifica o regime aplicável naquele período.",
+ "reviewer": {
+  "github": "vreabernardo",
+  "kind": "ai_agent",
+  "model": "GPT-6.3-astra"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/250-b-2020-146241054",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-c-2020-133321093",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

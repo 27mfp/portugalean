@@ -1,0 +1,18 @@
+{
+ "finding": "F-c3db78d22a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Lei n.º 34/2009, artigo 54.º, as published, provides that with the penalties in Capítulo IX 'podem ser ordenadas as sanções acessórias previstas no artigo 49.º da Lei da Protecção de Dados Pessoais, aprovada pela Lei n.º 67/98' — the accessory penalties of prohibition of processing, publicity of the conviction and public warning in Lei n.º 67/98, artigo 49.º. Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 as a whole ('É revogada a Lei n.º 67/98'); its artigo 62.º, n.º 1, only keeps in force the data-protection rules of special legislation ('As normas relativas à proteção de dados pessoais previstas em legislação especial mantêm-se em vigor'), and it has no clause reading references to Lei n.º 67/98. Lei n.º 59/2019, artigo 67.º, n.º 3, does redirect such references, but only 'quando disserem respeito' to processing by competent authorities 'para efeitos de prevenção, deteção, investigação ou repressão de infrações penais ou de execução de sanções penais' (its artigos 1.º-2.º; artigo 3.º is definitions), and its artigo 68.º, n.º 2, separately leaves judicial-system data to 'o regime jurídico próprio, constante da Lei n.º 34/2009'. Artigo 54.º sits with crimes over 'qualquer dos dados previstos na presente lei', which by artigos 1.º and 3.º of Lei n.º 34/2009 includes civil and administrative court, julgados de paz and mediation data as well as criminal-inquiry data, so the redirect may save the citation for criminal-purpose cases but not for the rest: the structural fact holds, but the text allows two readings as to its reach.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

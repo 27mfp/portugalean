@@ -1,0 +1,15 @@
+{
+ "finding": "F-b513c1ad5c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 281/2000 as published has in artigo 4.º, n.º 1, the alínea a) cited by artigo 15.º: 'a) Exceda 0,20% em massa, a partir de 1 de Julho de 2000'. Artigo 15.º is an entry-into-force clause that fixes the retroactive effects of that alínea from 1 July 2000; it did its work once when the diploma entered into force in November 2000, and a later amendment of artigo 4.º (reported version 2014-11-07) does not turn this spent transitional reference into a current defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/281-2000-614348"
+ ]
+}

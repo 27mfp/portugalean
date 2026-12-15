@@ -1,0 +1,15 @@
+{
+ "finding": "F-9f6e0548d1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Despacho Normativo n.º 61-A/95, artigo 15.º, n.º 1, alínea d), as published, requires information to be supplied to 'instituições do sistema bancário referidas no n.º 4 do artigo 8.º'. Artigo 8.º ('Início do projecto') has only n.os 1-3 and names no banking institutions, whereas artigo 7.º, n.º 4, is the provision on promoters who use financing from 'instituições do sistema bancário, subscritoras de um protocolo com o IAPMEI', correctly cited that way in artigo 14.º, n.º 1, alínea b). DRE records no later act changing artigo 15.º, so the cited n.º 4 of artigo 8.º is missing in the official text.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-a-1995-392853"
+ ]
+}

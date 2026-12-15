@@ -1,0 +1,17 @@
+{
+ "finding": "F-d6c63f7bb5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 262/2007, artigo 1.º, gave Decreto-Lei n.º 184/2004, artigo 26.º, n.º 6, its wording: 'cabendo-lhe, durante o período de substituição, o adicional remuneratório a que se refere o n.º 3 do artigo 16.º'. Artigo 16.º, n.º 3, fixed the remuneration of the encarregado de coordenação do pessoal auxiliar de acção educativa (índice 228, or a 10-point adicional). Decreto-Lei n.º 121/2008, artigo 11.º and mapa viii, repealed 'artigos 8.º a 20.º ... do Decreto-Lei n.º 184/2004', and the consolidated text of 2008-07-11 marks artigo 16.º 'Revogado pelo/a MAPA VIII do/a Decreto-Lei n.º 121/2008', while artigo 26.º stays in force with the citation. Decreto-Lei n.º 121/2008 has no transitional clause keeping the revoked remuneration rule applicable.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2007-636047",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-121232fe48",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 196/2000, artigo 2.º, n.º 1, punishes 'as contra-ordenações previstas no n.º 1 do artigo 1.º da Lei n.º 12-B/2000, de 8 de Julho'. Lei n.º 12-B/2000, as published, has a single 'Artigo único': n.º 1 prohibits bullfighting with dead bulls and defines the contra-ordenação, n.º 2 authorises the Government to regulate it, and n.º 3 repeals the 1928 decree; there is no artigo 1.º. The same decree's preamble confirms it, since it was made 'Dando cumprimento ao disposto no n.º 2 do artigo único da referida lei'. The reference is therefore to a non-existent article number, the intended provision being artigo único, n.º 1.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2000-324140",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-b-2000-517242"
+ ]
+}

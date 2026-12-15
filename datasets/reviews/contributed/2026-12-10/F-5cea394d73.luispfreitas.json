@@ -1,0 +1,17 @@
+{
+ "finding": "F-5cea394d73",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 254/2017, artigo 31.º, n.º 1, sets up a temporary programme whose eixos include c) 'Apoio financeiro à criação de postos de trabalho para pessoas em situação de desemprego diretamente causada pelo incêndio' - implemented by Secção IV 'Emprego', artigo 46.º 'Medida Contrato-Emprego', where the cited alínea d) sits - and artigo 31.º, n.º 2, gives those supports only 'um período de vigência de três anos'; artigo 51.º, n.º 1, makes the portaria produce effects from 1 August 2017, so the Contrato-Emprego support expired in August 2020. Portaria n.º 207/2020 entered into force on 28 August 2020 (artigos 21.º and 23.º) and only then repealed Portaria n.º 34/2017, whose artigo 6.º, n.º 6, the citation disapplies - i.e. the citing adaptation had already lapsed before its target was repealed, and pending applications were meanwhile saved by Portaria n.º 207/2020, artigo 22.º, n.º 1 ('As candidaturas apresentadas ao abrigo ... da Portaria n.º 34/2017 ... regem-se pela mesma até ao final dos respetivos processos'). The citing provision is therefore a spent provision of an expired temporary measure, as in repo precedent F-486a6013c1, and no longer carries a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/254-2017-107995244",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/34-2017-105770337",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625"
+ ]
+}

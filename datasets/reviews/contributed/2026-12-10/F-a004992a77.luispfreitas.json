@@ -1,0 +1,16 @@
+{
+ "finding": "F-a004992a77",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "The as-published text of Decreto-Lei n.º 31/89 prints in artigo 85.º, n.º 1: 'Os combustíveis importados com isenção nos termos dos artigos 82.º a 84.º não podem ser utilizados num veículo diferente...'. Artigo 8.º of Decreto-Lei n.º 290/92 expressly repeals 'o artigo 84.º ... do Decreto-Lei n.º 31/89, de 25 de Janeiro', and artigo 12.º sets entry into force on 1 January 1993, so the last member of that range no longer exists in the official text. I found no transitional, saving or reference-redirection clause in Decreto-Lei n.º 290/92 keeping artigo 84.º applicable, and no re-enactment of its rule elsewhere in the repeal act.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-1989-610909",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-1992-621714"
+ ]
+}

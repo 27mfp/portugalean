@@ -1,0 +1,15 @@
+{
+ "finding": "F-7b0115d1e5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei Orgânica n.º 1/2011, altering Lei Orgânica n.º 4/2000, prints artigo 135.º, n.º 1 as referring to 'os elementos constantes do edital previsto no número anterior', but n.º 1 has no número anterior. The identical sentence in the same act for artigo 145.º of Lei n.º 15-A/98 and artigo 136.º of Lei Orgânica n.º 1/2001 reads 'edital previsto no artigo anterior', so this is a slip for the previous article. The referendum regime is a standing one and no later act changes the wording.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220"
+ ]
+}

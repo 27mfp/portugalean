@@ -1,0 +1,18 @@
+{
+ "finding": "F-887bced03b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 178-B/2016, artigo 5.º, n.º 1, cites 'o n.º 6 do artigo 6.º do Decreto-Lei n.º 138-A/2010'; Lei n.º 7-A/2016, artigo 199.º, had rewritten that artigo 6.º with a n.º 6 allowing the beneficiary to request a comprovativo, and Portaria n.º 45-B/2021 prints artigo 5.º, n.º 1 unchanged ('[...]'), so the citation stands as printed. Decreto-Lei n.º 15/2022, artigo 305.º, alínea h), repealed Decreto-Lei n.º 138-A/2010 as a whole, but its artigo 306.º keeps the regulation of the repealed decree-laws in force 'em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização', and it has no clause on how references to the repealed decree-law are read: the portaria stands, and its citation may either reach the replacement rules or point at nothing; uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "Muse Ember 1.1 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

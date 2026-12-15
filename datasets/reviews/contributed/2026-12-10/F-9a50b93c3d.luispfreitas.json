@@ -1,0 +1,18 @@
+{
+ "finding": "F-9a50b93c3d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 141/2015, artigo 8.º, n.º 2, cites 'alínea a) do n.º 1 do artigo 130.º da Lei n.º 62/2013', and as published in 2013 that alínea existed ('Preparar e julgar os processos relativos a causas não atribuídas a outra secção da instância central ou tribunal de competência territorial alargada'). Lei n.º 40-A/2016, artigo 2.º, rewrote artigo 130.º: n.º 1 became a single sentence ('Os juízos locais cíveis, locais criminais e de competência genérica possuem competência na respetiva área territorial...') with no alíneas, the old alínea a) content being folded into it and the other alíneas moved to n.º 2 (the republication prints 'e) [Anterior alínea f) do n.º 1]'). Lei n.º 19/2019, artigo 2.º, amended artigo 130.º again but did not restore alíneas to n.º 1. Lei n.º 40-A/2016, artigo 8.º, has a general clause that references to the first-instance structure are read as references to the corresponding designations, but no specific rule preserves the old numbering, so the cited subdivision is gone even though its content survives in n.º 1.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514",
+  "https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2019-119847701"
+ ]
+}

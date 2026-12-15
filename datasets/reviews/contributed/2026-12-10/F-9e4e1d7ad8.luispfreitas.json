@@ -1,0 +1,16 @@
+{
+ "finding": "F-9e4e1d7ad8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 148/2008, artigo 27.º, n.º 4, as published, requires the application 'previsto nos artigos 24.º ou 25.º' within fifteen days of the start of the urgent safety measures, and those are the procedures the sentence can only mean (artigo 24.º, 'Alterações do tipo i', and artigo 25.º, 'Alterações do tipo II'). Decreto-Lei n.º 314/2009, artigo 4.º, 'Norma revogatória', repeals 'os artigos 23.º, 24.º, 25.º, 70.º e 71.º e os n.os 5 do artigo 69.º, 1 do artigo 92.º e 3 do artigo 123.º do Decreto-Lei n.º 148/2008, de 29 de Julho', in force the day after publication (artigo 6.º), and its own republication of the 2008 decree in anexo ii prints articles 23.º, 24.º and 25.º as '(Revogado pelo Decreto-Lei n.º 314/2009, de 28 de Outubro.)' while reprinting article 27.º, n.º 4, with the citation unchanged. Decreto-Lei n.º 314/2009 contains no transitional clause keeping the repealed articles applicable to applications in course, so nothing in the official text keeps the cited articles alive.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106"
+ ]
+}

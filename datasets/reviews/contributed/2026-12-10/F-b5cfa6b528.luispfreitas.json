@@ -1,0 +1,16 @@
+{
+ "finding": "F-b5cfa6b528",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 41/2015, artigo 9.º, n.º 9, cites 'artigos 15.º e 16.º da Lei n.º 57/98, de 18 de agosto', a live provision on the idoneity of construction firms. Lei n.º 37/2015, artigo 46.º, n.º 1: 'É revogada a Lei n.º 57/98, de 18 de agosto, alterada pelo Decreto-Lei n.º 323/2001, de 17 de dezembro, e pelas Leis n.os 113/2009 ... e 115/2009', and its sumário states that it 'revoga a Lei n.º 57/98, de 18 de agosto'. It was published on 2015-05-05 with no entry-into-force clause, so it was in force before Lei n.º 41/2015 was published on 2015-06-03. Its only saving clause (artigo 46.º n.º 2) keeps Decreto-Lei n.º 381/98 in force, not Lei n.º 57/98.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "SubQ Savant 1.4 Free (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147"
+ ]
+}

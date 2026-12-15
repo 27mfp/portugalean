@@ -1,0 +1,18 @@
+{
+ "finding": "F-8dd717ce09",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 185/2009, artigo 3.º, introduced CSC artigo 451.º, n.º 5, with the citation to 'alíneas c), d), f), h), i) e m) do n.º 1 do artigo 245.º-A do Código dos Valores Mobiliários'; Decreto-Lei n.º 98/2015 and Decreto-Lei n.º 89/2017 reprint n.º 5 unchanged ('5 - ...' and '5 - [...]'). Lei n.º 99-A/2021, artigo 21.º, alínea g), expressly repealed 'os artigos 243.º a 248.º-B' of the CVM, including artigo 245.º-A and its n.º 1, alínea d), and the same law created artigo 29.º-H ('Relatório anual sobre governo das sociedades') without any clause redirecting references to the repealed articles; its transitional rule in artigo 19.º, n.º 1, for sociedades abertas ran only until 31 December 2022. At the 2026-12-10 snapshot the cited alínea is gone and the CSC provision still names it.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-8616f3f359",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 114/2015, as published, both repeals the target and prints the citation: its artigo 6.º revokes 'o n.º 2 do artigo 2.º ... da Lei n.º 50/2006', and its annex republication (artigo 7.º: 'É republicada, em anexo à presente lei ... a Lei n.º 50/2006 ... com a redação atual') prints artigo 2.º as '2 - (Revogado).' immediately followed by '3 - Para efeitos do número anterior, consideram-se regimes especiais os relativos à reserva agrícola nacional e aos recursos florestais, fitogenéticos, agrícolas, cinegéticos, pesqueiros e aquícolas das águas interiores'. So the in-force text of n.º 3 still points at the revoked n.º 2, and the citing provision's current version remains 2015-08-28 with no later act reprinting it. The act contains no clause redirecting such references, and its only transitional rule (artigo 5.º, 'A presente lei não prejudica o disposto nos regimes especiais quanto a contraordenações por violação de planos especiais, enquanto os planos se mantiverem vinculativos dos particulares ou até que estes regimes especiais sejam revistos') keeps the special regimes themselves alive, not the revoked paragraph. The reference is therefore dead in the official text, with no rule keeping n.º 2 applicable.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "MiMo-V2.6-Flash Free"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806"
+ ]
+}

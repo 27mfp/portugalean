@@ -1,0 +1,15 @@
+{
+ "finding": "F-66611f6bfa",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 289/2003, artigo 15.º, n.º 1, sets the ETOPS distance by reference to 'normas JAR-OPS 1245, alínea a)'. The 'alínea a)' belongs to the JAR-OPS standard named in the sentence, not to artigo 15.º of Decreto-Lei n.º 289/2003, which has no alíneas. The programme misread a reference inside an external aviation standard as a citation to a provision of this decree-law.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2003-445970"
+ ]
+}

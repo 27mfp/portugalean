@@ -1,0 +1,17 @@
+{
+ "finding": "F-1e7495d248",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 159/2019 amended and republished the Regulamento Específico do Domínio do Capital Humano (annex to Portaria n.º 60-C/2015): artigo 31.º, n.º 1, alínea j), still makes private and cooperative school owners eligible 'nas ações previstas na alínea k) do n.º 1 do artigo 30.º', while the same Portaria n.º 159/2019, artigo 4.º, alínea k), revoked alíneas b) and k) of n.º 1 and n.os 3 and 10 of artigo 30.º, and its republished artigo 30.º, n.º 1, prints 'k) (Revogada.)'. Portaria n.º 130/2021 and Portaria n.º 445-A/2023 later amended article 31.º and left alínea j) citing the revoked alínea k). No transitional rule redirects that reference.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-a-2023-808130617"
+ ]
+}

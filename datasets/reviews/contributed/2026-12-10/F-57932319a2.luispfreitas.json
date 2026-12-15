@@ -1,0 +1,15 @@
+{
+ "finding": "F-57932319a2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The sentence is not a rule of Decreto-Lei n.º 68-A/2015 itself. It is artigo 14.º, n.º 2, alínea f), of Decreto-Lei n.º 23/2010, as amended by Decreto-Lei n.º 68-A/2015 and printed again in Anexo X, expressly the 'Republicação do Decreto-Lei n.º 23/2010, de 25 de março' (artigo 41.º); the candidate is the copy in that republication. In Anexo X, artigo 2.º is '[Revogado]' and 'Calor útil' is defined in the added artigo 2.º-A, alínea a), while artigo 14.º, n.º 2, alínea f), still refers to 'artigo 2.º'. The reference left behind is one of Decreto-Lei n.º 23/2010 and belongs under that act, not under Decreto-Lei n.º 68-A/2015.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+ ]
+}

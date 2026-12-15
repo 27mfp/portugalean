@@ -1,0 +1,18 @@
+{
+ "finding": "F-b6b2f52881",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto dos Benefícios Fiscais (Decreto-Lei n.º 215/89), artigo 33.º, n.º 16 (wording printed in Lei n.º 109-B/2001), makes 'as entidades a que se refere o n.º 1' responsible for proving non-resident status ('Compete às entidades a que se refere o n.º 1 a prova...'). Lei n.º 64-B/2011, artigo 146.º, n.º 1, revoked n.os 1 to 3 of artigo 33.º (the consolidated text prints '1 - (Revogado.)'); its n.º 2 prorogated n.os 4 to 20 only for the remissão in artigo 36.º, n.º 9, and n.º 4 only redirects the remissão in artigo 36.º, n.º 1, to the historical wording. Neither preserves n.º 1 for the internal reference in n.º 16, and no later act alters the wording of n.º 16.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+  "https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+ ]
+}

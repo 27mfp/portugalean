@@ -1,0 +1,16 @@
+{
+ "finding": "F-3423f8798f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 196.º, n.º 2, makes the expenses necessary to comply with alínea v) of n.º 1 of artigo 10.º payable by whoever is designated superiorly. Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1, revoked artigo 10.º of Decreto-Lei n.º 265/72 (and articles 1.º, n.º 2, 7.º and 11.º), but n.º 2 of the same artigo 23.º keeps in force, until the regulation provided for in the diploma enters into force, all corresponding legal provisions that do not contradict it; artigo 8.º, n.º 5, of Decreto-Lei n.º 44/2002 foresees a decree regulating the organisation and competences of ports and capitanias. The acts read do not allow deciding whether that regulation entered into force and whether alínea v) survives under artigo 23.º, n.º 2; the reference may still be doing its job.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

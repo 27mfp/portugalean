@@ -1,0 +1,19 @@
+{
+ "finding": "F-18a16d0edb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 28-B/2020, still shown in force, establishes a COVID-19 sanction regime tied to declarations of alert, contingency or calamity. Its artigo 2.º, alínea c) (wording given by Decreto-Lei n.º 8-A/2021, artigo 2.º, and retained when Decreto-Lei n.º 104/2021 rewrote article 2.º with alínea c) as '...'), makes it a duty to wear masks 'nos termos do artigo 13.º-B do Decreto-Lei n.º 10-A/2020... ou do artigo 3.º da Lei n.º 62-A/2020'. Decreto-Lei n.º 26-A/2023, artigo 2.º, revoked artigo 13.º-B of Decreto-Lei n.º 10-A/2020; Lei n.º 31/2023, artigo 2.º, alínea ff), revoked Lei n.º 62-A/2020; both with express cessation of COVID-19 laws, but Lei n.º 31/2023, artigo 3.º, n.º 2, preserves future effects of facts occurred during vigência. The target is gone prospectively, but the sanction regime remains formally in force and the transitional rule keeps the old law applicable to past facts and pending cases; hence uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2021-154946851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2023-211928286",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

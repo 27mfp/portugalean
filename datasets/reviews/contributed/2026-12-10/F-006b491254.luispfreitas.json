@@ -1,0 +1,17 @@
+{
+ "finding": "F-006b491254",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 28-B/2020, still shown in force, establishes the COVID-19 sanction regime applicable to breaches of duties during declarations of alert, contingency or calamity adopted under Lei n.º 27/2006 in the epidemiological situation of COVID-19. Its artigo 1.º, n.º 2, cites artigo 2.º of Lei n.º 1-A/2020 to explain that Decreto-Lei n.º 10-A/2020 is part of that law. Lei n.º 31/2023, artigo 2.º, alínea a), revoked Lei n.º 1-A/2020 (except artigo 5.º) as part of the express cessation of COVID-19 laws, but artigo 3.º, n.º 2, preserves the production of effects in the future for facts occurred during its period of force. The target is revoked, yet the transitional clause keeps the old rule applicable to past facts and pending cases; hence uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+  "https://diariodarepublica.pt/dr/detalhe/lei/1-a-2020-130473088",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

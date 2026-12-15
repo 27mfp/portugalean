@@ -1,0 +1,17 @@
+{
+ "finding": "F-55eeaa905e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 433/99 (CPPT), artigo 33.º, n.º 1 (the former sole paragraph was made n.º 1 by Decreto-Lei n.º 238/2006), provides that concluded files are archived 'em tantos maços distintos quantos os índices especiais referidos no artigo 28.º'. Lei n.º 64-B/2011, artigo 153.º, revoked artigo 28.º of the CPPT, and its artigo 154.º makes no transition for it (only for articles 169.º and 199.º). Decreto-Lei n.º 238/2006 left the reference to artigo 28.º in artigo 33.º, n.º 1, unchanged, and no later act redirects it.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/433-1999-692261",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2006-552372",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+ ]
+}

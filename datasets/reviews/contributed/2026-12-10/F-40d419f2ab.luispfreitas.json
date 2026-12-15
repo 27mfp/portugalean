@@ -1,0 +1,16 @@
+{
+ "finding": "F-40d419f2ab",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto Legislativo Regional n.º 28/2008/M, artigo 26.º ('Situações existentes'), has two números: n.º 1 keeps titles in force; n.º 2 provides 'Sem prejuízo do disposto no número anterior, o presente regime é aplicável a todos os utilizadores...'. The as-published act clearly presents the two números, and Decreto Legislativo Regional n.º 14/2013/M replaced n.º 1 and left n.º 2 ('...') in place. The programme attached the n.º 2 sentence to n.º 1; the DRE consolidated text concatenates the two números ('...diploma.2 - Sem prejuízo...'), which appears to be the source of the misparse. Its precedent is n.º 1, which exists.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214"
+ },
+ "date": "2026-12-14",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2008-455660",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2013-260445"
+ ]
+}

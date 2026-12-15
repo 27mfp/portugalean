@@ -7,7 +7,7 @@ What the results do not show, and what a reader should check before relying on t
 - **The consolidated text has no legal value.** Decreto-Lei n.º 83/2016, art. 2.º, describes
   it as "texto consolidado, sem valor legal". It is an editorial product of INCM. An error
   in the consolidation appears here as an error in the law. The acts as published were read
-  for 33 of the 34 candidates of the nine codes and for three samples, 450 in all, of the whole
+  for the 34 candidates of the nine codes and for three samples, 450 in all, of the whole
   corpus; for the other candidates the evidence was gathered and nobody has read it.
 - **DRE has no documented API.** The pipeline uses the internal endpoints of the website
   (docs/research.md, Part 2). They can change without notice; the client then stops with an
@@ -79,9 +79,9 @@ What the results do not show, and what a reader should check before relying on t
 ## The findings
 
 - **"Repealed target" is a statement about text.** Repealing acts often keep the repealed
-  rule applicable to earlier facts. Where the cross-check found such a clause the verdict is
-  `uncertain` (7 findings). Where it found none, there may still be one in an act that was
-  not fetched.
+  rule applicable to earlier facts. Where the cross-check or the reader found such a clause the verdict
+  is `uncertain` (8 findings). Where none was found, there may still be one in an act that
+  was not fetched.
 - **"Structural defect" is not "legal defect".** Most of the 24 are stale cross-references
   that any practitioner reads past. A few change what the sentence says on its face.
 - **The reviewer was an AI agent.** It read the official texts and wrote down its reasons,
@@ -96,7 +96,7 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,628 candidates, 33 have the
+- **Most of it was not read, and none of it by a lawyer.** Of 2,628 candidates, 34 have the
   project's review and 487 a contributed reading by an AI agent, 93 of them chosen by two
   contributors and so no measure of the rate. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31

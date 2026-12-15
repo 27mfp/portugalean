@@ -12,7 +12,7 @@ Last updated 2026-12-14. The repository was made public on 2026-12-10.
 | 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
 | 6 | Lean 4 verification | done: 27,205 provisions, 119 theorems, axiom audit clean |
-| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, 33 reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 450 for review. |
+| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 450 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first step exists: a second snapshot (2026-12-11) and `ptlaw diff` |
 | 9 | Tests, CI, documented commands | 67 tests; CI runs them, the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
@@ -36,8 +36,8 @@ From `reports/2026-12-10/report.json`.
 | parser_error | 0 |
 | Defect candidates | 34 |
 | verified structural defects | 24 (8 missing targets, 16 repealed targets) |
-| potential defects | 10 (7 with a transitional clause in the repealing act, 2 whose repeal no act states in words, 1 awaiting review) |
-| Review verdicts | 24 confirmed, 9 uncertain, 0 rejected |
+| potential defects | 10 (8 that the repealing act keeps applicable to some cases, 2 whose repeal no act states in words) |
+| Review verdicts | 24 confirmed, 10 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
 | Lean | 119 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,628 (24 verified, 2,604 potential; 2,585 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,157 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,231 |
-| Read | 33 by the project's review (the nine codes), 487 contributed readings by AI agents: 394 of the samples, 93 of sets chosen by two contributors |
+| Read | 34 by the project's review (the nine codes), 487 contributed readings by AI agents: 394 of the samples, 93 of sets chosen by two contributors |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,143 theorems audited, the same three axioms |
@@ -246,14 +246,13 @@ the neighbouring-reference query.
   differs between Python builds (found by running the tests on two versions).
 - Lists headed by “alíneas” or “subalíneas” can give each group a different parent.
   In CIRS art. 119.º n.º 7 b) the second group cites n.º 2 b). In CIVA art. 87.º n.º 4 it
-  cites art. 67.º n.º 1 c), a repealed alínea (F-fb2d6bf121, awaiting review). The full
-  run above predates this change.
+  cites art. 67.º n.º 1 c), a repealed alínea (F-fb2d6bf121, read as uncertain).
 
 ## Open, in order of value
 
-1. **A lawyer reads the 33 findings.** The review file is prepared for it: one paragraph of
+1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 2,108 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 2,107 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

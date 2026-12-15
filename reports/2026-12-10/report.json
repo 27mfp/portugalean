@@ -278,9 +278,9 @@
  },
  "review": {
   "file": "datasets/reviews/2026-12-10.json",
-  "findings_reviewed": 33,
+  "findings_reviewed": 34,
   "verdicts": {
-   "uncertain": 9,
+   "uncertain": 10,
    "confirmed": 24
   },
   "reviewers": [
@@ -2555,7 +2555,18 @@
     "kernel_checked": true,
     "theorem": "PtLaw.Data.Civa.repealed_fb2d6bf121"
    },
-   "review": null,
+   "review": {
+    "checked_against": [
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902",
+     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926"
+    ],
+    "citing_words_found_in_an_act": true,
+    "date": "2026-12-15",
+    "finding": "F-fb2d6bf121",
+    "note": "Código do IVA art. 87.º n.º 4 cites 'c) do n.º 1 do artigo 67.º', after 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008 and not amended since. Decreto-Lei n.º 49/2025 repealed alínea c), the yearly declaration of purchases by retailers of the special scheme (art. 17.º b), and 'c) (Revogada.)'). Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, the ones art. 87.º n.º 4 serves to assess.",
+    "reviewer": "AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer",
+    "verdict": "uncertain"
+   },
    "as_published": {
     "citing_words_found_in": {
      "act": "Código do IVA - Código do Imposto sobre o Valor Acrescentado as published",

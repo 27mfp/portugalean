@@ -27,7 +27,7 @@ REVIEWER = "AI agent (Claude), reading the acts as published in the Diário da R
 DATE = "2026-12-10"
 
 # Verdicts reached after the first review round, with the day they were read.
-READ_ON = {"4b178a6e73": "2026-12-11"}
+READ_ON = {"4b178a6e73": "2026-12-11", "fb2d6bf121": "2026-12-15"}
 
 C, U = "confirmed", "uncertain"
 VERDICTS = {
@@ -64,6 +64,8 @@ VERDICTS = {
     "494664459c": (U, "CIRS art. 81.º n.º 10 cites n.º 8 of the same article (Lei n.º 2/2020), repealed by Lei n.º 82/2023, which prints '10 - [...]' and keeps 'os n.os 4 a 8 do artigo 81.º ... na redação anterior' applicable to taxpayers already registered as non-habitual residents."),
     "d1009dbe49": (U, "CIRS art. 101.º-B n.º 4 cites 'n.os 4 a 6 do artigo 81.º'. Lei n.º 2/2020 repealed n.º 6 and keeps arts. 22.º, 72.º and 81.º 'na redação anterior' applicable to existing non-habitual residents."),
     "30559bec94": (U, "Código de Processo Civil art. 999.º cites 'artigos 1776.º e 1777.º do Código Civil'. Printed so in Lei n.º 41/2013 and not amended since. Decreto-Lei n.º 272/2001 art. 21.º: 'São revogados: a) O artigo 1777.º do Código Civil', in force from 1 January 2002, twelve years before the code that cites it. Its art. 22.º keeps the earlier rules for cases pending on that date; whether any such case can still exist is not a question of text. DRE's state field still marks art. 1777.º as in force; its amendment note records the repeal. Art. 1776.º remains."),
+    "fb2d6bf121": (U, "Código do IVA art. 87.º n.º 4 cites 'c) do n.º 1 do artigo 67.º', after 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008 and not amended since. Decreto-Lei n.º 49/2025 repealed alínea c), the yearly declaration of purchases by retailers of the special scheme (art. 17.º b), and 'c) (Revogada.)'). Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, the ones art. 87.º n.º 4 serves to assess."),
+
     # ---- recorded by DRE as repealed by acts that do not name the provision -----------
     "3a286b1821": (U, "Código Civil art. 1531.º n.º 1 (direito de superfície) cites 'artigos 1505.º e 1506.º'. Printed so in the Código Civil of 1966 and never amended. Art. 1505.º belongs to the chapter on enfiteuse. Decreto-Lei n.º 195-A/76 (art. 1.º: 'É abolida a enfiteuse a que se acham sujeitos os prédios rústicos') and Decreto-Lei n.º 233/76 (art. 1.º: 'É extinta a enfiteuse relativa a prédios urbanos'; 'Deixa de ser admissível a enfiteuse') abolished it without naming the articles and without a repeal clause. DRE's amendment notes record the article as repealed by those acts; its state field says in force. Whether the rule on the time and place of payment still applies to the direito de superfície through this citation is a legal question."),
     "ecf88700db": (U, "Código Civil art. 1531.º n.º 1 cites 'artigos 1505.º e 1506.º'. Same situation as art. 1505.º: art. 1506.º (solidarity of several senhorios or enfiteutas) is recorded by DRE as repealed by Decreto-Lei n.º 195-A/76 and Decreto-Lei n.º 233/76, which abolish enfiteuse without naming the article."),

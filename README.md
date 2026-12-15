@@ -67,7 +67,7 @@ this output; an AI agent read three samples of it. It is published so that it ca
 | Theorems checked by the Lean kernel | 51,143 |
 | Defect candidates | 2,628 |
 | of which the citing words were found in an act as published | 2,231 |
-| of which read by anyone | the 33 above, and 487 by AI agents |
+| of which read by anyone | the 34 above, and 487 by AI agents |
 
 **Expect false alarms among them.** An AI agent read three samples drawn by hash, 450
 candidates in all, against the acts as published: it confirmed 184, found 70 uncertain and

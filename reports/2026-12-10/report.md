@@ -62,7 +62,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 
 ## Review
 
-- 33 defect candidates compared with the acts as published: 9 uncertain, 24 confirmed.
+- 34 defect candidates compared with the acts as published: 10 uncertain, 24 confirmed.
 - Reviewer: AI agent (Claude), reading the acts as published in the Diário da República; not reviewed by a lawyer.
 - Sample of resolved references read against source and target: 40 checked, 40 correct, 0 incorrect.
 - The same reading on every consolidated diploma: 60 checked, 59 correct, 1 incorrect.
@@ -369,6 +369,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **As published**: citing words found in [Código do IVA](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902).
   - Target in [Decreto-Lei n.º 49/2025](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926): prints `c) (Revogada.)`; repeal clause: "b) A alínea e) do n.º 1, a alínea d) do n.º 3 e o n.º 10 do artigo 29.º, as alíneas d) e e) do n.º 1 e os n.os 3, 4 e 5 do artigo 50.º, o n.º 2 do artigo 65.º e a alínea c) do n.º 1, n.os 6 e 7 do artigo 67.º do Código do IVA;"
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_fb2d6bf121` (kernel-checked)
+- **Review** (uncertain, 2026-12-15): Código do IVA art. 87.º n.º 4 cites 'c) do n.º 1 do artigo 67.º', after 'alíneas a) do n.º 2 do artigo 65.º'. Printed so in the republication by Decreto-Lei n.º 102/2008 and not amended since. Decreto-Lei n.º 49/2025 repealed alínea c), the yearly declaration of purchases by retailers of the special scheme (art. 17.º b), and 'c) (Revogada.)'). Its art. 18.º n.º 2 makes arts. 65.º and 67.º 'na redação conferida pelo presente decreto-lei' applicable to operations 'realizadas a partir de 1 de julho de 2025', so the earlier wording still governs the operations before that day, the ones art. 87.º n.º 4 serves to assess.
 
 ### 26. Artigo 72.º-A, n.º 1 (CIRS)
 

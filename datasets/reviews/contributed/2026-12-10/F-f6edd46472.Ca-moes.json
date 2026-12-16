@@ -1,0 +1,19 @@
+{
+ "finding": "F-f6edd46472",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 9.º do Decreto Legislativo Regional n.º 26/2001/M adotou o calendário escolar do artigo 20.º do Decreto-Lei n.º 6/2001, dos anos letivos de 2001/2002 a 2004/2005. O calendário já se esgotara antes da revogação do artigo em 2011, da repristinação pela Resolução da Assembleia da República n.º 60/2011 e da revogação do diploma pelo artigo 37.º, alínea a), do Decreto-Lei n.º 139/2012.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2001-515634",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2001-338986",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2011-280496",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/60-2011-278771",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548"
+ ]
+}

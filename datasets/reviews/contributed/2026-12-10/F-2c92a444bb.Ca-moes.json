@@ -1,0 +1,17 @@
+{
+ "finding": "F-2c92a444bb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "No Decreto-Lei n.º 211/2004, republicado no anexo II do Decreto-Lei n.º 69/2011, o artigo 57.º, n.º 1, revoga o Decreto-Lei n.º 77/99 com ressalva expressa do artigo 55.º, n.º 2. É precisamente essa norma que manda aplicar o artigo 27.º do diploma revogado até à devolução da caução, para os factos delimitados pelo n.º 3.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2011-670018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-1999-144988",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2004-480290"
+ ]
+}

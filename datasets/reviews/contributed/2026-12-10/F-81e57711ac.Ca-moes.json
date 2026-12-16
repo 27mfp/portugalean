@@ -1,0 +1,17 @@
+{
+ "finding": "F-81e57711ac",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 53.º do Decreto-Lei n.º 29/2024 revoga o Decreto-Lei n.º 145/2009, mas o artigo 52.º, n.º 6, mantém transitoriamente em vigor o artigo 66.º deste diploma. O proémio do artigo 66.º, n.º 1, identifica as atividades abrangidas por remissão para o artigo 30.º, n.º 1. Essa delimitação pode subsistir mesmo sem o dever autónomo de notificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+ ]
+}

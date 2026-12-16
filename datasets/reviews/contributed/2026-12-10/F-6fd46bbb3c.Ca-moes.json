@@ -1,0 +1,15 @@
+{
+ "finding": "F-6fd46bbb3c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 124.º-A, n.º 1, do Código do IRS, na redação do artigo 3.º da Lei n.º 26/2026, remete para os n.os 1 a 8 do artigo 6.º-D do Decreto-Lei n.º 61/2013. O artigo 11.º da mesma lei adita o artigo 6.º-D, cujo n.º 1 obriga os prestadores abrangidos a cumprir os deveres de comunicação e diligência previstos no anexo III.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702"
+ ]
+}

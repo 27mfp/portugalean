@@ -1,0 +1,17 @@
+{
+ "finding": "F-c4f7feae7a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 86.º, n.º 3, da Lei n.º 66-B/2007 ressalvava o regime transitório que o artigo 80.º, n.º 1, limitava aos três anos civis seguintes à entrada em vigor. O artigo 34.º da Lei n.º 55-A/2010 substituiu esse regime para os desempenhos desde 2011. A revogação do artigo 80.º pelo artigo 7.º, alínea b), do Decreto-Lei n.º 12/2024 é posterior ao período em causa.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-ee4ee89051",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, n.º 4, do Decreto-Lei n.º 180/2009 inclui na remissão a alínea e) do n.º 1 do artigo 15.º. O n.º 1 institui a rede sem enumerar alíneas. A alínea e), sobre chamada de serviços de dados geográficos, consta do n.º 2. A republicação no anexo II do Decreto-Lei n.º 29/2017 mantém a remissão para o n.º 1.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268"
+ ]
+}

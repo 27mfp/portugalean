@@ -1,0 +1,17 @@
+{
+ "finding": "F-bf40e6e00f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 53.º do Decreto-Lei n.º 29/2024 revoga o Decreto-Lei n.º 145/2009, mas o artigo 52.º, n.º 6, mantém transitoriamente em vigor o artigo 66.º deste diploma. O artigo 66.º, n.º 1, alínea c), abrange os artigos 36.º a 41.º. O artigo 52.º, n.º 2, alínea b), ressalva ainda a alínea b) do n.º 1 do artigo 41.º para o distribuidor. O alcance da remissão para o restante artigo 41.º é incerto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+ ]
+}

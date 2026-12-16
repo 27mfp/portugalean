@@ -1,0 +1,17 @@
+{
+ "finding": "F-b105f0879d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 34.º, n.º 9, da Lei n.º 43/2004 preserva o estatuto remuneratório do pessoal ao serviço da CNPD à entrada em vigor da lei cujas comissões, requisições ou destacamentos fossem mantidos. A referência ao artigo 26.º, n.º 3, da Lei n.º 67/98 identifica os beneficiários em 2004. A Lei n.º 58/2019 revoga a lei de 1998 no artigo 66.º, n.º 1, e republica a remissão no anexo previsto no artigo 67.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-952c430ccb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º do Decreto-Lei n.º 66/2019 dá ao artigo 91.º, n.º 2, do RJUE a remissão para os artigos 107.º, 108.º e 108.º-B. O artigo 3.º do mesmo diploma adita ao RJUE o artigo 108.º-B, sobre arrendamento forçado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421"
+ ]
+}

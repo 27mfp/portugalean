@@ -1,0 +1,15 @@
+{
+ "finding": "F-97cc1bd8f0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A remissão do artigo 124.º-A, n.º 1, do Código do IRS, na redação do artigo 3.º da Lei n.º 26/2026, termina no n.º 8 do artigo 6.º-D do Decreto-Lei n.º 61/2013. O artigo 11.º da mesma lei adita o artigo 6.º-D, cujo n.º 8 prevê uma dispensa para certas transações através de sucursal noutro Estado-Membro.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702"
+ ]
+}

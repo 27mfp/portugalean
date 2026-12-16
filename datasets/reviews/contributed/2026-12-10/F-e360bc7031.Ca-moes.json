@@ -1,0 +1,17 @@
+{
+ "finding": "F-e360bc7031",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 40.º, n.º 11, alínea a), do Decreto-Lei n.º 310/82 aplica a garantia de colocação do artigo 33.º, n.º 5, à transição dos médicos já nos quadros em 1982. Os artigos 2.º e 3.º do Decreto-Lei n.º 90/88 revogam o n.º 5 para internos que iniciaram o internato a partir de 1988. A revogação integral do artigo 33.º pelo Decreto-Lei n.º 128/92, artigo 33.º, alínea a), é ainda posterior.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1988-287167",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258"
+ ]
+}

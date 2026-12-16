@@ -1,0 +1,18 @@
+{
+ "finding": "F-01ac499c19",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent citing act. Portaria n.º 275-B/2011 was enacted solely under artigo 5.º, n.º 3 of Decreto-Lei n.º 102/2011 to regulate the ASECE extraordinary energy support. Lei n.º 7-A/2016, artigo 215.º, n.º 1, alínea l) repealed Decreto-Lei n.º 102/2011 in full (with effects from 1 July 2016 under artigo 201.º, n.º 1, and wrap-up financing limited to 2016 under artigo 201.º, n.º 2), leaving Portaria n.º 275-B/2011 spent six years before Decreto-Lei n.º 15/2022 (artigo 305.º, alínea h)) repealed Decreto-Lei n.º 138-A/2010 and moved the social tariff into artigo 196.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-b-2011-149199",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

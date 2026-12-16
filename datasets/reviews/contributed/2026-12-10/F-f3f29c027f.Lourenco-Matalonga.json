@@ -1,0 +1,17 @@
+{
+ "finding": "F-f3f29c027f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Global redirection clause in the repealing act. Decreto-Lei n.º 85/2025, artigo 3.º, n.º 1 repealed artigos 5.º and 8.º of Decreto-Lei n.º 84/2022, but artigo 3.º, n.º 2 expressly redirects all references to those repealed articles to artigo 22.º-A, n.º 1 and artigo 25.º, n.os 1 e 2 of Directive (UE) 2018/2001. In addition, Decreto-Lei n.º 219-A/2026, artigo 65.º, alíneas c) and d) repeals both Decreto-Lei n.º 84/2022 and Decreto-Lei n.º 85/2025 in full (entering into force 10 days after 2026-12-03 under artigo 68.º).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

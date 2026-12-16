@@ -1,0 +1,18 @@
+{
+ "finding": "F-18e5606db1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent transitional provision. Although artigo 5.º of Decreto Regulamentar n.º 9/2018 expressly repealed artigo 20.º of Decreto Regulamentar n.º 84/2007 (and later republications/DR n.º 1/2024 systematic renumbering left artigo 91.º, n.º 14 printed unchanged), artigo 91.º ('Disposição transitória'), n.º 14 was a 2007 interim clause establishing provisional IEFP measures only until determination of the global employment quota under artigo 59.º of Lei n.º 23/2007—a quota regime that was moreover abolished by Lei n.º 18/2022 and Decreto Regulamentar n.º 4/2022.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-2007-629434",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2024-837022979"
+ ]
+}

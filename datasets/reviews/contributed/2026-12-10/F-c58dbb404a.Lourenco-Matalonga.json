@@ -1,0 +1,17 @@
+{
+ "finding": "F-c58dbb404a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent one-off transitional provision. Although artigo 48.º, alínea d) of Decreto-Lei n.º 115/2018 expressly repealed artigo 88.º of Decreto Regulamentar n.º 55/80 (and abolished the 'ajudante' career), the citing rule — artigo 149.º, n.º 1, under Capítulo VI (Disposições transitórias) — only authorized initial non-competitive appointment ('em primeiro provimento') to the new posts created in Mapa VI upon entry into force of the 1980 regulation, and had long since done its work.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/55-1980-462214",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-1983-540608",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+ ]
+}

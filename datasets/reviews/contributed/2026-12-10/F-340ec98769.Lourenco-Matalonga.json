@@ -1,0 +1,17 @@
+{
+ "finding": "F-340ec98769",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Confirmed defect. Código do IMI (Anexo I to Decreto-Lei n.º 287/2003), artigo 116.º, n.º 2 sets the limitation-period start date 'No caso previsto no n.º 2 do artigo 9.º'. Lei n.º 56/2023, artigo 53.º, alínea b) expressly repealed alíneas d) and e) of n.º 1 and n.os 2 to 7 of artigo 9.º of the Código do IMI (effective 7 October 2023 under artigo 55.º) and added a replacement exemption/clawback in artigo 11.º-B (artigo 32.º), updating artigo 13.º, n.º 1, alínea j) to cite artigo 11.º-B, n.º 3 but overlooking artigo 116.º, n.º 2, with no transitional rule or redirection clause keeping artigo 9.º, n.º 2 alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825"
+ ]
+}

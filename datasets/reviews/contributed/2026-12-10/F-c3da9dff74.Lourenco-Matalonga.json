@@ -1,0 +1,20 @@
+{
+ "finding": "F-c3da9dff74",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto-Lei n.º 145/2009 as published, artigo 61.º, n.º 1, alínea mm) penalizes breach of 'n.os 1 e 2 do artigo 47.º', yet artigo 47.º has always been a single unnumbered paragraph with neither n.º 1 nor n.º 2. Declaração de Rectificação n.º 60-A/2009, Lei n.º 21/2014, Lei n.º 51/2014, and Decreto-Lei n.º 9/2021 left alínea mm) and artigo 47.º unchanged, and Decreto-Lei n.º 29/2024 (artigo 52.º, n.º 5, excepted from the repeal in artigo 53.º) expressly keeps Capítulo XIII (including artigo 47.º) and alínea mm) do n.º 1 do artigo 61.º in force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320",
+  "https://diariodarepublica.pt/dr/detalhe/lei/21-2014-25344024",
+  "https://diariodarepublica.pt/dr/detalhe/lei/51-2014-56346571",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-1b6e53e706",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento n.º 1128/2024 (Artigo 1.º, n.º 2) creates the new Capítulo V (RADE, Artigos 66.º to 79.º) and prints the full amended text in Artigo 5.º. Its newly enacted Artigo 70.º, n.º 5 cites 'n.os 2 e 3 do artigo 12.º do presente Regulamento', whereas Artigo 12.º in the same published act explicitly prints '3 - (Revogado.)' (and Artigo 12.º, n.º 1 already refers only to 'no número seguinte'), with no transitional rule keeping n.º 3 alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1128-2024-890219460"
+ ]
+}

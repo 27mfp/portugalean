@@ -1,0 +1,20 @@
+{
+ "finding": "F-6bd1ce5a6d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent temporary COVID-19 implementing portaria citing its own expired enabling act. Portaria n.º 91/2020 (Artigo 6.º-A added by Portaria n.º 26-A/2021, amended by Portaria n.º 325/2021) exclusively implemented the pandemic rent-loan scheme of Lei n.º 4-C/2020, limited to rents from 1 April 2020 to 1 July 2021 (Decreto-Lei n.º 106-A/2020, Artigo 3.º; loans attributed at latest three months later under Decreto-Lei n.º 56-B/2021, Artigo 2.º). Lei n.º 31/2023, Artigos 1.º and 2.º, alínea d) formally declared Lei n.º 4-C/2020 ceased while Artigo 3.º, n.º 2 preserved future effects of facts occurring during its validity.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/91-2020-131393119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/26-a-2021-156252085",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-2021-176714559",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-b-2021-166660387",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

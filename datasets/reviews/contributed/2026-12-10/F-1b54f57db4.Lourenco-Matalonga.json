@@ -1,0 +1,17 @@
+{
+ "finding": "F-1b54f57db4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "One-occasion spent provision. Portaria n.º 71/2016 established an exceptional application window solely for the 2016-2017 wine campaign for February 2016 storm damage, and Artigo 4.º, n.º 2 governed applications between 15 and 30 April 2016 decided by 30 June 2016 — spent before Portaria n.º 320/2016 (Artigo 21.º) repealed Portaria n.º 357/2013; moreover, Artigo 22.º of Portaria n.º 320/2016 applies only to applications submitted after its entry into force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/71-2016-74032152",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/357-2013-484140",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772"
+ ]
+}

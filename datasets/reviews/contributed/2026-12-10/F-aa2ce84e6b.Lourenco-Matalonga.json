@@ -1,0 +1,17 @@
+{
+ "finding": "F-aa2ce84e6b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Global redirection clause in the repealing act. Although Decreto-Lei n.º 70/2010 (artigos 19.º and 24.º, alínea b)) repealed artigo 8.º of Decreto-Lei n.º 176/2003 without amending artigo 12.º-A, n.º 2 (added by artigo 5.º of Decreto-Lei n.º 245/2008), Decreto-Lei n.º 70/2010 expressly covers family-allowance benefits (artigo 1.º, n.º 1, alínea a)), establishes a unified household definition in artigo 4.º, and directs in artigo 23.º that all legal provisions referring to 'agregado familiar' for means-tested social benefits must be understood in accordance with Decreto-Lei n.º 70/2010.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2003-652702",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-020479c06b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Lei n.º 8/2018, Artigo 32.º amended Artigo 78.º-A of the Código do IVA to print 'd) (Revogada.)' (replacing SIREVE with RERE in alínea e)) and Artigo 36.º, n.º 2, alínea c) expressly repealed alínea d) of n.º 4 of Artigo 78.º-A (preserving it only transitionally under Artigo 35.º, n.º 4 for ongoing SIREVE procedures), while Lei n.º 2/2020, Artigo 337.º left n.º 4 untouched. DRE failed to enter Lei n.º 8/2018 into Artigo 78.º-A and still displays the repealed 2012 wording of alínea d).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2012-179028"
+ ]
+}

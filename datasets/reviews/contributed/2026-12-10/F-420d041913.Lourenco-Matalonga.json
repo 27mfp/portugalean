@@ -1,0 +1,18 @@
+{
+ "finding": "F-420d041913",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Código do Registo Civil artigo 140.º, n.º 1 (amended by Decreto-Lei n.º 324/2007 and rectified by Declaração de Rectificação n.º 107/2007, n.º 3) still cites alíneas b) and c) of artigo 136.º, n.º 2, which were repealed by Lei n.º 39/2025, artigo 7.º, alínea b) without amending artigo 140.º. For all new preliminary marriage proceedings the citation is dangling, but Lei n.º 39/2025, artigo 6.º contains an active transitional rule keeping the repealed norms applicable to marriages of 16-to-18-year-olds legally performed before 2 April 2025 until both spouses reach majority (up to April 2027), which may bear on requests for copies of pre-2025 declarations under artigo 140.º, n.º 2.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399"
+ ]
+}

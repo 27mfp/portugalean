@@ -1,0 +1,18 @@
+{
+ "finding": "F-6dc77b0678",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. In the original EMFAR (Decreto-Lei n.º 236/99), artigo 207.º, n.º 1, alínea b) cited 'n.º 1 do artigo 149.º'. Decreto-Lei n.º 197-A/2003 renumbered and republished the EMFAR, shifting artigo 149.º to artigo 148.º and artigo 207.º to artigo 206.º, and properly updated published artigo 206.º, n.º 1, alínea b) to cite 'n.º 1 do artigo 148.º' (left untouched by Decreto-Lei n.º 166/2005). DRE erroneously retained 'artigo 149.º' in its consolidation (and Decreto-Lei n.º 90/2015, artigo 23.º, alínea a), later repealed Decreto-Lei n.º 236/99 save narrow exceptions).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942"
+ ]
+}

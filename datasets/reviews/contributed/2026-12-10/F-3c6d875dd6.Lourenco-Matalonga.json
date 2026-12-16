@@ -1,0 +1,15 @@
+{
+ "finding": "F-3c6d875dd6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Not a defect of the law; snapshot/consolidation lag. Decreto-Lei n.º 97/2026 (artigo 5.º) added alínea f) to artigo 101.º, n.º 1 of the Código do IRS citing 'n.º 1 do artigo 45.º-C do Estatuto dos Benefícios Fiscais', and artigo 9.º of the very same Decreto-Lei n.º 97/2026 expressly added artigo 45.º-C (with n.º 1 setting the 10% rate on eligible residential rental income) to the EBF, both taking effect from 1 January 2026 under artigo 18.º, n.º 2. The target provision exists in the official published act (and in DRE's current EBF consolidation).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227"
+ ]
+}

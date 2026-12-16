@@ -1,0 +1,18 @@
+{
+ "finding": "F-c9d9d658a8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Lei n.º 14/79 as originally published, artigo 79.º had 12 números (n.º 11 regulated the duplicate postal-vote receipt) and artigo 105.º, n.º 2, alínea f) cited 'n.º 11 do artigo 79.º'. Lei n.º 10/95 (artigo 1.º) replaced artigo 79.º with only 3 números while leaving artigo 105.º, n.º 2, alínea f) unchanged; later amendments (Lei Orgânica n.º 3/2010 and Lei Orgânica n.º 3/2018) left artigo 79.º with 3 and then 5 números. Thus n.º 11 of artigo 79.º no longer exists in the official text while artigo 105.º, n.º 2, alínea f) still cites it.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/14-1979-382590",
+  "https://diariodarepublica.pt/dr/detalhe/lei/10-1995-230524",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196"
+ ]
+}

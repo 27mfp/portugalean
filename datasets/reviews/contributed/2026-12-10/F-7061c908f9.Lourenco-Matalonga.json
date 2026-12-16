@@ -1,0 +1,18 @@
+{
+ "finding": "F-7061c908f9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 12/2014, Artigo 3.º added Artigo 11.º-B, n.º 2 to Decreto-Lei n.º 194/2009 citing 'artigo 16.º da Lei das Finanças Locais' (Artigo 16.º on prices of Lei n.º 2/2007, identified as the Lei das Finanças Locais in Decreto-Lei n.º 194/2009, Artigo 8.º, n.º 3). Lei n.º 73/2013, Artigo 91.º had already repealed Lei n.º 2/2007 from 1 January 2014 (Artigo 92.º) without any global redirection clause or transitional rule preserving Artigo 16.º; in Lei n.º 73/2013 municipal prices moved to Artigo 21.º while Artigo 16.º concerns unrelated tax exemptions.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2014-572145",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528"
+ ]
+}

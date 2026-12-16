@@ -1,0 +1,16 @@
+{
+ "finding": "F-b4e277af46",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Artigo 7.º, alínea b) of Lei n.º 39/2025 expressly repealed alínea b) do n.º 4 do artigo 137.º of the Código do Registo Civil (death record of a deceased parent of a minor spouse) without updating the exception in artigo 185.º, n.º 1 (redação of Decreto-Lei n.º 324/2007). However, artigo 6.º ('Norma transitória') of Lei n.º 39/2025 keeps all norms amended or repealed by that law applicable to legal marriages of 16–18-year-olds celebrated before 2 April 2025 until both spouses reach majority, so the citation in artigo 185.º, n.º 1 may still apply to transcriptions of such marriages.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399"
+ ]
+}

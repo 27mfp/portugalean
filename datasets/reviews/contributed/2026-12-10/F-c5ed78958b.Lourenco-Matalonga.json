@@ -1,0 +1,19 @@
+{
+ "finding": "F-c5ed78958b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. The citing act itself (Aviso do Banco de Portugal n.º 6/2003, including Artigo 3.º-A added by Aviso do Banco de Portugal n.º 4/2006) was expressly repealed in full by Aviso do Banco de Portugal n.º 1/2019, Artigo 11.º, n.º 1, alínea a), published on 30 January 2019. DRE failed to record that repeal and still treats Aviso do Banco de Portugal n.º 6/2003 as active.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/6-2003-176535",
+  "https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/4-2006-538622",
+  "https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/1-2019-118813255",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1979-382614",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306"
+ ]
+}

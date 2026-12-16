@@ -1,0 +1,19 @@
+{
+ "finding": "F-4177a0d1e8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 164/99, artigo 3.º, n.º 1, alínea a), as published (left unchanged as '1 - ...' by Decreto-Lei n.º 70/2010 and Lei n.º 64/2012), triggers the State child-maintenance guarantee when the obligor fails to pay 'pelas formas previstas no artigo 189.º do Decreto-Lei n.º 314/78, de 27 de Outubro'. Lei n.º 141/2015, artigo 6.º, alínea a), expressly repealed Decreto-Lei n.º 314/78 (Organização Tutelar de Menores) as a whole — replacing it with the Regime Geral do Processo Tutelar Cível — with no clause redirecting external references to artigo 189.º (artigo 4.º saved only adoption provisions temporarily).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1999-321716",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823",
+  "https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245"
+ ]
+}

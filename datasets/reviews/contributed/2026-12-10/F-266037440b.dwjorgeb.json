@@ -1,0 +1,17 @@
+{
+ "finding": "F-266037440b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 27/2007 (Lei da Televisão), artigo 69.º-A, added by Lei n.º 74/2020, artigo 3.º, opens 'Sem prejuízo do disposto nos artigos 12.º a 16.º do Decreto-Lei n.º 7/2004, de 7 de janeiro'. Lei n.º 12-A/2026 (implementing the EU Digital Services Act), artigo 35.º, alínea a), expressly repealed 'os artigos 12.º a 19.º ... do Decreto-Lei n.º 7/2004, de 7 de janeiro', with no transitional or redirection clause preserving or redirecting statutory references to those repealed articles.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524"
+ ]
+}

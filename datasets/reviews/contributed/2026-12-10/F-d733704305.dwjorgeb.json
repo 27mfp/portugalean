@@ -1,0 +1,16 @@
+{
+ "finding": "F-d733704305",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei Geral do Trabalho em Funções Públicas (approved in annex to Lei n.º 35/2014), artigo 3.º, alínea k), as published, lists as basic norms 'Os artigos 288.º a 313.º, relativos à extinção do vínculo'. Lei n.º 25/2017, artigo 12.º, alínea d), expressly repealed 'os artigos 311.º a 313.º' of the LTFP while its artigo 4.º, n.º 1, amended artigo 3.º (revoking alínea j) and adding alínea m)) and printed 'k) ...', leaving the cited range ending on repealed artigos 311.º to 313.º with no transitional rule keeping artigo 313.º alive.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720"
+ ]
+}

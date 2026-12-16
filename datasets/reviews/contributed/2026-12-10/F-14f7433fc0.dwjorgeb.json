@@ -1,0 +1,16 @@
+{
+ "finding": "F-14f7433fc0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 188/2003, artigo 29.º, as published, defines hospital revenues 'sem prejuízo do disposto no artigo seguinte' (artigo 30.º). Decreto-Lei n.º 18/2017, artigo 39.º, alínea b), repealed Decreto-Lei n.º 188/2003 'com exceção dos artigos 20.º a 27.º, 29.º, 35.º e 36.º', expressly keeping artigo 29.º in force while repealing artigo 30.º with no saving or redirection clause.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-ff680ac76b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A one-off tax credit whose eligible investment window closed years before the repeal (matching sibling reading F-3601cdf43d). Lei n.º 49/2013, artigo 4.º, n.º 2, defines eligible intangible-asset expenditure made 'nos períodos referidos nos n.os 1 e 4 do artigo 3.º'. Under artigo 3.º, n.º 1, the credit covered expenditure 'efetuadas entre 1 de junho de 2013 e 31 de dezembro de 2013', deductible in the 2013 tax period and up to five subsequent periods (ending by 2019 at latest). Lei n.º 2/2020, artigo 386.º, alínea c), repealed artigo 3.º after the measure had finished its work.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

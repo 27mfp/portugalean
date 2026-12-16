@@ -1,0 +1,17 @@
+{
+ "finding": "F-84bf52becb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 299/2016, artigo 9.º, n.º 2, as published (and never amended), provides that psychological assessment in prison-guard recruitment 'é efetuada por uma das entidades previstas no n.º 2 do artigo 10.º da Portaria n.º 83-A/2009, de 22 de janeiro'. Portaria n.º 125-A/2019, artigo 49.º, expressly repealed Portaria n.º 83-A/2009 as a whole with no clause redirecting references in other portarias (artigo 48.º only applies Portaria n.º 125-A/2019 to recruitment procedures published after its entry into force).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/299-2016-105276964",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602"
+ ]
+}

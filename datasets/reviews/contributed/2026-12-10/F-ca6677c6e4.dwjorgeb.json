@@ -1,0 +1,16 @@
+{
+ "finding": "F-ca6677c6e4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's HTML and consolidated transcription. Portaria n.º 102/2015, artigo 13.º, n.º 7, refers to 'O Fator «α», referido nas alíneas e) do n.º 3 do presente artigo'. DRE's web text and consolidation omit both the formula in n.º 3 and its variable definitions a) to f), replacing them with '(ver documento original)'. In the official PDF published in Diário da República (1.ª série, n.º 67, 7 April 2015, p. 1765), artigo 13.º, n.º 3, expressly contains alíneas a) to f), with 'e) «α» — Fator superior a 1, referente ao incremento de produtibilidade dos novos equipamentos'...",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773",
+  "https://files.diariodarepublica.pt/1s/2015/04/06700/0176001767.pdf"
+ ]
+}

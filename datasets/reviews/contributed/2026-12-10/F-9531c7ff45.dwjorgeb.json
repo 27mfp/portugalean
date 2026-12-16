@@ -1,0 +1,17 @@
+{
+ "finding": "F-9531c7ff45",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Portaria n.º 83/2021 as originally published, artigo 5.º, n.º 2, required the elements of artigo 2.º and 'alíneas a) e d) do número anterior' (pointing at n.º 1, which has alíneas a) to e)). Portaria n.º 14/2022, artigo 2.º, inserted a new n.º 2 (a single sentence with no alíneas) and renumbered the former n.º 2 as '3 - (Anterior n.º2.)' without updating 'do número anterior', so n.º 3 now points at the new n.º 2, which has no alíneas. Portaria n.º 64/2023 did not touch artigo 5.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2021-161433504",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2022-177160275",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/64-2023-208124554"
+ ]
+}

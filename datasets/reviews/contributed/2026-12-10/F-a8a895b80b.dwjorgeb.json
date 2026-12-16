@@ -1,0 +1,17 @@
+{
+ "finding": "F-a8a895b80b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código das Sociedades Comerciais (Decreto-Lei n.º 262/86), artigo 98.º, n.º 2, alínea c), in the wording of Decreto-Lei n.º 53/2011, artigo 2.º (left unchanged as '2 - [...].' by Decreto-Lei n.º 114-D/2023, artigo 2.º), refers to companies required to publish half-yearly accounts 'nos termos do n.º 1 do artigo 246.º do Código dos Valores Mobiliários'. Lei n.º 99-A/2021, artigo 21.º, alínea g), expressly repealed 'os artigos 243.º a 248.º-B' of the Código dos Valores Mobiliários (moving half-yearly reporting to artigo 29.º-J), with no clause redirecting external references from artigo 246.º (and the transitional rule in artigo 19.º, n.º 1, ran only until 31 December 2022).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2011-276804",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

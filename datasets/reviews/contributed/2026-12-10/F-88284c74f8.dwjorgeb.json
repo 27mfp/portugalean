@@ -1,0 +1,17 @@
+{
+ "finding": "F-88284c74f8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 290/2009, artigo 92.º, as published and reprinted in subsequent republications, applies 'Os procedimentos previstos nos artigos 73.º a 76.º' to IEFP work-capacity assessments. Decreto-Lei n.º 131/2013, artigo 3.º ('Norma revogatória'), expressly repealed 'o artigo 73.º' (as well as artigo 75.º) of Decreto-Lei n.º 290/2009 — DRE's consolidation attributes the repeal to Decreto-Lei n.º 108/2015, which only reprinted artigo 73.º as '[Revogado.]' in its republication — while leaving artigo 92.º citing 'artigos 73.º a 76.º' with no transitional rule preserving artigo 73.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2013-500020",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2015-67507927"
+ ]
+}

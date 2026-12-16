@@ -1,0 +1,18 @@
+{
+ "finding": "F-dba8096644",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Lei Tutelar Educativa (approved in annex to Lei n.º 166/99), artigo 221.º, as published, punishes breaches of the juvenile-measures register rules 'nos termos dos artigos 43.º a 47.º da Lei n.º 67/98, de 26 de Outubro'. Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 as a whole with no redirection clause. Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references to Lei n.º 67/98 to its own regime (whose artigos 53.º to 58.º define corresponding crimes) for processing by competent authorities for prevention, investigation or repression of criminal offences or execution of criminal penalties. Because juvenile educational measures concern acts qualified as crimes yet are not formally penal sanctions, and artigo 221.º is a criminal-penalty cross-reference, whether artigo 67.º, n.º 3, redirects it is open.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-f8bd1af2c4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 1213/2010, Anexo I, artigo 22.º, n.º 4, as published, requires submission of the elements 'referidos nas alíneas a) e c) e subalíneas i), ii), iii) e v) do n.º 2 do artigo 3.º'. In Anexo I, artigo 3.º, n.º 2, alínea c) has only subalíneas i) to iv) (followed directly by alínea d)), and no other alínea of n.º 2 has subalíneas — so subalínea v) does not exist. Portaria n.º 193-A/2013, artigo 3.º, amended subalínea iii) of alínea c) of n.º 2 of artigo 3.º of Anexo I without adding a subalínea v) or touching artigo 22.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1213-2010-306888",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/193-a-2013-499046"
+ ]
+}

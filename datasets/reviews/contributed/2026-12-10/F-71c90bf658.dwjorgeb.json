@@ -1,0 +1,16 @@
+{
+ "finding": "F-71c90bf658",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 184/2004, artigo 25.º, as published, provides 'As estruturas indiciárias das carreiras referidas no artigo 8.º constam dos anexos I e II ao presente diploma.' Decreto-Lei n.º 121/2008, artigo 11.º, alínea a), and Mapa VIII, repealed 'artigos 8.º a 20.º ... e anexos i a v e vii do Decreto-Lei n.º 184/2004, de 29 de Julho, exceptuando as disposições relativas às categorias de capataz agrícola de chefe de serviço de administração escolar.' Because chefe de serviços de administração escolar (artigo 11.º / anexo I) is expressly excepted from the repeal, artigo 25.º and the cited artigo 8.º / anexo I remain partly applicable to that excepted category while repealed for the remaining careers.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561"
+ ]
+}

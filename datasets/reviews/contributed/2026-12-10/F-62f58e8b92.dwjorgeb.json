@@ -1,0 +1,17 @@
+{
+ "finding": "F-62f58e8b92",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto das Pensões de Sobrevivência (Decreto-Lei n.º 142/73), artigo 10.º, in the wording of Decreto-Lei n.º 191-B/79, artigo 1.º, applies to contributors not enrolled in the CGA 'por força do disposto na alínea b) do n.º 2 do artigo 1.º do Estatuto da Aposentação'. Lei n.º 60/2005, artigo 9.º, expressly repealed 'o artigo 1.º do Estatuto da Aposentação, aprovado pelo Decreto-Lei n.º 498/72, de 9 de Dezembro', with no transitional or redirection rule preserving artigo 1.º, n.º 2, alínea b), while artigo 10.º of Decreto-Lei n.º 142/73 remains in force.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-b-1979-432672",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"
+ ]
+}

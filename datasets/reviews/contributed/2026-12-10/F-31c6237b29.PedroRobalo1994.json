@@ -1,0 +1,16 @@
+{
+  "finding": "F-31c6237b29",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 219/2001, artigo 6.º, alínea c) exempts from stamp duty operations of depositaries 'a que se refere o artigo 24.º do mesmo diploma' (Decreto-Lei n.º 453/99). Lei n.º 69/2019, artigo 7.º expressly repealed artigos 23.º and 24.º of DL 453/99 (and its republication prints artigo 24.º as '(Revogado.)'), with no redirect or transitional rule.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2001-522869",
+    "https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706"
+  ]
+}

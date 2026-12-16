@@ -1,0 +1,16 @@
+{
+  "finding": "F-d7ea6a3ca3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Error of DRE's consolidation (partial repeal treated as total). Decreto-Lei n.º 178/99, artigo 9.º, alínea h) repealed n.º 1 of artigo 3.º of Decreto-Lei n.º 3/74 only 'para os produtos do sector vitivinícola', leaving it in force for non-wine spirit drinks governed by DL 3/74; artigo 18.º therefore still has a live target.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1974-303114",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573"
+  ]
+}

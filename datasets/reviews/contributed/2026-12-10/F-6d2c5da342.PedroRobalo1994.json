@@ -1,0 +1,16 @@
+{
+  "finding": "F-6d2c5da342",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Redirect clause in the repealing act. Decreto-Lei n.º 10/2015 repealed artigos 4.º a 9.º of Decreto-Lei n.º 48/2011, but its artigo 14.º ('Remissões para disposições revogadas') expressly redirects all legal references to provisions repealed by DL 10/2015 to the corresponding provisions of the RJACSR.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856"
+  ]
+}

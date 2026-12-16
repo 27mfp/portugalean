@@ -1,0 +1,16 @@
+{
+  "finding": "F-0133a7ec57",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 127/2013, artigo 18.º, n.º 2 cites 'artigo 11.º da Lei n.º 19/2006, de 12 de junho'. Lei n.º 26/2016, artigo 47.º, alínea a) expressly repealed Lei n.º 19/2006 in full, with no redirect clause and no transitional rule keeping artigo 11.º alive.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546",
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807"
+  ]
+}

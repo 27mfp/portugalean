@@ -1,0 +1,16 @@
+{
+  "finding": "F-a7dabef10c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In the Código Administrativo (Decreto-Lei n.º 31095/1940), artigo 83.º, § 3.º cites '§ 1.º do artigo 80.º'. Lei n.º 79/77, artigo 114.º, n.º 1 expressly repealed artigos 66.º a 82.º and 84.º a 98.º while leaving artigo 83.º unrepealed, with no transitional rule keeping artigo 80.º alive.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277"
+  ]
+}

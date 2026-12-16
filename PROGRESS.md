@@ -12,7 +12,7 @@ Last updated 2026-12-15. The repository was made public on 2026-12-10.
 | 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
 | 6 | Lean 4 verification | done: 27,205 provisions, 121 theorems, axiom audit clean |
-| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 500 for review. |
+| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 600 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first steps exist: a second snapshot (2026-12-11) and `ptlaw diff`, and a check of the citations an amending act left behind (`ptlaw left-behind`), run on two acts |
 | 9 | Tests, CI, documented commands | 292 tests; CI runs them, the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
-| Read | 34 by the project's review (the nine codes), 771 contributed readings by AI agents, of 767 candidates: 443 of the samples (393 read by the project's agent, 50 by a contributor's), 297 chosen (294 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them) |
+| Read | 34 by the project's review (the nine codes), 871 contributed readings by AI agents, of 867 candidates: 543 of the samples (393 read by the project's agent, 150 by three contributors'), 297 chosen (294 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
@@ -81,15 +81,16 @@ kinds on the board (56, 88, 56), and the next 200 after those (58, 88, 54). Of t
 were false alarms of kinds that then became rules, and left the board: 9 of the first
 sample, 27 of the second, 21 of the third. Two confirmed readings of the first sample were
 of a copy, in a republication, of a citation that is a candidate in the act republished;
-they are now recorded there. A fourth sample, the next 50 unread by the same draw (15, 22,
-13), was read by a contributor's agent (#27). The 443 readings are in
+they are now recorded there. A fourth, a fifth and a sixth sample, each the next 50 unread
+by the same draw (15, 22, 13), were read by three contributors' agents (#27, #28, #31). The
+543 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
-| missing target | 142 | 86 | 3 | 53 |
-| repealed target | 189 | 71 | 49 | 69 |
-| target in an act with no article in force | 112 | 54 | 22 | 36 |
+| missing target | 172 | 103 | 3 | 66 |
+| repealed target | 233 | 95 | 56 | 82 |
+| target in an act with no article in force | 138 | 68 | 23 | 47 |
 
 The second and third samples are the better measure, because each was drawn from the whole
 board as it stood: of the second 200, 89 confirmed, 31 uncertain, 80 rejected; of the third,
@@ -149,6 +150,35 @@ art. 102.º-B). One rejected reading is of a citation that was already dead when
 written, in a one-off authorisation of 2015 (Lei n.º 82-B/2014, art. 259.º-A, citing
 art. 16.º of Lei n.º 63-A/2008, repealed nine months earlier); the project has gone both
 ways on slips in spent provisions, and the verdict stays as the reader gave it.
+
+The fifth sample (dwjorgeb, Gemini 4 Neon, #28) came from the account of the contributor's
+agent, victor-securitron, and the contributor confirmed it on the pull request: 23
+confirmed, 4 uncertain, 23 rejected. The deciding provision of each was read in the act as
+published, and all 50 are recorded as they came. Of the confirmed, 9 cite a número or an
+alínea that is not there, 9 a provision repealed by name with no word on what cites it, and
+5 an act repealed as a whole. Of the rejected, 11 are in an act made for one occasion or in
+a provision that has done its work, 6 are errors of DRE's consolidated text, 4 cite what
+the repealing act redirects, one is a copy in a republication since replaced, and one the
+program misreads ("alíneas i) das alíneas a) e b) do artigo 54.º", which are subalíneas:
+Portaria n.º 196/98, regulation, art. 56.º, n.º 1).
+
+The sixth sample (Lourenco-Matalonga, Gemini 4 Neon, #31) was read twice, as its
+contributor reports, with three verdicts settled between the two passes: 32 confirmed, 4
+uncertain, 14 rejected. The deciding provision of each was read in the act as published,
+and all 50 are recorded as they came. Of the confirmed, 8 cite a número or an alínea that
+is not there, 15 a provision repealed by name with no word on what cites it, and 9 an act
+repealed as a whole. Of the rejected, 7 are sentences the program misreads, one of them
+because the act prints "2 -" twice in an article (Decreto Regulamentar n.º 29/93,
+art. 17.º), 4 are errors of DRE's consolidated text, 2 cite what the repealing act
+redirects, and one is in a measure that had ended. One note is thin: Portaria n.º 14/2015,
+art. 17.º, n.º 2, alínea a), subalínea i), says "artigo 27.º do referido decreto-lei", which
+is Decreto-Lei n.º 39/2010 and not the Lei n.º 64-B/2011 the program took it for; the note
+does not say that Decreto-Lei n.º 93/2025, art. 45.º, has since repealed that decree-law as
+a whole. Two readings confirm items of Decreto-Lei n.º 265/72, art. 244.º, n.º 1, where the
+project's readings of three other items of the same sentence are uncertain, for the saving
+in Decreto-Lei n.º 44/2002, art. 23.º, n.º 2; the verdicts stay as the readers gave them.
+Like the fourth, these two samples were drawn from what was still unread: they measure what
+is left to read, not the board.
 
 **A chosen sample.** A contributor's agent (vreabernardo, GPT-6.3-astra, #5) read 50
 candidates picked as likely false alarms, grouped by the passage they share: 23 alíneas of
@@ -364,7 +394,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 1,826 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,726 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

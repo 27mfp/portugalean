@@ -299,8 +299,8 @@ marked 12 uncertain and rejected none. The cross-check found the citing words fo
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,230 of the 2,627 on the board. Nobody has read that evidence, except for four
-samples, 500 candidates in all, whose readings are in `datasets/reviews/contributed/`
+were found: 2,230 of the 2,627 on the board. Nobody has read that evidence, except for six
+samples, 600 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 
 Two patterns were removed during the review because reading them showed they were not

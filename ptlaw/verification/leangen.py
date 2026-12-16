@@ -443,8 +443,20 @@ def generate(*, log=print) -> dict:
         "import PtLaw.Basic\n" + "".join(f"import PtLaw.Data.{ns}\n" for ns in namespaces),
         encoding="utf-8",
     )
-    core = ["Key.code_inj", "T.find?_some", "T.find?_none", "T.keys_unique", "T.exists_of_statusOf?", "T.absent_of_statusOf?",
-            "T.no_previous_numero_of_first", "T.parent_exists", "live_of_not_exception", "present_of_allPresent"]  # fmt: skip
+    core = [
+        "Key.code_inj",
+        "T.find?_some",
+        "T.find?_none",
+        "T.keys_unique",
+        "T.exists_of_statusOf?",
+        "T.absent_of_statusOf?",
+        "T.no_previous_numero_of_first",
+        "T.parent_exists",
+        "mem_exceptions_iff",
+        "target_of_mem_exceptions",
+        "live_of_not_exception",
+        "present_of_allPresent",
+    ]
     (paths.LEAN_DIR / "Audit.lean").write_text(
         "-- Generated. Run by scripts/check_lean.py: lists the axioms every theorem depends on.\n"
         "import PtLaw\n" + "".join(f"#print axioms PtLaw.{name}\n" for name in core) + "\n".join(audit) + "\n",

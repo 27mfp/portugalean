@@ -318,24 +318,77 @@ def exceptions (t : T) (rs : List Ref) : List (Nat × Option Status) :=
     | some .live => none
     | s => some (r.id, s)
 
+/-- An exception row is emitted exactly when a reference with that id has the
+reported lookup result and that result is not live. An id alone need not identify
+a unique reference in an arbitrary input list. -/
+theorem mem_exceptions_iff {t : T} {rs : List Ref} {id : Nat} {s : Option Status} :
+    (id, s) ∈ exceptions t rs ↔
+      s ≠ some .live ∧ ∃ r ∈ rs, r.id = id ∧ t.statusOf? r.target = s := by
+  unfold exceptions
+  rw [List.mem_filterMap]
+  constructor
+  · rintro ⟨r, hr, h⟩
+    cases hs : t.statusOf? r.target with
+    | none =>
+      simp only [hs, Option.some.injEq, Prod.mk.injEq] at h
+      obtain ⟨rfl, rfl⟩ := h
+      exact ⟨by simp, r, hr, rfl, hs⟩
+    | some status =>
+      cases status with
+      | live => simp [hs] at h
+      | revoked =>
+        simp only [hs, Option.some.injEq, Prod.mk.injEq] at h
+        obtain ⟨rfl, rfl⟩ := h
+        exact ⟨by simp, r, hr, rfl, hs⟩
+      | suspended =>
+        simp only [hs, Option.some.injEq, Prod.mk.injEq] at h
+        obtain ⟨rfl, rfl⟩ := h
+        exact ⟨by simp, r, hr, rfl, hs⟩
+  · rintro ⟨hnlive, r, hr, rfl, hs⟩
+    refine ⟨r, hr, ?_⟩
+    rw [hs]
+    cases s with
+    | none => rfl
+    | some status =>
+      cases status with
+      | live => exact (hnlive rfl).elim
+      | revoked => rfl
+      | suspended => rfl
+
+/-- Each reported exception has a witness in the reference list. In a
+well-formed tree a missing result really has no node with that key, and a
+reported status belongs to a node with that key. -/
+theorem target_of_mem_exceptions {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true)
+    {rs : List Ref} {id : Nat} {s : Option Status} (h : (id, s) ∈ exceptions t rs) :
+    s ≠ some .live ∧ ∃ r ∈ rs, r.id = id ∧
+      match s with
+      | none => ∀ n ∈ t.toList, n.key ≠ r.target
+      | some status => ∃ n ∈ t.toList, n.key = r.target ∧ n.status = status := by
+  obtain ⟨hnlive, r, hr, hid, hs⟩ := mem_exceptions_iff.mp h
+  refine ⟨hnlive, r, hr, hid, ?_⟩
+  cases s with
+  | none =>
+    by_cases hk : r.target.ok = true
+    · exact T.absent_of_statusOf? hwf hk hs
+    · intro n hn heq
+      apply hk
+      rw [← heq]
+      exact (T.wf_bounds hwf n hn).2.2
+  | some status => exact T.exists_of_statusOf? hwf hs
+
 /-- **Resolution.** Every reference that is not listed as an exception points at a
 provision that exists in the target instrument and is in force. -/
 theorem live_of_not_exception {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true) {rs : List Ref}
     {E : List (Nat × Option Status)} (hE : exceptions t rs = E) {r : Ref} (hr : r ∈ rs)
     (hid : r.id ∉ E.map Prod.fst) : ∃ n ∈ t.toList, n.key = r.target ∧ n.status = .live := by
-  cases hs : t.statusOf? r.target with
-  | some s =>
-    cases s with
-    | live => exact T.exists_of_statusOf? hwf hs
-    | revoked =>
-      exfalso; apply hid; rw [← hE]
-      exact List.mem_map.mpr ⟨(r.id, some .revoked), List.mem_filterMap.mpr ⟨r, hr, by simp [hs]⟩, rfl⟩
-    | suspended =>
-      exfalso; apply hid; rw [← hE]
-      exact List.mem_map.mpr ⟨(r.id, some .suspended), List.mem_filterMap.mpr ⟨r, hr, by simp [hs]⟩, rfl⟩
-  | none =>
-    exfalso; apply hid; rw [← hE]
-    exact List.mem_map.mpr ⟨(r.id, none), List.mem_filterMap.mpr ⟨r, hr, by simp [hs]⟩, rfl⟩
+  have hlive : t.statusOf? r.target = some .live := by
+    apply Decidable.byContradiction
+    intro hn
+    apply hid
+    rw [← hE]
+    exact List.mem_map.mpr ⟨(r.id, t.statusOf? r.target),
+      mem_exceptions_iff.mpr ⟨hn, r, hr, rfl, rfl⟩, rfl⟩
+  exact T.exists_of_statusOf? hwf hlive
 
 /-- Every key of the list names a provision of the instrument. -/
 def allPresent (t : T) (ks : List Key) : Bool :=

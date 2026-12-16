@@ -2,6 +2,10 @@
 
 # portugalean
 
+<!-- progress: written by `make readme`, not by hand -->
+`████████░░░░░░░░░░░░░░░░░░░░░░` **28% read.** 736 of the 2,627 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 736 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+<!-- /progress -->
+
 Static analysis of the cross-references in Portuguese legislation, with the structural
 facts checked by the Lean 4 kernel.
 

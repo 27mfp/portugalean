@@ -1,7 +1,7 @@
 # Every step of the pipeline. Run `make` or `make help` to list commands.
 .PHONY: help \
 	list-containers start-dependencies _start-dev stop-dependencies rebuild-dev enter-container show-container-logs \
-	all offline pipeline fetch catalog normalize import references lean check analyze report export crosscheck reviews fixtures site portal \
+	all offline pipeline fetch catalog normalize import references lean check analyze report export crosscheck reviews fixtures site readme portal \
 	full full-pipeline full-export full-offline test clean
 
 PY            ?= python3
@@ -329,6 +329,10 @@ fixtures: ### Rebuilds the test fixtures under datasets/fixtures/
 # The web pages, from the committed reports and readings: build/site.
 site: ### Builds the web pages from committed reports into build/site
 	$(call RUN,$(PY) scripts/make_site.py --as-of $(AS_OF))
+
+# README.md does not rebuild itself: run this when readings are merged, and commit the result.
+readme: ### Rewrites the progress bar at the top of README.md from the committed reports and readings
+	$(call RUN,$(PY) scripts/make_site.py --as-of $(AS_OF) --readme)
 
 # The portal reads the database, so it needs `make import references` first (a few seconds).
 # PORTAL_ARGS takes --service-url URL [--ask] once portal/worker is deployed, and --index to

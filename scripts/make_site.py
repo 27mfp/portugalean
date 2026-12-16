@@ -7,7 +7,10 @@ not reviewed) and the verdicts under datasets/reviews/contributed/. The line of 
 theorem is looked up in the committed Lean files. Nothing is typed here but the copy, in
 Portuguese and English.
 
-usage: python3 scripts/make_site.py [--as-of YYYY-MM-DD] [--out DIR]
+With --readme it writes no page: it rewrites the progress bar at the top of README.md from
+the same data.
+
+usage: python3 scripts/make_site.py [--as-of YYYY-MM-DD] [--out DIR] [--readme]
 """
 
 from __future__ import annotations
@@ -28,6 +31,8 @@ REVIEW = REPO + "/issues/new?template=contest-finding.yml"
 GUIDE = REPO + "/blob/main/CONTRIBUTING.md"
 AGENT_PROMPT = f"Read {GUIDE} and follow it."
 RULES = ["nonexistent_target", "repealed_target", "suspended_target", "repealed_act"]
+# README.md keeps what is between these two lines; `make readme` writes it.
+PROGRESS_MARKS = ("<!-- progress: written by `make readme`, not by hand -->", "<!-- /progress -->")
 
 
 def e(text: object) -> str:
@@ -233,11 +238,44 @@ def index(nine: dict, full: dict | None, read: dict) -> str:
     return page("portugalean: as remissões da lei portuguesa, verificadas em Lean", body, INDEX_JS, "index")
 
 
-def board(full: dict, data: dict) -> str:
-    candidates = data["candidates"]
+def reading_counts(candidates: list[dict]) -> tuple[int, int, int]:
+    """Candidates nobody has read, read by an AI agent, and read by a person (a lawyer or not)."""
     unread = sum(1 for c in candidates if not c["r"])
     by_ai = sum(1 for c in candidates if any(r[0] == "ai" for r in c["r"]))
     by_people = sum(1 for c in candidates if any(r[0] != "ai" for r in c["r"]))
+    return unread, by_ai, by_people
+
+
+def progress_bar(done: int, total: int, width: int = 30) -> str:
+    """A bar of text. It is full only when everything is done and empty only when nothing is,
+    so that rounding never shows the reading as finished or as not begun."""
+    filled = round(width * done / total) if total else 0
+    if 0 < done < total:
+        filled = min(max(filled, 1), width - 1)
+    return "█" * filled + "░" * (width - filled)
+
+
+def readme_progress(candidates: list[dict]) -> str:
+    """The line at the top of README.md: how much of the board has been read, and by whom."""
+    total = len(candidates)
+    unread, by_ai, by_people = reading_counts(candidates)
+    read = total - unread
+    return (f"`{progress_bar(read, total)}` **{100 * read // total if total else 0}% read.** {read:,} of the {total:,} [candidate defects]({SITE}quadro.html) "
+            f"have been read against the acts as published: {by_ai:,} by AI agents, {by_people:,} by people. [Read one](CONTRIBUTING.md).")
+
+
+def write_progress(readme: Path, line: str) -> None:
+    """Replace what is between the two marks of `readme`, and nothing else."""
+    text = readme.read_text(encoding="utf-8")
+    start, end = PROGRESS_MARKS
+    if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+        raise SystemExit(f"{readme}: expected the marks {start!r} and {end!r}, once each and in that order")
+    readme.write_text(f"{text[: text.index(start)]}{start}\n{line}\n{text[text.index(end):]}", encoding="utf-8")
+
+
+def board(full: dict, data: dict) -> str:
+    candidates = data["candidates"]
+    unread, by_ai, by_people = reading_counts(candidates)
     body = f"""
 <section class="hero small">
   <p class="kicker">{both(f'Instantâneo de {e(full["snapshot"])}', f'Snapshot of {e(full["snapshot"])}')}</p>
@@ -409,6 +447,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--as-of", default="2026-12-10")
     parser.add_argument("--out", type=Path, default=ROOT / "build" / "site")
+    parser.add_argument("--readme", action="store_true", help="rewrite the progress bar at the top of README.md and write no page")
     args = parser.parse_args()
     nine = json.loads((ROOT / "reports" / args.as_of / "report.json").read_text(encoding="utf-8"))
     everything = ROOT / "reports" / f"{args.as_of}-all" / "report.json.gz"
@@ -427,6 +466,11 @@ def main() -> None:
             file, line = lines[theorem]
             proofs[defect["id"]] = (f"{REPO}/blob/main/{file}#L{line}", defect["classification"] == "verified_structural_defect")
     data = board_data(full or nine, read, proofs)
+    if args.readme:
+        line = readme_progress(data["candidates"])
+        write_progress(ROOT / "README.md", line)
+        print(f"README.md: {line}")
+        return
     args.out.mkdir(parents=True, exist_ok=True)
     compact = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (args.out / "candidates.json").write_text(compact, encoding="utf-8")

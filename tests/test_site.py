@@ -12,6 +12,9 @@ from pathlib import Path
 
 from ptlaw import paths, schema
 
+sys.path.insert(0, str(paths.ROOT / "scripts"))
+import make_site  # noqa: E402
+
 CONTRIBUTED = paths.DATASETS_DIR / "reviews" / "contributed"
 
 
@@ -74,6 +77,36 @@ class Contributed(unittest.TestCase):
             review = json.loads(path.read_text(encoding="utf-8"))
             self.assertEqual(path.parent.name, review.get("snapshot"), path)
             self.assertEqual(problems(path.name, review, candidates(path.parent.name)), [], path)
+
+
+class Progress(unittest.TestCase):
+    def test_the_bar_is_full_or_empty_only_when_the_reading_is(self):
+        self.assertEqual(make_site.progress_bar(0, 2627), "░" * 30)
+        self.assertEqual(make_site.progress_bar(2627, 2627), "█" * 30)
+        self.assertEqual(make_site.progress_bar(1, 2627), "█" + "░" * 29)
+        self.assertEqual(make_site.progress_bar(2626, 2627), "█" * 29 + "░")
+        self.assertEqual(make_site.progress_bar(736, 2627), "█" * 8 + "░" * 22)
+
+    def test_the_line_counts_who_read(self):
+        candidates = [{"r": []}, {"r": [["ai", "confirmed", "a model"]]}, {"r": [["ai", "rejected", "a model"], ["lawyer", "rejected", "Someone"]]}, {"r": []}]
+        line = make_site.readme_progress(candidates)
+        self.assertIn("**50% read.** 2 of the 4 ", line)
+        self.assertIn("2 by AI agents, 1 by people.", line)
+
+    def test_only_what_is_between_the_marks_is_rewritten(self):
+        start, end = make_site.PROGRESS_MARKS
+        with tempfile.TemporaryDirectory() as tmp:
+            readme = Path(tmp) / "README.md"
+            readme.write_text(f"# title\n\n{start}\nold\n{end}\n\nThe rest.\n", encoding="utf-8")
+            make_site.write_progress(readme, "new")
+            self.assertEqual(readme.read_text(encoding="utf-8"), f"# title\n\n{start}\nnew\n{end}\n\nThe rest.\n")
+            readme.write_text("# title\n", encoding="utf-8")
+            with self.assertRaises(SystemExit):
+                make_site.write_progress(readme, "new")
+
+    def test_the_readme_has_the_marks(self):
+        readme = (paths.ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertEqual([readme.count(mark) for mark in make_site.PROGRESS_MARKS], [1, 1])
 
 
 class Site(unittest.TestCase):

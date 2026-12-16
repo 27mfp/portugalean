@@ -1,0 +1,18 @@
+{
+  "finding": "F-da2f3d9068",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 4.º da Portaria n.º 303-A/2023 publica o artigo 57.º, n.º 2, da Portaria n.º 54-E/2023 com uma data de verificação específica para 2023, incluindo a sujeição ao controlo da produção integrada do artigo 18.º, alínea c). O artigo 18.º integrava o capítulo III, revogado pelo artigo 4.º da Portaria n.º 361/2024/1 com efeitos a 1 de janeiro de 2025 (artigo 5.º); a remissão não estabelece um critério para campanhas posteriores.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/303-a-2023-222477732",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590"
+  ]
+}

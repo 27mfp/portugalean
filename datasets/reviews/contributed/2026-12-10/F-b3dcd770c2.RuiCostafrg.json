@@ -1,0 +1,18 @@
+{
+  "finding": "F-b3dcd770c2",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 4.º da Portaria n.º 303-A/2023 publica o artigo 57.º, n.º 7, da Portaria n.º 54-E/2023 com um prazo de outubro limitado ao Pedido Único de 2023, incluindo o contrato de assistência técnica referido no artigo 15.º, n.º 4. A revogação do capítulo II, onde estava o artigo 15.º, pela Portaria n.º 361/2024/1 (artigos 4.º e 5.º) só produz efeitos em 2025, não alterando o âmbito temporal da remissão.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/54-e-2023-207942899",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/303-a-2023-222477732",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590"
+  ]
+}

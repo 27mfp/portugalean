@@ -1,0 +1,15 @@
+{
+  "finding": "F-4f3a6c93d4",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto Legislativo Regional n.º 23/2010/A as published, artigo 61.º, n.º 1, alínea i) cites 'n.º 1 do artigo 37.º', but artigo 37.º ('Ruído de vizinhança') is a single unnumbered paragraph with no n.º 1.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2010-334973"
+  ]
+}

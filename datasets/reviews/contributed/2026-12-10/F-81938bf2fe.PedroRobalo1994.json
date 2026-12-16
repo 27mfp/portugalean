@@ -1,0 +1,15 @@
+{
+  "finding": "F-81938bf2fe",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (consolidation/parser omission): in Decreto Regulamentar n.º 10/2015 as published (p. 5228), artigo 146.º, n.º 2 explicitly has alínea a) ('Três personalidades de reconhecido mérito...').",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2015-69920322"
+  ]
+}

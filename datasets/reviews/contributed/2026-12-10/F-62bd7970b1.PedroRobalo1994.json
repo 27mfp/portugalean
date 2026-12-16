@@ -1,0 +1,15 @@
+{
+  "finding": "F-62bd7970b1",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 154/2013 as published, artigo 13.º, alínea f) cites 'alíneas h) e i) do n.º 2 do artigo 3.º', but artigo 3.º, n.º 2 is a single paragraph with no alíneas (the competences list with alíneas is in n.º 3).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978"
+  ]
+}

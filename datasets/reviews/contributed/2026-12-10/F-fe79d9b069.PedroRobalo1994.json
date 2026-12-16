@@ -1,0 +1,15 @@
+{
+  "finding": "F-fe79d9b069",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (consolidation/parser omission): in Decreto-Lei n.º 135-B/2017 as published, artigo 10.º, n.º 3 explicitly has alínea a) ('85 %, no caso dos apoios até € 200 000...').",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-b-2017-114152783"
+  ]
+}

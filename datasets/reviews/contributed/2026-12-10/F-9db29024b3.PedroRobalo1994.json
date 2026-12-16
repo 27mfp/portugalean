@@ -1,0 +1,15 @@
+{
+  "finding": "F-9db29024b3",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Portaria n.º 101/2018 as published, artigo 8.º, n.º 2 cites 'n.º 10 do artigo 3.º', but artigo 3.º ('Anúncio, admissão e vagas') only has n.os 1 to 9 (the exclusion rule for two failed/abandoned courses is in n.º 9).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/101-2018-115093485"
+  ]
+}

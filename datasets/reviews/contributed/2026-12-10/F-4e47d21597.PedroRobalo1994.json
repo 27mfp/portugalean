@@ -1,0 +1,15 @@
+{
+  "finding": "F-4e47d21597",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 86-A/2010 (Anexo) as published, artigo 327.º, n.º 2 cites 'alínea c) do n.º 1 do artigo 323.º', but artigo 323.º has no numbered paragraphs (only an unnumbered body with alíneas a) to c)).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+  ]
+}

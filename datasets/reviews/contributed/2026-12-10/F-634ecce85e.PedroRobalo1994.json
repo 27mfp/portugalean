@@ -1,0 +1,15 @@
+{
+  "finding": "F-634ecce85e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 262/2012 as published, artigo 8.º, n.º 5 cites 'n.º 1 do artigo 38.º' regarding a certification decision, but artigo 38.º ('Regime subsidiário') is a single unnumbered paragraph on administrative offences with no n.º 1.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2012-189947"
+  ]
+}

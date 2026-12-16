@@ -1,0 +1,15 @@
+{
+  "finding": "F-4eb3dd0d35",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 25/2017 as published, artigo 48.º, n.º 4 cites 'alínea c) do n.º 2 do artigo 16.º', but artigo 16.º ('Transição de saldos'), n.º 2 is a single paragraph with no alíneas.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2017-106549661"
+  ]
+}

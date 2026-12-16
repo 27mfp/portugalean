@@ -1,0 +1,15 @@
+{
+  "finding": "F-7235803623",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (amending vs amended act resolution): artigo 5.º of Portaria n.º 167/2019 ('Disposição transitória') cites 'n.os 2 e 3 do artigo 4.º' of the amended Portaria n.º 240/2018 (reprinted in Portaria n.º 167/2019, p. 2719), where n.º 3 explicitly exists; the checker resolved it against Portaria n.º 167/2019's own artigo 4.º.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/167-2019-122434538"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-ca2f482490",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Lei n.º 2/2020 (Orçamento do Estado para 2020) as published, artigo 116.º, n.º 1 cites 'n.º 3 do artigo 79.º' regarding retained municipal funds, but artigo 79.º ('Apoio financeiro aos lusodescendentes retornados da Venezuela') is a single unnumbered paragraph with no n.º 3.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+  ]
+}

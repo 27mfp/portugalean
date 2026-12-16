@@ -1,0 +1,15 @@
+{
+  "finding": "F-4fc1c56973",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (nested subalínea resolution): in Portaria n.º 1213/2010 (Anexo I) as published (p. 5424), artigo 3.º, n.º 2, alínea c) explicitly contains subalíneas i), ii), iii) and iv); artigo 22.º, n.º 4 cites 'alíneas a) e c) e subalíneas i), ii), iii) e v) do n.º 2 do artigo 3.º', so subalínea iii) exists under alínea c).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1213-2010-306888"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-8c5ebb2e15",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In the Lei das Comunicações Eletrónicas (Anexo of Lei n.º 16/2022) as published, artigo 6.º, alínea c) cites 'n.os 1 a 3 do artigo 6.º', but artigo 6.º ('Princípios de regulação') has no numbered paragraphs (no n.º 1); the opening clause of artigo 6.º correctly cites 'n.os 1 a 3 do artigo 5.º'.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+  ]
+}

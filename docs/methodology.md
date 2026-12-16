@@ -202,7 +202,8 @@ Rules that keep false positives out, each found by reading real cases:
   (`O boné de pala do padrão n.º 2`, `conforme figura n.º 178`), things with a name (`O
   Regimento de Infantaria n.º 14`, `na Base Aérea n.º 4`, `do Regulamento UNECE n.º 48`),
   addresses (`sito na Rua da Junqueira, n.os 20 a 40`), issues of a journal (`publicado no
-  Boletim do Trabalho e Emprego, n.º 22`), and the alíneas of a numbered technical norm (`nos
+  Boletim do Trabalho e Emprego, n.º 22`, and any number followed by the date of its issue:
+  `(BTE), n.º 24, de 29 de junho de 2019`), and the alíneas of a numbered technical norm (`nos
   termos das normas JAR-OPS 1.340, alínea d), e 3.340, alíneas b) e d)`). A número that the
   sentence gives to the act, not to the article, is `ambiguous`: `o despacho a que se refere
   o n.º 2 da presente portaria`.
@@ -302,8 +303,8 @@ marked 12 uncertain and rejected none. The cross-check found the citing words fo
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,224 of the 2,621 on the board. Nobody has read that evidence, except for seven
-samples, 650 candidates in all, whose readings are in `datasets/reviews/contributed/`
+were found: 2,220 of the 2,615 on the board. Nobody has read that evidence, except for nine
+samples, 752 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 
 Two patterns were removed during the review because reading them showed they were not

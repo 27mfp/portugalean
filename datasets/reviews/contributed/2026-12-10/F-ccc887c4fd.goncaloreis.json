@@ -1,9 +1,0 @@
-{
- "finding": "F-ccc887c4fd",
- "snapshot": "2026-12-10",
- "verdict": "rejected",
- "note": "A number that is not a provision. Portaria n.º 252/2019, artigo 1.º, n.º 1, as published, extends the amendments to the ADIPA/SITESE collective agreement 'publicadas no Boletim do Trabalho e Emprego (BTE), n.º 24, de 29 de junho de 2019'. 'n.º 24' is the issue of the Boletim do Trabalho e Emprego, not a número of artigo 1.º.",
- "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
- "date": "2026-12-16",
- "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/252-2019-123855894"]
-}

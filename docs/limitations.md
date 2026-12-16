@@ -7,7 +7,7 @@ What the results do not show, and what a reader should check before relying on t
 - **The consolidated text has no legal value.** Decreto-Lei n.º 83/2016, art. 2.º, describes
   it as "texto consolidado, sem valor legal". It is an editorial product of INCM. An error
   in the consolidation appears here as an error in the law. The acts as published were read
-  for the 34 candidates of the nine codes and for seven samples, 650 in all, of the whole
+  for the 34 candidates of the nine codes and for nine samples, 752 in all, of the whole
   corpus; for the other candidates the evidence was gathered and nobody has read it.
 - **DRE has no documented API.** The pipeline uses the internal endpoints of the website
   (docs/research.md, Part 2). They can change without notice; the client then stops with an
@@ -96,17 +96,18 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,621 candidates, 34 have the
-  project's review and 969 a contributed reading by an AI agent. Of those, 339 were chosen,
+- **Most of it was not read, and none of it by a lawyer.** Of 2,615 candidates, 34 have the
+  project's review and 1,107 a contributed reading by an AI agent. Of those, 377 were chosen,
   not drawn, and 38 were drawn by two contributors, each by a hash of their own, from what was
   still unread: neither is a measure of the rate on the board. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
   uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and
-  one in two were false alarms, and the rules written since remove 48 of those 178. Four more
-  samples of 50, each read by a contributor's agent from what was then unread, had
-  27, 23, 32 and 27 confirmed, 4, 4, 4 and 6 uncertain, and 19, 23, 14 and 17 rejected. Among
-  the sample readings on the board, 112 of 186 missing targets are confirmed, 106 of 255 repealed
-  targets and 75 of 151 targets in an act with no article in force. A confirmed
+  one in two were false alarms, and the rules written since remove 49 of those 178. Six more
+  samples, of 50 each and 52 in the last, read by contributors' agents from what was then
+  unread, had 27, 23, 32, 27, 23 and 20 confirmed, 4, 4, 4, 6, 6 and 5 uncertain, and 19, 23,
+  14, 17, 21 and 27 rejected. Among the sample readings on the board, 123 of 214 missing
+  targets are confirmed, 124 of 301 repealed targets and 89 of 177 targets in an act with no
+  article in force. A confirmed
   reading says that the acts as published show what the program says, not that a lawyer
   would call it a defect.
 - **A reading is only as good as the acts its reader opened.** Readings that called a
@@ -148,10 +149,9 @@ nine codes applies there, and more:
     n.os 1, 4 e 5, 111.º, n.º 2`), the números of a resolution of the Conselho de Ministros
     read as articles, `artigo n.º 14 do Decreto Legislativo Regional
     n.º 3/2015/A`, `alínea b) do n.º 2 e no n.º 2 do artigo 30.º`, `alínea anterior` at the
-    start of a número, `neste número` after a count, `n.º 1 da base XXIII`, an issue of a
-    journal given after its abbreviation (`(BTE), n.º 41`), `deste regulamento` inside an
-    annex that numbers its own articles, and an article of a code named only in the heading
-    (`Norma transitória no âmbito do Código do Imposto Municipal sobre Imóveis`);
+    start of a número, `neste número` after a count, `n.º 1 da base XXIII`, `deste regulamento`
+    inside an annex that numbers its own articles, and an article of a code named only in the
+    heading (`Norma transitória no âmbito do Código do Imposto Municipal sobre Imóveis`);
   - an act that applies another to an autonomous region and cites that act's articles
     without naming it in the sentence (Decreto Legislativo Regional n.º 37/2006/M, art. 1.º-B,
     whose `artigo 4.º` is that of Decreto-Lei n.º 555/99).
@@ -203,7 +203,7 @@ nine codes applies there, and more:
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
   matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,359
-  provisions, 51,138 theorems). There 43 candidates have no theorem, all of them relative
+  provisions, 51,132 theorems). There 43 candidates have no theorem, all of them relative
   citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
   has neither a target key nor a proof on the citing side.
 

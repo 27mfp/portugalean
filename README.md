@@ -3,7 +3,7 @@
 # portugalean
 
 <!-- progress: written by `make readme`, not by hand -->
-`███████████░░░░░░░░░░░░░░░░░░░` **38% read.** 1,003 of the 2,621 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,003 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+`█████████████░░░░░░░░░░░░░░░░░` **43% read.** 1,141 of the 2,615 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,141 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
 <!-- /progress -->
 
 Static analysis of the cross-references in Portuguese legislation, with the structural
@@ -60,33 +60,33 @@ the project needs most. Pode escrever em português.
 ## Every consolidated act, not reviewed
 
 The same pipeline was then run on every consolidated diploma DRE lists. No person has read
-this output; AI agents read seven samples of it. It is published so that it can be checked, not as a result.
+this output; AI agents read nine samples of it. It is published so that it can be checked, not as a result.
 
 | | |
 |---|---:|
 | Instruments | 6,068 |
 | Provisions | 1,094,953 |
-| References extracted | 405,768 |
-| Resolved to a provision in force | 225,765 |
-| Theorems checked by the Lean kernel | 51,138 |
-| Defect candidates | 2,621 |
-| of which the citing words were found in an act as published | 2,224 |
-| of which read by anyone | the 34 above, and 969 by AI agents |
+| References extracted | 405,746 |
+| Resolved to a provision in force | 225,763 |
+| Theorems checked by the Lean kernel | 51,132 |
+| Defect candidates | 2,615 |
+| of which the citing words were found in an act as published | 2,220 |
+| of which read by anyone | the 34 above, and 1,107 by AI agents |
 
-**Expect false alarms among them.** AI agents read seven samples drawn by hash, 650
-candidates in all, against the acts as published: they confirmed 293, found 88 uncertain and
-rejected 269. In the two larger samples, each 200 drawn from the whole board as it stood,
-80 and then 98 were rejected: between two candidates in five and one in two. The last four, each 50
-read by a contributor's agent from what was still unread, had 19, 23, 14 and 17
-rejected. The readings of the 592 that are still on the board:
+**Expect false alarms among them.** AI agents read nine samples drawn by hash, 752
+candidates in all, against the acts as published: they confirmed 336, found 99 uncertain and
+rejected 317. In the two larger samples, each 200 drawn from the whole board as it stood,
+80 and then 98 were rejected: between two candidates in five and one in two. The last six, of 50
+each and 52 in the ninth, read by contributors' agents from what was still unread, had 19,
+23, 14, 17, 21 and 27 rejected. The readings of the 692 that are still on the board:
 
 | Kind of candidate | On the board | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|---:|
-| Cites a provision that does not exist | 777 | 186 | 112 | 3 | 71 |
-| Cites a repealed provision | 1,156 | 255 | 106 | 59 | 90 |
-| Cites an act with no article left in force | 688 | 151 | 75 | 26 | 50 |
+| Cites a provision that does not exist | 771 | 214 | 123 | 5 | 86 |
+| Cites a repealed provision | 1,156 | 301 | 124 | 65 | 112 |
+| Cites an act with no article left in force | 688 | 177 | 89 | 29 | 59 |
 
-The other 58 rejected were false alarms of kinds the program now recognises, and are no
+The other 60 rejected were false alarms of kinds the program now recognises, and are no
 longer on the board. Those that remain are mostly provisions that did their work once or
 were made for one occasion, errors of DRE's consolidated text (an act repealed as a whole
 with articles left in force, an amendment or a rectification never entered), which are not
@@ -116,7 +116,13 @@ of its own from the candidates still unread: 5 confirmed and 7 rejected, checked
 way and recorded as they came; one is a second reading, and agrees with the first. A sixth
 contributor's agent read 24 of the sixth sample a second time: 13 confirmed, 5 uncertain and
 6 rejected, checked the same way and recorded as they came. 18 take the verdict of the first
-reading; in the other six one reader is uncertain where the other decides. A
+reading; in the other six one reader is uncertain where the other decides. One of the 18,
+rejected twice, has since left the board. A seventh contributor's agent read 39 more, chosen
+and not drawn: 6 confirmed, 6 uncertain and 27 rejected, checked the same way and recorded as
+they came. Three of the 39 are candidates of the draw and are in the table; three are second
+readings of the eighth sample, and one of those is uncertain where the first reader
+confirmed. An eighth contributor's agent read the six unread candidates of one article and
+rejected them all, checked the same way. A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, a second reading adds no candidate, and
 none of these are in the table.

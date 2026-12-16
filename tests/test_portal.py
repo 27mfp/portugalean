@@ -136,7 +136,7 @@ class Portal(unittest.TestCase):
         const m = mask('A minha cliente Maria João Ferreira (NIF 245678901, maria@exemplo.pt) mora na Rua Augusta, 120. Aplica-se o artigo 1097.º do Código Civil?');
         console.log(JSON.stringify({{ text: m.text, back: unmask(m.text, m.table) }}));
         """
-        out = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        out = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         for private in ("Maria João Ferreira", "245678901", "maria@exemplo.pt", "Rua Augusta"):
             self.assertNotIn(private, out["text"])
             self.assertIn(private, out["back"])
@@ -160,7 +160,7 @@ class Portal(unittest.TestCase):
         const cases = {json.dumps([c[0] for c in cases])};
         console.log(JSON.stringify(cases.map((t) => mask(t).text).concat([mask('Já escrevi [PESSOA_1]; agora o João Santos.').text])));
         """
-        out = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        out = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         for (text, gone, kept), masked in zip(cases, out):
             for value in gone:
                 self.assertNotIn(value, masked, text)
@@ -197,7 +197,7 @@ class Portal(unittest.TestCase):
         const texts = {json.dumps(list(cases))};
         console.log(JSON.stringify(texts.map((t) => find(t, A, null).map((c) => `${{c.slug || '?'}}:${{c.key}}${{c.numero ? '/n' + c.numero : ''}}${{c.alinea ? '/' + c.alinea : ''}}`).join(' '))));
         """
-        out = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        out = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         for (text, want), got in zip(cases.items(), out):
             self.assertEqual(got, want, text)
 

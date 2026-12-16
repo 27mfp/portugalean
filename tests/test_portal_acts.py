@@ -225,7 +225,7 @@ class Acts(unittest.TestCase):
         const {{ parse, fullNumber }} = window.portalActs;
         console.log(JSON.stringify([parse('DL 262/86'), parse('lei n.º 7/2009'), parse('sociedades comerciais'), parse('nome do regime'), fullNumber('16/2012/a'), fullNumber('47344'), parse('art. 9 NRAU'), parse('artigo 1083.º, n.º 2, do DL 160/2006')]));
         """
-        out = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        out = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         self.assertEqual(out[0], {"num": "262/1986", "kind": "decreto-lei", "words": []})
         self.assertEqual(out[1], {"num": "7/2009", "kind": "lei", "words": []})
         self.assertEqual(out[2], {"num": None, "kind": None, "words": ["sociedades", "comerciais"]})

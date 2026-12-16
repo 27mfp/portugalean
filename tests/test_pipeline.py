@@ -250,7 +250,7 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(classes["F-9ed284142f"], M.VERIFIED_DEFECT)
         self.assertEqual(classes["F-77c758b3d2"], M.POTENTIAL_DEFECT)  # proved, not reviewed
 
-        (paths.LEAN_DIR.parent / "manifest.json").write_text((paths.LEAN_DIR.parent / "manifest.json").read_text() + "\n")
+        (paths.LEAN_DIR.parent / "manifest.json").write_text((paths.LEAN_DIR.parent / "manifest.json").read_text(encoding="utf-8") + "\n", encoding="utf-8")
         analyze(log=quiet)  # the proofs that were checked are not the ones on disk
         self.assertEqual(self._classes()["F-9ed284142f"], M.POTENTIAL_DEFECT)
         generate(log=quiet)
@@ -266,7 +266,7 @@ class Pipeline(unittest.TestCase):
         export_snapshot(AS_OF, out_dir=out, log=quiet)
         for name in ("provision.jsonl.gz", "instrument.jsonl.gz", "amendment.jsonl.gz"):
             self.assertEqual(gzip.decompress((out / name).read_bytes()), gzip.decompress((FIXTURE / name).read_bytes()), name)
-        self.assertEqual(json.loads((out / "MANIFEST.json").read_text()), json.loads((FIXTURE / "MANIFEST.json").read_text()))
+        self.assertEqual(json.loads((out / "MANIFEST.json").read_text(encoding="utf-8")), json.loads((FIXTURE / "MANIFEST.json").read_text(encoding="utf-8")))
 
         rows = [json.loads(line) for line in gzip.open(out / "provision.jsonl.gz", "rt", encoding="utf-8")]
         for row in rows:

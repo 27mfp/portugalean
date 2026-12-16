@@ -101,7 +101,7 @@ class Contribute(unittest.TestCase):
         eval(readFileSync({json.dumps(str(self.out / "assets" / "contribute.js"))}, 'utf8'));
         console.log(JSON.stringify(links.map((a) => a.href)));
         """
-        hrefs = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        hrefs = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         for (kind, _), href in zip(contribute.ARTICLE_KINDS, hrefs):
             expected = parse_qs(urlsplit(contribute.article_link(c, article, kind)).query)
             got = parse_qs(urlsplit(href).query)

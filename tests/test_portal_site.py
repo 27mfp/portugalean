@@ -280,7 +280,7 @@ class Site(unittest.TestCase):
         (0, eval)(readFileSync({json.dumps(str(PORTAL / 'assets/check.js'))}, 'utf8'));
         const P = window.portalCheck;
         """ + body
-        return json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        return json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
 
     @unittest.skipUnless(shutil.which("node"), "node is not installed")
     def test_report_text_and_csv(self):

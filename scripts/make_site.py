@@ -60,7 +60,7 @@ def theorem_lines() -> dict[str, tuple[str, int]]:
         for index, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
             match = re.match(r"theorem (\w+)", line)
             if match:
-                found[f"PtLaw.Data.{path.stem}.{match.group(1)}"] = (str(path.relative_to(ROOT)), index)
+                found[f"PtLaw.Data.{path.stem}.{match.group(1)}"] = (path.relative_to(ROOT).as_posix(), index)
     return found
 
 

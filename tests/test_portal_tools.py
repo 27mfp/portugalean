@@ -27,7 +27,7 @@ NODE = shutil.which("node")
 
 
 def node(script: str):
-    run = subprocess.run([NODE, "--input-type=module", "-e", script], capture_output=True, text=True)
+    run = subprocess.run([NODE, "--input-type=module"], input=script, capture_output=True, encoding="utf-8")
     if run.returncode:
         raise AssertionError(run.stderr)
     return json.loads(run.stdout)

@@ -66,7 +66,7 @@ def load_lean() -> tuple[dict, bool]:
     raw = manifest_path.read_bytes()
     built = False
     if check_path.exists():
-        check = json.loads(check_path.read_text())
+        check = json.loads(check_path.read_text(encoding="utf-8"))
         built = bool(check.get("ok")) and check.get("manifest_sha256") == hashlib.sha256(raw).hexdigest()
     return json.loads(raw).get("findings", {}), built
 

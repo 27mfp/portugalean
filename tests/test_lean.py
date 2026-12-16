@@ -164,7 +164,7 @@ class Kernel(unittest.TestCase):
         self.assertIsNone(self.proof("b1/art-730", "número seguinte"))
 
     def build(self) -> subprocess.CompletedProcess:
-        return subprocess.run(["lake", "build"], cwd=self.ws.root, capture_output=True, text=True)
+        return subprocess.run(["lake", "build"], cwd=self.ws.root, capture_output=True, encoding="utf-8")
 
     @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
     def test_relative_bounds_include_gaps_and_keep_scopes_separate(self):
@@ -188,7 +188,7 @@ example : ¬ nodes.NoPreviousArticle suffixed := by unfold T.NoPreviousArticle; 
 example : ¬ nodes.NoNumeros { suffixed with body := 2 } := by unfold T.NoNumeros; decide +kernel
 """
         subprocess.run(["lake", "build", "PtLaw.Basic"], cwd=self.ws.root, check=True, capture_output=True)
-        result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=cases, capture_output=True, text=True)
+        result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=cases, capture_output=True, encoding="utf-8")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 
     @unittest.skipUnless(shutil.which("lake"), "Lean (lake) is not installed")
@@ -205,7 +205,7 @@ open PtLaw PtLaw.Data.Ct
 example : tree.NoPreviousNumero ⟨1, 285, 0, 2, 0, 0, 0⟩ :=
   T.no_previous_numero_of_first (sources_exist _ (by decide +kernel)) rfl
 """
-        result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=bad, capture_output=True, text=True)
+        result = subprocess.run(["lake", "env", "lean", "--stdin"], cwd=self.ws.root, input=bad, capture_output=True, encoding="utf-8")
         self.assertNotEqual(result.returncode, 0)
         self.assertIn(".num = 1", result.stdout + result.stderr)
 

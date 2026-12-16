@@ -1,0 +1,18 @@
+{
+ "finding": "F-4b92d6821f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 6/2006 (NRAU), artigo 54.º, n.º 6, alínea c), in the wording of Lei n.º 43/2017, artigo 1.º, lets the landlord update the rent according to 'os critérios previstos nas alíneas a) e b) do n.º 2 do artigo 35.º' (n.º 2 of artigo 54.º carries the same citation). Under Lei n.º 43/2017, artigo 35.º, n.º 2, had alíneas a) to c), and Lei n.º 13/2019, artigo 4.º (retained by Lei n.º 2/2020, artigo 401.º), added alínea d). Lei n.º 56/2023, artigo 36.º, then rewrote artigo 35.º so that n.º 2 is now a single sentence ('2 - A renda pode ser atualizada nos termos do artigo 24.º') with no alíneas, while artigo 53.º, alínea c), repealed n.os 3 to 6 and artigo 54.º was left unchanged; its transitional provisions (artigos 50.º to 52.º) do not preserve the former alíneas of artigo 35.º, n.º 2.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-37fb1b1467",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 270/2001, artigo 60.º, n.º 5, in the wording of Decreto-Lei n.º 340/2007, artigo 1.º (and annexed republication), empowers the authority to apply ancillary sanctions 'nos termos do disposto nos artigos 29.º a 39.º da Lei n.º 50/2006, de 29 de Agosto'. Lei n.º 114/2015, artigo 6.º, expressly repealed 'o artigo 39.º' of Lei n.º 50/2006 and its annexed republication marks artigo 39.º ('Suspensão da sanção') as '(Revogado).', with no transitional rule keeping artigo 39.º alive (artigo 5.º saves only special regimes for spatial-plan infringements). Although artigos 29.º to 38.º remain in force, the cited range ends on a repealed article.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806"
+ ]
+}

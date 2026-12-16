@@ -1,0 +1,16 @@
+{
+ "finding": "F-305d0d276a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the citing número is itself repealed. Decreto Legislativo Regional n.º 41/2008/A (SIADAPRA), artigo 37.º, n.º 5, cited 'n.os 5 e 6 do artigo 30.º'. Decreto Legislativo Regional n.º 26/2015/A, artigo 3.º, expressly repealed both 'os n.os 4 a 6 do artigo 30.º' and 'os n.os 4 e 5 do artigo 37.º', and its annexed republication prints '4 - [Revogado]. 5 - [Revogado].' in artigo 37.º. DRE's consolidated text erroneously continues to show artigo 37.º, n.º 5, as in force.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2008-453266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281"
+ ]
+}

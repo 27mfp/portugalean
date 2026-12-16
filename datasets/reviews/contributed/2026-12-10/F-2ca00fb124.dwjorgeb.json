@@ -1,0 +1,17 @@
+{
+ "finding": "F-2ca00fb124",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the citing annex is itself repealed. Decreto Regulamentar Regional n.º 7/2018/M, Anexo A, artigo 20.º, n.º 2, cited 'artigo 3.º do Decreto Legislativo Regional n.º 8/2003/M'. Decreto Regulamentar Regional n.º 6/2020/M, artigo 32.º ('Norma revogatória'), expressly repealed 'o anexo A do Decreto Regulamentar Regional n.º 7/2018/M, de 14 de maio' in January 2020 — two and a half years before Decreto Legislativo Regional n.º 15/2022/M, artigo 22.º, alínea a), repealed Decreto Legislativo Regional n.º 8/2003/M. DRE recorded the repeal of Anexo B (by DRR n.º 17/2020/M) but missed the repeal of Anexo A.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2020-128114253",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2022-186771210"
+ ]
+}

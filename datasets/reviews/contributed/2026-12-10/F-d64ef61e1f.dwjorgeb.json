@@ -1,0 +1,19 @@
+{
+ "finding": "F-d64ef61e1f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the citing fee table was superseded decades before the target's repeal. The citation is not in the Código do Registo Predial, but in artigo 18.º, n.º 1, of the 1984 Tabela de emolumentos do registo predial annexed to Decreto-Lei n.º 224/84 (which cited artigo 68.º of Decreto-Lei n.º 519-F2/79; Portaria n.º 1046/91, 2.º, rewrote artigo 18.º with escudo amounts while printing '1 - ...', and DRE kept the 1984 lead-in). Portaria n.º 996/98, 1.º, approved a new Tabela de emolumentos do registo predial whose artigo 16.º replaced the old artigo 18.º without citing Decreto-Lei n.º 519-F2/79, and Decreto-Lei n.º 322-A/2001, artigo 2.º, n.º 1, alínea b), later replaced the tables with the Regulamento Emolumentar (except for personal emoluments under Portaria n.º 996/98) — long before Decreto-Lei n.º 145/2019, artigo 14.º, alínea b), repealed artigo 68.º of Decreto-Lei n.º 519-F2/79.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-1984-591313",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1046-1991-288404",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/996-1998-216752",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-a-2001-330632",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2019-124917021"
+ ]
+}

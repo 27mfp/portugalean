@@ -1,0 +1,16 @@
+{
+ "finding": "F-61e244550e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent transitional provision on temporal application. Decreto-Lei n.º 218/99, artigo 13.º ('Disposição transitória'), as published, provides that 'O disposto no artigo 9.º apenas se aplica aos créditos emergentes de cuidados de saúde prestados a vítimas de acidentes de viação ocorridos a partir das 0 horas do dia da entrada em vigor do presente diploma'. Lei n.º 64-B/2011, artigo 192.º, n.º 2, repealed artigos 7.º and 9.º to 12.º from 2012. Artigo 13.º only demarcated the 1999 starting date of artigo 9.º and has no ongoing work once artigo 9.º was repealed.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1999-309009",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+ ]
+}

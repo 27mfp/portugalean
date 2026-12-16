@@ -1,0 +1,16 @@
+{
+ "finding": "F-cf58f75119",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 277-A/2024/1 as published places artigo 16.º in Anexo II ('Regulamento da linha de apoio à regeneração, valorização turística e promoção dos territórios atingidos pelos incêndios'; DRE's consolidation misplaces it under Anexo I). Its n.º 1, alínea b), refers to the report 'no relatório a que se refere a alínea g) do artigo 13.º do presente regulamento'. In Anexo II, artigo 13.º ('Pedidos de pagamento') has n.os 1 to 6 and no alínea g) (nor does artigo 13.º of Anexo I, which has only alíneas a) to c) in its n.º 1); the final execution report is in artigo 14.º, alínea h), of Anexo II. Portaria n.º 312/2024/1 amended only artigo 2.º of the portaria.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2024-893510359",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/312-2024-898867720"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "finding": "F-a6bb3ef8b4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 312/84, artigo 5.º, n.º 2, in the wording of Decreto-Lei n.º 294/85, artigo 1.º (and left unrepealed by Decreto-Lei n.º 206/2004, artigo 15.º, n.º 1, alínea a), which revoked only artigos 1.º and 16.º), replaces 'A avaliação da capacidade científica prevista na alínea a) do n.º 1 do artigo 12.º do Estatuto da Carreira Docente Universitária' for certain medical teaching assistants. Decreto-Lei n.º 205/2009, artigo 20.º, n.º 1, repealed artigo 12.º of the ECDU, but its transitional artigo 11.º, n.º 5, provides that assistentes estagiários with contracts then in force continue to benefit from 'disposto no n.º 2 do artigo 12.º do Estatuto, na redacção anterior'. In the wording enacted by Lei n.º 19/80, artigo 1.º (and maintained through Decreto-Lei n.º 316/83 and Decreto-Lei n.º 381/85), n.º 2 operated through the conditions of alínea a) of n.º 1. As in sibling reading F-2ee057e8ad on the same sentence, the repealed rule may still apply to transitional cases without being named directly.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2004-480522",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1985-176984",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-c55b8e6145",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing act expired years before the target was repealed. Lei n.º 9/2016 ('Programa especial de apoio social para a Ilha Terceira'), artigo 5.º, doubled the benefit period under 'artigos 37.º e 38.º do Decreto-Lei n.º 220/2006'. Its artigo 10.º ('Cessação da vigência') originally set expiry at 1 January 2019 and was last extended by Lei n.º 75-B/2020, artigo 434.º ('A presente lei cessa a sua vigência no dia 1 de janeiro de 2022'). Decreto-Lei n.º 166/2026, artigo 62.º, alínea j) (producing effects from 31 December 2026 under artigo 63.º), repealed artigo 38.º of Decreto-Lei n.º 220/2006 more than four years after Lei n.º 9/2016 had expired.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2016-74007246",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556"
+ ]
+}

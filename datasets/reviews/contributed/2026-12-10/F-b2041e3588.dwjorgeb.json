@@ -1,0 +1,17 @@
+{
+ "finding": "F-b2041e3588",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 41/2015, artigo 9.º, n.º 9, as published (and never amended), provides that criminal convictions do not affect the commercial idoneity of persons rehabilitated 'nos termos dos artigos 15.º e 16.º da Lei n.º 57/98, de 18 de agosto'. Lei n.º 37/2015, artigo 46.º, n.º 1, repealed Lei n.º 57/98 as a whole (it was published on 5 May 2015 and entered into force before Lei n.º 41/2015 was published on 3 June 2015), with no clause redirecting references to Lei n.º 57/98 and only a temporary saving of Decreto-Lei n.º 381/98 in artigo 46.º, n.º 2 (matching sibling reading F-b5cfa6b528 for artigo 16.º in the same quote).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/41-2015-67377968",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147"
+ ]
+}

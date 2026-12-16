@@ -1,0 +1,16 @@
+{
+ "finding": "F-bdd38e05b5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 51/2019, artigo 6.º, n.º 5, as published, provides that the Conselho Consultivo meets when convened by the coordinator or at the request of one third 'dos demais membros referidos na alínea a) do n.º 1'. Artigo 6.º, n.º 1, is a single sentence with no alíneas; the members of the Conselho Consultivo are listed in n.º 3 (where alínea a) is the coordinator and alíneas b) to m) are the remaining members). The only amendment recorded by DRE, Decreto-Lei n.º 17/2021, does not touch artigo 6.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2019-122124252",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2021-158698040"
+ ]
+}

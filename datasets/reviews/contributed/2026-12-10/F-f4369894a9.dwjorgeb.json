@@ -1,0 +1,16 @@
+{
+ "finding": "F-f4369894a9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 78/2020 both repealed the target and reprinted the citation in Decreto-Lei n.º 86/2010: its artigo 28.º, n.º 6, expressly repealed 'o n.º 5 do artigo 9.º' (with its artigo 25.º, n.º 3, preserving only anexo II), and its artigo 20.º and annexed republication print '5 - (Revogado.)' in artigo 9.º while rewriting and reprinting artigo 14.º, n.º 1, alínea e), to punish use of equipment without a valid inspection certificate 'em violação do disposto no n.º 5 do artigo 9.º'.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2010-334338",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960"
+ ]
+}

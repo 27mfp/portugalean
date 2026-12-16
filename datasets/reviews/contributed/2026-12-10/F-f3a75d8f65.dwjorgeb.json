@@ -1,0 +1,18 @@
+{
+ "finding": "F-f3a75d8f65",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto dos Benefícios Fiscais (Decreto-Lei n.º 215/89), artigo 33.º, n.º 15 (amended and republished by Decreto-Lei n.º 108/2008), exempts 'As entidades referidas nas alíneas g) e h) do n.º 1' from proving non-resident status under n.º 14. Lei n.º 64-B/2011, artigo 146.º, n.º 1, expressly repealed 'os n.os 1, 2 e 3 do artigo 33.º'; its n.º 2 prorogated n.os 4 to 20 of artigo 33.º for the remissão in artigo 36.º, n.º 9, and its n.º 4 redirected only the remissão in artigo 36.º, n.º 1, to the 31 December 2011 wording of artigo 33.º, n.º 1, without addressing internal references within artigo 33.º. Lei n.º 20/2012, artigo 15.º, n.º 2, repealed only n.os 6 and 19 of artigo 33.º, leaving n.º 15 citing the repealed n.º 1 (as in sibling reading F-1b453bc9c8).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-fe8df9bf23",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing regulation is spent. Portaria n.º 385-A/2003 (amended by Portaria n.º 445/2005) approves the specific regulation for Medida n.º 7 of Programa AGRO under Decreto-Lei n.º 163-A/2000, whose artigo 1.º establishes the rules for programmes 'aprovados no âmbito do III Quadro Comunitário de Apoio para o período de 2000 a 2006 (QCA III)'. When enacted in 2003, Lei n.º 46/86, artigo 19.º, n.º 2, had alíneas a) to c); Lei n.º 49/2005 later renumbered artigo 19.º, removing those alíneas from it, but the 2000-2006 programme is long over (matching precedent F-164cc9a49d).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/385-a-2003-409092",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-2005-532425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-a-2000-220892",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336"
+ ]
+}

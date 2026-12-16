@@ -1,0 +1,9 @@
+{
+ "finding": "F-650f6c4ad8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A slip since publication. Portaria n.º 424-F/2008, regulamento, artigo 9.º: n.º 1 lists alíneas a) to d); n.º 2 says correctly 'Nos casos previstos nas alíneas a) e b) do número anterior'; n.º 3 says 'Nos casos previstos nas alíneas c) e d) do número anterior', but n.º 2 has no alíneas and the cases are those of n.º 1. No later act changes it. The scheme is PROMAR 2007-2013, whose applications closed by 31 October 2013 at the latest (artigo 14.º, n.º 3), so it now matters only for supports already granted.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/424-f-2008-551631"]
+}

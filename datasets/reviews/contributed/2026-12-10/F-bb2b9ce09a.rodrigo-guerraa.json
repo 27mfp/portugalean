@@ -1,0 +1,9 @@
+{
+ "finding": "F-bb2b9ce09a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The repealing act says how references to the act it repeals are read. Decreto-Lei n.º 229/2012, artigo 3.º, n.º 2, applies 'o disposto no artigo 45.º da Lei n.º 53/2006' (mobility regime for public servants working in entidades públicas empresariais) to the staff transferred to AICEP. Lei n.º 80/2013 repealed Lei n.º 53/2006 (artigo 45.º, alínea a)) and provides, in artigo 48.º: 'Todas as referências realizadas à Lei n.º 53/2006, de 7 de dezembro, e à «mobilidade especial», consideram-se feitas, respetivamente, para a presente lei e à «requalificação»'; its artigo 34.º is the counterpart for staff in entidades públicas empresariais.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2012-192440", "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575", "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"]
+}

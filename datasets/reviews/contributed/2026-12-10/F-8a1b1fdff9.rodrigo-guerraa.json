@@ -1,0 +1,9 @@
+{
+ "finding": "F-8a1b1fdff9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the citing article is not in force. Decreto-Lei n.º 124/2007, artigo 10.º, as published: 'É revogado o Decreto-Lei n.º 102/2001, de 29 de Março, com excepção do disposto nos artigos 34.º, 35.º, 36.º, 41.º, 47.º e 48.º'. Artigo 32.º (where the citation of artigo 7.º of the Estatuto dos Funcionários de Justiça is) was repealed in 2007. Decreto-Lei n.º 165/2012, artigo 10.º, n.º 2, again keeps only artigos 34.º, 35.º, 36.º, 41.º and 47.º. DRE still shows artigo 32.º in force. (Artigo 7.º of the EFJ was indeed repealed by Decreto-Lei n.º 181/2026, artigo 16.º, alínea a).)",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2001-345147", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2007-521001", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2012-179285", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2026-1168451282"]
+}

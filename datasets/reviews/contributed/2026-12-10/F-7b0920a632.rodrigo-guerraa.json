@@ -1,0 +1,9 @@
+{
+ "finding": "F-7b0920a632",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A measure made for one occasion. Portaria n.º 102-A/2021 regulates two COVID-19 supports of 2021, the 'novo incentivo à normalização' and the 'apoio simplificado para microempresas' of artigo 14.º-A of Decreto-Lei n.º 46-A/2020 (artigo 1.º). Artigo 17.º, n.º 2, sanctions breach of the duty to keep employment attached to those supports, as that decree-law then stood. Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ll), declares Decreto-Lei n.º 46-A/2020 not in force 'em razão de caducidade, revogação tácita anterior ou revogação' (artigo 1.º, alínea a)), together with Decreto-Lei n.º 23-A/2021 (alínea www)). Its artigo 5.º, n.º 2, adds that the repeal 'não prejudica a produção de efeitos no futuro de factos ocorridos durante o período de vigência dos respetivos atos legislativos'. The citation describes the duty attached to a support granted in 2021.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"]
+}

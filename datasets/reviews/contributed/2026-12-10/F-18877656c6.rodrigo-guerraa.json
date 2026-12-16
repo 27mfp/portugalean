@@ -1,0 +1,9 @@
+{
+ "finding": "F-18877656c6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A slip since publication. Regulamento aprovado pelo Decreto-Lei n.º 86-A/2010, artigo 209.º, n.º 2, alínea a), subalínea iii): 'a categoria ou categorias do veículo tal como definidas no n.º 3 do artigo 207.º'. Artigo 207.º (Definições) has no números: it is a list of alíneas, and the vehicle categories A to D are defined in its alínea c). The intended target is alínea c) of artigo 207.º. The same slip is in alíneas b), iv), and c), ii), of artigo 209.º, n.º 2.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"]
+}

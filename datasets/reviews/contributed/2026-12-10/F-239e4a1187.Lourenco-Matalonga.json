@@ -1,0 +1,16 @@
+{
+ "finding": "F-239e4a1187",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto-Lei n.º 79/2011 as published, Anexo IV, Capítulo II, Artigo 7.º, alínea f) requires a sanitary certificate 'de acordo com o n.º 2 do artigo anterior'. Artigo 6.º of Anexo IV ('Laboratório de diagnóstico') is a single unnumbered paragraph defining diagnostic laboratories and has no n.º 2 (sanitary certificates for embryo consignments appear in Artigo 9.º, n.º 1). Decreto-Lei n.º 59/2022, Artigo 19.º, alínea d) repealed only Anexos II, III, and VI, leaving Anexo IV in force and unamended.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657"
+ ]
+}

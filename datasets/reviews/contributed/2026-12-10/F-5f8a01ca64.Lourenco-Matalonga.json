@@ -1,0 +1,17 @@
+{
+ "finding": "F-5f8a01ca64",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In the Código do Notariado (Anexo to Decreto-Lei n.º 207/95), Artigo 56.º, alínea a) (untouched when Decreto-Lei n.º 116/2008, Artigo 34.º, alínea d), repealed alínea b)) still cites 'a urgência prevista na alínea b) do n.º 3 do artigo 54.º'. Lei n.º 8/2022, Artigo 6.º inserted a new unlettered n.º 3 into Artigo 54.º (condominium debt declaration) and renumbered the former n.º 3 and its alíneas a) and b) as n.º 4 without updating Artigo 56.º, alínea a), leaving the reference pointing to a non-existent alínea b) of n.º 3.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1995-478043",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492",
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2022-177350573"
+ ]
+}

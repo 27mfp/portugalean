@@ -1,0 +1,17 @@
+{
+ "finding": "F-c33253b077",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 78-A/98, artigo 12.º, remains unamended as published (Decreto-Lei n.º 87/2000 amended only artigo 13.º) and still cites 'sem prejuízo do disposto nos artigos 13.º, 14.º e 15.º'. Decreto-Lei n.º 116/2007, artigo 21.º, alínea b), expressly repealed artigo 15.º without amending artigo 12.º, and neither its succession rule (artigo 19.º) nor any other provision keeps artigo 15.º alive or redirects references to it.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-1998-276058",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2000-275243",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024"
+ ]
+}

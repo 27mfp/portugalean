@@ -1,0 +1,21 @@
+{
+ "finding": "F-34222554b1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 28-B/2020, artigo 1.º, n.º 2 (unchanged by Decreto-Lei n.º 99/2020, artigo 3.º; the decree-law itself was not repealed by Decreto-Lei n.º 66-A/2022) sets the sanctioning regime for breaches of artigos 12.º e 13.º of Decreto-Lei n.º 10-A/2020 (ratified as part of Lei n.º 1-A/2020 by its artigo 2.º). Artigo 12.º was expressly repealed (n.º 1 by Decreto-Lei n.º 78-A/2021, artigo 9.º, alínea a); the whole article by Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea a)), and Lei n.º 1-A/2020 was repealed by Lei n.º 31/2023, artigo 2.º, alínea a). However, both Decreto-Lei n.º 66-A/2022, artigo 5.º, n.º 2, and Lei n.º 31/2023, artigo 3.º, n.º 2, expressly preserve future effects of facts occurred during the validity of the revoked acts, so the sanctioning reference may still operate for past-period infractions.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/lei/1-a-2020-130473088",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

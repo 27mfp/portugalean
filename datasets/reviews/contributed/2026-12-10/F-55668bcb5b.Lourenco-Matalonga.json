@@ -1,0 +1,16 @@
+{
+ "finding": "F-55668bcb5b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 5/2015, artigo 27.º, n.º 2, assigns competence to AT for the offences in 'alínea i) do n.º 1 do artigo anterior' (artigo 26.º). Decreto-Lei n.º 9/2021 (artigos 9.º and 181.º, alínea f)) expressly repealed alíneas d) to i) of artigo 26.º, n.º 1, and moved that offence to artigo 26.º, n.º 3; it updated artigo 28.º, n.º 3, and artigo 30.º, n.º 3, accordingly, but left artigo 27.º unamended, with no transitional or redirection clause keeping alínea i) alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-2015-66195398",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

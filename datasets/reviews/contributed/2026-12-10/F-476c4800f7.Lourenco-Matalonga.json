@@ -1,0 +1,16 @@
+{
+ "finding": "F-476c4800f7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 58/2015, artigo 19.º, n.º 3, remains unmodified and requires amending the application upon partial transfer of committed land 'nos termos do disposto no n.º 1 do artigo 17.º'. Portaria n.º 4/2016, artigos 6.º and 7.º, alínea e), expressly repealed n.os 1 and 2 of artigo 17.º (printing '1 - [Revogado].') with retroactive effect to 2015-02-10 and no transitional saving clause.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/58-2015-66639519",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/4-2016-73163704"
+ ]
+}

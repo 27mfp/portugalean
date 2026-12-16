@@ -1,0 +1,18 @@
+{
+ "finding": "F-0f577c8595",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 37/2003, artigo 16.º, n.º 5 (wording from Lei n.º 49/2005, artigo 3.º, left unchanged as '5 - ...' by Lei n.º 68/2017, artigo 2.º) cites 'alíneas a) e c) do artigo 17.º'. Lei n.º 62/2007 (RJIES), artigo 182.º, n.º 1, alínea d), expressly repealed artigo 17.º of Lei n.º 37/2003, with no redirection clause and no transitional rule keeping artigo 17.º alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-45301ee217",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 1/99 (Estatuto do Jornalista), artigo 3.º, n.º 1, alínea e) (redação da Lei n.º 64/2007, artigo 1.º), cites 'alíneas a), b), c), e) e g) do n.º 2 do artigo 1.º da Lei n.º 64/93' (alínea g) being MEP, added by Lei n.º 28/95). Lei n.º 52/2019, artigo 24.º, n.º 1, alínea b), repealed Lei n.º 64/93 with no redirection clause, and its n.º 2 transitional carve-out preserves Lei n.º 64/93 only for regional government members (alínea b)), not for alínea g).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180"
+ ]
+}

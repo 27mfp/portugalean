@@ -1,0 +1,18 @@
+{
+ "finding": "F-37d1a89e8b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 229-A/2014, artigo 2.º, derogates from artigo 8.º of Portaria n.º 72/2010, de 4 de fevereiro. Portaria n.º 278/2015, artigo 14.º, expressly repealed Portaria n.º 72/2010 in full with no redirection clause and no transitional rule keeping artigo 8.º alive. Although artigo 7.º limits Portaria n.º 229-A/2014 to the completion of the S. Pedro da Cova waste-removal works, the regime was still actively amended five years after that repeal by Portaria n.º 308-A/2020 (artigo 1.º, revising artigos 3.º e 4.º), which left artigo 2.º pointing at the repealed Portaria n.º 72/2010.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2014-58801098",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/308-a-2020-152531791",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/72-2010-617107",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479"
+ ]
+}

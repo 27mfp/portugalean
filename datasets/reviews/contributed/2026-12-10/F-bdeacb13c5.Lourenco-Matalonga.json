@@ -1,0 +1,17 @@
+{
+ "finding": "F-bdeacb13c5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Lei n.º 54/2005 as originally published, as amended by Lei n.º 34/2014 (artigo 2.º), and as republished by Lei n.º 31/2016 (Annex), artigo 5.º has no numbered paragraphs—only an unnumbered chapeau followed by alíneas a) to h). Yet artigo 15.º, n.º 5, alínea b) (enacted by Lei n.º 34/2014 and reproduced in Lei n.º 31/2016) cites 'alínea a) do n.º 1 do artigo 5.º', where n.º 1 does not exist.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2014-25676901",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2016-75170439",
+  "https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983"
+ ]
+}

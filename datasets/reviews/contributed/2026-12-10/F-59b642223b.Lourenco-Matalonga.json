@@ -1,0 +1,15 @@
+{
+ "finding": "F-59b642223b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Despacho n.º 8772/2026 as published, Anexo I, Capítulo I, Artigo 4.º ('Subunidades orgânicas') consists of a single unnumbered paragraph yet refers to 'as unidades orgânicas definidas no número anterior'. No preceding número exists in Artigo 4.º (and the preceding Artigos 2.º and 3.º are likewise unnumbered articles); no subsequent amendment or rectification corrects the slip.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho/8772-2026-1146131382"
+ ]
+}

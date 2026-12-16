@@ -1,0 +1,19 @@
+{
+ "finding": "F-e64dcf987f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 108/2010, artigo 4.º, n.º 3, alínea f), subalínea ii), as amended by Decreto-Lei n.º 201/2012 (artigo 2.º) and left unchanged by Decreto-Lei n.º 143/2015, cites 'n.º 6 do artigo 9.º da Lei da Água' (Lei n.º 58/2005). Decreto-Lei n.º 130/2012, artigo 3.º, expressly repealed all of artigo 9.º of Lei n.º 58/2005 two months earlier (in force 2012-06-23) with no transitional rule or external redirection clause for artigo 9.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2010-344453",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2015-69920327",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+ ]
+}

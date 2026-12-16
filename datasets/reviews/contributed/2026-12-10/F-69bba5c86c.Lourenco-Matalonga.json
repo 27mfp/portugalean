@@ -1,0 +1,16 @@
+{
+ "finding": "F-69bba5c86c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 30/2021, Artigo 25.º-B, n.º 2 (added by Lei n.º 43/2024, Artigo 3.º) remains in force (Decreto-Lei n.º 177/2026, Artigo 8.º, alínea b) repealed only Articles 2.º-16.º of Lei n.º 30/2021) and applies 'o disposto no artigo 476.º do Código dos Contratos Públicos'. Decreto-Lei n.º 177/2026, Artigo 8.º, alínea a) expressly repealed Artigo 476.º of the CCP (republished as '[Revogado.]' in Anexo II, moving ADR to Articles 464.º-B to 464.º-G) with no redirection clause, and Artigo 10.º, n.º 2, alínea b) applies the new ADR rules immediately even to ongoing procedures and contracts in execution.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"
+ ]
+}

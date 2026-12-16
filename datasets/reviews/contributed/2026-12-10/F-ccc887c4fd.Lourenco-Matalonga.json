@@ -1,0 +1,16 @@
+{
+ "finding": "F-ccc887c4fd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Parser misread of a non-provision number. In Portaria n.º 252/2019, artigo 1.º, n.º 1, as rectified by Declaração de Retificação n.º 50/2019, 'n.º 24' in 'Boletim do Trabalho e Emprego (BTE), n.º 24, de 29 de junho de 2019' is the BTE issue number, not a numbered paragraph of artigo 1.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/252-2019-123855894",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/50-2019-125069175"
+ ]
+}

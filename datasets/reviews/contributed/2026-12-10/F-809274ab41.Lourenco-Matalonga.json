@@ -1,0 +1,16 @@
+{
+ "finding": "F-809274ab41",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 103/2010, artigo 8.º, n.º 4, refers to 'das substâncias referidas no número anterior', pointing to n.º 3. Decreto-Lei n.º 218/2015, artigo 2.º and artigo 5.º, alínea g), expressly repealed artigo 8.º, n.º 3 while leaving n.º 4 untouched (its Anexo II republication prints '3 - [Revogado].' immediately before n.º 4, and n.º 2 mentions no substances), with no transitional rule.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2010-342131",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2015-70476206"
+ ]
+}

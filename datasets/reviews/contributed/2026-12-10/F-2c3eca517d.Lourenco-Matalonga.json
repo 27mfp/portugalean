@@ -1,0 +1,16 @@
+{
+ "finding": "F-2c3eca517d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Parser misread of anaphoric reference. In Decreto Regulamentar Regional n.º 10/2013/M, artigo 5.º, n.º 2 opens with 'O registo da informação prevista no número anterior compete:', so alínea a) ('nos casos das alíneas a), b) e c)') refers to alíneas a), b), and c) of n.º 1, not of n.º 2. Decreto Legislativo Regional n.º 11/2018/M (artigos 42.º and 43.º, alínea d)) repealed alínea d) of n.º 1 and alíneas b) and c) of n.º 2, leaving alíneas a) to c) of n.º 1 in force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2013-497474",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134"
+ ]
+}

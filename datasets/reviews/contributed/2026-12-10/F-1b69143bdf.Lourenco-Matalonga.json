@@ -1,0 +1,19 @@
+{
+ "finding": "F-1b69143bdf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 191/92, artigo 26.º-B, n.º 1 (added by Decreto-Lei n.º 127/99, artigo 1.º), designates the GSCOC director as data controller under artigo 3.º, alínea d), da Lei n.º 67/98, de 26 de Outubro. Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 in full without any general redirection clause or transitional rule keeping artigo 3.º, alínea d), in force, and Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references only for criminal law-enforcement authorities, not the conscientious-objector registry.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-1999-534600",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1992-234917",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

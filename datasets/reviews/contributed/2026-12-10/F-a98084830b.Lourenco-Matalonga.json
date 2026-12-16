@@ -1,0 +1,17 @@
+{
+ "finding": "F-a98084830b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 31/2012, artigo 4.º, gave NRAU (Lei n.º 6/2006) artigo 33.º, n.º 5, alínea b), its reference to 'alíneas a) e b) do n.º 2 do artigo 35.º'. Lei n.º 56/2023, artigo 36.º, rewrote artigo 35.º, n.º 2, into a single un-lettered sentence ('A renda pode ser atualizada nos termos do artigo 24.º') and repealed n.os 3 to 6, eliminating alíneas a) and b) without amending artigo 33.º or enacting a transitional rule preserving them.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853"
+ ]
+}

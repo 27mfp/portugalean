@@ -1,0 +1,16 @@
+{
+ "finding": "F-c5204d55d3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 58/2018, artigo 14.º, n.º 3, remains unamended as published and exempts from fees 'a revalidação do registo de operadores, prevista no n.º 1 do artigo 11.º'. Decreto-Lei n.º 87/2021, artigo 23.º, n.º 1, expressly repealed artigo 11.º (and artigos 3.º to 8.º) of Decreto-Lei n.º 58/2018; its transitional clause (artigo 22.º) preserves only provisions of Regulamento n.º 1093/2016, leaving artigo 14.º, n.º 3, pointing to a repealed norm.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2018-115740753",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2021-173109815"
+ ]
+}

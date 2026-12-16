@@ -1,0 +1,15 @@
+{
+ "finding": "F-d79394e46f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto-Lei n.º 86-A/2010 as published (Annex, Regulamento), artigo 181.º, n.º 3, alínea a), literally cites 'no n.º 1 do artigo 143.º ou no n.º 1 do artigo 158.º', but artigo 158.º (and artigo 143.º) has no numbered paragraphs—only an unnumbered chapeau followed by alíneas a) to m). Neither article was later amended.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

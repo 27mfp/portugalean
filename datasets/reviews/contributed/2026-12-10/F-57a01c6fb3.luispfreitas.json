@@ -1,0 +1,16 @@
+{
+ "finding": "F-57a01c6fb3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 207/1995, Código do Notariado, artigo 160.º, n.º 2, as published, requires a closing note on documents transmitted by telecopy 'nos termos da alínea l) do n.º 2 do artigo 4.º'; as published, artigo 4.º, n.º 2, alínea l), is indeed 'Transmitir por telecópia...'. Lei n.º 69/2023, artigo 10.º, alínea a), repealed the whole artigo 4.º of the Código do Notariado with effect from 1 March 2024 under artigo 11.º. The transitional provisions in artigo 9.º do not preserve that power. Artigo 160.º, n.º 2, was not amended and remains in force, so the citation points at a revoked provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1995-478043",
+  "https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115"
+ ]
+}

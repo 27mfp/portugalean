@@ -1,0 +1,18 @@
+{
+  "finding": "F-9ed6539146",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "DRE's consolidation misses a published correction. Decreto-Lei n.º 79/2017, artigo 4.º, initially printed 'alíneas d), e), f) e g) do n.º 2 do artigo 161.º' in CIRE artigo 222.º-E, n.º 2. Declaração de Retificação n.º 21/2017, point 16, expressly changes that reference to n.º 3, where artigo 161.º of the CIRE includes alínea e). Lei n.º 9/2022 leaves the corrected n.º 2 of artigo 222.º-E unchanged ('2 - ...').",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2017-108052022",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423",
+    "https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547"
+  ]
+}

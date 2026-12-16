@@ -1,0 +1,16 @@
+{
+ "finding": "F-c44848d29e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/1972), artigo 244.º, n.º 1, as published, cites item 19) of alínea ss) of n.º 1 of artigo 10.º (licence to install aquaculture establishments). Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1, revoked articles 1.º, n.º 2, 7.º, 10.º and 11.º of Decreto-Lei n.º 265/72, so article 10.º is revoked as a whole (and DRE's consolidated text so marks it), without naming item 19) separately. However artigo 23.º, n.º 2, of Decreto-Lei n.º 44/2002 keeps in force, until the regulation it provides for enters into force, all corresponding legal provisions that do not contradict it; that transitional clause may keep the old licence rules applicable, and article 244.º itself remains in force.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

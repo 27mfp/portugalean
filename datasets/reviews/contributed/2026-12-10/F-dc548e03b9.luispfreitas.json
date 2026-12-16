@@ -1,0 +1,16 @@
+{
+  "finding": "F-dc548e03b9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 403-B/2015 as published, artigo 18.º n.º 3, provides that the fee may not be lower than the minimum lot fee fixed in artigo 17.º. Portaria n.º 173/2020, artigo 2.º, expressly revokes artigos 17.º and 21.º of Portaria n.º 403-B/2015, and artigo 5.º puts it into force on the day after publication. It contains no transitional rule keeping the old minimum lot fee or artigo 17.º applicable; the consolidated text marks artigo 17.º as revoked while artigo 18.º n.º 3 remains in force citing it. The cited provision is repealed.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/403-b-2015-71019975",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/173-2020-138217580"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-ffb9a0d6c9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 466/99, artigo 22.º, n.º 3, refers military cases to a new medical board 'nos termos dos n.os 4 e 5 do artigo 119.º do Estatuto da Aposentação'. Those paragraphs appear in Decreto-Lei n.º 241/98, artigo único. Decreto-Lei n.º 466/99 took effect on 1 January 2000 (artigo 35.º). Decreto-Lei n.º 503/99, artigos 57.º, n.º 2, and 58.º, repealed artigo 119.º on 1 May 2000. Its artigo 56.º, n.º 2, saves earlier extraordinary retirement and invalidity pensions, and artigo 55.º, n.º 3, added by Lei n.º 46/2020, concerns military retirement or invalidity. Neither covers the distinct pensões de preço de sangue or pensões por serviços excepcionais e relevantes listed in artigo 1.º of Decreto-Lei n.º 466/99. The redirection in artigo 57.º, n.º 3, of Decreto-Lei n.º 503/99 applies only to citations of Decreto-Lei n.º 38523.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/466-1999-693590",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-1998-435237",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+    "https://diariodarepublica.pt/dr/detalhe/lei/46-2020-140631237"
+  ]
+}

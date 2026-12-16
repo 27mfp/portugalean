@@ -1,0 +1,15 @@
+{
+  "finding": "F-1a3b0ccc54",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 940/90, artigo 11.º, n.º 5 cites 'o n.º 3 do artigo 16.º' for delivery of multiplication material. Artigo 16.º of the Regulamento (as published and consolidated) contains only n.os 1 and 2 ('Decisão sobre a continuação do processo'); there is no n.º 3. The material-delivery rule appears in artigo 17.º, n.º 3, so the printed citation points to a nonexistent provision and is not corrected by any later amendment.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/940-1990-555797"
+  ]
+}

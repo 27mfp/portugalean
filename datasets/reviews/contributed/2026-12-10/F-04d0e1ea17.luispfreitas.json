@@ -1,0 +1,18 @@
+{
+  "finding": "F-04d0e1ea17",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Portaria n.º 243/2013, artigo 1.º, n.º 2, provides that remuneration is set in a separate 'portaria a aprovar' under artigo 33.º-G, n.º 4, of Decreto-Lei n.º 172/2006, as introduced by Decreto-Lei n.º 215-B/2012. Decreto-Lei n.º 76/2019, artigo 10.º, alínea b), repealed artigo 33.º-G, but the new artigo 4.º-A, n.º 10, safeguarded guaranteed remuneration under specific regimes. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006. Its artigos 17.º, n.º 4, and 278.º, n.º 1, preserve existing awards until their terms expire, and artigo 306.º preserves compatible regulations until updated. The citation no longer supplies authority for a new portaria but could still identify the terms governing an earlier award.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-4419dc2df6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Portaria n.º 332/2012, artigo 3.º, n.º 1, alínea b), includes renewable PRE costs for producers receiving remuneration 'resultante da portaria prevista no n.º 4 do artigo 33.º-G do Decreto-Lei n.º 172/2006, de 23 de agosto'. That paragraph, introduced by Decreto-Lei n.º 215-B/2012, enabled the portaria. Decreto-Lei n.º 76/2019, artigo 10.º, alínea b), repealed artigo 33.º-G but the new artigo 4.º-A, n.º 10, safeguarded guaranteed remuneration under specific regimes. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006, yet artigo 278.º, n.º 1, preserves earlier awards until expiry and artigo 208.º, n.º 2, alínea a), subalínea i), still includes the renewable cost differential. The citation may still identify beneficiaries of earlier tariffs without requiring a new exercise of the repealed power.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/332-2012-192416",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

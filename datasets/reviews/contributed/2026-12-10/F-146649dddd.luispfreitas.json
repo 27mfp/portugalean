@@ -1,0 +1,18 @@
+{
+  "finding": "F-146649dddd",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Decreto-Lei n.º 64/2006, artigo 19.º, is a transitional saving clause: students approved in the old exame extraordinário de avaliação de capacidade 'conservam o direito' to apply to the special competition in alínea a) do n.º 2 do artigo 3.º do Decreto-Lei n.º 393-B/99 until the end of the validity period fixed by the regulation that its artigo 22.º, alínea b), repealed. Alínea a) existed in Decreto-Lei n.º 393-B/99 as published in 1999. That decree was later repealed as a whole by Decreto-Lei n.º 113/2014, artigo 27.º, alínea a), but the citing provision was a transitional clause of 2006 whose operation was already spent. A citation of a replaced act in a spent transitional provision is a false alarm, not a defect.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by Muse Ember 1.1"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/106-2002-276455"
+  ]
+}

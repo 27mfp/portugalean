@@ -1,0 +1,18 @@
+{
+  "finding": "F-d596c5678e",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Portaria n.º 313-A/2016, artigo 11.º, n.º 5 (wording from Portaria n.º 252/2017, left unchanged as '5 - ...' by Portaria n.º 309/2019) cites 'subalínea ii) da alínea e) do n.º 2 do artigo 7.º do Decreto-Lei n.º 159/2014'. That subalínea allowed a fixed rate of up to 15% of eligible direct personnel costs. Decreto-Lei n.º 127/2019, artigo 3.º replaced alínea e) with 'Taxa fixa.' without subalíneas from 30 August 2019. The target is missing in the new wording, but artigo 4.º, n.º 1 applies the amendments to applications already submitted and undecided when more favourable to the beneficiary. The old wording may therefore still govern some of those applications.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/252-2017-107963501",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/309-2019-124716451",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739"
+  ]
+}

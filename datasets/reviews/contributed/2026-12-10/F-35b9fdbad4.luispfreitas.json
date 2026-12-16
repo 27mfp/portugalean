@@ -1,0 +1,20 @@
+{
+ "finding": "F-35b9fdbad4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 278-C/2014, artigo 6.º, n.º 4, cites 'artigos 2.º-A e 3.º do Decreto-Lei n.º 138-A/2010, alterado pelo Decreto-Lei n.º 172/2014'. Artigo 3.º of Decreto-Lei n.º 172/2014 added artigo 2.º-A; Lei n.º 7-A/2016, artigo 199.º, amended n.º 1 and repealed only n.º 2 of that article. Portaria n.º 178-B/2016, artigos 12.º and 13.º, repealed the citing portaria on 1 July 2016. Decreto-Lei n.º 15/2022, artigo 305.º, alínea h), later repealed Decreto-Lei n.º 138-A/2010. Its artigo 306.º preserves compatible regulations then in force and associated sanctions until updated, not a portaria already repealed in 2016.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-c-2014-66006094",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

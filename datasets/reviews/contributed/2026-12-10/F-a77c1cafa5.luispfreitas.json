@@ -1,0 +1,19 @@
+{
+  "finding": "F-a77c1cafa5",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Lei n.º 83-C/2013 (Orçamento do Estado para 2014), artigo 38.º, n.º 5, expressly limits its reference to n.os 8 to 10 of artigo 32.º of Lei n.º 53/2006 to 'licenças extraordinárias vigentes'. Lei n.º 64-B/2011, artigo 38.º, n.os 3 and 6, repealed artigo 32.º but kept its regime for leave already granted, without extension. Despite the general repeal and redirection in artigos 45.º and 48.º of Lei n.º 80/2013, artigo 47.º, n.º 6, expressly preserved that regime for precisely those workers. This is a deliberate reference to the saved rule, repeated in Lei n.º 35/2014, artigo 13.º, n.os 1 and 6.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932"
+  ]
+}

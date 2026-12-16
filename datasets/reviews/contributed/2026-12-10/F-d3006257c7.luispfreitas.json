@@ -1,0 +1,12 @@
+{
+  "finding": "F-d3006257c7",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Lei n.º 154/2015, anexo, artigo 58.º, n.º 1, as published, provides \"Sem prejuízo do disposto no n.º 3, têm direito de voto os associados efetivos...\". Lei n.º 7/2024, artigo 7.º (Norma revogatória), expressly revokes \"o n.º 3 do artigo 58.º\"; its artigo 2.º does not amend article 58.º and the transitional rules in artigo 6.º do not keep n.º 3 applicable. The consolidated Lei n.º 154/2015 shows n.º 3 as \"Revogado\" while n.º 1 still refers to it. Confirmed dangling reference to a repealed número.",
+  "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"},
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/154-2015-70280713",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327"
+  ]
+}

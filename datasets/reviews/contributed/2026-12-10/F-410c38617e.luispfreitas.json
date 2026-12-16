@@ -1,0 +1,18 @@
+{
+  "finding": "F-410c38617e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Lei n.º 66-B/2012 (Orçamento do Estado para 2013), artigo 34.º, n.º 5 expressly applies n.os 8, 9 and 10 of artigo 32.º da Lei n.º 53/2006 to 'licenças extraordinárias vigentes'. Lei n.º 64-B/2011, artigo 38.º, n.º 3 repealed artigo 32.º, but n.º 6 kept its regime for staff already granted such leave, without extension. Lei n.º 80/2013, artigo 45.º, alínea a), repealed Lei n.º 53/2006 as a whole, but artigo 47.º, n.º 6 expressly repeated that saving. The 2013 budget deliberately addresses precisely the cases covered by the saving.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+  ]
+}

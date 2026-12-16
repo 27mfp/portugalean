@@ -1,0 +1,15 @@
+{
+  "finding": "F-20dce8e435",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Portaria n.º 196/98, artigo 56.º, n.º 1, as published, states: \"As ajudas aos projectos referidos nas alíneas i) das alíneas a) e b) do artigo 54.º são atribuídas sob a forma de subvenção financeira a fundo perdido, no valor de 50% das despesas elegíveis.\" Artigo 54.º of the same annexed regulation, in its as-published and consolidated wording, has a) Suinicultura with subalíneas i) to iv) and b) Avicultura with subalíneas i) to iv). Alínea i) of both a) and b) exists: in a) \"Instalação ou alteração de sistemas individuais de tratamento de águas residuais...\" and in b) \"Instalação de equipamentos específicos para o combate à poluição\". The sentence cites those nested alíneas i) of a) and b); the program's failure to find alínea i) directly under artigo 54.º is a parsing issue, not a missing provision.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637"
+  ]
+}

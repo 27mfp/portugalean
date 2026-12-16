@@ -1,0 +1,17 @@
+{
+  "finding": "F-3e2d329030",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 201/2003 as published, artigo 10.º n.º 4, requires proof of payment of the amount referred to in n.os 6 and 7 of artigo 8.º. Decreto-Lei n.º 226/2008, artigo 21.º alínea c), expressly repeals n.os 6 and 8 of artigo 8.º of Decreto-Lei n.º 201/2003, and its amended wording of artigo 8.º prints '6 - (Revogado.)'. Artigo 10.º n.º 4 was left unchanged and still cites n.os 6 and 7; Declaração de Rectificação n.º 2/2009 does not alter this. No transitional rule keeps n.º 6 in force, so the cited n.º 6 is repealed.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2003-511826",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2009-602683"
+  ]
+}

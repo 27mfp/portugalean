@@ -1,0 +1,13 @@
+{
+ "finding": "F-165a3f55c8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Rejected. The sentence is the new wording of artigo 12.º, n.º 12 of Decreto-Lei n.º 152-D/2017 printed in Decreto-Lei n.º 34/2024, artigo 2.º: it refers to the deadlines for the obligations in 'alíneas j), l) e o) do n.º 1 e os n.os 5 e 6 do artigo 18.º'. The alíneas j), l) and o) belong to n.º 1 of artigo 12.º itself (obrigações das entidades gestoras), which has alíneas a) to r); artigo 18.º (mecanismo de alocação e compensação), n.º 1, has no alíneas, while its n.os 5 and 6 do exist. The parser wrongly attached 'alíneas j), l) e o) do n.º 1' to artigo 18.º, producing a nonexistent alínea j) of n.º 1 of artigo 18.º; the cited provisions all exist.",
+ "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"},
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2024-865172007",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-e6bd1ccd40",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 86-A/2010 as published, Anexo, Capítulo VIII, artigo 209.º, n.º 2, alínea c), subalínea ii), prints 'uma marcação com a indicação da categoria do veículo tal como definida no n.º 3 do artigo 207.º'. Artigo 207.º ('Definições') as published has no numbered paragraphs at all: it has a single opening sentence followed by alíneas a) to l), and the vehicle categories A to D are in alínea c), subalíneas i) to iv). There is therefore no n.º 3 in artigo 207.º. The reference is an internal numbering error in the regulation (the same wrong reference also appears in alíneas a) and b) of n.º 2), not a different provision; no later act corrects it and DRE's consolidated text (last consolidation 2014-09-15) prints the same words and the same artigo 207.º.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+  ]
+}

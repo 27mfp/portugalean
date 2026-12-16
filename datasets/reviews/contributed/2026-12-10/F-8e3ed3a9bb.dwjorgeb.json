@@ -1,0 +1,17 @@
+{
+ "finding": "F-8e3ed3a9bb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the cited artigo 5.º, n.º 5, is in force. Lei n.º 50/2004, artigo 8.º, had repealed artigos 5.º and 7.º and artigo 9.º, n.º 2, of Lei n.º 62/98 only conditionally ('mantendo-se, porém, em aplicação até à entrada em vigor do decreto-lei referido no n.º 2 do artigo 82.º do Código do Direito de Autor e dos Direitos Conexos'). Lei n.º 49/2015 expressly repealed artigo 8.º of Lei n.º 50/2004 (artigo 7.º, alínea a)) and amended and republished both artigo 5.º — including a live n.º 5 setting the biannual reporting duty — and artigo 9.º, n.º 2, sanctioning failure to send 'a comunicação prevista no n.º 5 do artigo 5.º' (artigo 2.º and Annex II). DRE's consolidation wrongly continues to mark artigo 5.º as repealed.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-1998-566628",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2015-67409481"
+ ]
+}

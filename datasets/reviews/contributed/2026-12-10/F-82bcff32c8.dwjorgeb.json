@@ -1,0 +1,17 @@
+{
+ "finding": "F-82bcff32c8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Published numbering typo rather than a broken citation (matching sibling F-da16e6a510 on the same sentence). In Decreto Regulamentar n.º 29/93 as published, artigo 17.º prints '1 -', '2 -' (with alíneas a) to g)), and then a second '2 -' instead of '3 -' ('2 - A Secção Administrativa exerce as competências referidas nas alíneas a) a f) do número anterior, competindo ao Núcleo Técnico exercer a competência prevista na alínea g).'). Neither Declaração de Rectificação n.º 209/93 nor Decreto Regulamentar n.º 24/99 corrected the duplicate '2 -'. Because of that typo, the program merged the third paragraph into alínea g) of n.º 2 and resolved 'número anterior' to n.º 1, whereas it validly refers to the immediately preceding paragraph (the first '2 -'), whose alíneas a) to f) exist.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/29-1993-660738",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/209-1993-664532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-1999-692205"
+ ]
+}

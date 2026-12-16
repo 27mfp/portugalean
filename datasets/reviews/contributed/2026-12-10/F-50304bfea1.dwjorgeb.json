@@ -1,0 +1,17 @@
+{
+ "finding": "F-50304bfea1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent pandemic regulation citing the temporary decree it implemented (matching sibling readings F-5b51f497cf, F-752e1ea587, F-0e5273e106 and F-fa6005872f). Portaria n.º 170-A/2020, artigo 9.º, n.º 6, as published, governs breach of the employment-maintenance duty in 'alínea c) do n.º 9 do artigo 4.º do Decreto-Lei n.º 27-B/2020, de 19 de junho'. Decreto-Lei n.º 27-B/2020, artigo 11.º, produced effects until 31 December 2020, and Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ff), declared it no longer in force while artigo 5.º, n.º 2, saved future effects of facts occurred during its validity.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

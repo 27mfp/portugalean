@@ -1,0 +1,17 @@
+{
+ "finding": "F-86dcb8a5d4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 57/2017, artigo 40.º, n.º 1, as published, reads 'Para efeitos do disposto no número anterior, a ANACOM é coadjuvada pelas autoridades policiais, podendo ainda solicitar a colaboração da Autoridade Tributária e Aduaneira (AT) no âmbito de ações de fiscalização.' Because this is n.º 1 of artigo 40.º, there is no número anterior; market-surveillance authority is conferred on ANACOM in artigo 39.º ('artigo anterior'). Later amendments (Decreto-Lei n.º 87/2022 and Decreto-Lei n.º 30/2024) leave artigo 40.º, n.º 1, untouched.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2017-107495704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2022-205378557",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2024-859517102"
+ ]
+}

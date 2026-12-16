@@ -1,0 +1,16 @@
+{
+ "finding": "F-559c93eb26",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 104/2021, artigo 11.º, added artigo 6.º-A to Decreto-Lei n.º 28-B/2020 (still unrepealed), whose n.º 1 provides for ancillary sanctions 'Pela prática da contraordenação prevista na alínea q) do n.º 1 do artigo 2.º'. In Decreto-Lei n.º 28-B/2020 as originally published (alíneas a) to i)) and as amended and republished by Decreto-Lei n.º 104/2021, artigo 6.º (alíneas a) to w)), artigo 2.º has no numbered paragraphs — only an unnumbered lead-in followed by alíneas — so n.º 1 of artigo 2.º does not exist.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500"
+ ]
+}

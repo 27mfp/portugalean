@@ -1,0 +1,17 @@
+{
+ "finding": "F-5cb236e552",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 226-A/2007, artigo 13.º, n.º 1, as published, authorizes delegation of water-licensing powers 'nos termos do n.º 7 do artigo 9.º da Lei n.º 58/2005, de 29 de Dezembro'. Decreto-Lei n.º 130/2012, artigo 3.º, expressly repealed 'o artigo 9.º' of Lei n.º 58/2005 (moving delegation rules to artigo 8.º), with no clause redirecting references in Decreto-Lei n.º 226-A/2007 (artigo 4.º, n.º 2, applies only to the republication of Lei n.º 58/2005 itself). Artigo 13.º of Decreto-Lei n.º 226-A/2007 was not updated.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+ ]
+}

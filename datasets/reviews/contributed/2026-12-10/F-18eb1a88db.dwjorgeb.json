@@ -1,0 +1,18 @@
+{
+ "finding": "F-18eb1a88db",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 63-A/2008, artigo 3.º, n.º 2, in the wording of Lei n.º 4/2012, artigo 2.º, requires caixas económicas receiving public capitalization to adopt the form of sociedade anónima, 'não se aplicando o disposto no artigo 4.º do Decreto-Lei n.º 136/79, de 18 de Maio'. Decreto-Lei n.º 190/2015, artigo 9.º, expressly repealed Decreto-Lei n.º 136/79 as a whole with no clause redirecting references to it (its transitional artigos 6.º and 7.º govern existing caixas económicas without preserving artigo 4.º of the 1979 decree), and Lei n.º 63-A/2008, artigo 3.º, n.º 2, remains in force.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/63-a-2008-444391",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1979-382614",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306"
+ ]
+}

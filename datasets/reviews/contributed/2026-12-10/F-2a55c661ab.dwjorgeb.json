@@ -1,0 +1,16 @@
+{
+ "finding": "F-2a55c661ab",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Regulamentar n.º 84/2007, artigo 31.º-A, n.º 2, added by Decreto Regulamentar n.º 4/2022, artigo 3.º, applies 'o procedimento definido no n.º 2 e seguintes dos artigos 88.º e 89.º da Lei n.º 23/2007, de 4 de julho'. Decreto-Lei n.º 37-A/2024, artigo 2.º, expressly repealed 'os n.os 2 e 6 do artigo 88.º e os n.os 2, 4 e 5 do artigo 89.º' of Lei n.º 23/2007 without amending the regulation. However, its artigo 3.º, n.º 2, keeps pending residence procedures initiated before its entry into force governed 'pela Lei n.º 23/2007, de 4 de julho, na sua redação anterior', so the reference still applies to those pending cases (matching sibling reading F-fe6c6c0f7b).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979"
+ ]
+}

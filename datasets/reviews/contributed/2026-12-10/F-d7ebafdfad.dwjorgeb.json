@@ -1,0 +1,16 @@
+{
+ "finding": "F-d7ebafdfad",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regime Geral das Infracções Tributárias, approved in annex to Lei n.º 15/2001, artigo 104.º, n.º 1, alínea e), as published, reads 'O agente usar os livros ou quaisquer outros elementos referidos no número anterior sabendo-os falsificados ou viciados por terceiro;'. Because alínea e) sits inside n.º 1, there is no número anterior; the books and documents are listed in alínea d) ('alínea anterior'). Lei n.º 64-B/2011, artigo 155.º, amended n.os 2 to 4 of artigo 104.º and printed '1 - ...', leaving n.º 1, alínea e), unchanged.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+ ]
+}

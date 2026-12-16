@@ -1,0 +1,17 @@
+{
+ "finding": "F-dcf3e172f6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program misread ordinal números as articles because of DRE's consolidation labels. In Portaria n.º 586/2004 as published, the text is not divided into 'Artigo 1.º', 'Artigo 2.º', but into ordinal números '1.º', '2.º', '3.º', where 1.º requires buildings to follow 'os requisitos constantes dos números seguintes' and 2.º refers to 'A licença ou a autorização de utilização referida no número anterior' — validly pointing at 1.º. DRE's consolidation relabeled 1.º and 2.º as Artigo 1.º and Artigo 2.º. (Decreto-Lei n.º 220/2008, artigo 36.º, alínea s), repealed only artigo 6.º, and Decreto-Lei n.º 32/2011, artigo 26.º, kept Portaria n.º 586/2004 in force.)",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/586-2004-261772",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2011-279423"
+ ]
+}

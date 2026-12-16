@@ -1,0 +1,17 @@
+{
+ "finding": "F-9ebfe9443b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 102/2015, artigo 11.º, n.º 3, as published, sets a 15-working-day decision 'contados da receção do relatório da vistoria a emitir nos termos dos n.os 5 a 7 do artigo 21.º do Decreto-Lei n.º 172/2006, de 23 de agosto' (wording republished by Decreto-Lei n.º 215-B/2012). Decreto-Lei n.º 15/2022, artigo 305.º, alíneas d) and k), repealed both Decreto-Lei n.º 172/2006 and Decreto-Lei n.º 94/2014 (the parent decree of Portaria n.º 102/2015) with no clause redirecting statutory references. However, its artigo 306.º keeps regulations of the repealed decrees in force only 'em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização', while artigos 33.º and 34.º now govern exploration licensing and inspection. Whether the citing clause still operates under artigo 306.º is open (matching sibling reading F-86c4355e34).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

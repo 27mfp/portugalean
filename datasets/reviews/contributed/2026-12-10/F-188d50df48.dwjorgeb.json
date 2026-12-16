@@ -1,0 +1,17 @@
+{
+ "finding": "F-188d50df48",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent phase-in schedule that completed its work before the repeal. Lei n.º 60/2005, artigo 4.º, n.º 1, provided that 'O tempo de serviço estabelecido nos n.os 1 e 4 do artigo 37.º-A do Estatuto da Aposentação é progressivamente aumentado até atingir 40 anos em 2013, nos termos do anexo II.' Under that 2006-2013 schedule (renumbered from Anexo II to Anexo III by Lei n.º 11/2008, artigo 6.º, n.º 1), the service requirement reached 40 years on 1 January 2013 — over a year before Lei n.º 11/2014, artigo 7.º, n.º 4, repealed n.º 4 of artigo 37.º-A in March 2014.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144"
+ ]
+}

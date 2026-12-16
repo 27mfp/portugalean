@@ -1,0 +1,17 @@
+{
+ "finding": "F-6950a1d7e1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 3-A/2014, artigo 6.º, n.º 2, as published, requires APA, I. P., to publish each January the estimated revenue allocation 'de acordo com o estabelecido nas alíneas a) e b) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013, de 15 de março'. Decreto-Lei n.º 12/2020, artigo 47.º, alínea a), repealed Decreto-Lei n.º 38/2013 as a whole (artigo 17.º is not among the provisions saved in artigo 46.º, n.os 1 to 4), with no clause redirecting statutory references. However, artigo 46.º, n.º 5, keeps the portarias issued under Decreto-Lei n.º 38/2013 applicable 'Até à entrada em vigor das portarias previstas no presente decreto-lei', so whether Portaria n.º 3-A/2014 still operates is open (matching sibling reading F-098ae7e408).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444"
+ ]
+}

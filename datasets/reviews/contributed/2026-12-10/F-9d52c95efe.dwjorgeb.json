@@ -1,0 +1,17 @@
+{
+ "finding": "F-9d52c95efe",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 20/99, artigo 7.º, n.º 1, added by Lei n.º 22/2000, artigo 2.º, requires a 60-day prior public consultation on administrative and legislative measures to be adopted 'com base nos relatórios a que se referem os artigos 4.º e 5.º da presente lei' (artigo 4.º, n.º 3, provided for annual updates by the Comissão Científica Independente). Decreto-Lei n.º 175/2002 ended that Commission's functions and provided for its extinction (artigos 1.º e 2.º) and expressly repealed 'os artigos 4.º e 5.º da Lei n.º 20/99' (artigo 4.º) with no transitional clause, while leaving artigo 7.º in force pointing at the repealed articles.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-1999-544775",
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2000-339838",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2002-197363"
+ ]
+}

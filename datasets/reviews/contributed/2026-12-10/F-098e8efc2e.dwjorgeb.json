@@ -1,0 +1,17 @@
+{
+ "finding": "F-098e8efc2e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 37/2003, artigo 16.º, n.º 6, in the wording of Lei n.º 49/2005, artigo 3.º (left unchanged as '6 - ...' by Lei n.º 68/2017, artigo 2.º), states that tuition fees for remaining programmes are set 'pelos órgãos a que se refere o artigo 17.º'. Lei n.º 62/2007, artigo 182.º, n.º 1, alínea d), expressly repealed 'artigo 17.º da Lei n.º 37/2003, de 22 de Agosto', with no clause redirecting references to it (matching sibling reading F-0f577c8595 on artigo 16.º, n.º 5).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651"
+ ]
+}

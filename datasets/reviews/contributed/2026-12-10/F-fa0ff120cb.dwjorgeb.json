@@ -1,0 +1,15 @@
+{
+ "finding": "F-fa0ff120cb",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent legislative authorization in an annual State Budget law. Lei n.º 107-B/2003 (Orçamento do Estado para 2004), artigo 32.º, n.º 1, alínea b), sets out the sense and scope of the authorization in alínea a) to transpose Directive 2003/48/EC ('nos termos do número anterior', a slip for 'alínea anterior'). As a budgetary legislative authorization for the 2004 fiscal year, the provision expired at the end of 2004 and has long finished its work.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556"
+ ]
+}

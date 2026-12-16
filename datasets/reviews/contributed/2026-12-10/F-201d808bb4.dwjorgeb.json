@@ -1,0 +1,16 @@
+{
+ "finding": "F-201d808bb4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 1/2013, artigo 10.º, n.º 1, alínea b), as published, lists the 'Requerimento de suspensão da desocupação do locado, previsto no n.º 3 do artigo 15.º-M da Lei n.º 6/2006, de 27 de fevereiro'. Lei n.º 56/2023 simultaneously amended artigo 10.º of Decreto-Lei n.º 1/2013 (artigo 38.º, revoking alíneas a) and d) and printing 'b) [...]') and expressly repealed 'os n.os 2, 3 e 4 do artigo 15.º-M' of the NRAU (artigo 53.º, alínea c); artigo 36.º prints '3 - (Revogado.)'), leaving alínea b) pointing at a repealed número.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2013-588827",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

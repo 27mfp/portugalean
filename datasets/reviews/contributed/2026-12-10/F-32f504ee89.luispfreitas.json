@@ -1,0 +1,20 @@
+{
+  "finding": "F-32f504ee89",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 68-A/2015, artigo 25.º, gave new wording to Decreto-Lei n.º 23/2010, artigo 20.º: cogeneration applies 'o disposto nos artigos 15.º, 18.º, 20.º-A, 20.º-B, 21.º, 23.º, 24.º, 25.º, 26.º, 27.º, 28.º e 30.º do Decreto-Lei n.º 172/2006, de 23 de agosto'. Decreto-Lei n.º 215-B/2012, artigo 15.º, n.º 1, repealed only alínea c) of artigo 24.º, n.º 1, within that article. Lei n.º 114/2017, artigo 207.º, amended n.º 2, and Decreto-Lei n.º 76/2019 still printed artigo 24.º (caducidade da licença de produção). Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), then repealed Decreto-Lei n.º 172/2006 without redirecting this reference. Artigo 306.º temporarily preserves compatible regulations and associated sanctions, not the licensing rule itself. Artigo 2.º, n.º 2, alínea a), excludes cogeneration from the new regime, so its artigo 38.º does not replace the cited rule for cogeneration.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

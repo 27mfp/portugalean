@@ -1,0 +1,15 @@
+{
+  "finding": "F-edc565597b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 80/2015, artigo 190.º, as published: n.º 2 lists electronic platforms in alíneas a) (Plataforma colaborativa de gestão territorial) and b); n.º 3 refers to alínea b) \"do número anterior\" (n.º 2), and n.º 4 says \"A plataforma colaborativa a que se refere a alínea a) do número anterior\". In n.º 4 the immediately preceding número is n.º 3, which has no alíneas, so the printed reference \"alínea a) do número anterior\" has no target; the only alínea a) of the article is in n.º 2. DRE's consolidated text (last consolidation 2025-04-09) prints the same words unchanged and records no amendment or rectification of the reference.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743"
+  ]
+}

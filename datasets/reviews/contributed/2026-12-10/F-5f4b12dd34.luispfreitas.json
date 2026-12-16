@@ -1,0 +1,16 @@
+{
+ "finding": "F-5f4b12dd34",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 402/2015, artigo 12.º, n.º 2, as published, cites 'alíneas a), b) e e) do n.º 2 do artigo 7.º do Decreto-Lei n.º 159/2014, de 27 de outubro'. Decreto-Lei n.º 127/2019, artigo 3.º, gave article 7.º n.º 2 alínea b) the wording '(Revogada.)' and its artigo 5.º, alínea b), expressly revoked it, in force from 30 August 2019; Portaria n.º 402/2015, artigo 12.º, remains unchanged and in force. The structural revocation holds, but Decreto-Lei n.º 127/2019, artigo 4.º, n.º 1, provides that the amendments apply to applications presented and not yet decided whenever they are more favourable to the beneficiary, so the former alínea b) may still govern pending cases, and the modalities named in article 12.º n.º 2 remain covered by alíneas a) (which now includes in-kind contributions) and e).",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/402-2015-70948238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151"
+ ]
+}

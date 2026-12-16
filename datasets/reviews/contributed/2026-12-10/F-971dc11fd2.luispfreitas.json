@@ -1,0 +1,17 @@
+{
+  "finding": "F-971dc11fd2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 26/2015, artigo 5.º, gave new wording to artigo 349.º, n.º 2, alínea c), of the Código das Sociedades Comerciais, which refers to semi-annual accounts the company must disclose 'nos termos do n.º 1 do artigo 246.º do Código dos Valores Mobiliários'. Lei n.º 99-A/2021, artigo 21.º, alínea g), repealed artigos 243.º to 248.º-B of the Código dos Valores Mobiliários (Decreto-Lei n.º 486/99). The same law moved the semi-annual information duty to artigo 29.º-J without redirecting this reference. Its artigo 19.º, n.º 1, continued the former rules for existing sociedades abertas only until 31 December 2022. Decreto-Lei n.º 357-A/2007, artigo 21.º, n.º 2, set the first reporting periods covered by the earlier duty, not an exception to the repeal. The CSC provision still points at the repealed artigo 246.º, n.º 1.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2015-66443115",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+    "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+  ]
+}

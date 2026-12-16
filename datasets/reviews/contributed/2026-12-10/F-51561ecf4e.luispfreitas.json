@@ -1,0 +1,15 @@
+{
+ "finding": "F-51561ecf4e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 344/2017, artigo 7.º, n.º 2, as published, provides that 'Ao procedimento previsto na alínea anterior são aplicáveis as regras do Código do Procedimento Administrativo...'. Article 7.º as published contains only n.º 1 (a single paragraph on the 10-working-day period for evaluating and deciding applications) and n.º 2, with no alíneas at all; 'alínea anterior' therefore names an alínea that does not exist in the official text. The only preceding provision is n.º 1, which may be the intended referent, but as printed the reference has no alínea antecedent and no later act amends it.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/344-2017-114190326"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "finding": "F-1804975834",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Confirmed. Decreto-Lei n.º 39/2000, artigo 19.º, n.º 2 (still in force) provides that detachment of officers of the security forces to municipal police follows 'em termos idênticos ao disposto nos n.os 1, 2, 3 e 4 do artigo 27.º do Decreto-Lei n.º 427/89, de 7 de Dezembro'. Article 27.º of Decreto-Lei n.º 427/89 (Requisição e destacamento) was expressly repealed by Lei n.º 53/2006, artigo 49.º, alínea b) ('Os artigos 25.º, 26.º, 27.º e 27.º-A do Decreto-Lei n.º 427/89...'). Lei n.º 53/2006 regulates requisição e destacamento in artigo 6.º but contains no clause redirecting references to the repealed article, and no transitional rule keeps article 27.º applicable; the citing provision was not amended.",
+ "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high)"},
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586"
+ ]
+}

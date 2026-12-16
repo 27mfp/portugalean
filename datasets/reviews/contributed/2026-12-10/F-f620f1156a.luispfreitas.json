@@ -1,0 +1,18 @@
+{
+  "finding": "F-f620f1156a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 114/2021, artigo 2.º, amended Decreto-Lei n.º 42-A/2016 and printed its artigo 4.º, n.º 1, alínea n), which gives the Fundo Ambiental the share of the packaging contribution 'nos termos da alínea b) do n.º 5 do artigo 320.º da Lei n.º 75-B/2020, de 31 de dezembro, na sua redação atual'. Lei n.º 75-B/2020, artigo 320.º, n.º 5, alínea b), as published, allocated 40 % to the Fundo Ambiental. Lei n.º 82/2023, artigos 317.º, alínea h), and 320.º, repealed that article from 1 January 2024 without saving or redirecting the reference. Its artigos 278.º and 279.º put the packaging regime in artigos 49.º-A to 49.º-P of Lei n.º 82-D/2014, with 20 % for the Fundo Ambiental under artigo 49.º-N, alínea b). The republication in Decreto-Lei n.º 122/2024, anexo I, still cites the repealed provision.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959",
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921"
+  ]
+}

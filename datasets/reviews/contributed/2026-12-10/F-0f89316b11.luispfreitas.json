@@ -1,0 +1,15 @@
+{
+  "finding": "F-0f89316b11",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 163/2011 as published, artigo 6.º ('Inscrição das vinhas'), n.º 1, begins 'As vinhas referidas no número anterior, a pedido dos viticultores, devem ser inscritas na entidade certificadora...'. Artigo 6.º has only n.os 1 and 2, and n.º 1 is the first number of the article, so it has no preceding número in the same article; the phrase 'número anterior' has no antecedent in the official text. It evidently intends the preceding artigo 5.º (practices for the vineyards), but the published and consolidated text still says 'número anterior' and no later act corrects it. The cited prior number of artigo 6.º is therefore missing.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/163-2011-276806"
+  ]
+}

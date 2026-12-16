@@ -1,0 +1,13 @@
+{
+  "finding": "F-2fadfddef0",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Decreto Legislativo Regional n.º 3/2015/A, artigo 40.º, n.º 3, as published, refers to \"o n.º 1 do artigo 24.º do Decreto Legislativo Regional n.º 32/2002/A\" (areas of direct financial support to freguesias). Decreto Legislativo Regional n.º 6/2024/A, artigo 52.º, revokes articles 23.º, 24.º and 24.º-A of that act, so the cited provision is no longer generally in force. However, artigo 51.º, n.º 1, of the same 2024 act is a transitional rule: agreements already constituted under DLR n.º 32/2002/A \"continuam a reger-se pela legislação ao abrigo da qual foram celebrados\", so the old article 24.º, n.º 1, remains applicable to those cases and the reference may still be doing its job. The structural fact holds, but the transition keeps the old rule applicable to some cases, so the reading is uncertain.",
+  "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high)"},
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2015-66426484",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2002-185095",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-875899348"
+  ]
+}

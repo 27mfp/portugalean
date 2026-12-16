@@ -1,0 +1,21 @@
+{
+  "finding": "F-a4dc15c0a1",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Portaria n.º 294-A/2020, artigos 1.º to 3.º, suspended the application of n.os 3 to 6 of artigo 7.º of Portaria n.º 128/2009 for specified projects from 9 December 2020 to 30 June 2021. The cited n.º 3 was in force then, as amended by Portaria n.º 378-H/2013 and republished in the annex to Portaria n.º 20-B/2014. Portaria n.º 118/2025/1, artigo 19.º, repealed Portaria n.º 128/2009 only after the suspension had ended, preserving the old regime for applications already submitted (artigo 20.º, n.º 1).",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/294-a-2020-151658532",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/128-2009-601747",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/164-2011-276811",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/378-h-2013-164429",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/20-b-2014-398490",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/136-2022-181532140",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451"
+  ]
+}

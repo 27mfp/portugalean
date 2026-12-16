@@ -1,0 +1,17 @@
+{
+  "finding": "F-ad0ef8c9ee",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Portaria n.º 170-A/2020, artigo 1.º, regulates access to the COVID-19 'incentivo extraordinário à normalização da atividade empresarial' created by Decreto-Lei n.º 27-B/2020, artigo 4.º. Decreto-Lei n.º 27-B/2020, artigo 11.º, limited its effects to 31 December 2020 (with only the phased-payment right in artigo 4.º, n.º 2, alínea b), and the n.º 8 exemption surviving by their nature), and Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ff), later confirmed its revocation as a spent COVID act, preserving future effects of facts occurring while it was in force (artigo 5.º, n.º 2). The citing portaria is a one-off temporary regulation of the 2020 incentive citing the law in force at its time, so the later revocation of the target is not a defect.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}

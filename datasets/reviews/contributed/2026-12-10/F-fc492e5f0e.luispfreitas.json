@@ -1,0 +1,15 @@
+{
+  "finding": "F-fc492e5f0e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 235/2012, artigo 3.º, as published, gives new wording to artigo 5.º of the Estatuto do Pessoal da Polícia Marítima (annex to Decreto-Lei n.º 248/95): n.º 1 lists alíneas a) to f), while n.º 2 refers to alíneas c) and e) \"do número anterior\" and n.º 3 says \"Das decisões do comandante-geral proferidas no âmbito das competências referidas nas alíneas d) e f) do número anterior cabe recurso hierárquico para o Ministro da Defesa Nacional\". In n.º 3 the immediately preceding número is n.º 2, a single sentence with no alíneas; the only alíneas d) and f) are in n.º 1. Thus the relative reference as printed points at a número that has no alínea d) (nor f). DRE's consolidated text of Decreto-Lei n.º 248/95 (last consolidation 2012-10-31) reproduces the same wording.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2012-191569"
+  ]
+}

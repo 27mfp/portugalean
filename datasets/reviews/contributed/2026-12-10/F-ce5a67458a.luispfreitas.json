@@ -1,0 +1,14 @@
+{
+ "finding": "F-ce5a67458a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Rejected. Portaria n.º 375/2025/1, artigo 2.º and annex, prints artigo 20.º, n.º 1, alínea i) of Portaria n.º 352/2012 with the order reversed: 'n.º 2 da alínea c) do artigo 26.º do Decreto-Lei n.º 307/2007, de 31 de agosto, na sua redação atual'. The requested municipal opinion identifies alínea c) do n.º 2 do artigo 26.º: 'Parecer favorável da Câmara Municipal competente em razão do território'. Decreto-Lei n.º 128/2023, artigo 2.º, prints that text and the references to it in n.os 5 and 6; Decreto-Lei n.º 58/2024 changed only n.º 4 of artigo 26.º. The program counted 2 twice, looking for an extra item 2) inside n.º 2, alínea c).",
+ "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"},
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/375-2025-944098802",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2007-641148",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2023-835674293",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2024-888861493"
+ ]
+}

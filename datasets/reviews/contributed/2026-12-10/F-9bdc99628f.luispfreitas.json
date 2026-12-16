@@ -1,0 +1,11 @@
+{
+  "finding": "F-9bdc99628f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Decreto-Lei n.º 72/2008, artigo 13.º, n.º 1, as published, lists \"... 107.º n.os 1, 4 e 5, 111.º, n.º 2, ...\". The \"n.os 1, 4 e 5\" belong to the preceding artigo 107.º, whose numbers 1 to 5 all exist in the as-published Regime Jurídico do Contrato de Seguro; artigo 111.º, cited separately with n.º 2, has only n.os 1 and 2. The program's shared-head resolver misattached the números to artigo 111.º; this is ordinary list numbering, not a missing n.º 5.",
+  "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high)"},
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804"
+  ]
+}

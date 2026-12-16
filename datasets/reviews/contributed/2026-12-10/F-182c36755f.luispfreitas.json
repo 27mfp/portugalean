@@ -1,0 +1,16 @@
+{
+  "finding": "F-182c36755f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Decreto-Lei n.º 1/2013, artigo 22.º, n.º 3 is itself repealed: Lei n.º 56/2023, artigo 53.º, alínea e) revokes 'o n.º 3 ... do artigo 22.º ... do Decreto-Lei n.º 1/2013', and the same law's artigo 53.º, alínea c) revokes artigo 15.º-L do NRAU. Both repeals produce effects 120 days after entry into force (artigo 54.º, n.º 1, alínea b)), i.e. 2024-02-04. At this snapshot both the citing provision and the target are spent; DRE's consolidated DL 1/2013 still printing n.º 3 is an incomplete consolidation, so there is no live defect.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2013-588827",
+    "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+  ]
+}

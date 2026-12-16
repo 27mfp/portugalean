@@ -1,0 +1,16 @@
+{
+ "finding": "F-f9f8295d8c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 20-B/2023, artigo 15.º, n.º 6, as published, refers to 'prestações referidas na alínea a) do n.º 1 do artigo anterior'. The preceding artigo 14.º, n.º 1, alínea a), required loan payments to be up to date. Decreto-Lei n.º 91/2023, artigos 12.º and 13.º, left that alínea and artigo 15.º, n.º 6 unchanged but inserted artigo 14.º-A, which has alíneas a) and b) on lenders' diligence and no numbered n.º 1. The original referent is clear, and artigo 25.º, n.º 3 as amended limited artigos 13.º to 21.º-A to 31 December 2024. There is no live defect at the snapshot.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2023-222645051"
+ ]
+}

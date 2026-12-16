@@ -1,0 +1,17 @@
+{
+  "finding": "F-37fb1b1467",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 340/2007 as published gives artigo 60.º n.º 5 of Decreto-Lei n.º 270/2001 its wording, citing artigos 29.º a 39.º of Lei n.º 50/2006. Lei n.º 50/2006 as published contains artigo 39.º (Suspensão da sanção), but Lei n.º 114/2015, artigo 6.º, expressly revokes artigo 39.º, and its annex republication prints 'Artigo 39.º ... (Revogado).' The transitional rule in artigo 5.º of Lei n.º 114/2015 does not preserve artigo 39.º. The cited range therefore includes a repealed provision, with no rule keeping it alive.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403",
+    "https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820",
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2015-70133806"
+  ]
+}

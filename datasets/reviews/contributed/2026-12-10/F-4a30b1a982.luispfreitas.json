@@ -1,0 +1,17 @@
+{
+  "finding": "F-4a30b1a982",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Decreto-Lei n.º 282/2009, artigo 6.º, n.º 4, is the transitional rule on personnel of the extinct INSCOOP: within one year from notification, workers could opt for an individual labour contract 'nos termos do n.º 7 do artigo 16.º da Lei n.º 53/2006'. That número existed in Lei n.º 53/2006 as published. Lei n.º 80/2013, artigo 45.º, alínea a), later repealed Lei n.º 53/2006 as a whole, but its artigo 48.º provides that all references to Lei n.º 53/2006 and to 'mobilidade especial' are considered made to Lei n.º 80/2013 and to 'requalificação'. In addition, the citing one-year transitional provision had already done its work. The reference is redirected and spent, not a defect.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2009-491420",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+  ]
+}

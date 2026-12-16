@@ -1,0 +1,17 @@
+{
+  "finding": "F-8f3b0aceea",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Portaria n.º 15/2020, artigo 2.º, n.º 2, fixes the fees for prior registration of renewable electricity production by reference to n.º 7 of artigo 68.º of Decreto-Lei n.º 172/2006, na sua redação atual. That número existed in the target as amended and was in force when the portaria was made. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), later repealed Decreto-Lei n.º 172/2006 as a whole, but its artigo 306.º keeps 'a regulamentação vigente' relating to the repealed decrees in force, in everything not contrary to the new decree, until updated. The citing portaria therefore stands while its citation points at a repealed provision; the transition may keep the reference doing its job.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

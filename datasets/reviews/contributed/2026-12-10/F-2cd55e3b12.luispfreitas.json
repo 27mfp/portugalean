@@ -1,0 +1,17 @@
+{
+  "finding": "F-2cd55e3b12",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Lei n.º 13/2023 as published, artigo 22.º n.º 2, classifies the FCT and FGCT systems as critical operational systems for the purposes of artigo 1.º n.º 5 of Decreto-Lei n.º 107/2012. Decreto-Lei n.º 107/2012 as published contains that n.º 5 (exempting critical operational systems from prior opinion). Decreto-Lei n.º 33/2026, artigo 2.º, prints artigo 1.º n.os 5 and 6 as '(Revogado.)' and artigo 4.º expressly revokes them. Its entry into force under artigo 5.º (first day of the third month after publication) had occurred well before the 2026-12-10 snapshot, and there is no transitional rule keeping n.º 5 applicable.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2012-551977",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2026-1045423484"
+  ]
+}

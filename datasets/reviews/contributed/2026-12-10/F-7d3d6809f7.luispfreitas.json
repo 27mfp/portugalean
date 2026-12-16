@@ -1,0 +1,15 @@
+{
+ "finding": "F-7d3d6809f7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 133/2009, artigo 3.º ('Outras exclusões'), as published: only certain provisions apply to contracts with deferred payment or renegotiation clauses, listing 'o n.º 1 do artigo 12.º, as alíneas d) e j) do n.º 2 do artigo 12.º'. In the same decree as published, artigo 12.º, n.º 2, is a single sentence with no alíneas: 'A todos os contraentes, incluindo os garantes, deve ser entregue, no momento da respectiva assinatura, um exemplar devidamente assinado do contrato de crédito.' The contract requirements with alíneas d) (taxa de juros de mora) and j) (direito de reembolso antecipado) are in n.º 3 of artigo 12.º. The citation is one número short, and artigo 3.º remains unchanged in DRE's consolidated text (last updated 2025-09-11). Confirmed.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264"
+ ]
+}

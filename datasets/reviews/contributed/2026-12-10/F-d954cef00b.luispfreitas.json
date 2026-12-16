@@ -1,0 +1,15 @@
+{
+ "finding": "F-d954cef00b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 50/2025/1, anexo, artigo 9.º, alínea c), as published, reads: 'Trabalhos da entidade beneficiária para ela própria, observando-se o disposto no número seguinte'. Artigo 9.º ('Despesas não elegíveis') is a single unnumbered paragraph, 'Não são elegíveis as despesas a realizar com:', followed by alíneas a) to i); it has no n.º 2 nor any other número, so the 'número seguinte' cited has no target in the act. The same phrase in artigo 6.º, alínea c), works only because artigo 6.º has a n.º 2. DRE's consolidated text (last updated 2026-04-15) prints artigo 9.º unchanged and no rectification supplies the missing paragraph. Confirmed as a dangling cross-reference.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (high)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/50-2025-908074086"
+ ]
+}

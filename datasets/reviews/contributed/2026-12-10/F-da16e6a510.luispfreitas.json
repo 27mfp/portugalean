@@ -1,0 +1,15 @@
+{
+  "finding": "F-da16e6a510",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Rejected: the act as published (and the consolidated text) prints two consecutive paragraphs numbered '2 -' in artigo 17.º; the second, which should be '3 -', says the Secção Administrativa exercises 'as competências referidas nas alíneas a) a f) do número anterior'. The immediately preceding numbered paragraph is the first '2 -' ('Cabe à Repartição Administrativa:') with alíneas a) to g), so alíneas a) to f) exist and are cited on purpose. The program wrongly read 'número anterior' as n.º 1, which has no alíneas; the defect is an original numbering typo, not a missing target.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/29-1993-660738"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "finding": "F-471be3c408",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 20/2012, artigo 6.º, n.º 1, as published, cites \"artigo 10.º do Decreto-Lei n.º 124/99, de 20 de Abril\" as a habilitação condition for the CCCM scientific council, and the article was not amended (consolidated text of 2023-04-06 keeps it). Lei n.º 55/2025, de 28 de abril, artigo 4.º, revokes the Estatuto da Carreira de Investigação Científica approved by Decreto-Lei n.º 124/99 as a whole; its artigo 3.º, n.º 1, only keeps articles 7.º, 8.º, 39.º and 40.º in force until completion of pending procedures and contracts, and n.º 6 only keeps pending concursos, so article 10.º is revoked and no transitional rule keeps it alive for this citation.",
+  "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high)"},
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2012-543880",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996",
+    "https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977"
+  ]
+}

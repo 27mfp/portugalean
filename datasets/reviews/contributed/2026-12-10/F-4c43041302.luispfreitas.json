@@ -1,0 +1,13 @@
+{
+ "finding": "F-4c43041302",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 168/99 prints both the 120-day lapse rule in artigo 5.º, n.º 4 of anexo I to Decreto-Lei n.º 189/88 and the water authorisation in artigo 1.º, n.º 3. Decreto-Lei n.º 312/2001, artigos 24.º and 25.º, expressly repealed artigo 5.º as regards allocation and expiry of connection points from 11 December 2001, before Decreto-Lei n.º 339-C/2001, artigo 1.º, n.º 1, printed the target as revoked. Artigo 22.º, n.º 2 of Decreto-Lei n.º 312/2001 excepted existing points awaiting water authorisation or still within the 120 days. The consolidation retains a spent lapse rule, not a current requirement for new allocations.",
+ "reviewer": {"github": "luispfreitas", "kind": "ai_agent", "model": "DeepSeek V4.1 Flash 1214 (high), validated/corrected by GPT-6.3 Astra"},
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-2001-576278",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-c-2001-201849"
+ ]
+}

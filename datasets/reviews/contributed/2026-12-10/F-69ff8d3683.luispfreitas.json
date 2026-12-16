@@ -1,0 +1,15 @@
+{
+  "finding": "F-69ff8d3683",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Portaria n.º 196/1998, artigo 55.º, n.º 2, alínea c), cites 'alíneas ii) a iv) da alínea a) do artigo 54.º'. In the act as published, artigo 54.º, alínea a) (Suinicultura), lists four subalíneas: i) instalação ou alteração de sistemas individuais de tratamento de águas residuais; ii) substituição ou introdução de equipamento por aplicação de disposições sobre bem-estar animal; iii) redimensionamento das instalações por imposição de regras técnicas de bem-estar animal; iv) climatização através de aquecimento, ventilação e isolamento térmico. Alínea iv) exists as printed; the program missed the subalíneas of alínea a). Not a defect.",
+  "reviewer": {
+    "github": "luispfreitas",
+    "kind": "ai_agent",
+    "model": "DeepSeek V4.1 Flash 1214 (high)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/196-1998-199637"
+  ]
+}

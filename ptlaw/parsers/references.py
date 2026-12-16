@@ -522,6 +522,17 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             # "n.º 7) da alínea b)", "n.º 7 da mesma alínea": a numbered item of an
             # alínea, not a número (alíneas do not contain números).
             token.kind = "sub"
+        elif (
+            token.kind == "alinea"
+            and following.kind == "alinea"
+            and token.items
+            and all(_ROMAN.fullmatch(item.value) for item in token.items)
+            and _ALINEA_OF.fullmatch(text[token.end : following.start])
+        ):
+            # "alínea i) da alínea a) do artigo 54.º", "alíneas ii) a iv) da alínea a)",
+            # "alíneas i) das alíneas a) e b)" (Portaria n.º 196/98, art. 55.º): items of an
+            # alínea, written without "sub". An alínea does not contain alíneas.
+            token.kind = "sub"
     return _continue_lists(text, accepted)
 
 
@@ -590,6 +601,8 @@ _OF = re.compile(
 _COMMA = re.compile(r"\s*,\s*")
 # Strictly "da": "n.º 1, na alínea a) do n.º 2" is a número followed by a new chain.
 _ITEM_OF = re.compile(r"\s+d[ao]\s+(?:(?:presente|mesm[oa]|referid[oa]|citad[oa])\s+)?|\s+(?:desta|dessa|daquela)\s+", re.IGNORECASE)
+_ALINEA_OF = re.compile(r"\s+d[ao]s?\s+", re.IGNORECASE)
+_ROMAN = re.compile(r"[ivxl]{1,6}", re.IGNORECASE)
 _PART = re.compile(r"\b(?:primeira|segunda|terceira|última)\s+parte\s+d[oa]s?\b", re.IGNORECASE)
 # "nos artigos 262.º, 264.º, na parte em que remete para o artigo 262.º, e 267.º, na parte em que
 # remete para os artigos 262.º e 264.º do Código Penal" (Código de Processo Penal, art. 187.º,

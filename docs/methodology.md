@@ -27,6 +27,9 @@ The grammar reads:
   artigo 65.º e c) do n.º 1 do artigo 67.º`, the second citation starts at `c)`. In
   `subalíneas ii) da alínea a) e v) e vi) da alínea c)`, both `v)` and `vi)` belong to
   `c)`. A new group needs a comma, `e` or `ou` and an explicit parent of its own.
+- An alínea does not contain alíneas. In `alínea i) da alínea a) do artigo 54.º` and
+  `alíneas i) das alíneas a) e b)`, the first label, when it is a roman numeral, is read as
+  a subalínea of the second (Portaria n.º 196/98, art. 55.º).
 
 It records the exact words and their offsets in the article, and what the text leaves
 unsaid. It never looks at the corpus.

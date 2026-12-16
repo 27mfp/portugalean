@@ -277,6 +277,20 @@ class Citations(unittest.TestCase):
             "subalíneas iii) e iv) da alínea a)", "iv) e v) da alínea b)", "i) da alínea d), do artigo 4.º",
         ])
 
+    def test_alinea_of_an_alinea_is_a_subalinea(self):
+        # Portaria n.º 196/98, art. 55.º: the items of art. 54.º, alínea a), are cited as
+        # "alínea i)". An alínea does not contain alíneas, so the first is a subalínea.
+        self.assertEqual(cite("b) No caso previsto na alínea i) da alínea a) do artigo 54.º, os sistemas"),
+                         [{"sub": ["i"], "alinea": ["a"], "artigo": ["54"]}])
+        self.assertEqual(cite("c) No caso previsto nas alíneas ii) a iv) da alínea a) do artigo 54.º"),
+                         [{"sub": ["ii", "iv"], "alinea": ["a"], "artigo": ["54"]}])
+        self.assertEqual(cite("referidos nas alíneas i) das alíneas a) e b) do artigo 54.º"),
+                         [{"sub": ["i"], "alinea": ["a", "b"], "artigo": ["54"]}])
+        # Only roman labels: "alínea b) da alínea a)" is left as it was.
+        self.assertEqual(cite("na alínea b) da alínea a) do n.º 1"), [{"alinea": ["b"]}, {"alinea": ["a"], "numero": ["1"]}])
+        # Another alínea after "e" is not a parent.
+        self.assertEqual(cite("alínea i) e alínea a) do artigo 3.º"), [{"alinea": ["i"]}, {"alinea": ["a"], "artigo": ["3"]}])
+
     def test_subalineas_can_share_the_article_but_have_different_alineas(self):
         # Portaria n.º 238/2016, art. 99.º. "vii)" cannot be part of the preceding alínea list.
         text = "subalíneas vi) da alínea a) e vii) da alínea b) do artigo 95.º"

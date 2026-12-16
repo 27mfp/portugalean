@@ -8,6 +8,8 @@ import PtLaw
 #print axioms PtLaw.T.absent_of_statusOf?
 #print axioms PtLaw.T.no_previous_numero_of_first
 #print axioms PtLaw.T.parent_exists
+#print axioms PtLaw.mem_exceptions_iff
+#print axioms PtLaw.target_of_mem_exceptions
 #print axioms PtLaw.live_of_not_exception
 #print axioms PtLaw.present_of_allPresent
 #print axioms PtLaw.Data.Cc.tree_wf

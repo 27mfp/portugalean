@@ -1,0 +1,9 @@
+{
+ "finding": "F-45301ee217",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Estatuto do Jornalista, artigo 3.º, n.º 1, alínea e), in the wording of Lei n.º 64/2007, makes journalism incompatible with political office 'tal como identificados nas alíneas a), b), c), e) e g) do n.º 2 do artigo 1.º da Lei n.º 64/93'. Lei Orgânica n.º 1/2011 repealed alínea e) of that n.º 2, and Lei n.º 52/2019, artigo 24.º, n.º 1, alínea b), repealed Lei n.º 64/93 as a whole. But its n.º 2 keeps in force, until the regional statutes are amended, for the office holders in 'alínea b) do n.º 2 do artigo 1.º da Lei n.º 64/93' (members of the regional governments), the provisions of that law that apply to them. Lei n.º 52/2019 has no clause redirecting references to Lei n.º 64/93. The list is used only to identify offices, and part of it is still applicable.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452", "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180", "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-e3dd24e021",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 10-A/2020, artigo 35.º-Y, alínea e), subalínea i), added by Decreto-Lei n.º 119-A/2021 (22 December 2021), lets the cogenerator install renewable units 'nos termos do disposto no n.º 3 do artigo 4.º do Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual'. Three weeks later Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 as a whole. Its only mention of that decree is the repeal, it has no clause on references, and its artigo 2.º, n.º 2, alínea a), leaves cogeneration (Decreto-Lei n.º 23/2010) outside its scope, so no successor rule takes the reference. Decreto-Lei n.º 66-A/2022, artigo 2.º, which declared most COVID-19 articles of Decreto-Lei n.º 10-A/2020 no longer in force, does not list artigo 35.º-Y.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"]
+}

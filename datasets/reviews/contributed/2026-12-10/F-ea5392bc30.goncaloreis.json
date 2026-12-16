@@ -1,0 +1,9 @@
+{
+ "finding": "F-ea5392bc30",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 94/2023, anexo, artigo 3.º, n.º 8, applies 'o disposto no n.º 9 do artigo 40.º do Decreto-Lei n.º 32-A/2023' once no professionally qualified teacher can be placed. That n.º 9, as published, lets the school select teachers 'com habilitação própria'; it concerns teachers, not 'técnicos especializados' (n.º 10). Decreto-Lei n.º 209/2026, artigo 28.º, repeals Decreto-Lei n.º 32-A/2023 'com exceção das disposições dos artigos 39.º e 40.º relativas à contratação de técnicos especializados', so n.º 9 is repealed. But its artigo 27.º, n.º 2, keeps Decreto-Lei n.º 32-A/2023 applicable to the recruitment procedures for the school year 2026/2027 and their effects. The reference still works for those procedures, and no clause was found that redirects it.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2023-222877158", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-ffb468f9fa",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 244.º, n.º 1, as published, says that the licences listed 'sob os n.os 1), 2), 5), ... e 24) da alínea ss) do n.º 1 do artigo 10.º' are granted only by the maritime authority outside port areas. Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1, repeals artigos 10.º and 11.º of Decreto-Lei n.º 265/72 as a whole (Lei n.º 35/86 had repealed only alíneas oo) and qq) of artigo 10.º, n.º 1). But its n.º 2 says 'Até à entrada em vigor da regulamentação prevista no presente diploma, mantêm-se em vigor todas as disposições legais correspondentes, desde que não contrariem o disposto no presente diploma'. Whether that regulation has come into force for these licences was not checked, so the cited list may still be applicable.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979", "https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-9a312ba11f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regime jurídico de acesso e exercício de atividades de comércio, serviços e restauração (Decreto-Lei n.º 10/2015, anexo), artigo 155.º, n.º 1, as published: 'O diretor-geral da DGAE deve adotar as medidas de segurança referidas no n.º 1 do artigo 15.º da Lei n.º 67/98'. Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 as a whole and has no clause on references to it. Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references to Lei n.º 67/98 only where they concern processing by the authorities competent to prevent, investigate or punish crime, which a DGAE register of commercial activities is not. The amending act behind DRE's 2023 version of the article was not opened; DRE's text still carries the citation.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856", "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982", "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-69bba5c86c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 30/2021, artigo 25.º-B, n.º 2, added by Lei n.º 43/2024, applies to the arbitration of disputes on EU-funded contracts 'com as necessárias adaptações, o disposto no artigo 476.º do Código dos Contratos Públicos'. Decreto-Lei n.º 177/2026, artigo 8.º, alínea a), repeals artigo 476.º of the CCP (the republished Code prints 'Artigo 476.º Resolução alternativa de litígios [Revogado.]') and replaces it with new artigos 464.º-B ff. on arbitration; its alínea b) repeals artigos 2.º to 16.º of Lei n.º 30/2021, which does not reach artigo 25.º-B. The decree has no clause on references to the repealed article, and its artigo 10.º, n.º 2, applies the new rules on alternative dispute resolution to contracts already in execution, so the old article is not kept alive. Artigo 25.º-B, n.º 2, now points at a repealed article.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/43-2024-898553932", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"]
+}

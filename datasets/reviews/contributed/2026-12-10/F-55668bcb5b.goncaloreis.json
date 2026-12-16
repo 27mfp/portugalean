@@ -1,0 +1,9 @@
+{
+ "finding": "F-55668bcb5b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 5/2015, artigo 27.º, n.º 2, as published, gives the AT the cases for 'as contraordenações previstas na alínea i) do n.º 1 do artigo anterior', in 2015 the customs offences of artigo 25.º, n.os 1 and 2. Decreto-Lei n.º 9/2021, artigo 9.º, gave artigo 26.º new wording: n.º 1 keeps alíneas a) to c) and prints d) to i) as '(Revogada.)', and the customs offences now sit in a new n.º 3 ('As condutas previstas nos n.os 1 e 2 do artigo 25.º, são puníveis com coima ...'). The decree amended artigos 24.º, 26.º, 28.º and 30.º and left artigo 27.º as it was, so n.º 2 cites a repealed alínea. The offence still exists, in n.º 3, but the reference was not updated.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/5-2015-66195398", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"]
+}

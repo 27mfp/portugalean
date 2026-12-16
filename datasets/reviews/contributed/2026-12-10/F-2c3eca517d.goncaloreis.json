@@ -1,0 +1,9 @@
+{
+ "finding": "F-2c3eca517d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program misread the sentence. Decreto Regulamentar Regional n.º 10/2013/M, artigo 5.º, n.º 2, as published: 'O registo da informação prevista no número anterior compete: a) A cada serviço utilizador, nos casos das alíneas a), b) e c)'. The alíneas are those of n.º 1, the list of what the BEP-RAM records (a) recruitment needs by mobility, b) and c) recruitment procedures), not alíneas of n.º 2. Decreto Legislativo Regional n.º 11/2018/M repealed 'a alínea d) do n.º 1 e as alíneas b) e c) do n.º 2 do artigo 5.º', so alíneas a) to c) of n.º 1 are in force. The repealed alínea c) of n.º 2 is not what is cited.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2013-497474", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134"]
+}

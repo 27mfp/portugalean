@@ -1,0 +1,9 @@
+{
+ "finding": "F-f4cba7b6b0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 49/2015, artigo 4.º, n.º 3, as published, places electricity production from adapted mills under the regime of 'a portaria prevista no n.º 3 do artigo 33.º-E do Decreto-Lei n.º 172/2006, de 23 de agosto, ou no Decreto-Lei n.º 153/2014'. Decreto-Lei n.º 76/2019, artigo 10.º, alínea b), repealed artigos 33.º-E to 33.º-Z of Decreto-Lei n.º 172/2006, and its republication prints 'Artigo 33.º-E Controlo prévio (Revogado.)'. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), then repealed Decreto-Lei n.º 172/2006 as a whole. Neither act has a clause on references to what it repeals, and Decreto-Lei n.º 49/2015 has not been amended. The enabling provision cited is gone.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2015-66953314", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"]
+}

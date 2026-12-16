@@ -1,0 +1,9 @@
+{
+ "finding": "F-ae7d33199d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 48/96, artigo 8.º, as published, reads 'O presente diploma entra em vigor com a publicação da portaria a que se refere o n.º 6 do artigo 1.º'. That portaria was Portaria n.º 153/96, de 15 de Maio, which Decreto-Lei n.º 111/2010 repealed in the same act whose artigo 4.º, alínea a), repealed 'Os n.os 6 e 7 do artigo 1.º do Decreto-Lei n.º 48/96'. Artigo 8.º is an entry-into-force clause that did its work once in 1996; the later repeal of n.º 6 does not leave a live reference to a missing rule.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1996-469018", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2010-307827"]
+}

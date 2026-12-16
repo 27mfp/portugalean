@@ -1,0 +1,9 @@
+{
+ "finding": "F-14ffe4c20f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "In Decreto Legislativo Regional n.º 15/2025/A as published, the words 'aplica-se, com as devidas adaptações, o disposto nos n.os 3 e seguintes do artigo 69.º' appear only once, in artigo 58.º, n.º 4, of the annex, which artigo 6.º says is the republication of Decreto Legislativo Regional n.º 41/2008/A. The decree's own artigo 2.º rewrites only alíneas d), g) and h) of n.º 1 of artigo 58.º and prints n.º 4 as '[...]', while its artigo 5.º repeals artigo 69.º of Decreto Legislativo Regional n.º 41/2008/A. This is a citation printed in a republication of another act: whether it is a defect is decided in Decreto Legislativo Regional n.º 41/2008/A, where the same sentence is candidate F-1a9bf170d3, and there the structural fact (n.º 4 left unchanged, artigo 69.º repealed) appears to hold.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"]
+}

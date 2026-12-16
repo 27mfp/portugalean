@@ -1,0 +1,16 @@
+{
+ "finding": "F-90256fcbcf",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Artigo 247.º, alínea c) of the Código dos Valores Mobiliários, in the wording given by Decreto-Lei n.º 357-A/2007, cites 'alíneas a) e b) do n.º 1 do artigo 246.º'. Lei n.º 99-A/2021, artigo 21.º, alínea g), as published, repeals 'os artigos 243.º a 248.º-B' and 'as secções III e III-A do capítulo II do título IV' of the Code, so the citing article was repealed together with what it cites. The same Lei moves the rule to new artigo 29.º-O, alínea c), which cites 'alíneas a) e b) do n.º 1 do artigo 29.º-J', and artigo 29.º-J, n.º 1 has both alíneas. DRE's consolidated text is wrong here: it marks the secção III as repealed but still shows artigos 246.º and 247.º as in force; that is an error to report to DRE.",
+ "reviewer": {
+  "github": "retraca",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

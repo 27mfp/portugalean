@@ -1,0 +1,9 @@
+{
+ "finding": "F-cac77a25ba",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "In the EMFAR as published by Decreto-Lei n.º 236/99, the transfer rule was artigo 170.º, n.º 2, alínea a), 'Ingresso, de acordo com o previsto no n.º 2 do artigo 168.º', and artigo 168.º (Ingresso) had that n.º 2. Decreto-Lei n.º 197-A/2003 renumbered and republished the EMFAR; in its republication Ingresso is artigo 167.º and artigo 169.º, n.º 2, alínea a), reads 'de acordo com o previsto no n.º 2 do artigo 167.º', which exists. DRE's consolidated text prints 'n.º 2 do artigo 168.º' under artigo 169.º, an error of the consolidation to report to DRE. The consolidation also shows the EMFAR in force, while Decreto-Lei n.º 90/2015, artigo 23.º, alínea a), repeals Decreto-Lei n.º 236/99 save for some articles of the decree itself and listed transitional rules, none of which is artigo 168.º or 169.º.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942"]
+}

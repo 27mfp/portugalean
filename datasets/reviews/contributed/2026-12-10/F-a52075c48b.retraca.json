@@ -1,0 +1,9 @@
+{
+ "finding": "F-a52075c48b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 87/2013, artigo 3.º, as published, says 'A Universidade Europeia prossegue os objetivos fixados pelos n.os 1 e 2 do artigo 6.º da Lei n.º 62/2007, de 10 de setembro'; the only amending act, Decreto-Lei n.º 45/2024, changes artigo 5.º alone, so the act is still applied. Lei n.º 32/2026, artigo 15.º, alínea c), repeals 'os artigos 6.º e 7.º' of the Regime Jurídico das Instituições de Ensino Superior, and its republication prints artigo 6.º as '[Revogado.]'. Its artigo 9.º redirects references only for 'estabelecimento' and 'institutos politécnicos', and its transitional artigos 10.º to 14.º keep no part of the old artigo 6.º applicable. The citation is a standing rule of an act still in force and points at a repealed article with no redirect.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2013-497402", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2024-871763925", "https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695", "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339"]
+}

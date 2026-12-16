@@ -1,0 +1,16 @@
+{
+ "finding": "F-24929a5059",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 99/2001, artigo 7.º, as published, lets 'as escolas não integradas a que se refere o artigo 4.º' set up cooperation with universities or institutos politécnicos. Decreto-Lei n.º 175/2004, artigo 13.º, n.º 2, repeals 'os artigos 2.º, 4.º e 5.º e o n.º 1 do artigo 6.º do Decreto-Lei n.º 99/2001', and its artigo 1.º, n.º 2, integrates all six schools listed in that artigo 4.º into universities ('São integradas: a) Na Universidade do Minho a Escola Superior de Enfermagem de Calouste Gulbenkian; ...'). Artigo 7.º was left in force with no transitional or redirect clause, but it has no school left to apply to: the schools the 2004 act creates as non-integrated (its artigos 4.º and 5.º) are not those of artigo 4.º of the 2001 act. Whether a citation in a provision with nothing left to apply to is still a defect is open, as in the reading of artigo 11.º, n.º 2, of the same act (F-ef18217477).",
+ "reviewer": {
+  "github": "retraca",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2001-344966",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637"
+ ]
+}

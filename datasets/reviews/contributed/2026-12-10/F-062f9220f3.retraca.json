@@ -1,0 +1,16 @@
+{
+ "finding": "F-062f9220f3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 7/2019, annex, artigo 101.º, n.º 2, alínea a), as published, applies the chapter to insurance companies 'quanto às contraordenações previstas [...] nas alíneas b), s) e u) do artigo 114.º'. Artigo 114.º, n.º 1 lists alíneas a) to t) only, and its n.º 2 cites alíneas of artigos 112.º and 113.º, not its own. The only amending act, Decreto-Lei n.º 171/2026, adds artigo 119.º and leaves artigos 101.º and 114.º as they were; DRE records no rectification. Alínea u) of artigo 114.º has never existed.",
+ "reviewer": {
+  "github": "retraca",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915"
+ ]
+}

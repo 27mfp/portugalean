@@ -1,0 +1,9 @@
+{
+ "finding": "F-167ecd5ff7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 250-B/2020, artigo 2.º, n.º 3, as published, lets self-employed workers apply when they are 'beneficiários de um dos apoios previstos nos artigos 26.º, 28.º-A ou 28.º-B do Decreto-Lei n.º 10-A/2020, de 13 de março'. The portaria regulates the COVID-19 support of artigo 325.º-G of the 2020 budget law, and its artigo 3.º, n.º 1 makes the support 'devido entre julho e dezembro de 2020'. Decreto-Lei n.º 66-A/2022, artigo 2.º, repealed artigos 26.º, 28.º-A and 28.º-B in 2022, and its artigo 5.º says the repeal does not prejudice 'a produção de efeitos no futuro de factos ocorridos durante o período de vigência'. This is an act made for one occasion citing the law of its time, so the reference is not a defect.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/250-b-2020-146241054", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"]
+}

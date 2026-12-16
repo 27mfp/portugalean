@@ -1,0 +1,16 @@
+{
+ "finding": "F-9bca8a4e45",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 109-H/2021, artigo 18.º, as published, says the duty 'previsto nos n.os 14 a 16 do artigo 330.º do Código dos Valores Mobiliários, fica suspenso até 28 de fevereiro de 2023.' The n.os 14 and 16 of artigo 330.º were repealed only later, by artigo 15.º of Decreto-Lei n.º 171/2026, long after the suspension ran out. Artigo 18.º is a provision that did its work once: a time-limited suspension of the rule as it stood in 2021, spent since 28 February 2023. Not a defect of the law.",
+ "reviewer": {
+  "github": "retraca",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-15",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-942a3aed22",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto Regulamentar n.º 10/2009, artigo 2.º, alínea d), defines «Cartografia hidrográfica» as 'a definição constante da alínea c) do n.º 3 do artigo 1.º do Decreto-Lei n.º 193/95', which was that definition in the wording of Decreto-Lei n.º 202/2007. Decreto-Lei n.º 141/2014 moved the definition to alínea d) ('d) [Anterior alínea c).]') and, in its artigo 5.º, n.º 2, repealed the citing act: 'É revogado o Decreto Regulamentar n.º 10/2009, de 29 de maio, sem prejuízo da sua aplicação aos procedimentos já iniciados à data da entrada em vigor do presente decreto-lei.' The saving covers only procedures begun before that decree-law entered into force, under the regulation as it stood when alínea c) was the definition it names. DRE's consolidated text still shows Decreto Regulamentar n.º 10/2009 in force, which is an error to report to DRE.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2009-494186", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-1995-484653", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-d130015dc3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 43/2012, artigo 6.º, n.º 2, alínea a), requires the adjustment plans of Programa I to set the IRS participation 'à taxa máxima prevista nos termos do artigo 20.º da Lei das Finanças Locais', which artigo 1.º, n.º 5, identifies as Lei n.º 2/2007. Lei n.º 73/2013 repealed Lei n.º 2/2007 (artigo 91.º), but its artigo 86.º, as published and as reworded by Lei n.º 51/2018, says that 'para os planos de ajustamento previstos na Lei n.º 43/2012, de 28 de agosto, aplicam-se as disposições constantes da Lei n.º 2/2007'. The later amendments of artigo 6.º (Lei n.º 42/2016, Lei n.º 114/2017, Lei n.º 74/2021) leave alínea a) unchanged while changing alínea d) and n.os 4 and 6 to 9. The saving names the plans of Lei n.º 43/2012, which is the whole field of the citing rule, so the citation stays applicable.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/43-2012-174573", "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528", "https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878", "https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672", "https://diariodarepublica.pt/dr/detalhe/lei/74-2021-174480832", "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586"]
+}

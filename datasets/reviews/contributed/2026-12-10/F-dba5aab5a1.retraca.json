@@ -1,0 +1,9 @@
+{
+ "finding": "F-dba5aab5a1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 182/2007, artigo 2.º, governs the one-time merger of the Tribunal Administrativo e Fiscal de Loures into that of Lisboa: n.os 3 to 5 move judges and pending cases 'à data da fusão', and n.º 6 lets the president redistribute cases 'nos termos da alínea g) do n.º 3 do artigo 48.º do Estatuto dos Tribunais Administrativos e Fiscais'. In 2007 that alínea existed: Lei n.º 13/2002, artigo 48.º, n.º 3, alínea g), 'Providenciar pela redistribuição equitativa dos processos no caso de alteração do número de juízes', left unchanged by Lei n.º 107-D/2003. It was repealed later, with n.os 2 to 4 of artigo 48.º, by Decreto-Lei n.º 214-G/2015 (artigo 13.º, alínea c)), and artigo 48.º as a whole by Lei n.º 114/2019 (artigo 4.º). The citation is correct law of its time, in a provision made for one merger that has done its work.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2007-520850", "https://diariodarepublica.pt/dr/detalhe/lei/13-2002-278029", "https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756", "https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985"]
+}

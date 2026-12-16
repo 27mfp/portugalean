@@ -1,0 +1,9 @@
+{
+ "finding": "F-a14f3a2e78",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 42/2022, artigo 2.º, adds to artigo 45.º of the regulamento approved by Portaria n.º 190-B/2015 a n.º 7 that opens 'Para efeitos do disposto no número anterior', and prints n.º 6 as '[...]'. That n.º 6 ('Para efeitos do disposto no número anterior, cabe ao beneficiário indicar a medida mais adequada [...]') had been repealed by Portaria n.º 51/2017, artigo 4.º ('São revogados o n.º 8 do artigo 34.º, o n.º 2 do artigo 41.º, o n.º 6 do artigo 45.º'), five years before n.º 7 was written, and the republications annexed to Portaria n.º 42/2022 and to Declaração de Retificação n.º 13/2022 print '6 - (Revogado.)' followed by that n.º 7. No later act amends artigo 45.º. The meaning is clear (the one-measure rule in n.º 5, which Portaria n.º 42/2022 rewrote in the same article), but the citation points at a número repealed before it was printed.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-15",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670", "https://diariodarepublica.pt/dr/detalhe/portaria/190-b-2015-67618691", "https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651", "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2022-180657816"]
+}

@@ -43,3 +43,21 @@ jobs:
                       row = json.loads(line)
                       schema.check(row, "finding", where=row["id"])
           PY
+
+  windows-tests:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Lean (elan; the toolchain is pinned in lean-toolchain)
+        shell: pwsh
+        run: |
+          curl.exe -sSfL -o elan-init.ps1 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.ps1
+          ./elan-init.ps1 -NoPrompt 1 -DefaultToolchain none
+          & "$env:USERPROFILE\.elan\bin\elan.exe" --version
+          "$env:USERPROFILE\.elan\bin" | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
+      - name: Tests (parsers, pipeline on the fixture, Lean kernel on the fixture)
+        run: python -m unittest discover -s tests -t . -v

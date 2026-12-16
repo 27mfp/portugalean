@@ -1,0 +1,18 @@
+{
+  "finding": "F-2daf7df962",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 3.º da Portaria n.º 155-A/2024/1 introduz no artigo 57.º, n.º 13, da Portaria n.º 54-E/2023 uma regra circunscrita a 2024 para o cumprimento da subalínea i) da alínea b) do n.º 1 do artigo 48.º, que consta da redação publicada pela Portaria n.º 80-C/2024/1. A Portaria n.º 361/2024/1 apresenta a subalínea como revogada, mas o seu artigo 5.º só lhe dá efeitos a partir de 1 de janeiro de 2025; a disposição citante reporta-se ao ano anterior.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/80-c-2024-854130987",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/155-a-2024-865926874",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/361-2024-901536093",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/482-a-2025-993315590"
+  ]
+}

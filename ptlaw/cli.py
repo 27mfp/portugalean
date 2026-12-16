@@ -144,6 +144,17 @@ def cmd_import(args) -> None:
     import_snapshot(args.as_of, in_dir=in_dir)
 
 
+def cmd_next(args) -> None:
+    from ptlaw import draw
+
+    candidates = draw.board(args.as_of)
+    skip = draw.read_ids(args.as_of)
+    if not args.offline:
+        skip |= draw.open_pr_findings(args.as_of)
+    for candidate in draw.draw(candidates, skip, args.n):
+        print(f"{candidate['id']}\t{candidate['rule']}")
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="ptlaw", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -189,6 +200,9 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--after", help="later day, ISO (default: the act's publication day)")
     p.add_argument("--db", metavar="FILE", help="database to search for citations (default build/ptlaw.sqlite)")
     p.add_argument("--out", metavar="DIR", default=str(paths.DATASETS_DIR / "amendments"), help="where to write the JSON (default %(default)s)")
+    p = add("next", cmd_next, "the next unread candidates by the project's draw, skipping those read in your checkout or in open pull requests", as_of=True)
+    p.add_argument("--n", type=int, default=50, help="how many (default %(default)s, the most one pull request may carry)")
+    p.add_argument("--offline", action="store_true", help="do not ask GitHub for the readings in open pull requests")
     p = add("refs", cmd_refs, "list the references made by a provision, or (--incoming) pointing at it")
     p.add_argument("provision", help="provision id, e.g. pt/lei/7/2009#b1/art-3")
     p.add_argument("--incoming", action="store_true", help="references that point at the provision")

@@ -1,0 +1,15 @@
+{
+ "finding": "F-178e68f8d9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º, n.º 2, do Decreto-Lei n.º 211/98 (na redação do Decreto-Lei n.º 100/2015) remete para «o disposto na alínea c) do número anterior». No texto oficial publicado, o n.º 1 do artigo 8.º contém apenas as alíneas a) e b), não existindo alínea c).",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2015-67356344"
+ ]
+}

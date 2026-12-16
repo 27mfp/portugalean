@@ -1,0 +1,15 @@
+{
+ "finding": "F-18877656c6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 209.º, n.º 2, alínea a), subalínea iii) (bem como b) iv) e c) ii)), do Regulamento aprovado pelo Decreto-Lei n.º 86-A/2010 remete para categorias «definidas no n.º 3 do artigo 207.º». No texto oficial publicado, o artigo 207.º («Definições») não está dividido em números; as categorias de veículos constam da alínea c) do corpo único.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

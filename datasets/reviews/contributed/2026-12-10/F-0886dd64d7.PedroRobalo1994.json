@@ -1,0 +1,15 @@
+{
+ "finding": "F-0886dd64d7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 45.º, n.º 6, do Regulamento aprovado pelo Despacho Normativo n.º 3/2026 remete para «os alunos internos referidos na alínea c) do n.º 6 do artigo 19.º». No texto oficial publicado, o n.º 6 do artigo 19.º é um parágrafo único sem alíneas (que por sua vez remete para «a alínea c) do número anterior»); a alínea c) existe apenas no n.º 5 do artigo 19.º.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2026-1055938294"
+ ]
+}

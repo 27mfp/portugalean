@@ -1,0 +1,15 @@
+{
+ "finding": "F-18d8cd6ac6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 34.º, n.º 2, do Decreto-Lei n.º 31-C/2026 remete para «o dever de manutenção do nível de emprego estabelecido na alínea b) do n.º 1 do artigo 32.º». No texto oficial publicado, o artigo 32.º («Pedido de apoio») tem um n.º 1 sem alíneas (relativo à data de abertura do pedido), não contendo qualquer dever de manutenção do nível de emprego.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-c-2026-1039107607"
+ ]
+}

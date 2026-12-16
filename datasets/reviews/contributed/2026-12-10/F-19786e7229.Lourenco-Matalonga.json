@@ -1,0 +1,17 @@
+{
+ "finding": "F-19786e7229",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto-Lei n.º 133/2009 as published (and untouched on this point by Declaração de Rectificação n.º 55/2009), artigo 15.º, n.º 3 referred to 'n.º 3 do artigo anterior', originally pointing to artigo 14.º, n.º 3 on periodic interest-rate notices. Lei n.º 57/2020 (artigo 3.º) inserted artigo 14.º-A (a single unnumbered paragraph barring renegotiation analysis fees) between artigos 14.º and 15.º without updating artigo 15.º, n.º 3, so 'n.º 3 do artigo anterior' now literally points to artigo 14.º-A, which has no n.º 3.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/55-2009-493054",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-2020-141377977"
+ ]
+}

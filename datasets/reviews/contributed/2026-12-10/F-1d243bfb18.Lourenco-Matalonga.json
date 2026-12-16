@@ -1,0 +1,18 @@
+{
+ "finding": "F-1d243bfb18",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 141/2009, Artigo 4.º, n.º 3, alínea b) (unamended since publication) cites 'alíneas a), e) e g) do n.º 2 do artigo 15.º' of Decreto-Lei n.º 39/2008. Decreto-Lei n.º 15/2014, Artigo 6.º expressly repeals 'os n.os 2, 3, 5 e 7 do artigo 15.º' of Decreto-Lei n.º 39/2008 (printing '2 - [Revogado].' in Artigo 2.º and the republication annex), with no transitional or redirection clause keeping n.º 2 alive (confirmed unaffected by Declaração de Retificação n.º 19/2014).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2014-572121"
+ ]
+}

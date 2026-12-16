@@ -1,0 +1,16 @@
+{
+ "finding": "F-f4d0100176",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Confirmed defect. Decreto-Lei n.º 125/97, artigo 14.º, n.º 1, alínea c) (never amended) punishes as an administrative offence violations of 'nos n.os 1 e 2 do artigo 12.º'. Decreto-Lei n.º 97/2017, artigo 36.º, alínea c) expressly repealed artigos 12.º and 13.º of Decreto-Lei n.º 125/97 (effective 1 January 2018 under artigo 37.º, n.º 1) without amending artigo 14.º or redirecting references. Its saving reference to artigo 33.º concerns only the 12-month deadline for the electronic platform (and artigo 34.º, n.º 1 only temporarily preserved old liability-statement templates, not artigo 12.º, n.º 2).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1997-400399",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2017-107987278"
+ ]
+}

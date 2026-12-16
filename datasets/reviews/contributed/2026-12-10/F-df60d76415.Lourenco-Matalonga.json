@@ -1,0 +1,17 @@
+{
+ "finding": "F-df60d76415",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 11.º of Decreto-Lei n.º 128/2013 expressly repealed artigos 32.º–36.º, 38.º, and 39.º (plus artigo 31.º, n.º 2) of Decreto-Lei n.º 176/2006, with no transitional or redirection rule keeping artigo 39.º alive. Yet Decreto-Lei n.º 128/2013's own republication (Anexo II) and the later amendment by Decreto-Lei n.º 112/2019 left artigo 179.º, n.º 1, alínea g) citing 'artigos 31.º a 39.º' unchanged, so its upper endpoint and seven of the nine articles in the range are repealed.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2006-540387",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150"
+ ]
+}

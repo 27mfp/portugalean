@@ -1,0 +1,18 @@
+{
+ "finding": "F-776cdf3a5b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent temporary COVID-19 implementing portaria citing its own expired enabling decree-law. Portaria n.º 102-A/2021 (Artigo 16.º amended by Portaria n.º 22/2022) existed solely to regulate temporary 2021 COVID-19 employer supports under Decreto-Lei n.º 23-A/2021, Artigo 5.º (applications closed 31 May / 31 August 2021) and Decreto-Lei n.º 46-A/2020. Decreto-Lei n.º 66-A/2022, Artigos 1.º, alínea a) and 2.º, n.º 1, alíneas ll) and www) formally declared both decree-laws ceased, while Artigo 5.º, n.º 2 expressly preserved future effects of facts occurring during their validity.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2022-177160323",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-901a0df387",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 16/2009, Artigo 3.º, n.º 2 (unchanged in Decreto-Lei n.º 65/2017, Artigo 2.º and republication) equates baldios utilization plans under Artigos 6.º to 8.º of Lei n.º 68/93 to forestry management plans. Lei n.º 75/2017, Artigo 58.º, n.º 1 repealed Lei n.º 68/93 in full without any global redirection clause or transitional rule preserving Artigos 6.º to 8.º (baldios utilization plans moved to Artigos 10.º and 11.º of Lei n.º 75/2017).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2009-397359",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-1993-630414",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-d93a475309",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 243/2013, Artigo 5.º, n.º 2 (rectified by Declaração de Retificação n.º 38-A/2013 and left unchanged by Portaria n.º 133/2015) applies the selection criteria of Artigo 33.º-F of Decreto-Lei n.º 172/2006. Artigo 33.º-F was expressly repealed by Decreto-Lei n.º 76/2019, Artigo 10.º, alínea b) (with pending proceedings subject to the new regime under Artigo 9.º, n.º 1), and Decreto-Lei n.º 172/2006 was repealed in full by Decreto-Lei n.º 15/2022, Artigo 305.º, alínea d) without a redirection clause, while Artigo 306.º keeps existing implementing regulations like Portaria n.º 243/2013 in force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-a-2013-420814",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

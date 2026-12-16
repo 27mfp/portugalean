@@ -1,0 +1,17 @@
+{
+ "finding": "F-baa57152dd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 53.º, n.º 2 of the Código do Registo Civil (Decreto-Lei n.º 131/95), as worded by Decreto-Lei n.º 273/2001 (Artigo 2.º) and preserved verbatim in Decreto-Lei n.º 324/2007 (Artigo 1.º and republication annex), cites 'o artigo 82.º'. Decreto-Lei n.º 324/2007, Artigo 22.º, n.º 2 expressly repeals Artigo 82.º (reprinted as '(Revogado.)'), with Artigo 24.º, n.º 3, alínea b) even giving the repeal retroactive effect in computerized registries and no transitional rule keeping Artigo 82.º alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527"
+ ]
+}

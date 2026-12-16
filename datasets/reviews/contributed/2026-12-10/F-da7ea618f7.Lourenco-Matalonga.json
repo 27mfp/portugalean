@@ -1,0 +1,17 @@
+{
+ "finding": "F-da7ea618f7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Portaria n.º 42-A/2019 mislettered the definition of 'Intervenções com escala territorial relevante' (citing 'n.os 3 e 4') as alínea j) instead of k). Portaria n.º 225/2019 repealed n.os 3 and 4, added artigo 3.º-A, updated alínea k) to cite 'o artigo seguinte', and republished Portaria n.º 274/2015 in full in its annex (artigo 4.º), where alínea j) is 'Florestação de terras não agrícolas' with no reference to n.os 3 e 4. DRE mistakenly kept Portaria n.º 42-A/2019's stale mislettered alínea j) alongside k).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/42-a-2019-118894326",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900"
+ ]
+}

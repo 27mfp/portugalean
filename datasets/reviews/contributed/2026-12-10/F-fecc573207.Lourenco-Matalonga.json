@@ -1,0 +1,15 @@
+{
+ "finding": "F-fecc573207",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto Legislativo Regional n.º 29/2011/A as published, artigo 172.º, n.º 4 cites 'alíneas e) a h) do número anterior' (i.e., n.º 3). However, n.º 3 only contains alíneas a) and b); alíneas e) to h) belong to n.º 2. This is a genuine copy-paste drafting error from n.º 3, never rectified or amended.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2011-146215"
+ ]
+}

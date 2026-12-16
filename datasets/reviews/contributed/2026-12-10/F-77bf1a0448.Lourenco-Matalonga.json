@@ -1,0 +1,20 @@
+{
+ "finding": "F-77bf1a0448",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Published text of Portaria n.º 159/2019 supports two readings. Its artigo 4.º, alínea k) repealed artigo 30.º, n.º 1, alínea b) of the RECH (annex to Portaria n.º 60-C/2015), while its operative amending artigo 2.º left artigo 31.º, n.º 1, alínea b) unchanged ('b) [...];'), as did Portarias n.os 130/2021, 279/2021, and 445-A/2023—which is why DRE's consolidation retains 'alíneas b), d) e h) do n.º 1 do artigo 30.º'. However, the republication annex integral to Portaria n.º 159/2019 (artigo 6.º, n.º 1) silently removed 'b)' and printed 'nas ações previstas nas alíneas d) e h) do n.º 1 do artigo 30.º'.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-c-2015-66646042",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/279-2021-175264443",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-a-2023-808130617"
+ ]
+}

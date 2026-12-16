@@ -1,0 +1,18 @@
+{
+ "finding": "F-50cd256981",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Intentional citation of a repealed provision preserved by a transitional rule. Although Decreto-Lei n.º 503/99, artigo 57.º, n.º 2 repealed artigo 127.º of the Estatuto da Aposentação (Decreto-Lei n.º 498/72), its artigo 56.º, n.º 2 expressly keeps the repealed provisions in force for disability pensions granted or relating to facts prior to its entry into force (1 May 2000). Código do IRS artigo 12.º, n.º 1 (republished by Lei n.º 82-E/2014) cites Decreto-Lei n.º 503/99 alongside artigo 127.º of the Estatuto da Aposentação precisely to maintain the IRS exclusion for those ongoing pre-2000 pensions.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926"
+ ]
+}

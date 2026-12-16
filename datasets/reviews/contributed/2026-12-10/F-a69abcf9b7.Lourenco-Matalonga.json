@@ -1,0 +1,19 @@
+{
+ "finding": "F-a69abcf9b7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regime Jurídico da Urbanização e Edificação (Decreto-Lei n.º 555/99), artigo 109.º, n.º 4, originally read 'nos termos do artigo 108.º' (confirmed in Decreto-Lei n.º 555/99 and Decreto-Lei n.º 177/2001). Lei n.º 60/2007, artigo 1.º, reworded it to 'nos termos do artigo anterior' at the same time its artigo 2.º inserted artigo 108.º-A (later repealed by Decreto-Lei n.º 136/2014, artigo 9.º). In the latest official republication annexed to Decreto-Lei n.º 108/2026 (which amended artigo 109.º, n.º 1, leaving n.º 4 verbatim), artigo 109.º, n.º 4, still reads 'nos termos do artigo anterior', while artigos 108.º-A ('[Revogado.]', resolved by the program), 108.º-B (in force), and 108.º-C ('[Revogado.]', immediately preceding artigo 109.º) all intervene between artigo 108.º (the intended rule) and artigo 109.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421"
+ ]
+}

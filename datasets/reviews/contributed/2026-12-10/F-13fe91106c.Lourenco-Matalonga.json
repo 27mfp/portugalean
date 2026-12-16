@@ -1,0 +1,18 @@
+{
+ "finding": "F-13fe91106c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 5.º, n.º 2 of Decreto-Lei n.º 24/2014 (redação of Decreto-Lei n.º 78/2018) cites 'alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior'. Decreto-Lei n.º 109-G/2021 (artigo 12.º) inserted artigos 4.º-A and 4.º-B between artigos 4.º and 5.º without updating artigo 5.º, n.º 2, and Lei n.º 10/2023 republished the act verbatim. Literally 'artigo anterior' now points to artigo 4.º-B, whose n.º 1 only has alíneas a)–d) (and even in artigo 4.º, n.º 1, DL 109-G/2021 shifted alíneas from l) onward).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2014-572450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207",
+  "https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552"
+ ]
+}

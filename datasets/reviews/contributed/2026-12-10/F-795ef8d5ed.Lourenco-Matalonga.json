@@ -1,0 +1,17 @@
+{
+ "finding": "F-795ef8d5ed",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Two false-alarm grounds apply: (1) Decreto-Lei n.º 118/2026, Artigo 61.º repeals Decreto-Lei n.º 97/2015 (except Artigo 38.º), but Artigo 62.º expressly redirects all statutory references to the repealed act to the corresponding provisions of Decreto-Lei n.º 118/2026 (where reference countries and PVP determination appear in Artigo 15.º, n.os 2 and 11); (2) Portaria n.º 35/2023, Artigo 2.º, n.º 1 is an annual one-year measure setting reference countries solely for 2023 under the law of its time.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/35-2023-206564388",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "finding": "F-5e348a76fa",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Legislativo Regional n.º 7/99/A, Artigo 17.º (as amended by DLR n.º 15/2002/A) cites 'artigo 16.º do Decreto-Lei n.º 328/99'. Decreto-Lei n.º 114-E/2023, Artigo 4.º, alínea a), as rectified by Declaração de Retificação n.º 31/2023, repeals Decreto-Lei n.º 328/99 'sem prejuízo do disposto no n.º 2 do artigo 34.º do Decreto-Lei n.º 296/2009', which keeps Decreto-Lei n.º 328/99 in force in everything not contradicting Decreto-Lei n.º 296/2009 without naming specific repealed articles. Although Decreto-Lei n.º 296/2009, Artigo 15.º largely supersedes Artigo 16.º on reserve pay calculation, Artigo 16.º is not expressly named as repealed and contains legacy rules (e.g. n.º 2, alínea c)) that may survive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-1999-145612",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2002-364331",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1999-434415",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2009-491439",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-e-2023-229857716",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2023-808125340"
+ ]
+}

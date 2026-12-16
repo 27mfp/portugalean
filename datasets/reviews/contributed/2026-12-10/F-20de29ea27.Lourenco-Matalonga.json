@@ -1,0 +1,17 @@
+{
+ "finding": "F-20de29ea27",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto Regulamentar n.º 34/95 as published, Anexo artigo 105.º cites 'alíneas a), c) e d) do n.º 6 do artigo 92.º', whereas artigo 92.º (Fosso de orquestra) only ever had n.os 1 and 2 and never had a n.º 6 (an apparent drafting error for artigo 91.º, n.º 6). Decreto-Lei n.º 220/2008 (artigo 36.º, alínea f)) repealed most of the Regulation but expressly kept artigo 105.º (and n.º 1 do artigo 92.º) in force, and Decreto-Lei n.º 23/2014 (artigo 46.º, n.º 2) maintained Decreto Regulamentar n.º 34/95 pending regulation.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/34-1995-634904",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2014-572446"
+ ]
+}

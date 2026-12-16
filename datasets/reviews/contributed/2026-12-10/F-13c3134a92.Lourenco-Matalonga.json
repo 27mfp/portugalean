@@ -1,0 +1,16 @@
+{
+ "finding": "F-13c3134a92",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Confirmed defect. Portaria n.º 112/2022, artigo 9.º, n.º 3 requires DGEG by 15 September each year to send ERSE the list of installations benefiting from 'da isenção prevista no número anterior' (originally the PRE renewable overcost exemption in n.º 2). Portaria n.º 203-A/2025/1, artigo 2.º explicitly replaced artigo 9.º, n.º 2 with '2 - (Revogado.)' while leaving n.º 3 untouched ('3 - [...]'), leaving a permanent annual obligation pointing directly at the revoked n.º 2 with no transitional rule keeping n.º 2 alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/112-2022-180398375",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/203-a-2025-916205897"
+ ]
+}

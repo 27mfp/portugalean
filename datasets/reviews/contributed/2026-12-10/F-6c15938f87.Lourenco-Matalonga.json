@@ -1,0 +1,15 @@
+{
+ "finding": "F-6c15938f87",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto Legislativo Regional n.º 19/2008/A as published, artigo 22.º, n.º 4 subjects to prior opinion the activities listed in 'alíneas ... c), e), g) e h) do n.º 3 do artigo 17.º'. However, in the published act itself, artigo 17.º, n.º 3 contains only alíneas a) through g) and has no alínea h) (immediately followed by n.º 4), confirming a genuine original drafting defect in the official text.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515"
+ ]
+}

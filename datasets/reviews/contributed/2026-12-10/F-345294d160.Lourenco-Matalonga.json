@@ -1,0 +1,17 @@
+{
+ "finding": "F-345294d160",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent temporary emergency act made for a single occasion. Portaria n.º 85-A/2020 expressly established extraordinary, temporary, and transitional COVID-19 supports for the social sector during the April 2020 state of emergency (artigo 1.º). Its artigo 10.º solely assimilated social-sector workers to essential workers 'para efeito da aplicação do disposto no artigo 10.º do Decreto-Lei n.º 10-A/2020, de 13 de março'; once Decreto-Lei n.º 78-A/2021, artigo 9.º, alínea a) repealed that temporary pandemic provision effective 1 October 2021 (artigo 10.º), artigo 10.º of Portaria n.º 85-A/2020 became spent with no independent operative scope.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/85-a-2020-131122780",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527"
+ ]
+}

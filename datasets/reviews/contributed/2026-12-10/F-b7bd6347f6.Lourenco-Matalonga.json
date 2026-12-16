@@ -1,0 +1,21 @@
+{
+ "finding": "F-b7bd6347f6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 176/95, Artigo 5.º-A, n.º 3 (added by Decreto-Lei n.º 60/2004, amended by Decreto-Lei n.º 357-A/2007, Artigo 14.º, and left in force when Decreto-Lei n.º 72/2008, Artigo 6.º, n.º 2, alínea e) repealed only Artigos 1.º to 5.º and 8.º to 25.º) cites 'n.º 1 do artigo 179.º do Decreto-Lei n.º 94-B/98'. Decreto-Lei n.º 72/2008, Artigo 6.º, n.º 2, alínea d) expressly repealed Artigos 176.º to 193.º of Decreto-Lei n.º 94-B/98 (confirmed by Declaração de Rectificação n.º 17/2009, item 18) without any redirection clause; Lei n.º 147/2015, Artigo 33.º, n.º 1 redirects references to Decreto-Lei n.º 94-B/98 to the RJASR, which contains no corresponding pre-contractual life-insurance disclosure norm because that matter moved to the RJCS (Decreto-Lei n.º 72/2008).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-1995-484984",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2004-541272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670",
+  "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675"
+ ]
+}

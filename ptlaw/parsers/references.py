@@ -179,6 +179,18 @@ _REL_DEM = re.compile(
 
 _MONTHS = "janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro"
 _DATE = rf"(?:,?\s+de\s+(?P<day>\d{{1,2}})(?:\.º)?\s+de\s+(?P<month>{_MONTHS})(?:\s+de\s+(?P<dyear>\d{{4}}))?)?"
+# A publication issue carries a date: "Boletim do Trabalho e Emprego (BTE), n.º 24, de 29 de
+# junho de 2019" (Portaria n.º 252/2019, art. 1.º), "n.º 41, de 8 de novembro de 2019, n.º 2,
+# de 15 de janeiro de 2021, e n.º 39, de 22 de outubro de 2021" (Portaria n.º 259/2022,
+# art. 1.º), "Diário da República, I.P, n.º 101, de 27 de maio de 2019" (Portaria n.º 37-A/2021,
+# art. 22.º). A número of an article is not dated; stop before "a" / "até" / "em diante" so a
+# dated period after a real citation ("n.º 2, de 1 de janeiro de 2020 a 31 de dezembro de 2020")
+# stays untouched.
+_ISSUE_DATE = re.compile(
+    rf"\s*,\s*de\s+(?:\d{{1,2}}(?:\.º)?\s+de\s+(?:{_MONTHS})\s+de\s+\d{{4}}|\d{{1,2}}\.\d{{1,2}}\.\d{{4}})\b"
+    r"(?!\s+(?:a|até|em\s+diante)\b)",
+    re.IGNORECASE,
+)
 
 # National numbered acts. Longest type names first.
 ACT_TYPES = (
@@ -415,6 +427,7 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
                 and not _ARTICLE_OF_A_NAME.search(text, max(0, match.start() - 90), match.start())
                 and not _OF_AN_ARTICLE.match(text, match.end())
             )
+            or _ISSUE_DATE.match(text, match.end())
             or _next_label(text, owned_until, match)
         ):
             owned_until = match.end()

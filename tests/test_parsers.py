@@ -369,6 +369,26 @@ class Citations(unittest.TestCase):
         self.assertEqual(cite("Avenida João XXI, n.º 3 do artigo 5.º"), [{"artigo": ["5"], "numero": ["3"]}])
         self.assertEqual(cite("Rua do Dr. Azevedo Neves até ao n.º 2 do artigo 5.º"), [{"artigo": ["5"], "numero": ["2"]}])
 
+    def test_dated_publication_numbers_are_not_citations(self):
+        # Portaria n.º 252/2019, artigo 1.º; Portaria n.º 259/2022, artigo 1.º; Portaria n.º 37-A/2021, artigo 22.º.
+        self.assertEqual(cite("publicadas no Boletim do Trabalho e Emprego (BTE), n.º 24, de 29 de junho de 2019, são estendidas"), [])
+        self.assertEqual(
+            cite(
+                "publicadas no Boletim do Trabalho e Emprego (BTE), n.º 41, de 8 de novembro de 2019, "
+                "n.º 2, de 15 de janeiro de 2021, e n.º 39, de 22 de outubro de 2021, são estendidas"
+            ),
+            [],
+        )
+        self.assertEqual(cite("publicado no Diário da República, I.P, n.º 101, de 27 de maio de 2019, é de 650 000,00 euros."), [])
+        self.assertEqual(cite("publicado no Jornal Oficial (JO), n.º 140, de 8.6.1977, para efeitos de registo."), [])
+        # Keep real citations followed by a dated period or appearing later in the same sentence.
+        self.assertEqual(cite("o disposto no n.º 2, de 1 de janeiro de 2020 a 31 de dezembro de 2020"), [{"numero": ["2"]}])
+        self.assertEqual(cite("o disposto no n.º 2, de 1 de janeiro de 2020 em diante"), [{"numero": ["2"]}])
+        self.assertEqual(
+            cite("publicadas no Boletim do Trabalho e Emprego (BTE), n.º 24, de 29 de junho de 2019, nos termos do n.º 1 do artigo 514.º"),
+            [{"artigo": ["514"], "numero": ["1"]}],
+        )
+
     def test_offsets_give_back_the_exact_words(self):
         text = "É correspondentemente aplicável o disposto no n.º 4 do artigo 256.º"
         citation = build_citations(text, tokenize(text))[0]

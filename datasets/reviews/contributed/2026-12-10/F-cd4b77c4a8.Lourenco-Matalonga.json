@@ -1,0 +1,16 @@
+{
+ "finding": "F-cd4b77c4a8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 235/2012, Artigo 3.º rewrote Artigo 5.º of the Estatuto do Pessoal da Polícia Marítima (Anexo to Decreto-Lei n.º 248/95) so that n.º 3 grants hierarchical appeal to the Minister of National Defence over competences in 'alíneas d) e f) do número anterior'. The preceding paragraph (n.º 2) has no alíneas at all; alíneas a) to f) belong to n.º 1, and 'do número anterior' was copied verbatim from n.º 2 by drafting error.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2012-191569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1995-566656"
+ ]
+}

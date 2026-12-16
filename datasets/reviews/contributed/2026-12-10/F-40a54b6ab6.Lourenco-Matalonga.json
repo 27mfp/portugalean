@@ -1,0 +1,17 @@
+{
+ "finding": "F-40a54b6ab6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Parser misread (shared_head). In Lei n.º 7/2007, Artigo 14.º, n.º 6 (as amended by Lei n.º 19-A/2024, Artigo 3.º), the phrase 'as inscrições previstas no n.º 3 e no n.º 1 do artigo 15.º' repeats the preposition 'no' so that 'no n.º 3' refers to Artigo 14.º, n.º 3 (recording impossibility of collecting fingerprints) and 'no n.º 1 do artigo 15.º' refers to Artigo 15.º, n.º 1 (rules on optional mentions). Artigo 15.º has only n.os 1 and 2 since 2007 (and after Lei n.º 32/2017); both actually cited provisions exist and are in force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2007-518073",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304"
+ ]
+}

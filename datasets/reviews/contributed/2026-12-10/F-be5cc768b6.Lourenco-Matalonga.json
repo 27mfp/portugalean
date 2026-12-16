@@ -1,0 +1,17 @@
+{
+ "finding": "F-be5cc768b6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 265/72 (Regulamento Geral das Capitanias), artigo 244.º, n.º 1, remains in force and cites numbered licensing items including 24) of alínea ss) of n.º 1 of artigo 10.º. Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1, expressly repealed artigo 10.º (and artigo 11.º) of Decreto-Lei n.º 265/72 and directly replaced port-captain competencies in its artigo 13.º without preserving the itemized list of artigo 10.º, n.º 1, alínea ss), and without a redirection clause.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091"
+ ]
+}

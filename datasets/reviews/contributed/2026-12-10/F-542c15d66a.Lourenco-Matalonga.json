@@ -1,0 +1,16 @@
+{
+ "finding": "F-542c15d66a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 423/83, artigo 21.º, n.º 3, cites 'n.º 1 do artigo 20.º', which Lei n.º 71/2018, artigo 319.º, expressly repealed with no transitional clause. However, artigo 21.º, n.º 3 is a retrospective clawback rule triggered if an owner 'has enjoyed' ('ter gozado') the artigo 20.º, n.º 1 tax exemption and later removes a unit from unitary operation, so the reference may still be doing its job for pre-2019 beneficiaries.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1983-442949",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583"
+ ]
+}

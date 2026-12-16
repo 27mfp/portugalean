@@ -1,0 +1,17 @@
+{
+ "finding": "F-21154f2d7b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "DRE consolidation error and global redirection clause. Lei n.º 36/2021, artigo 19.º, alínea s), explicitly repealed the citing act itself (Decreto-Lei n.º 52/80, de 26 de março) alongside Decreto-Lei n.º 460/77 (alínea p)), effective 1 July 2021, but DRE's consolidation misrecorded artigo 19.º on Decreto-Lei n.º 52/80 as 'Alterado' instead of 'Revogado'. In addition, Lei n.º 36/2021, artigo 18.º, redirects all legal references to Decreto-Lei n.º 460/77 to the new framework law approved in its annex.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-1980-677451",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-84b204f9b5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 39/2000, artigo 19.º, n.º 2 (still in force in Capítulo IV), cites n.os 1, 2, 3 e 4 do artigo 27.º do Decreto-Lei n.º 427/89, de 7 de Dezembro. Artigo 27.º of Decreto-Lei n.º 427/89 was explicitly repealed by Lei n.º 53/2006, artigo 49.º, alínea b), and the entire Decreto-Lei n.º 427/89 was repealed by Lei n.º 12-A/2008, artigo 116.º, alínea x), with neither repealing act containing a redirection clause for references to artigo 27.º or a transitional rule keeping it alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+ ]
+}

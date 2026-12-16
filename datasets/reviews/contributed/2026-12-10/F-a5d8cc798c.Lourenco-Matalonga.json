@@ -1,0 +1,17 @@
+{
+ "finding": "F-a5d8cc798c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "In Decreto Regulamentar Regional n.º 23/2025/A (both artigo 2.º and the republication annex of DRR n.º 21/2023/A), artigo 8.º, n.º 1, was relettered up to a new alínea l) covering relocation of business premises and 'valor residual', with no alínea m). Yet the newly inserted artigo 8.º, n.º 4, defines 'valor residual' for 'alínea m) do n.º 1', a nonexistent alínea (off by one letter from alínea l)).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2025-933332096",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2023-216512879",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327"
+ ]
+}

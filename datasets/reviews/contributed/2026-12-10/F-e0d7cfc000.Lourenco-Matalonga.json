@@ -1,0 +1,20 @@
+{
+ "finding": "F-e0d7cfc000",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Global redirection clause in the repealing act. While Decreto-Lei n.º 157/2014, artigo 24.º, alínea a), repealed artigo 13.º of the RGICSF (Decreto-Lei n.º 298/92) and moved the definition of 'relação de controlo' / 'relação de domínio' into artigo 2.º-A, alínea v), its artigo 22.º ('Remissões') expressly redirects all statutory references in other acts to specific RGICSF articles to the corresponding or new provisions.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556"
+ ]
+}

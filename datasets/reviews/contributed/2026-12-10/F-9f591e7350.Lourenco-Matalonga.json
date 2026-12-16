@@ -1,0 +1,18 @@
+{
+ "finding": "F-9f591e7350",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Error of DRE's consolidation. After Lei n.º 57/2019 (artigos 2.º and 5.º) repealed artigo 3.º, n.º 4, of Lei n.º 23/2006, Portaria n.º 286/2020 (artigo 6.º and its annexed republication) explicitly amended artigo 3.º of the Regulation annexed to Portaria n.º 1230/2006 to remove n.º 4, citing only 'n.º 3 do artigo 3.º da Lei n.º 23/2006, de 23 de junho'. DRE failed to replace the 2006 wording of artigo 3.º (retaining 'n.os 3 e 4' as '1-') and erroneously pasted n.os 2 and 3 of artigo 2.º into artigo 3.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1230-2006-544780",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2006-359360",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-2019-123770987"
+ ]
+}

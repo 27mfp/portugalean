@@ -1,0 +1,19 @@
+{
+ "finding": "F-e3dd24e021",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 35.º-Y, alínea e), subalínea i), added to Decreto-Lei n.º 10-A/2020 by Decreto-Lei n.º 119-A/2021, artigo 7.º (with no sunset clause in artigo 35.º-Y or artigo 37.º-A), cites n.º 3 do artigo 4.º do Decreto-Lei n.º 172/2006 (as worded by Decreto-Lei n.º 76/2019, artigo 2.º). Twenty-three days later, Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 in full with no redirection clause and no transitional rule preserving artigo 4.º, n.º 3 (artigo 306.º only preserves subordinate regulations).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

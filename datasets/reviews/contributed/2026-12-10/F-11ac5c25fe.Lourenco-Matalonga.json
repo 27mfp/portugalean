@@ -1,0 +1,19 @@
+{
+ "finding": "F-11ac5c25fe",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Spent temporary act citing the law of its time. Portaria n.º 54/2021 established a time-limited COVID-19 recovery incentive originally effective until 31 December 2021 (artigo 8.º), extended through 2022 by Portaria n.º 264/2021, artigo 3.º, and finally extended only until 30 June 2023 by Portaria n.º 22/2023, artigo 3.º. It had already expired months before Decreto-Lei n.º 103/2023 (published 7 November 2023, effective 1 January 2024, artigos 23.º, alínea a), e 24.º, n.º 2) repealed Decreto-Lei n.º 298/2007.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/54-2021-159174082",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/264-2021-174824636",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2023-205822994",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2007-640665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279"
+ ]
+}

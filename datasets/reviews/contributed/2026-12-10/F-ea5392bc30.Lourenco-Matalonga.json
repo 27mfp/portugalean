@@ -1,0 +1,18 @@
+{
+ "finding": "F-ea5392bc30",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 15/2018, Anexo, Artigo 3.º, n.º 8 (wording of Decreto-Lei n.º 94/2023, Artigo 15.º) cites Artigo 40.º, n.º 9 of Decreto-Lei n.º 32-A/2023 (concerning teachers with habilitação própria, unamended by Decreto-Lei n.º 15/2025, Artigo 2.º). Decreto-Lei n.º 209/2026, Artigo 28.º repeals Decreto-Lei n.º 32-A/2023 saving only provisions of Articles 39.º and 40.º on técnicos especializados (without naming n.º 9 individually), but Artigo 27.º, n.os 1 and 2 defers the new regime to the 2027/2028 school year and expressly keeps Decreto-Lei n.º 32-A/2023 applicable to 2026/2027 recruitment procedures and resulting acts, contracts, and renewals.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2023-222877158",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+ ]
+}

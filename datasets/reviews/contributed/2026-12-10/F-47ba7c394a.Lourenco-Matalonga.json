@@ -1,0 +1,16 @@
+{
+ "finding": "F-47ba7c394a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 270/2003, artigo 66.º-S, n.º 4, alínea b) (added by Decreto-Lei n.º 27/2011, artigo 39.º), cites 'n.º 3 do artigo anterior' (artigo 66.º-R, n.º 3). Decreto-Lei n.º 85/2020, artigo 26.º, expressly repealed artigos 63.º-A to 66.º-R (effective 2020-10-31) while stopping one article short of artigo 66.º-S despite re-enacting its rules in artigo 15.º. No transitional or redirection rule keeps artigo 66.º-R, n.º 3, alive (artigo 25.º, n.º 2, only preserves existing recognitions until expiry).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352"
+ ]
+}

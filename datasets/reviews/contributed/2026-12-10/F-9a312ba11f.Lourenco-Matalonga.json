@@ -1,0 +1,18 @@
+{
+ "finding": "F-9a312ba11f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 10/2015, anexo (RJACSR), artigo 155.º, n.º 1, requires the DGAE director-general to adopt the security measures in n.º 1 do artigo 15.º da Lei n.º 67/98, de 26 de outubro. Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 in full with no general redirection clause and no transitional rule keeping artigo 15.º, n.º 1, alive. The limited redirection in Lei n.º 59/2019, artigo 67.º, n.º 3, applies only to criminal law-enforcement data processing, not to DGAE's commercial registry.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

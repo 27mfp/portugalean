@@ -1,0 +1,15 @@
+{
+ "finding": "F-4f5dd7062e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Parser/consolidation artifact on traditional ordinal Portaria numbering. Portaria n.º 334/84 as published uses numbered items ('1.º', '2.º', '3.º', ...), not 'Artigo' headings; thus 'alíneas a), b) e c) do número anterior' in 3.º, alínea a), validly cites 2.º, alíneas a), b) and c). DRE relabelled 1.º–3.º as Artigos, causing the parser to seek a número inside Artigo 3.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258"
+ ]
+}

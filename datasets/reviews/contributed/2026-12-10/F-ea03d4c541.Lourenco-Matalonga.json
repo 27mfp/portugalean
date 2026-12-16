@@ -1,0 +1,18 @@
+{
+ "finding": "F-ea03d4c541",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "DRE consolidation error on the citing act. Decreto Regulamentar Regional n.º 5/2020/M, artigo 23.º, expressly repealed the citing act (Decreto Regulamentar Regional n.º 8/2015/M), excepting only maritime-sector ('setor do mar') norms pending that sector's organic decree; its artigo 8.º directly replaced the Secretary's Office ('Gabinete') and updated alínea g) to DRR n.º 8-A/2019/M, but DRE's consolidation never recorded the repeal of DRR n.º 8/2015/M.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2015-67191204",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368"
+ ]
+}

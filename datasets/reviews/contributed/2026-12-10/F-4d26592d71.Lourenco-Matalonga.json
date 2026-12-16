@@ -1,0 +1,17 @@
+{
+ "finding": "F-4d26592d71",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 167-B/2022, artigo 3.º, n.º 10, remains in force and cites n.º 1 do artigo 4.º do Decreto Regulamentar n.º 1/2014, de 10 de fevereiro. Decreto-Lei n.º 56/2025, artigo 36.º, alínea d), explicitly repealed Decreto Regulamentar n.º 1/2014 in full from 1 April 2025 (artigo 37.º) without any transitional rule keeping it alive and without redirecting references to that decree-regulator (artigo 26.º, n.º 4, only redirects entity references to UTAM, not citations to Decreto Regulamentar n.º 1/2014).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/167-b-2022-185452473",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/1-2014-570737",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2025-913048489"
+ ]
+}

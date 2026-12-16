@@ -1,0 +1,19 @@
+{
+ "finding": "F-dc30105ced",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 15/93, Artigo 57.º, n.º 1 (wording of Decreto-Lei n.º 81/95, Artigo 1.º) still cites 'artigos 21.º, 22.º, 23.º, 27.º e 28.º do presente diploma', while Lei n.º 11/2004, Artigo 55.º, n.º 1, alínea a) expressly repealed Artigo 23.º (moving money laundering to Artigo 368.º-A of the Código Penal via Artigo 53.º and deleting '23.º' from Artigo 24.º via Artigo 54.º). However, Artigo 55.º, n.º 2 of Lei n.º 11/2004 redirected references to the repealed norms 'para a presente lei', creating two readings: it arguably bridged Artigo 23.º references to Artigo 53.º/368.º-A CP, yet Lei n.º 11/2004 was later repealed and chained by Lei n.º 25/2008 (Artigo 65.º) and Lei n.º 83/2017 (Artigos 189.º-190.º) into preventive AML acts that do not themselves tipify the offence.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-1995-223469",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422",
+  "https://diariodarepublica.pt/dr/detalhe/lei/25-2008-449407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178"
+ ]
+}

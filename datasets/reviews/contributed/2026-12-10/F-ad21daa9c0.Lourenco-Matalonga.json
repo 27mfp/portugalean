@@ -1,0 +1,19 @@
+{
+ "finding": "F-ad21daa9c0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Regulamentar Regional n.º 8/2021/M, anexo, artigo 1.º, as amended by Decreto Regulamentar Regional n.º 11/2022/M, artigo 6.º, cites alínea d) do n.º 1 do artigo 6.º do Decreto Regulamentar Regional n.º 10/2020/M. That alínea d) was explicitly repealed by Decreto Regulamentar Regional n.º 10/2023/M, artigos 2.º e 4.º, when DRPPIL changed secretariat, and the entire DRR n.º 10/2020/M was later repealed by DRR n.º 4/2024/M, artigo 28.º, with no transitional rule keeping it alive and no applicable redirection (artigo 24.º, n.º 1, covers only SRIJ's artigo 3.º attributions).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2021-169057078",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2022-185601685",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2020-128326624",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2023-213069636",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2024-838326049"
+ ]
+}

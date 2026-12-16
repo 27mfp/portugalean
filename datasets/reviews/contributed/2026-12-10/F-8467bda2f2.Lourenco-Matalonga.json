@@ -1,0 +1,17 @@
+{
+ "finding": "F-8467bda2f2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 985/2009, artigo 11.º-A, n.º 3 (wording of Portaria n.º 95/2012, artigo 1.º, unamended since), defines microentidades by reference to 'artigo 2.º do Decreto-Lei n.º 36-A/2011, de 9 de março'. Decreto-Lei n.º 98/2015, artigo 13.º, alínea d), expressly repealed artigo 2.º of Decreto-Lei n.º 36-A/2011 from 2016-01-01 (moving revised thresholds into artigo 9.º of Decreto-Lei n.º 158/2009) with no redirection clause and no transitional rule keeping artigo 2.º alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/95-2012-554385",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-a-2011-647296",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342"
+ ]
+}

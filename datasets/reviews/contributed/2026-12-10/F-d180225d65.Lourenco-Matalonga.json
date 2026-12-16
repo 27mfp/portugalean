@@ -1,0 +1,17 @@
+{
+ "finding": "F-d180225d65",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 27/2002 (Anexo — Regime Jurídico da Gestão Hospitalar), artigo 10.º, n.º 1, alínea f), cites 'alínea f) do artigo 12.º'. Decreto-Lei n.º 18/2017, artigo 39.º, alínea a), expressly repealed artigo 2.º and the Anexo of Lei n.º 27/2002 'com exceção dos artigos 10.º e 13.º', leaving artigo 10.º in force while repealing artigo 12.º with no saving or redirection clause; Decreto-Lei n.º 52/2022, artigo 105.º, alínea d), repealed Decreto-Lei n.º 18/2017 without touching Lei n.º 27/2002 or reviving artigo 12.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881"
+ ]
+}

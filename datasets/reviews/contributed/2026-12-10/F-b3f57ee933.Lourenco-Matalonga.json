@@ -1,0 +1,16 @@
+{
+ "finding": "F-b3f57ee933",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 77/2022, artigo 17.º, n.º 2, requires resident consent whenever services are provided through partner entities 'nos termos previstos no artigo 11.º'. Portaria n.º 205/2025/1, artigo 4.º, expressly repealed artigo 11.º (and artigo 10.º, n.º 3) as of 2025-05-01 while amending only artigos 10.º, 14.º, 15.º, 25.º, and 26.º, leaving artigo 17.º unamended with no transitional or redirection clause keeping artigo 11.º alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/77-2022-178602021",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/205-2025-916383943"
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-e4ac9d8fa6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 84/2022, artigo 48.º, n.º 1, alínea a), refers to 'alíneas a), b) e c) do n.º 1 do artigo 9.º'. Artigo 9.º has no numbered paragraphs: one sentence followed by alíneas a) to c), so there is no n.º 1. Decreto-Lei n.º 23/2023, artigo 4.º, gave artigo 9.º a new wording, still without numbers, and its artigo 8.º revoked only 'a alínea b) do n.º 1 do artigo 48.º', leaving alínea a) as printed. Decreto-Lei n.º 219-A/2026, artigo 65.º, alínea c), revokes the whole of Decreto-Lei n.º 84/2022, but its artigo 68.º sets entry into force 'no décimo dia seguinte ao da sua publicação', after the 2026-12-10 snapshot; its artigo 66.º keeps no part of artigo 48.º in force, so the candidate should leave the next snapshot. This agrees with sibling reading F-96c67dfe73 on the same provision.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"]
+}

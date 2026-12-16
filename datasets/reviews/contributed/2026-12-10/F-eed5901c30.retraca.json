@@ -1,0 +1,9 @@
+{
+ "finding": "F-eed5901c30",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 6/2001, artigo 4.º, n.º 1, alínea c), as published, gives people living in economia comum the IRS regime of married taxpayers 'nos termos do disposto no artigo 7.º'. Lei n.º 82-E/2014, artigo 16.º, alínea e), repealed 'O artigo 7.º da Lei n.º 6/2001, de 11 de maio', with effect from 1 January 2015 (artigo 17.º, n.º 1), and left artigo 4.º as it was. It has no transitional rule for this regime and no clause on references to the repealed article, and DRE's consolidated text records no other change to Lei n.º 6/2001. The alínea still grants the right by reference to an article that is gone.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/6-2001-314191", "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085"]
+}

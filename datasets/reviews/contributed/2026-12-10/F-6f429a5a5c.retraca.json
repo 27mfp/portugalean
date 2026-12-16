@@ -1,0 +1,9 @@
+{
+ "finding": "F-6f429a5a5c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 111/2017, artigo 2.º, gave Decreto-Lei n.º 66/2017, artigo 7.º, a n.º 3 on 'os critérios de avaliação do requisito previsto da alínea e) do n.º 1 do artigo 6.º-A'. The same law, artigo 3.º, added artigo 6.º-A as one unnumbered paragraph with alíneas a) to e), and its republication prints it that way: artigo 6.º-A has no n.º 1. DRE's consolidated text records Lei n.º 111/2017 as the only act that amended the decree and shows artigos 6.º-A and 7.º as it wrote them. The meaning is clear (alínea e) of artigo 6.º-A, capacidade de gestão), but the citation names a número that has never existed.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/111-2017-114380262"]
+}

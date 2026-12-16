@@ -1,0 +1,9 @@
+{
+ "finding": "F-6dc89af74a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 82-B/2014 (State Budget for 2015), artigo 259.º-A, n.º 1, added by Lei n.º 159-E/2015, authorizes the State to subscribe a capital increase in Banif 'aplicando-se o disposto no n.º 7 do artigo 16.º da Lei n.º 63-A/2008' and lists Lei n.º 23-A/2015 among that law's amendments. Lei n.º 23-A/2015, artigo 13.º, alínea c), had already revoked 'o artigo 16.º' of Lei n.º 63-A/2008, so the citation pointed to a repealed provision when it was printed. Artigo 259.º-A is a one-off authorization for the 2015 Banif resolution, paid 'com recurso a verbas do Capítulo 60 do Ministério das Finanças' of the 2015 budget, so it has no further use and the candidate is rejected.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/159-e-2015-73000151", "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-1db88d5bbe",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto Legislativo Regional n.º 28-A/2021/M approves the Madeira regional budget for 2022 and, under its artigo 101.º, produces effects 'desde 1 de janeiro de 2022'. Its artigo 60.º adds 10 percentage points to 'quotas previstas no n.º 1 do artigo 71.º do Decreto Legislativo Regional n.º 27/2009/M'. Decreto Legislativo Regional n.º 23/2024/M, artigo 5.º, revoked 'os n.os 1 a 3, 5 e 6 do artigo 71.º', and its artigo 8.º sets entry into force on 1 January 2025. This is a budget for one year citing the law in force in that year.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-2021-176800365", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-3eac8449bd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "ERSE Diretiva n.º 6/2025, rules annexed, artigo 18.º, n.º 6, as published: 'Para efeitos da supervisão do n.º 10 do Artigo 15.º, deve o AUR imediatamente informar a ERSE'. Artigo 15.º (Comunicação de resultados dos leilões) has only n.os 1 and 2. The rule meant is artigo 16.º, n.º 10, where the adjudicatário loses the right to contract bilaterally with the AUR after more than five late settlements. The only later act, Declaração de Retificação n.º 389/2025/2, corrects the date in the closing formula and nothing else.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/diretiva/6-2025-912463988", "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/389-2025-915098853"]
+}

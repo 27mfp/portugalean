@@ -1,0 +1,9 @@
+{
+ "finding": "F-ac47c905f1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing provision is repealed, and DRE's consolidated text still shows it in force. Lei n.º 40/2012, artigo 20.º, n.º 1 ('As contraordenações previstas nas alíneas c) e d) do n.º 1 do artigo anterior') matched artigo 19.º as published, whose n.º 1 had alíneas a) to e). Decreto-Lei n.º 9/2021, artigo 7.º, moved those alíneas to artigo 19.º, n.º 2 ('a) [Anterior alínea c) do n.º 1.]', 'b) [Anterior alínea d) do n.º 1.]') and sent the fines to the RJCE, and the same decree's artigo 181.º, alínea d), revokes 'O artigo 20.º da Lei n.º 40/2012'. Artigo 20.º shown as in force is an error to report to DRE.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/40-2012-174781", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"]
+}

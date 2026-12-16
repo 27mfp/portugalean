@@ -1,0 +1,9 @@
+{
+ "finding": "F-82361949aa",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto dos Funcionários de Justiça (Decreto-Lei n.º 343/99), artigo 103.º, n.º 1: 'A eleição dos oficiais de justiça referida na alínea d) do n.º 1 do artigo 99.º'. As published in 1999, artigo 99.º had n.os 1 and 2, and n.º 1, alínea d) was the elected officer per distrito judicial. Decreto-Lei n.º 96/2002, artigo 1.º, gave artigo 99.º a new wording as a single unnumbered paragraph, added a new alínea c) and moved the elected officers to 'e) [Anterior alínea d)]'; it did not change artigos 102.º or 103.º. Decretos-Leis n.os 27/2025 and 181/2026 repeal other articles of the Estatuto and leave artigos 99.º and 103.º as they were, so the citation names a número that no longer exists and an alínea that now holds the vogal designated by the Procuradoria-Geral da República (artigo 102.º, n.º 1 has the same words).",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/343-1999-428653", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2002-303195", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2025-911648873", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2026-1168451282"]
+}

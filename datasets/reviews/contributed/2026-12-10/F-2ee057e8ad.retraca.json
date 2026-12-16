@@ -1,0 +1,9 @@
+{
+ "finding": "F-2ee057e8ad",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 312/84, artigo 5.º, n.º 2, in the wording of Decreto-Lei n.º 294/85, artigo 1.º, keeps 'a obrigatoriedade da prestação da prova de aptidão pedagógica prevista nos artigos 53.º a 60.º do mesmo Estatuto'. Decreto-Lei n.º 205/2009, artigo 20.º, n.º 1, revokes 'os artigos 52.º, 53.º a 60.º e 62.º' of the Estatuto da Carreira Docente Universitária. Its artigo 11.º, n.º 5, provides that assistentes estagiários with contracts then in force 'continuam a beneficiar do disposto no n.º 2 do artigo 12.º do Estatuto, na redacção anterior', and that n.º 2 refers to the conditions of alínea a) of n.º 1, which, in the wording of Decreto-Lei n.º 316/83, include the 'provas de aptidão pedagógica e capacidade científica previstas nos artigos 53.º a 60.º'. The repealed articles may therefore still apply to those cases, though the saving rule does not name them.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184"]
+}

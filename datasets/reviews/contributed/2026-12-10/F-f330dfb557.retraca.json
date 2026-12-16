@@ -1,0 +1,9 @@
+{
+ "finding": "F-f330dfb557",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 260-A/2014, artigo 13.º-A, n.º 2, added by Portaria n.º 197/2017, artigo 4.º, exempts graduates 'que lecionam ou lecionaram inglês no 1.º ciclo em área curricular de enriquecimento na Região Autónoma dos Açores, ao abrigo do artigo 6.º do Decreto Legislativo Regional n.º 21/2010/A'. Decreto Legislativo Regional n.º 16/2019/A, artigo 23.º, revokes 'o Decreto Legislativo Regional n.º 21/2010/A, de 24 de junho' as a whole; its artigo 22.º phases the new curriculum in by school year up to 2022/2023 and has no rule on teachers under artigo 6.º. The citation identifies teachers by service already given under that article, a past fact the repeal does not erase, so the provision still works for those who taught before 2019. This follows sibling reading F-d5596fe1b9, which rejected a condition tied to a past fact under a repealed act.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/197-2017-107549823", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858"]
+}

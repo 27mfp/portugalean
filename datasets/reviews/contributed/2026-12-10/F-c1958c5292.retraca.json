@@ -1,0 +1,9 @@
+{
+ "finding": "F-c1958c5292",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Registo Civil (Decreto-Lei n.º 131/95), artigo 286.º, n.º 2, in the wording of Decreto-Lei n.º 324/2007, artigo 1.º: 'As decisões proferidas pelo conservador nos termos dos artigos 254.º, 257.º e 268.º podem ser impugnadas judicialmente'. Artigo 257.º was the conservador's decision in the process of 'suprimento de autorização para casamento de menor'; Lei n.º 39/2025, artigo 7.º, alínea b), repealed 'os artigos 255.º, 256.º e 257.º do Código do Registo Civil' and does not amend artigo 286.º. Its transitional artigo 6.º keeps the old rules only for marriages 'legalmente realizados até à entrada em vigor da presente lei', and the suprimento decision came before a marriage. Artigo 286.º, n.º 2, still names an article that is gone, consistent with the confirmed reading of the sibling F-29cb326111 (artigo 47.º, n.º 3).",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527", "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399"]
+}

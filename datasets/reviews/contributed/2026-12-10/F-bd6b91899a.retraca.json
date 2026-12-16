@@ -1,0 +1,9 @@
+{
+ "finding": "F-bd6b91899a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 274/88, artigo 6.º, as published: 'A infracção ao disposto nos n.os 2 e 4 do artigo 2.º e no artigo 5.º constitui fundamento de rescisão do contrato de concessão.' Decreto-Lei n.º 41/95, artigo 1.º, repealed artigo 5.º and left artigo 6.º as it was. The decree was made for one occasion, the concessions of the Espinho and Póvoa de Varzim gaming zones that 'terão início em 1 de Janeiro de 1989' (artigo 1.º, n.º 1). Decreto-Lei n.º 103/2021, artigo 3.º, n.º 2, let the Espinho and Póvoa contracts be extended only 'até 31 de dezembro de 2025', and the zones were tendered again: the Póvoa zone was awarded by Despacho n.º 19/SETCS/XXV/2026 and is run under Contrato n.º 41/2026, signed on 1 May 2026 under Decreto-Lei n.º 422/89. Artigo 6.º belongs to the 1989 concessions and has done its work.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-1988-378092", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1995-187111", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2021-174824633", "https://diariodarepublica.pt/dr/detalhe/contrato/41-2026-1121070739"]
+}

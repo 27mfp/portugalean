@@ -1,0 +1,9 @@
+{
+ "finding": "F-bcb8130f68",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 159/2006, artigo 3.º, alínea e), as published and as republished by Decreto-Lei n.º 67/2019: a dwelling is not vacant if it is the residence 'de emigrante português, tal como definido no artigo 3.º do Decreto-Lei n.º 323/95, de 29 de Novembro'. Nine days after it, Decreto-Lei n.º 169/2006, artigo 9.º, n.º 1, revoked Decreto-Lei n.º 323/95 only 'para efeitos da contratação de novas operações', its artigo 8.º, n.º 4, keeps it applying to operations applied for before its entry into force and contracted by 30 October 2006, and its artigo 7.º sets the subsidy rate for 'operações em curso'. DRE's consolidation shows every article of Decreto-Lei n.º 323/95 as repealed, which goes beyond the published clause. Whether the definition in artigo 3.º survives for other purposes, such as this one, is open on the text. Lei n.º 56/2023, artigo 15.º, the last amendment of artigo 3.º, reprints alínea e) only as '[...]'.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2006-538621", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2019-122349221", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820", "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"]
+}

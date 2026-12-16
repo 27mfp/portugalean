@@ -1,0 +1,9 @@
+{
+ "finding": "F-b43872196a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 191/98, anexo n.º 1 (Regulamento dos Meios de Salvação), artigo 133.º, n.º 2, alínea a), as published, reads 'O equipamento indicado nas alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º'. Artigo 114.º, n.º 2 is a single sentence on the 'Pack A' marking with no alíneas; the equipment list with alíneas a) to z') is n.º 1. Declaração de Rectificação n.º 11-R/98 and Decretos-Leis n.os 271/2001 and 138/2002 do not touch artigos 114.º or 133.º, and the republication annexed to Decreto-Lei n.º 9/2011 prints the same words and the same artigo 114.º. The meaning is clear (n.º 1), but the citation names a número that has no alíneas.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046", "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2001-621555", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2002-159691", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895"]
+}

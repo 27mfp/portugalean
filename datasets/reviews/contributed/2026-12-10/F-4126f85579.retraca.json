@@ -1,0 +1,9 @@
+{
+ "finding": "F-4126f85579",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing words are in artigo 5.º of Decreto Regulamentar Regional n.º 3/2018/M, an amending act whose object (artigo 1.º) is 'a alteração do Decreto Regulamentar Regional n.º 20/2015/M'. Artigo 5.º is a one-time order tied to that 2018 restructuring: the 'lista nominativa do pessoal abrangido pelo sistema centralizado de gestão da SRE, previsto no artigo 28.º' of that decree 'é objeto de atualização e publicitação', with the staff allocation 'revista'. Decreto Regulamentar Regional n.º 2/2020/M, artigo 2.º, later repealed Decreto Regulamentar Regional n.º 20/2015/M 'alterado pelos Decretos Regulamentares Regionais n.os 7/2016/M, de 5 de fevereiro, 3/2018/M', and its new orgânica sets the sistema centralizado de gestão in its own artigo 22.º. The citation served a one-occasion provision of an amending act that has been spent, not a standing rule.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2018-114627387", "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-097f0c6f6e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 150/2016, artigo 6.º, n.º 4, as republished by Portaria n.º 139/2019, whose artigo 2.º changed only alínea c) of n.º 1 of artigo 6.º and printed n.º 4 as '4 - [...]', reads 'A condição prevista na alínea g) do número anterior pode ser comprovada com informação mais recente'. The número anterior is n.º 3, one sentence about alínea f) of n.º 1, with no alíneas; the condition meant is n.º 1, alínea g) (autonomia financeira of at least 20 %), and the parallel rule in artigo 12.º, n.º 4, of the same republication says 'O indicador previsto na alínea g) do n.º 1'. The later amendments, Portaria n.º 244/2023 (artigos 11.º, 15.º, 17.º and anexo III) and Portaria n.º 234/2025/1 (n.º 9 of artigo 24.º), leave artigo 6.º as republished in 2019. The meaning is clear, but the citation names an alínea that the número it points at does not have.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884", "https://diariodarepublica.pt/dr/detalhe/portaria/244-2023-216323582", "https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479"]
+}

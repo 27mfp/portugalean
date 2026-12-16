@@ -1,0 +1,9 @@
+{
+ "finding": "F-d0b8d9e9c1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 123/2009, artigo 90.º, n.º 1, alínea c), in the wording of Lei n.º 47/2013 (artigo 2.º): privation of the right to take part in tenders 'nas contraordenações previstas nas alíneas f), g), h), o) e r) do n.º 1 e f) e i) do n.º 2, ambos do artigo anterior'. In the republication annexed to that Lei, artigo 89.º, n.º 1, alínea r) is 'Não cumprimento das obrigações de informação previstas no artigo 96.º'. Decreto-Lei n.º 92/2017, artigo 2.º, prints that alínea as 'r) (Revogada.)', its artigo 8.º, alínea b), repeals artigo 96.º, and its own republication of Decreto-Lei n.º 123/2009 still prints 'o) e r) do n.º 1' in artigo 90.º, n.º 1, alínea c). Its transitional rule (artigo 7.º) does not concern this alínea, and DRE's consolidation records no later change to artigos 89.º and 90.º.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/47-2013-497859", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482"]
+}

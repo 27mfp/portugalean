@@ -1,0 +1,9 @@
+{
+ "finding": "F-e6f151770f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regime do RNPC annexed to Decreto-Lei n.º 129/98, artigo 81.º, n.º 2, as published: 'Ao pessoal dirigente integrado em carreira é aplicável o disposto no artigo 54.º do Decreto-Lei n.º 519-F2/79'. Artigo 54.º set the participação emolumentar of conservadores and notários. Decreto-Lei n.º 145/2019, artigo 14.º, alínea b), repealed 'os artigos 52.º a 55.º, 61.º' of Decreto-Lei n.º 519-F2/79 and, in alínea e), artigo 82.º of Decreto-Lei n.º 129/98, but not artigo 81.º. The same act keeps old pay alive in some cases: artigo 12.º lets conservadores and oficiais in comissão de serviço on 1 January 2020 keep 'a respetiva remuneração' while they hold the post, and artigo 15.º, n.º 2, saves 'os efeitos remuneratórios que decorrem das normas em vigor à data da abertura dos procedimentos concursais'. The cited article is repealed, but for directors already in post it may still be doing its job.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2019-124917021"]
+}

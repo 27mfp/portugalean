@@ -1,0 +1,9 @@
+{
+ "finding": "F-51a9c94e22",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 68-A/2015, artigo 2.º, alínea d), defines «Comercializador» in the electricity sector as 'as entidades referidas na alínea j) do artigo 3.º do Decreto-Lei n.º 29/2006'; in that decree as republished by Decreto-Lei n.º 215-A/2012, alínea j) is the definition of «Comercializador». Decreto-Lei n.º 15/2022, artigo 305.º, alínea b), repealed Decreto-Lei n.º 29/2006 as a whole; it names that decree nowhere else, and its artigo 306.º keeps in force only the regulation of the repealed decrees. Decreto-Lei n.º 64/2020 and Decreto-Lei n.º 71/2022, which amend the citing decree, do not touch artigo 2.º, and Declaração de Retificação n.º 30-A/2015 corrects other provisions. This matches the reading of artigo 17.º, n.º 8, of the same decree (F-0d4a2cd311).",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2022-202233712", "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-a-2015-67618689"]
+}

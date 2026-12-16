@@ -1,0 +1,19 @@
+{
+  "finding": "F-ee4ef60cb1",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 11.º, n.º 1, do Decreto-Lei n.º 152/2005, na redação do artigo 1.º do Decreto-Lei n.º 35/2008, ressalva as contraordenações do artigo 8.º do Decreto-Lei n.º 119/2002. O artigo 22.º, alínea a), do Decreto-Lei n.º 85/2014 só preservou os artigos 5.º, 5.º-A e 7.º-A deste último. A alínea b) retirou as alíneas a), g), h), i) e j) do n.º 1 do artigo 11.º, mas não a ressalva inicial.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2002-288443",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2014-25345968",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2017-114288884",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445"
+  ]
+}

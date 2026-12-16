@@ -1,0 +1,18 @@
+{
+  "finding": "F-8a2bf4637a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A alínea f) do artigo 48.º, n.º 1, da Lei n.º 3/2004 identificava as entidades administrativas independentes (republicação pelo Decreto-Lei n.º 5/2012). A remissão do artigo 28.º, n.º 1, da Lei n.º 64-B/2011 delimita o controlo de recrutamento do Orçamento do Estado para 2012. A revogação da alínea pelo artigo 8.º, alínea a), do Decreto-Lei n.º 40/2015 é posterior à medida orçamental.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395"
+  ]
+}

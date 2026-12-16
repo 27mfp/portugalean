@@ -1,0 +1,16 @@
+{
+  "finding": "F-d8b6d6a9c0",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 11.º, n.º 2, do Decreto-Lei n.º 139/2004 proíbe cumular dois aumentos do período de serviço de voo. O artigo 33.º, alínea b), do Decreto-Lei n.º 25/2022 manteve o artigo 11.º para as operações do seu artigo 2.º, n.º 2, mas não o artigo 14.º, n.º 1, citado. Contudo, o artigo 30.º, n.os 1 a 3, mantém normas excecionais da ANAC em conjugação com o regime anterior até expirarem, salvo opção pelo novo regime. Não é claro se alguma ainda permite aplicar a remissão.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2004-277850",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163"
+  ]
+}

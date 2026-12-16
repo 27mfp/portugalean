@@ -1,0 +1,18 @@
+{
+  "finding": "F-72c724c560",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 33.º, n.º 12, do EBF estende às concessionárias das zonas francas, sócios ou titulares e operações conexas o regime do n.º 2. A isenção deste ia até 31 de dezembro de 2011 e o artigo 146.º, n.º 1, da Lei n.º 64-B/2011 revogou os n.os 1 a 3. A prorrogação até 2028 pelo artigo 308.º da Lei n.º 82/2023 abrange os n.os 4 a 20 para efeitos do artigo 36.º-A, n.º 13: mantém o texto do n.º 12 nesse âmbito, não repõe o n.º 2. A data de 2017 no n.º 12 respeita à isenção adicional de IRC.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042"
+  ]
+}

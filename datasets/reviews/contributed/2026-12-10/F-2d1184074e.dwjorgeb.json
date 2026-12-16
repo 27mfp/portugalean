@@ -1,0 +1,18 @@
+{
+  "finding": "F-2d1184074e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Para o registo informático de dados relativos ao estatuto de vítima, à teleassistência e à vigilância eletrónica, o artigo 6.º, n.º 1, da Portaria n.º 220-A/2010 invoca o artigo 37.º, n.º 2, da Lei n.º 112/2009. O artigo 6.º da Lei n.º 57/2021 revogou todo o artigo 37.º. A Portaria n.º 5/2025/1 alterou o artigo 2.º da portaria, não o artigo 6.º.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/220-a-2010-580796",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/5-2025-901998027",
+    "https://diariodarepublica.pt/dr/detalhe/lei/112-2009-490247",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-2021-169602019"
+  ]
+}

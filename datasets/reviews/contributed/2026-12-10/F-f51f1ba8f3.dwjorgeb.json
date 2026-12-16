@@ -1,0 +1,17 @@
+{
+  "finding": "F-f51f1ba8f3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 11.º, n.os 1 e 2, da Portaria n.º 140/2012 remetia para o artigo 33.º, n.º 4, do Decreto-Lei n.º 23/2010 para um aviso único do CUR, em regra seis meses antes do fim da remuneração anterior (ver também artigos 13.º e 14.º da portaria). O Decreto-Lei n.º 68-A/2015 revogou o artigo 33.º no artigo 42.º, n.º 1, alínea c). O artigo 37.º, n.os 2 a 4, delimita a transição das instalações já licenciadas e remete para a remuneração do artigo 10.º da portaria. O aviso reportava-se à mudança de regime, não se renova por continuarem os pagamentos.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+  ]
+}

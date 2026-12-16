@@ -1,0 +1,16 @@
+{
+  "finding": "F-ed759af141",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A consolidação do DRE conserva a remissão relativa do artigo 30.º, n.º 1, da Lei n.º 19/2012. Embora o artigo 2.º da Lei n.º 17/2022 deixe o n.º 1 em reticências e o artigo 4.º intercale o artigo 30.º-A, a republicação oficial (artigo 8.º, n.º 1, anexo I) indica expressamente o n.º 3 do artigo 31.º. É aí que se regula o uso como prova de informação protegida por segredo de negócio.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2012-553391",
+    "https://diariodarepublica.pt/dr/detalhe/lei/17-2022-187538042"
+  ]
+}

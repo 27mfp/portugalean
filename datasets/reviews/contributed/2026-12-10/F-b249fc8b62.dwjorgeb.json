@@ -1,0 +1,16 @@
+{
+  "finding": "F-b249fc8b62",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 6.º da Portaria n.º 292/2020 revogou o n.º 5 do artigo 82.º da Portaria n.º 273/2013. Na republicação (artigo 8.º, anexo II), o n.º 6 continua a remeter para o exame previsto no número anterior, logo após o n.º 5 assinalado como revogado. É o n.º 4 que prevê o exame cinotécnico.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/273-2013-499243",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/292-2020-151557424"
+  ]
+}

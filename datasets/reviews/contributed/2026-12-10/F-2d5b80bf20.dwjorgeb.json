@@ -1,0 +1,19 @@
+{
+  "finding": "F-2d5b80bf20",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 26.º, n.os 1 e 3, do Decreto-Lei n.º 154/2013 afasta, para planos municipais de projetos PIN, exceto planos diretores municipais, o prazo de participação de pelo menos 15 dias do artigo 77.º, n.º 2, do Decreto-Lei n.º 380/99 (republicação pelo Decreto-Lei n.º 46/2009), sem dispensar a publicitação. O artigo 205.º, alínea a), do Decreto-Lei n.º 80/2015 revogou o diploma. O artigo 197.º, n.º 2, ressalva procedimentos já em discussão pública, não novas decisões de elaboração. O artigo 88.º, n.º 2, regula a participação sem redirecionar a remissão.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059"
+  ]
+}

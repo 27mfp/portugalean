@@ -1,0 +1,17 @@
+{
+  "finding": "F-dabb68dbef",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 2.º, n.º 3, alínea b), da Portaria n.º 71/2016 exclui a compensação por perda de receita prevista no artigo 7.º, n.º 1, alínea b), da Portaria n.º 357/2013. A regra só se destinava às candidaturas de 15 a 30 de abril de 2016 (artigos 1.º e 4.º, n.º 2, alínea a)). Os artigos 21.º e 22.º da Portaria n.º 320/2016 são posteriores; a ressalva do artigo 14.º, n.º 7, respeita a pedidos de pagamento ainda não decididos.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/71-2016-74032152",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/357-2013-484140",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772"
+  ]
+}

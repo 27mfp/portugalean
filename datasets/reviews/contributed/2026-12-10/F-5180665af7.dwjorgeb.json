@@ -1,0 +1,15 @@
+{
+  "finding": "F-5180665af7",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 6.º, n.º 3, do anexo I ao Decreto-Lei n.º 200/2012 remete, para o contrato do IGCP com a Agência Portuguesa do Ambiente, para a alínea f) do número anterior. O n.º 2 regula o mandato para gestão de derivados e não tem alíneas. A função de leiloeiro de licenças de emissão consta da alínea f) do n.º 1.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2012-174556"
+  ]
+}

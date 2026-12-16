@@ -1,0 +1,18 @@
+{
+  "finding": "F-6354909ca2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 3.º da Lei n.º 17/2010 aditou ao Decreto-Lei n.º 15/95 o artigo 1.º-B, que remete a cooperação do INPI com os seus homólogos europeus, em parte, para o artigo 52.º, n.º 4, da Lei n.º 9/2009. O artigo 6.º da Lei n.º 26/2017 revogou expressamente os n.os 4 e 5 do artigo 52.º, sem redirecionar a remissão.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/17-2010-333519",
+    "https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779",
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213"
+  ]
+}

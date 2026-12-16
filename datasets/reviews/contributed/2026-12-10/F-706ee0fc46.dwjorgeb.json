@@ -1,0 +1,19 @@
+{
+  "finding": "F-706ee0fc46",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A desclassificação do empreendimento é condição resolutiva nos termos do artigo 2.º, n.º 4, do Decreto-Lei n.º 38/94. A regra invocada estava no artigo 12.º, n.º 2, do EBF e aí se manteve na revisão de 2001. O artigo 3.º, n.os 1 e 3, do Decreto-Lei n.º 108/2008 renumerou o Estatuto e mandou ler as remissões como feitas para os preceitos correspondentes: aqui, o artigo 14.º, n.º 2.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-1994-521453",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/39-1994-197283",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221"
+  ]
+}

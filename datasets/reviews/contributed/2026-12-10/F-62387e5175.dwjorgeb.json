@@ -1,0 +1,16 @@
+{
+  "finding": "F-62387e5175",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Erro da consolidação do DRE. O artigo 12.º, n.º 1, sobre competências fiscais, está no anexo A do Decreto Regulamentar Regional n.º 7/2018/M. O artigo 32.º do Decreto Regulamentar Regional n.º 6/2020/M revogou expressamente esse anexo, incluindo a remissão para os artigos 140.º e 141.º da Lei n.º 13/91.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2020-128114253"
+  ]
+}

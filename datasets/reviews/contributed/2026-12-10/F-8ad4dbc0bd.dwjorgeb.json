@@ -1,0 +1,20 @@
+{
+  "finding": "F-8ad4dbc0bd",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A Portaria n.º 1333/2010 adapta o SIADAP (artigo 2.º). O artigo 49.º, n.os 3, 4 e 6, da Lei n.º 66-B/2012 revogou o artigo 37.º, n.º 2, da Lei n.º 66-B/2007, citado no artigo 9.º, n.º 4, da portaria, mas ressalvou a avaliação de 2012 e os sistemas adaptados, salvo quanto ao ciclo anual. O artigo 6.º, n.º 6, do Decreto-Lei n.º 12/2024, na redação do artigo 2.º do Decreto-Lei n.º 9/2026, só manteve os sistemas anteriores até à revisão, sob pena de caducidade em 30 de junho de 2026. Não leio a redação antiga como uma remissão atual.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1333-2010-306623",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/278-2011-668540"
+  ]
+}

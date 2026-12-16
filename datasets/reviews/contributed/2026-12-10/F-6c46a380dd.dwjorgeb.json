@@ -1,0 +1,18 @@
+{
+  "finding": "F-6c46a380dd",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 15.º do regulamento anexo à Portaria n.º 224/2011 remete a atribuição da gestão financeira do FGVT a uma sociedade financeira para o artigo 31.º, n.º 5, do Decreto-Lei n.º 61/2011. O Decreto-Lei n.º 17/2018 mantém o fundo e prevê essa possibilidade no artigo 37.º, n.os 1 e 8, mas revoga o diploma anterior no artigo 54.º sem redirecionar a remissão. O artigo 2.º da Portaria n.º 322/2019 não alterou o artigo 15.º.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/224-2011-673400",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2011-286770",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/322-2019-124831332"
+  ]
+}

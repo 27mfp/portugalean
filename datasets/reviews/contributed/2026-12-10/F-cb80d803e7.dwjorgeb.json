@@ -1,0 +1,19 @@
+{
+  "finding": "F-cb80d803e7",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 10.º, n.º 3, do anexo à Lei n.º 27/2002 remete para as causas de cessação da comissão de serviço do artigo 43.º do Decreto-Lei n.º 73/90. O artigo 36.º, alínea a), do Decreto-Lei n.º 177/2009 só ressalvou partes dos artigos 24.º e 31.º. Já o artigo 39.º, alínea a), do Decreto-Lei n.º 18/2017 preservou expressamente os artigos 10.º e 13.º do anexo, deixando a remissão sem destino. O artigo 105.º, alínea d), do Decreto-Lei n.º 52/2022 revogou o Decreto-Lei n.º 18/2017, não aqueles dois artigos da lei de 2002.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-8f8a27b61a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 19.º, n.º 9, do Decreto Legislativo Regional n.º 12/2008/A ressalva o artigo 11.º da Lei n.º 64/93, revogada pelo artigo 24.º, n.º 1, alínea b), da Lei n.º 52/2019. A ressalva do n.º 2 para membros dos Governos Regionais (artigo 1.º, n.º 2, alínea b), da Lei n.º 64/93 na redação da Lei n.º 28/95) não cobre os gestores enquanto tais. O anexo IV do Decreto Legislativo Regional n.º 20/2026/A repete a remissão, mas o artigo 11.º deste diploma difere a entrada em vigor para o orçamento regional subsequente.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2008-249269",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270"
+ ]
+}

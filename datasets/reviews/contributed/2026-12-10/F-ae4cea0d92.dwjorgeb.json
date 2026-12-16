@@ -1,0 +1,18 @@
+{
+ "finding": "F-ae4cea0d92",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 29.º, n.º 2, da Lei n.º 33/99 ressalva, na reprodução dos registos de identificação civil, condições fixadas ao abrigo do artigo 23.º, n.º 1, alíneas g) e h), da Lei n.º 67/98. A competência da CNPD para autorizar custos ou periodicidade, na alínea h), foi atingida pela revogação do artigo 66.º, n.º 1, da Lei n.º 58/2019. O acesso do próprio titular para identificação civil não é o tratamento para fins penais abrangido pelo artigo 67.º, n.º 3, da Lei n.º 59/2019.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/33-1999-322974",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

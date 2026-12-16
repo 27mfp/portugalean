@@ -1,0 +1,17 @@
+{
+ "finding": "F-d4d663ccc0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, alínea m), do Decreto-Lei n.º 10/2010 define melhores técnicas disponíveis por remissão para o artigo 2.º, alínea l), do Decreto-Lei n.º 173/2008. O artigo 119.º, alínea e), do Decreto-Lei n.º 127/2013 revogou esse diploma. A ressalva do artigo 117.º, n.º 3, conserva o anexo I, não a definição do artigo 2.º, e não há reenvio da remissão.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2010-617112",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2008-453550",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546"
+ ]
+}

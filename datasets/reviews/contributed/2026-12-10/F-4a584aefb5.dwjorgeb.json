@@ -1,0 +1,19 @@
+{
+ "finding": "F-4a584aefb5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 2, alínea l), do Estatuto do IUM anexo ao Decreto-Lei n.º 249/2015 remete para o artigo 3.º, alínea g), subalínea ii), do Decreto-Lei n.º 74/2006. A subalínea consta da republicação pelo Decreto-Lei n.º 63/2016, mas desapareceu com o Decreto-Lei n.º 65/2018; a exceção de acreditação do artigo 57.º, n.º 5, alínea c), não a repõe. O Decreto-Lei n.º 29/2021 alterou o artigo 14.º do diploma principal, não esta competência. A revogação prevista nos artigos 75.º a 77.º do Decreto-Lei n.º 214/2026 ainda não operava em 10 de dezembro.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2015-70832992",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2021-162244837",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2026-1192107480"
+ ]
+}

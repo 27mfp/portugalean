@@ -1,0 +1,16 @@
+{
+ "finding": "F-8683fdcdf3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 33.º, n.º 1, alínea c), do Decreto-Lei n.º 184/2004 exige provas na formação para auxiliar de ação educativa de nível 2 prevista no artigo 19.º, n.º 1. O mapa VIII do Decreto-Lei n.º 121/2008 abrange o artigo 19.º, não enumera o 33.º e não ressalva o auxiliar. Mas os artigos 7.º e 9.º e o mapa VI extinguem a carreira. A revogação geral do artigo 11.º, que inclui condições de acesso, pode abranger a própria regra de seleção para mudança de nível.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561"
+ ]
+}

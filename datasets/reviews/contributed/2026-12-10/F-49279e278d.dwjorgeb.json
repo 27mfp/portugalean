@@ -1,0 +1,17 @@
+{
+ "finding": "F-49279e278d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º, n.º 1, alínea i), do Decreto-Lei n.º 84/2022 identifica expressamente o regime aprovado no anexo I ao Decreto-Lei n.º 102-D/2020, cujo artigo 7.º trata da hierarquia dos resíduos. O programa escolheu o Decreto-Lei n.º 178/2006. A revogação do diploma citante pelo artigo 65.º, alínea c), do Decreto-Lei n.º 219-A/2026, de 3 de dezembro, ainda não operava em 10 de dezembro (artigo 68.º).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

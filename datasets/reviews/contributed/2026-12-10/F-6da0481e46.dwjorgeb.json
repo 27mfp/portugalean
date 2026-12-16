@@ -1,0 +1,16 @@
+{
+ "finding": "F-6da0481e46",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 142.º, n.º 2, do Estatuto da Aposentação aprovado pelo Decreto-Lei n.º 498/72 permite rever por portaria a taxa do artigo 104.º, n.º 3, de montante igual ao preparo e devida pelo depósito tardio deste. O artigo 3.º do Decreto-Lei n.º 214/83 revogou os artigos 104.º a 107.º, sem conservar essa taxa ou atualizar a remissão.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-ef7febbc02",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 60.º do Decreto Legislativo Regional n.º 26/2022/M majorava no orçamento de 2023 as quotas então previstas no artigo 71.º, n.º 1, do Decreto Legislativo Regional n.º 27/2009/M. A revogação pelos artigos 5.º e 8.º do Decreto Legislativo Regional n.º 23/2024/M só operou em 2025. Para o biénio de 2023-2024, o artigo 4.º, alínea b), deste último remete para as percentagens do artigo 75.º, n.os 1 e 2, da Lei n.º 66-B/2007. Não é uma remissão orçamental permanente.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2022-205450899",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2020-152639812",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2024-901536099",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684"
+ ]
+}

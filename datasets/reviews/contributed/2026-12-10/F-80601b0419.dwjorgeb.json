@@ -1,0 +1,17 @@
+{
+ "finding": "F-80601b0419",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 56.º, n.º 1, alínea c), do orçamento da Madeira para 2025 (Decreto Legislativo Regional n.º 2/2025/M) mantém suplementos existentes, identificando o de residência pela norma de atribuição, artigo 18.º, alínea a), do Decreto-Lei n.º 48405. Embora o artigo 50.º, alínea a), do Decreto-Lei n.º 132/2019 tenha revogado o artigo 18.º, o artigo 44.º, n.º 2, preserva pagamentos a antigos trabalhadores da DGCI enquanto subsistirem os pressupostos. Não se trata de abrir novas atribuições em 2026.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704"
+ ]
+}

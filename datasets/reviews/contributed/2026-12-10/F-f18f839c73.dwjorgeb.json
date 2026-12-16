@@ -1,0 +1,16 @@
+{
+ "finding": "F-f18f839c73",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 3, da Lei n.º 49/2013 delimitava as adições de ativos pelo período do artigo 3.º, n.º 1, ou pela janela especial do n.º 4 para exercícios não coincidentes com o ano civil. Ambos respeitavam ao crédito extraordinário de 2013 e já tinham terminado quando o artigo 386.º, alínea c), da Lei n.º 2/2020 revogou o artigo 3.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

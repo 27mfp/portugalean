@@ -1,0 +1,16 @@
+{
+ "finding": "F-2e66dc7fdf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No artigo 19.º do Decreto-Lei n.º 186/2007, a alínea j) pede a cooperação dos utilizadores referidos no número anterior. É a alínea i) que os identifica. Nem o original nem a republicação pelo Decreto-Lei n.º 55/2010 têm números nesse artigo; mesmo o n.º 1 indicado no texto alterador não teria número anterior.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2007-520665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2010-332462"
+ ]
+}

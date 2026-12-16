@@ -1,0 +1,17 @@
+{
+ "finding": "F-54cfcf794d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, alínea b), do Decreto-Lei n.º 33/2014 revogou o artigo 18.º, n.º 2, do Decreto-Lei n.º 64/2007. O Decreto-Lei n.º 126-A/2021, tanto no texto alterador como na republicação, remete no n.º 3 para o título do número anterior. A republicação imprime o n.º 2 como revogado e descreve o título no n.º 1. A divergência entre os textos quanto ao artigo 15.º-B ou 15.º-A não afeta este erro.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2021-176907514",
+  "https://files.diariodarepublica.pt/1s/2021/12/25301/0013000163.pdf"
+ ]
+}

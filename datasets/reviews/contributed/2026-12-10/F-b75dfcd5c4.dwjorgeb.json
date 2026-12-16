@@ -1,0 +1,16 @@
+{
+ "finding": "F-b75dfcd5c4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 33.º, n.º 1, alínea b), do Decreto-Lei n.º 184/2004 exige provas na formação inicial do assistente de ação educativa prevista no artigo 13.º, n.º 3. O mapa VIII do Decreto-Lei n.º 121/2008 abrange o artigo 13.º, não enumera o 33.º e não ressalva o assistente. Mas os artigos 4.º e 9.º e o mapa III extinguem a carreira, e a revogação geral do artigo 11.º pode alcançar a própria regra das provas, por regular o ingresso.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-c7015008f5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 23.º, alínea b), do Decreto-Lei n.º 165/2014 revogou os artigos 57.º a 64.º do Decreto-Lei n.º 81/2013. O seu artigo 20.º aplica o novo regime a pedidos pendentes, não mantém o antigo artigo 57.º. Mesmo assim, o artigo 130.º do Decreto-Lei n.º 9/2021 voltou a tipificar no artigo 46.º, n.º 2, alínea e), a inobservância desse artigo 57.º. O Decreto-Lei n.º 144/2026 não corrigiu a remissão.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2013-496729",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2026-1148792656"
+ ]
+}

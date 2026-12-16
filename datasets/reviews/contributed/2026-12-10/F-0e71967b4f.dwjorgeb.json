@@ -1,0 +1,19 @@
+{
+ "finding": "F-0e71967b4f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 94.º, n.º 1, alínea b), do Código das Expropriações, aprovado pela Lei n.º 168/99 e republicado pela Lei n.º 56/2008, fixa a data de cálculo da indemnização pela notificação do artigo 48.º, n.º 1, do Decreto-Lei n.º 794/76. O artigo 83.º, alínea b), da Lei n.º 31/2014 revogou esse diploma sem redirecionar a remissão. O artigo 82.º trata de planos territoriais, não dessa notificação. O Decreto-Lei n.º 160/2026 só alterou o artigo 14.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2026-1154275217"
+ ]
+}

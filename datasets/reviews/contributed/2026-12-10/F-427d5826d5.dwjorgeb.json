@@ -1,0 +1,17 @@
+{
+ "finding": "F-427d5826d5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 231.º, n.º 1, da Lei n.º 12/2022 ressalvou a subalínea ii) do artigo 8.º, n.º 1, alínea k), do Decreto-Lei n.º 16/2016 quando ela já estava revogada pelo artigo 5.º, alínea a), do Decreto-Lei n.º 123/2021. O lapso é de origem, mas a autorização de consignação de receitas do Fundo Ambiental era do Orçamento do Estado para 2022, não uma autorização permanente.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2016-73807563",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372"
+ ]
+}

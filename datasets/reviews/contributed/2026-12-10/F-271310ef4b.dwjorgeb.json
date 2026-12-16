@@ -1,0 +1,19 @@
+{
+ "finding": "F-271310ef4b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 9.º, n.º 3, alínea a), da Portaria n.º 209/2011 remete a contratualização de objetivos para o artigo 67.º da Lei n.º 66-B/2007, revogado pelo artigo 7.º do Decreto-Lei n.º 12/2024. O Decreto-Lei n.º 9/2026 prorrogou até 30 de junho de 2026 o prazo de revisão dos sistemas adaptados. A Portaria n.º 130-B/2026/1 reviu o sistema médico sem alterar o artigo 9.º; o seu artigo 4.º só atualiza referências à equipa de avaliação.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/209-2011-673415",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-b-2026-1078836906"
+ ]
+}

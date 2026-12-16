@@ -1,0 +1,17 @@
+{
+ "finding": "F-f8f1de752c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 6, da Portaria n.º 92/2024/1 ainda identifica pelo n.º 3 o caso de substituição do diretor de serviço. O artigo 2.º da Portaria n.º 166/2025/1 passou a prever esse diretor no n.º 2, revogou o n.º 3 e deixou o n.º 6 em reticências. A Portaria n.º 328/2025/1 não reparou a remissão.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/92-2024-854635722",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/166-2025-914375911",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/328-2025-938108823"
+ ]
+}

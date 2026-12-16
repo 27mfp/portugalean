@@ -1,0 +1,19 @@
+{
+ "finding": "F-c9c4e6a1b3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A majoração do artigo 46.º, n.º 1, alínea b), da Portaria n.º 254/2017 incidia sobre o apoio do artigo 10.º, n.º 1, da Portaria n.º 34/2017. O artigo 51.º, n.º 4, na redação da Portaria n.º 383/2019, limita a secção IV a candidaturas até ao fim de julho de 2020, até à conclusão dos processos. A Portaria n.º 207/2020 revogou a Portaria n.º 34/2017 no artigo 21.º, alínea a), mas o artigo 22.º conserva o regime das candidaturas anteriores, salvo a exceção de conversão dos contratos (n.os 1 e 2), e redireciona as remissões (n.º 4).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/254-2017-107995244",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2019-122529723",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/383-2019-125633668",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/34-2017-105770337",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625"
+ ]
+}

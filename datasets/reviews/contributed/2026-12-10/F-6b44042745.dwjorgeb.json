@@ -1,0 +1,16 @@
+{
+ "finding": "F-6b44042745",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 9, da Portaria n.º 214/2019, na redação e republicação da Portaria n.º 114/2023, exige restituição por incumprimento do n.º 5 ou do n.º 6 do artigo 9.º. Este termina no n.º 5: é aí que a obrigação de manter a atividade no interior se refere aos n.os 5 e 6 do artigo 4.º. A Portaria n.º 333/2025/1 não alterou os artigos 9.º e 11.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/333-2025-938398658"
+ ]
+}

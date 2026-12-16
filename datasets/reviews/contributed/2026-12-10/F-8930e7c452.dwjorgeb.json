@@ -1,0 +1,16 @@
+{
+ "finding": "F-8930e7c452",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º, n.º 2, do Decreto-Lei n.º 238/92 exige fundamentação quando o efetivo difere do indicado no artigo 7.º, n.º 2. O artigo 11.º do Decreto-Lei n.º 216/2012 conservou expressamente o artigo 8.º, mas do artigo 7.º apenas o n.º 1. Os critérios do artigo 8.º do novo diploma não vêm acompanhados de uma conversão da remissão antiga.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-1992-217703",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2012-175794"
+ ]
+}

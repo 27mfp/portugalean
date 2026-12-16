@@ -1,0 +1,17 @@
+{
+ "finding": "F-f696a8c34a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 2, do Decreto-Lei n.º 152/2005 acrescenta obrigações para equipamentos com solventes à do artigo 3.º, n.º 1. O artigo 22.º, alínea b), do Decreto-Lei n.º 85/2014 revogou expressamente esse número, mas não o artigo 10.º nem redirecionou a remissão. A alteração pelo artigo 28.º do Decreto-Lei n.º 145/2017 só abrange os artigos 5.º a 7.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2014-25345968",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2017-114288884"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-e429e822b7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No Decreto-Lei n.º 152-D/2017, o artigo 72.º, n.º 1, ressalva o n.º 1 do artigo 70.º-A. O Decreto-Lei n.º 102-D/2020 imprime a remissão mas dá ao artigo 70.º-A um único parágrafo sem numeração, sobre pilhas e acumuladores perigosos. O Decreto-Lei n.º 24/2024 deixa o n.º 1 do artigo 72.º em reticências.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2024-857366010"
+ ]
+}

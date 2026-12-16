@@ -3,7 +3,7 @@
 # portugalean
 
 <!-- progress: written by `make readme`, not by hand -->
-`██████████░░░░░░░░░░░░░░░░░░░░` **34% read.** 901 of the 2,627 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 901 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+`███████████░░░░░░░░░░░░░░░░░░░` **35% read.** 945 of the 2,627 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 945 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
 <!-- /progress -->
 
 Static analysis of the cross-references in Portuguese legislation, with the structural
@@ -71,7 +71,7 @@ this output; AI agents read six samples of it. It is published so that it can be
 | Theorems checked by the Lean kernel | 51,142 |
 | Defect candidates | 2,627 |
 | of which the citing words were found in an act as published | 2,230 |
-| of which read by anyone | the 34 above, and 867 by AI agents |
+| of which read by anyone | the 34 above, and 911 by AI agents |
 
 **Expect false alarms among them.** AI agents read six samples drawn by hash, 600
 candidates in all, against the acts as published: they confirmed 266, found 82 uncertain and
@@ -106,7 +106,10 @@ more: 30 drawn by a hash of the contributor's own from the candidates still unre
 twin of one of them. 10 are confirmed, 4 uncertain and 17 rejected, checked the same way and
 recorded as they came; three had been read in the meantime, and the second reading agrees
 with the first each time. A fourth contributor's agent read 15 more of one kind, chosen and
-not drawn: 11 confirmed and 4 rejected, checked the same way and recorded as they came. A
+not drawn: 11 confirmed and 4 rejected, checked the same way and recorded as they came. The
+second contributor's agents then read 49 more, not drawn by the hash: 22 confirmed, 7
+uncertain and 20 rejected, checked the same way and recorded as they came; five are second
+readings of candidates already read, and agree with the first each time. A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, and none of these are in the table.
 

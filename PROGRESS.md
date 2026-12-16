@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
-| Read | 34 by the project's review (the nine codes), 871 contributed readings by AI agents, of 867 candidates: 543 of the samples (393 read by the project's agent, 150 by three contributors'), 297 chosen (294 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them) |
+| Read | 34 by the project's review (the nine codes), 920 contributed readings by AI agents, of 911 candidates: 543 of the samples (393 read by the project's agent, 150 by three contributors'), 346 chosen (343 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
@@ -271,6 +271,21 @@ número anterior": the slip is in the lettering of the amending act. And Portari
 n.º 105/2018, art. 2.º, n.º 1, governed the hunting seasons of 2018 to 2021; the project
 has usually rejected slips in provisions that have done their work.
 
+The second contributor's agents (luispfreitas, DeepSeek V4.1 Flash, with a second pass by
+two other models, #33) read 49 more, chosen and not drawn by the project's hash: 22
+confirmed, 7 uncertain, 20 rejected. The deciding provision of each was read in the act as
+published, and all 49 are recorded as they came. Of the rejected, 6 are sentences the
+program misreads, 4 are errors of DRE's consolidated text (one a rectification never
+entered: Declaração de Retificação n.º 21/2017, point 16, on art. 222.º-E, n.º 2, of the
+insolvency code), 4 are in a measure that had ended, 3 cite what the repealing act
+redirects, and 2 cite on purpose a regime that the repealing act keeps for those already in
+it (Lei n.º 53/2006, art. 32.º, kept by Lei n.º 80/2013, art. 47.º, n.º 6). The last is a
+judgement: a Madeira decree adapts "n.º 3 do artigo 40.º do Decreto-Lei n.º 241/2007",
+which Decreto-Lei n.º 45/2019, art. 41.º, alínea b), repealed, and the reader holds that
+the clause only names the words it replaces (Decreto Legislativo Regional n.º 21/2010/M,
+art. 3.º, n.º 5); the verdict stays as the reader gave it. Five of the 49 are second
+readings of candidates already read, and agree with the first each time.
+
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26, drawn from what others had left unread.
 
@@ -394,7 +409,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 1,726 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,682 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

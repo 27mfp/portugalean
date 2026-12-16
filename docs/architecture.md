@@ -139,9 +139,18 @@ status, date) and lemmas about lookup. `python -m ptlaw lean` writes one tree pe
 and the list of references into it. What the theorems say, and what they do not, is in
 docs/methodology.md.
 
-## Monitoring (design only)
+## Monitoring (partly built)
 
-Not built. A local pipeline and CI are what exists. The intended shape:
+What exists: `python -m ptlaw left-behind --act "Lei n.º 29/2026"` (`ptlaw/analysis/amendments.py`).
+For one amending act it reads the consolidated text of the day before the act's publication and
+of the publication day (DRE picks versions by publication date), diffs the units with move
+pairing, finds the citations into the changed provisions in a database and classifies each as
+updated by the act, still fine, left behind or not checked. The result is
+`datasets/amendments/<act>.json` (`schemas/amendment_check.schema.json`); the portal feature
+`portal/features/amendments.py` writes one page per act from it and links them from
+`alteracoes.html`. The dated snapshots are cached apart from `data/raw/dre`, in
+`data/raw/dre-dated`. What does not exist: the daily trigger, the weekly sitemap check, and
+the steps below as a scheduled job. A local pipeline and CI are what runs. The intended shape:
 
 1. **Detect.** Daily: fetch the header of each ingested instrument (nine requests) and
    compare `consolidation_id` with the manifest. Weekly: re-read the sitemap for new or

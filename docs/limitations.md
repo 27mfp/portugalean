@@ -204,6 +204,48 @@ nine codes applies there, and more:
   citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
   has neither a target key nor a proof on the citing side.
 
+## Citations left behind
+
+`ptlaw left-behind` (see docs/architecture.md, Monitoring) is a heuristic, and its suggestions
+are marked on the portal as "sugestão automática — por verificar".
+
+- **Pairing threshold.** A unit counts as moved to another number when its words are at least
+  60% similar to the old unit's (`MOVE_RATIO`) and both have six words or more (`MIN_WORDS`).
+  The values were read on the cases in the tests, not tuned on a sample. A shorter unit is
+  paired across numbers only when its text is identical and its parent moved to the parent of
+  the new unit (an alínea that moved with its número). A short unit that is identical but sits
+  under a parent that did not move is not paired: it is shown as removed and added, and a
+  citation of it is reported as "missing", without a suggestion. Two different provisions can
+  read alike ("Não esteja assinada;"), so no fuzzy matching is done for short units.
+- **The citation is assumed right before the act.** The suggestion says where the cited text
+  went, not what the citing sentence means. CIRS art. 10.º-A n.º 1 cites "n.os 8 e 9 do artigo
+  anterior" for exchanges of shares and mergers, which were already n.os 10 and 11 the day
+  before Decreto-Lei n.º 97/2026. The check reports the citation, which is indeed stale, but
+  blames the wrong act and suggests n.os 11 and 12, where the right ones are 13 and 14.
+- **Version qualifiers.** The words that flag a citing sentence as possibly about a version
+  ("redação", "introduzido", "presente lei", "na versão", "data da entrada em vigor",
+  "anterior à") are a regular expression. They are a sign, not a reading: a flagged citation
+  may be intentional, and an unflagged one may be as well.
+- **Citing text in other acts.** When the citing article is in a code the act also changed,
+  the sentence is compared in the two versions. When it is in another act, the check is
+  coarse: an amendment note naming the act counts as "updated by the act", whether or not
+  that note concerns the sentence, and an article changed after the act is "not checked".
+- **Publication and entry into force.** DRE serves the version by publication date, so the
+  comparison is of the day before and the day of publication, and a change is attributed to the
+  act by the amendment notes. Entry into force can be later; changes of other acts published
+  on the same day are listed apart and not attributed.
+- **The verdict is about the day of the act.** The check compares the day before the act with
+  the day of its publication, but the citations come from a later database. A citation of an
+  article whose text or repeal status in the database differs from the act's version, or that
+  is gone, is counted as not checked (`cited_changed_later`), not as fine or left behind. A
+  citation already updated by the act, or not checked for another reason, keeps that class.
+- **The amending act is not read.** The check never opens the act itself, so a clause in it that
+  says how references to the old numbers are to be read goes unseen. Decreto-Lei n.º 97/2026,
+  art. 14.º ("Referências legais"), is an example; it covers other references only.
+- **Not covered.** Section headings (Livro, Título, Capítulo) are not compared. A citation of
+  a whole article is checked only for repeal. Relative citations ("número anterior") are not
+  checked, since they move with their unit.
+
 ## The tooling
 
 - No linter is configured. CI runs on Python 3.12; local development used 3.14 and 3.15.

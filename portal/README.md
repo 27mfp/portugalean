@@ -217,6 +217,19 @@ the codes is not loaded yet, and the pages say what that leaves unknown.
   from the catalog plus LGT, EBF, RGIT, CIMI, CIMT in `tools.OUTSIDE_EXTRA`) goes to Diplomas,
   never to a code article with the same number; words with no heading match go to Pesquisar.
 
+### Amending acts (`features/amendments.py`, `assets/amendments.js`, `assets/css/amendments.css`)
+
+`lei/alteracoes/<act>.html`, one page per file in `datasets/amendments/` (written by
+`python -m ptlaw left-behind --act "Lei n.º 29/2026"`, schema `schemas/amendment_check.schema.json`).
+The page leads with an "Importante" box of the citations the act left behind, each with the
+sentence, what happened to the cited text and a suggested new number marked "sugestão
+automática — por verificar"; then every changed article as a redline, with a side-by-side view
+(script) and moved units marked. Units that did not change, or changed only in spelling
+(1990 Acordo Ortográfico), are folded and dimmed. `alteracoes.html` gets a section linking the
+pages; the feature adds it after the changes page is written, so it edits no other module.
+Without files in `datasets/amendments/` the feature writes nothing, and deleting the module
+leaves the build as it was.
+
 ### Lawyer tools (`features/lawyer.py`)
 
 - **Linha do tempo** on article pages: every amendment, newest first, with the act, the day it

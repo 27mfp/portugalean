@@ -113,9 +113,13 @@ uncertain and 20 rejected, checked the same way and recorded as they came; five 
 readings of candidates already read, and agree with the first each time; two of the
 rejected have since left the board. A fifth contributor's agent read 12 more, drawn by a hash
 of its own from the candidates still unread: 5 confirmed and 7 rejected, checked the same
-way and recorded as they came; one is a second reading, and agrees with the first. A
+way and recorded as they came; one is a second reading, and agrees with the first. A sixth
+contributor's agent read 24 of the sixth sample a second time: 13 confirmed, 5 uncertain and
+6 rejected, checked the same way and recorded as they came. 18 take the verdict of the first
+reading; in the other six one reader is uncertain where the other decides. A
 chosen sample says nothing about the rate, a draw from what
-others left unread is not a draw from the board, and none of these are in the table.
+others left unread is not a draw from the board, a second reading adds no candidate, and
+none of these are in the table.
 
 The candidates are on the [board](https://microchipgnu.github.io/portugalean/quadro.html) and, with their evidence, in
 `reports/2026-12-10-all/report.json.gz`. A reading by a person or by an AI agent is recorded

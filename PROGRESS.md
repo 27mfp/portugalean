@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,621 (22 verified, 2,599 potential; 2,578 with a kernel-checked theorem) |
 | by kind | 777 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,224 |
-| Read | 34 by the project's review (the nine codes), 978 contributed readings by AI agents, of 969 candidates: 592 of the samples (393 read by the project's agent, 199 by three contributors'), 343 chosen (340 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them), 12 by a fifth (drawn by a hash of their own from the unread) |
+| Read | 34 by the project's review (the nine codes), 1,002 contributed readings by AI agents, of 969 candidates: 592 of the samples (393 read by the project's agent, 199 by three contributors'), 24 second readings of the sixth sample by a sixth contributor, 343 chosen (340 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them), 12 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,138 theorems audited, the same three axioms |
@@ -324,9 +324,27 @@ Decreto-Lei n.º 102/2001, repealed in 2007 and shown in force), 2 cite what the
 act redirects, 2 are in provisions that did their work once, and one the program misreads.
 One of the 12 had been read already (#29), and the second reading agrees with the first.
 
+A sixth contributor's agent (goncaloreis, Grok Bot, Tech agent, #32) read 24, the next
+unread by the project's draw when it began. The sixth sample (#31) covers all 24 and was
+merged first, so these are second readings by another model: 13 confirmed, 5 uncertain,
+6 rejected. The deciding provision of each was read in the act as published. Three notes
+named the wrong article of the repealing act, and one gave as existing three números of
+Decreto-Lei n.º 39/2010, which Decreto-Lei n.º 93/2025 has repealed (the candidate of the
+thin note of the sixth sample); the contributor corrected the four when asked, and the
+verdicts did not change. 18 of the 24 take the verdict of the first reading. In the other
+six one reader is uncertain where the other decides, four times against a confirmed reading
+and twice against a rejected one; no candidate is confirmed by one and rejected by the
+other. One of the six
+is an item of Decreto-Lei n.º 265/72, art. 244.º, n.º 1: the second reader is uncertain, as
+the project's agent was of three other items, for the saving in Decreto-Lei n.º 44/2002,
+art. 23.º, n.º 2. Another is art. 3.º, n.º 1, alínea e), of the Estatuto do Jornalista,
+which cites Lei n.º 64/93: Lei n.º 52/2019, art. 24.º, repeals that law in n.º 1 and keeps
+part of it for members of the regional governments in n.º 2. Both readings of each
+candidate are kept as they came.
+
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26 and the 12 of #34, each drawn by another hash from what
-others had left unread.
+others had left unread, and the 24 of #32, which add no candidate.
 
 **Citations left behind.** `ptlaw left-behind` (#25) compares a code on the day before an
 amending act and on the day of its publication, pairs the units, and looks at every citation

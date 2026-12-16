@@ -1,0 +1,15 @@
+{
+  "finding": "F-ddadadfda3",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 104/2021 as published (artigo 11.º, adding artigos 6.º-A and 6.º-B to Decreto-Lei n.º 28-B/2020), artigo 6.º-A, n.º 1, alínea g) cites 'artigo 6.º-C' for 'Publicidade da condenação', but no artigo 6.º-C was added to Decreto-Lei n.º 28-B/2020; 'Publicidade da condenação' is artigo 6.º-B.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500"
+  ]
+}

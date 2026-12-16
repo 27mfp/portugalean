@@ -1,0 +1,15 @@
+{
+  "finding": "F-1bfd008acc",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm: in Decreto-Lei n.º 108/2026 as published (amending Decreto-Lei n.º 555/99 — RJUE), artigo 102.º-B explicitly exists with n.º 2 ('A notificação é feita ao responsável pela direção da obra...'), matching the citation in artigo 95.º, n.º 5.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421"
+  ]
+}

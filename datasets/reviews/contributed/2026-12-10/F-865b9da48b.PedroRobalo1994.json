@@ -1,0 +1,15 @@
+{
+  "finding": "F-865b9da48b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In the republication of Decreto Legislativo Regional n.º 2/2005/A (Anexo II of DLR n.º 20/2026/A), artigo 3.º-A, alínea b) cites 'n.º 1 do artigo 12.º' regarding a specific training course, but artigo 12.º ('Norma transitória') is a single unnumbered paragraph and the former training article (artigo 11.º, 'Formação específica supletiva') is repealed.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270"
+  ]
+}

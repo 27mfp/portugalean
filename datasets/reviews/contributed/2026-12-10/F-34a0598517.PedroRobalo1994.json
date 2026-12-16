@@ -1,0 +1,15 @@
+{
+  "finding": "F-34a0598517",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (body vs annex resolution): in the Lei das Comunicações Eletrónicas (Anexo of Lei n.º 16/2022) as published, artigo 13.º ('Recusa do pedido de resolução de litígios') explicitly has n.os 1, 2 and 3; the checker resolved artigo 13.º against the approving law's artigo 13.º ('Entrada em vigor'), which only has n.os 1 and 2.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+  ]
+}

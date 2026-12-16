@@ -1,0 +1,15 @@
+{
+  "finding": "F-faabedd081",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 31-C/2026 as published, artigo 34.º, n.º 3, alínea a) cites 'alínea a) do n.º 1 do artigo 32.º' regarding the prohibition on terminating employment contracts, but artigo 32.º ('Pedido de apoio'), n.º 1 has no alíneas; that duty appears in alínea a) of artigo 31.º.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-c-2026-1039107607"
+  ]
+}

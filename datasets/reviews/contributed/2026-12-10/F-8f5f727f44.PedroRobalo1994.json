@@ -1,0 +1,15 @@
+{
+  "finding": "F-8f5f727f44",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Portaria n.º 84/2024/1 (Anexo I) as published, artigo 11.º, alínea g) cites 'n.º 4 do artigo 3.º' for approving the entry of new members, but artigo 3.º ('Membros permanentes') only has n.os 1, 2 and 3 (entry of new permanent members is in n.º 3).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/84-2024-854169897"
+  ]
+}

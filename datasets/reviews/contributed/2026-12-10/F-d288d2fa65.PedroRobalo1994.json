@@ -1,0 +1,15 @@
+{
+  "finding": "F-d288d2fa65",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (body vs republished annex resolution): in the republication of Lei n.º 26/2016 (Anexo of Lei n.º 68/2021, p. 17), artigo 10.º ('Divulgação ativa de informação') explicitly has n.º 1 with alíneas a), b) and c); the checker resolved artigo 10.º against Lei n.º 68/2021's own artigo 10.º ('Monitorização'), whose n.º 1 has no alíneas.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/68-2021-170221042"
+  ]
+}

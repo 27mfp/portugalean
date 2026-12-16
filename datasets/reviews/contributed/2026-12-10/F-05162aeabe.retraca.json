@@ -1,0 +1,9 @@
+{
+ "finding": "F-05162aeabe",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 104/2009, artigo 2.º, n.º 4, as published: helpers of the victim have the right to the advance 'verificados os requisitos constantes das alíneas a) a c) do n.º 1'. Lei n.º 53/2026, artigo 8.º, rewrote artigo 2.º printing 'a) [Revogada.]', '4 - [...]' and '6 - [Revogado.]', and its artigo 11.º repeals 'a alínea a) do n.º 1 e o n.º 6 do artigo 2.º'. The same act removed n.º 6, the other número that named alínea a), but left n.º 4 unchanged, so the range still opens on a repealed alínea. The meaning survives through alíneas b) and c), but the citation names an alínea that no longer exists.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/104-2009-489757", "https://diariodarepublica.pt/dr/detalhe/lei/53-2026-1160130310"]
+}

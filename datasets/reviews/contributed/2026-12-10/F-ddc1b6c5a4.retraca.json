@@ -1,0 +1,9 @@
+{
+ "finding": "F-ddc1b6c5a4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Registo Civil (Decreto-Lei n.º 131/95), artigo 61.º, n.º 4: 'Os assentos por transcrição são lavrados sem a intervenção das partes ou de qualquer outra pessoa, salvo o disposto no n.º 2 do artigo 157.º'. Decreto-Lei n.º 324/2007 rewrote artigo 61.º keeping n.º 4 as '4 - ...', and its artigo 22.º, n.º 2, repealed 'os artigos 157.º e 158.º' of the code; the republication annexed to it prints artigo 157.º as '(Revogado.)' and artigo 61.º, n.º 4, with the same reference. Declaração de Rectificação n.º 107/2007, which corrects that act, touches neither article, and DRE shows no later change to artigo 61.º. The exception points at a número of an article repealed as a whole, with no transitional rule for it.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527", "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488"]
+}

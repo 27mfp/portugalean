@@ -1,0 +1,9 @@
+{
+ "finding": "F-5673022fd6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 57/2016, artigo 15.º, n.º 1, in the wording of Lei n.º 57/2017, artigo 2.º, ties the contracts to 'os níveis remuneratórios das categorias constantes dos artigos 10.º, 11.º e 12.º do Estatuto da Carreira de Investigação Científica, aprovado pelo Decreto-Lei n.º 124/99'. Lei n.º 55/2025, artigo 4.º, repealed that Estatuto as a whole, 'sem prejuízo do disposto no artigo anterior'; artigo 3.º, n.º 1, keeps in force only 'os artigos 7.º, 8.º, 39.º e 40.º' for running procedures and contracts, and artigo 3.º, n.º 4, extends contracts under Decreto-Lei n.º 57/2016 ending in 2025 without naming artigos 10.º to 12.º. The law approves a new Estatuto in its anexo I but has no clause on references to the repealed one, and DRE's consolidated text shows artigo 15.º unchanged since 2017. This matches the sibling reading F-d40542c3da on another reference to the same Estatuto.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996", "https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-042032eeb7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 19/2008/A, artigo 19.º, n.º 4, subjects to prior opinion the acts in 'c), e), g) e h) do n.º 3 do artigo 17.º'. Artigo 17.º, n.º 3, as published, has alíneas a) to g) only, so there is no alínea h); artigo 18.º, n.º 4, carries the same citation. Decreto Legislativo Regional n.º 7/2025/A, artigo 2.º, amended only artigos 15.º, 30.º and 46.º, and the republication ordered by its artigo 4.º still prints artigo 17.º, n.º 3, with alíneas a) to g) and the same citation in artigo 19.º, n.º 4.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676"]
+}

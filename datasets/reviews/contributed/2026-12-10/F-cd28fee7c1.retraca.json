@@ -1,0 +1,9 @@
+{
+ "finding": "F-cd28fee7c1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 22/2012, artigo 15.º, n.º 2, as published, requires the Unidade Técnica's project to 'assegurar o cumprimento do disposto no artigo 6.º'. Lei n.º 39/2021, artigo 29.º, alínea a), repealed 'Os artigos 4.º a 10.º da Lei n.º 22/2012', which takes artigo 6.º. Artigo 15.º is a step of a procedure that ran once, tied to the 90-day deadline of artigo 12.º and to the Unidade Técnica's 20-day deadline in artigo 14.º, n.º 3, and Lei n.º 39/2021, artigo 25.º, treats 'A agregação de freguesias decorrente da Lei n.º 22/2012' as done, allowing only a transitional correction. The citing provision is spent, so the repeal of its target is not a live defect.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/22-2012-177812", "https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198"]
+}

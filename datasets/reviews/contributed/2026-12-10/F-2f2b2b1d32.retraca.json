@@ -1,0 +1,9 @@
+{
+ "finding": "F-2f2b2b1d32",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 261/95, artigo 30.º, n.º 2, refers the competences of the director de serviço to 'os n.os 2 e 3 do artigo 29.º do citado decreto-lei', meaning Decreto-Lei n.º 73/90. As published, artigo 29.º of Decreto-Lei n.º 73/90 ('Graus e sua obtenção') has only two números, both on grades, so the reference did not match its target from 1995; the director de serviço is in artigos 40.º to 42.º. Decreto-Lei n.º 177/2009, artigo 36.º, alínea a), repealed Decreto-Lei n.º 73/90 except parts of artigos 24.º and 31.º, and has no clause on references. Decreto-Lei n.º 30/2011, artigo 1.º, n.º 4, declares the units merged into the CHUC, among them the Centro Hospitalar Psiquiátrico de Coimbra, 'extintas para todos os efeitos legais', and artigo 8.º calls for new 'regulamentos internos'; the act that merged the Hospital de Sobral Cid into that centro hospitalar was not found, so it is open whether the 1995 regulation still has an object.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/261-1995-174131", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2011-278890"]
+}

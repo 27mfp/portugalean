@@ -1,0 +1,9 @@
+{
+ "finding": "F-e1c75d2714",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 66/2003, artigo 23.º, n.º 5, alínea c), as published: the organisation must 'Possuir um sistema de recolha, investigação e análise de informação, nos termos da alínea a) do n.º 1 do artigo 20.º'. Artigo 20.º (Deveres do titular do certificado de tipo) is printed as a single unnumbered paragraph with alíneas a) to e): it has no n.º 1. The only amending act, Decreto-Lei n.º 208/2004, changes artigos 46.º and 47.º, and Declaração de Rectificação n.º 7-C/2003 corrects only the preamble. The meaning is clear (alínea a) of artigo 20.º, on the system for collecting and analysing occurrences), but the citation names a número that has never existed.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2003-224003", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517", "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-c-2003-210394"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-5540733624",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código das Expropriações (Lei n.º 168/99), artigo 94.º, n.º 1, as published: 'As expropriações previstas nos n.os 1 e 5 do artigo 48.º do Decreto-Lei n.º 794/76, de 5 de Novembro, seguem os termos previstos no presente Código'. Lei n.º 31/2014, artigo 83.º, alínea b), repealed Decreto-Lei n.º 794/76 as a whole; its transitional rule (artigo 82.º) covers only pending plan procedures, and the act has no clause on references to the acts it repeals. The republication of the Code annexed to Lei n.º 56/2008 prints artigo 94.º unchanged, and the only later amendment, Decreto-Lei n.º 160/2026, changes artigo 14.º only. The expropriations this número regulates rest on a provision that is no longer law.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885", "https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938", "https://diariodarepublica.pt/dr/detalhe/lei/56-2008-453988", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-2026-1154275217"]
+}

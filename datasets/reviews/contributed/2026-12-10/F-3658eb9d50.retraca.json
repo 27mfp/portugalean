@@ -1,0 +1,9 @@
+{
+ "finding": "F-3658eb9d50",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 188/2014, artigo 14.º, n.º 4, in the wording given by Portaria n.º 63/2021, artigo 2.º: 'De acordo com o previsto nos artigos 14.º e 15.º da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 [...] são ainda adotadas e periodicamente atualizadas as seguintes medidas de segurança'. Lei n.º 58/2019, artigo 66.º, n.º 1, had already repealed Lei n.º 67/98 as a whole in 2019. Its artigos 60.º to 62.º keep the old public register, decided notifications and authorisations, earlier consent, and the data-protection rules of special legislation, but none of them redirects references to Lei n.º 67/98. DRE shows no change to artigo 14.º after 2021. The citation, written two years after the repeal, rests on articles of a law no longer in force; n.º 9 of the same article already applies the RGPD.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/63-2021-159614840", "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"]
+}

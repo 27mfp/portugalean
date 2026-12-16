@@ -1,0 +1,9 @@
+{
+ "finding": "F-0cd7e89c84",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 95/2006, artigo 17.º, n.º 2, in the wording of Decreto-Lei n.º 317/2009, artigo 7.º, gives precedence to 'os artigos 47.º, 48.º, 52.º e 53.º do citado decreto-lei', the information rules of the payment services regime approved by Decreto-Lei n.º 317/2009. Decreto-Lei n.º 91/2018, artigo 3.º, n.º 1, repealed that regime, but its artigo 2.º, n.º 1, says that references in any diploma in force to the regime approved by Decreto-Lei n.º 317/2009 'consideram-se feitas às normas correspondentes' of the new Regime Jurídico dos Serviços de Pagamento e da Moeda Eletrónica. That regime's artigo 77.º, n.º 2, restates the same precedence over Decreto-Lei n.º 95/2006 through its artigos 78.º, 83.º, 84.º, 90.º and 91.º, so the reference is redirected.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2006-286078", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-1a0a017db5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento da CMVM n.º 7/2003, artigo 6.º, n.º 1, alínea f), in the wording given by Regulamento da CMVM n.º 2/2018, artigo 2.º, sets a fee for a 'Documento com informações consideradas pela CMVM equivalentes às de um prospeto, elaborado para os efeitos do disposto na alínea a) do n.º 2 do artigo 134.º do Código dos Valores Mobiliários'. Lei n.º 99-A/2021, artigo 21.º, alínea g), repealed 'os artigos 134.º a 143.º' of the Código dos Valores Mobiliários; the law has no clause on references to what it repeals, and its transitional artigo 19.º, n.º 1, kept earlier rules for sociedades abertas only until 31 December 2022. DRE's consolidated text shows artigo 6.º in force with the 2018 wording, which is how the regulation's own standing was read, as in the sibling reading F-830028031b on artigo 4.º of the same regulation.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2003-781276", "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2018-115596283", "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"]
+}

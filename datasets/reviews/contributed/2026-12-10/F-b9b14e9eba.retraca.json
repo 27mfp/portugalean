@@ -1,0 +1,9 @@
+{
+ "finding": "F-b9b14e9eba",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei do TAD annexed to Lei n.º 74/2013, artigo 4.º, n.º 4, in the wording of Lei n.º 33/2014, artigo 3.º: 'Com exceção dos processos disciplinares a que se refere o artigo 59.º da Lei n.º 38/2012, de 28 de agosto, compete ainda ao TAD conhecer dos litígios referidos no n.º 1 sempre que a decisão [...] não seja proferida no prazo de 45 dias'. Lei n.º 81/2021, the new anti-doping law, says in artigo 101.º 'É revogada a Lei n.º 38/2012, de 28 de agosto', and has no clause redirecting references to the old law; its artigo 99.º redirects only references to the World Anti-Doping Code. DRE shows no change to artigo 4.º of the TAD law after 2014. The exception still names an article of a law repealed as a whole.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/33-2014-25676893", "https://diariodarepublica.pt/dr/detalhe/lei/81-2021-175129342"]
+}

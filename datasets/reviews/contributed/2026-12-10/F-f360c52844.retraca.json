@@ -1,0 +1,9 @@
+{
+ "finding": "F-f360c52844",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 102-A/2021, artigo 15.º, n.º 2, makes the second payment of the apoio simplificado depend on 'os deveres estabelecidos no n.º 4 do artigo 14.º-A do Decreto-Lei n.º 46-A/2020'. The support is a one-period measure: artigo 14.º, n.º 2, sets the duties for 'todo o período de concessão do apoio, correspondente a 6 meses', plus 90 days, and the citing number governs a payment due 'no prazo de seis meses a contar da data de comunicação da aprovação do pedido'. Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ll), lists Decreto-Lei n.º 46-A/2020 among the acts 'consideram-se revogados', and its artigo 5.º, n.º 2, says the repeal 'não prejudica a produção de efeitos no futuro de factos ocorridos durante o período de vigência'. The citation names the conditions of a support granted in 2021, as in the sibling reading F-18d4ec9baf on artigo 11.º of the same portaria.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-516879fba9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 53/2001, Regulamento, artigo 6.º, n.º 4: 'O plano de acção a que se refere a alínea h) do número anterior'. The número before it, n.º 3, is one sentence with no alíneas; the plano de acção is in n.º 1, alínea h) ('Apresentarem um plano de acção devidamente fundamentado'). Portaria n.º 1103-B/2001, n.º 7.º, amended artigo 6.º only in n.º 1, alínea f), and printed n.º 4 as '4 - ...', so the reference stands as first printed. This agrees with sibling reading F-9ca02bb89c, which noted the same slip in n.º 4.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/53-2001-315107", "https://diariodarepublica.pt/dr/detalhe/portaria/1103-b-2001-650304"]
+}

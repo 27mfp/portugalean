@@ -1,0 +1,9 @@
+{
+ "finding": "F-a31b237099",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Estrada, artigo 161.º, n.º 3, as republished by Lei n.º 72/2013, reads 'Nos casos previstos nas alíneas a), c), g), h) e i) do n.º 1', while alínea i) of n.º 1 is printed '(Revogada.)'. The wording of n.º 3 comes from Decreto-Lei n.º 44/2005, where alínea i) was the pollution case; Decreto-Lei n.º 113/2009, artigo 1.º, inserted a new alínea i) on the 'dispositivo electrónico de matrícula', moved the pollution case to alínea j) and left n.º 3 as it was. Lei n.º 46/2010, artigo 7.º, revoked 'a alínea i) do n.º 1 e o n.º 7 do artigo 161.º' with no transitional rule for it, and its artigo 4.º printed n.º 3 unchanged. Lei n.º 72/2013 does not amend artigo 161.º, so n.º 3 still names an alínea revoked since 2010.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/72-2013-499526", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2009-608696", "https://diariodarepublica.pt/dr/detalhe/lei/46-2010-344242"]
+}

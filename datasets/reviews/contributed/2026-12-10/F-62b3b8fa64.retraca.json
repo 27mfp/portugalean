@@ -1,0 +1,9 @@
+{
+ "finding": "F-62b3b8fa64",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Decreto-Lei n.º 212/2012 wrote artigo 50.º, n.º 2, of the ERSE statutes as an obligation to transfer 'um quarto do respetivo montante previsto na alínea a) do número anterior', when n.º 1 was the list of revenues. Decreto-Lei n.º 84/2013, artigo 2.º, rewrote artigo 50.º with a new n.º 1 and '2 - [Anterior n.º 1]', and moved the transfer rule to n.º 4, 'previsto na alínea a) do n.º 2'; its republication and the one annexed to Decreto-Lei n.º 57-A/2018 print no other n.º 2. DRE's consolidated text still carries the 2012 sentence as a second n.º 2 after alínea f), which is where the citation is.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415"]
+}

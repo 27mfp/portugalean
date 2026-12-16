@@ -1,0 +1,9 @@
+{
+ "finding": "F-f43b40d16f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 195-C/2015, artigo 3.º, n.º 2: 'Os preços autorizados pelo INFARMED, I. P., nos termos dos artigos 8.º a 11.º do Decreto-Lei n.º 97/2015, de 1 de junho, podem ser praticados ...'; the Portaria was issued under artigo 8.º, n.º 4, of that decree, among others. Decreto-Lei n.º 118/2026, artigo 61.º, repealed Decreto-Lei n.º 97/2015 except its artigo 38.º, and artigo 62.º provides that references 'feitas na legislação' to the repealed act 'consideram-se efetuadas para as correspondentes disposições do presente decreto-lei', whose artigos 14.º to 18.º, in capítulo III, hold the rules on maximum prices of medicines. Its artigo 53.º, n.º 3, also keeps in force 'toda a regulamentação emitida ao abrigo da legislação agora revogada' until the new portarias, where it does not contradict the decree. A redirect clause in the repealing act; same outcome as F-6d7519c88d on artigo 2.º of a sibling Portaria. Decreto-Lei n.º 118/2026 was published on 17 June 2026 and entered into force on 1 July 2026 (artigo 63.º), before the snapshot.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/195-c-2015-67644326", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780"]
+}

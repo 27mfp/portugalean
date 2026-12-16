@@ -1,0 +1,9 @@
+{
+ "finding": "F-4b20bc8b36",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 82-C/2020 created a temporary COVID-19 measure; its artigo 7.º, n.º 5, keeps 'a normal aplicação do disposto nos n.os 4 a 6 do artigo 13.º da Portaria n.º 128/2009' alongside the extraordinary top-up of CEI and CEI+ grants. Portaria n.º 314/2021 gave artigo 10.º, n.º 1, its last wording: the portaria 'produz efeitos até 31 de março de 2022'. Portaria n.º 128/2009 was repealed by Portaria n.º 118/2025/1, artigo 19.º, of 17 March 2025, after the measure had ended. The citing provision is spent (same reading as F-486a6013c1, on n.º 3 of the same article).",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/portaria/82-c-2020-130956136", "https://diariodarepublica.pt/dr/detalhe/portaria/314-2021-176317415", "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451"]
+}

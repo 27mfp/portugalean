@@ -1,0 +1,9 @@
+{
+ "finding": "F-76711c08bd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código das Sociedades Comerciais, artigo 528.º, n.º 5, as printed by Decreto-Lei n.º 8/2007, punishes 'Aquele que estiver legalmente obrigado às comunicações previstas nos artigos 447.º e 448.º deste Código' who fails to make them. Lei n.º 15/2017, artigo 6.º, revokes 'o n.º 2 do artigo 299.º e o artigo 448.º do Código das Sociedades Comerciais' and has no transitional or redirect rule on that article. Decreto-Lei n.º 89/2017 and Lei n.º 94/2021 later amended artigo 528.º but left n.º 5 as it was ('5 - [...]'). Artigo 447.º is still in force, so only the part of the citation pointing to artigo 448.º is dead.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813", "https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645", "https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804"]
+}

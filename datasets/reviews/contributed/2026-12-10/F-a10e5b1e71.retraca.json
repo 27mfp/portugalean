@@ -1,0 +1,9 @@
+{
+ "finding": "F-a10e5b1e71",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento approved by Decreto-Lei n.º 86-A/2010, artigo 285.º, n.º 3, as published: 'As medições efectuam-se por intermédio de um sonómetro de precisão, em conformidade com as prescrições da alínea a) do n.º 2 do artigo 281.º'. Artigo 281.º, as published, has four números without alíneas; its n.º 2 is a single sentence describing the sonómetro de precisão (publicação CEI n.º 179). The parallel articles 307.º and 334.º do split n.º 2 into alíneas, which is where the wording came from. The only amending act, Decreto-Lei n.º 139/2014, changes artigos 145.º, 146.º, 147.º, 161.º, 191.º and 192.º and some annexes, not artigos 281.º or 285.º. The meaning is clear (artigo 281.º, n.º 2), but the alínea named does not exist.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090"]
+}

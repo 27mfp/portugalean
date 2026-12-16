@@ -1,0 +1,9 @@
+{
+ "finding": "F-6e725827ae",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 114/2017 (State Budget for 2018), artigo 327.º, n.º 2, alínea d), cites the 'n.º 2 do artigo 102.º-B do Decreto-Lei n.º 555/99'. That provision exists: Decreto-Lei n.º 136/2014, artigo 3.º, added it ('São aditados ao Decreto-Lei n.º 555/99, de 16 de dezembro, os artigos 100.º-A, 102.º-A e 102.º-B'), and artigo 102.º-B (Embargo), n.º 2, lists who receives the embargo notice. The candidate is a misread. Artigo 327.º is also a legislative authorization that, under its n.º 3, 'tem a duração do ano económico a que respeita a presente lei', so it is spent. DRE's consolidated text of Decreto-Lei n.º 555/99 also shows artigo 102.º-B in force.",
+ "reviewer": {"github": "retraca", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680"]
+}

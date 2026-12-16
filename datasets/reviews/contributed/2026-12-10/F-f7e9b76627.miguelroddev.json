@@ -1,0 +1,16 @@
+{
+  "finding": "F-f7e9b76627",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 65/2017 republished Decreto-Lei n.º 16/2009, whose artigo 3.º, n.º 2, reads 'Os planos de utilização de baldios previstos nos artigos 6.º a 8.º da Lei n.º 68/93, de 4 de setembro, são considerados, para todos os efeitos, planos de gestão florestal'. Two months later Lei n.º 75/2017, artigo 58.º, n.º 1, repealed Lei n.º 68/93 'bem como a regulamentação dela decorrente'. It placed the planos de utilização dos baldios in its own artigo 10.º, and no clause redirecting references to Lei n.º 68/93 was found. Decreto-Lei n.º 16/2009 still cites the repealed articles.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170",
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-2017-108010871"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-cbbad18a8c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 191/98 as published, Regulamento, artigo 133.º, n.º 2, alínea a), cites 'alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º'. In artigo 114.º as published, n.º 2 has no alíneas: it only says the marking of a raft equipped under n.º 1 is «Pack A». The equipment list with alíneas a) to z') is n.º 1, which artigo 133.º, n.º 1, alíneas d) to j), cites correctly. Both articles are in their original 1998 wording. The citation should read n.º 1.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046"
+  ]
+}

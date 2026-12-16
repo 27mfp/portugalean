@@ -1,0 +1,15 @@
+{
+  "finding": "F-8d57b4a155",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The program misreads the sentence. In the Regulamento Geral das Capitanias approved by Decreto-Lei n.º 265/72, as published, artigo 244.º, n.º 1, speaks of 'as licenças indicadas sob os n.os 1), 2), 5), 7), 8), 11), 12), 17), 18), 19), 20) e 24) da alínea ss) do n.º 1 do artigo 10.º'. N.º 2 then cites 'as licenças indicadas sob os n.os 5), 8), 11), 12), 18), 19) e 24)': the numbered items of artigo 10.º, n.º 1, alínea ss), not números of artigo 244.º. Item 12) is not missing.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513"
+  ]
+}

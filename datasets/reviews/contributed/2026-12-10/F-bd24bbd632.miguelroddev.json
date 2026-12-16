@@ -1,0 +1,16 @@
+{
+  "finding": "F-bd24bbd632",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The sentence cites the repealed provision on purpose, inside a transitional regime, in a one-year budget act. Lei n.º 2/2020 (Orçamento do Estado para 2020), artigo 101.º, n.º 3, applies only 'Nos casos abrangidos pelo n.º 1 do artigo 71.º do Decreto-Lei n.º 21/2019'. That provision keeps the execution contracts made under Decreto-Lei n.º 144/2008 alive notwithstanding the repeal of that decree (artigo 70.º, alínea d)). For those cases the budget distributes the school-transport money 'conforme previsto no n.º 3 do artigo 9.º do Decreto-Lei n.º 144/2008'. The reference to the repealed decree is how the transitional regime works, for 2020.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-0e23aa98a2",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The repealing act says how to read the citation. Portaria n.º 207-A/2008, artigo 17.º, n.º 1, says the frequency titles will set their conditions 'nos termos dos artigos 27.º e 32.º da Lei n.º 5/2004'. Lei n.º 16/2022, which repeals Lei n.º 5/2004 and approves the Lei das Comunicações Eletrónicas, provides in artigo 8.º: 'Todas as remissões para a Lei n.º 5/2004, de 10 de fevereiro, consideram-se feitas para as correspondentes disposições da Lei das Comunicações Eletrónicas'. The Portaria also only opened the 2008 tender for digital terrestrial television rights, a procedure long finished.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2008-161119",
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+  ]
+}

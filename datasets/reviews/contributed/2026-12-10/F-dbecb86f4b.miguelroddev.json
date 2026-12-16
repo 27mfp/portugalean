@@ -1,0 +1,15 @@
+{
+  "finding": "F-dbecb86f4b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A provision that did its work once. Decreto-Lei n.º 252-A/82, artigo 128.º, is headed '(Primeiro preenchimento dos cargos de director de serviços e de chefe de divisão)' and governs only the first filling of those posts when the Direcção-Geral das Alfândegas was restructured in 1982, by reference to the categories of artigos 59.º and 60.º as they then stood. The later repeal of artigos 59.º and 60.º leaves a spent transitional rule, not a defect that operates today.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-a-1982-306028"
+  ]
+}

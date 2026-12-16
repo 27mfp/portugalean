@@ -1,0 +1,15 @@
+{
+  "finding": "F-3ed26e2c76",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A temporary act made for one occasion. Portaria n.º 82-C/2020 created an emergency COVID-19 measure; its artigo 7.º, n.º 4, increases 'As bolsas mensais previstas no artigo 13.º da Portaria n.º 128/2009' for CEI and CEI+ participants. Artigo 7.º, n.º 3, limits the extraordinary regime to three months, and artigo 10.º, n.º 1, says the Portaria 'vigora pelo período de três meses, com possibilidade de prorrogação'. The later repeal of artigo 13.º of Portaria n.º 128/2009 leaves a citation in a spent temporary measure, not a defect that operates today.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/82-c-2020-130956136"
+  ]
+}

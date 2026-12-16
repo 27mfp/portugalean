@@ -1,0 +1,17 @@
+{
+  "finding": "F-51f0e5edea",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The citing provision is itself repealed. Decreto-Lei n.º 165/2006, artigo 31.º, n.º 9, alínea h), in the wording of Decreto-Lei n.º 165-C/2009, refers to 'artigo 8.º da Portaria n.º 83-A/2009'. That Portaria was repealed by Portaria n.º 125-A/2019, artigo 49.º, without any clause on references to it, so the citation was stale from 2019. But Decreto-Lei n.º 226/2026, published on 10 December 2026 and in force from the next day, repeals Decreto-Lei n.º 165/2006 as a whole in artigo 57.º, n.º 1, alínea a), save for its artigo 54.º, and DRE marks artigo 31.º as repealed. There is no longer a provision in force carrying the citation.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887"
+  ]
+}

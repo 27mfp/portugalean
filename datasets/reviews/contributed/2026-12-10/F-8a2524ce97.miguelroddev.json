@@ -1,0 +1,16 @@
+{
+  "finding": "F-8a2524ce97",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 123/2010 as published, artigo 8.º, n.º 1, subjects the declared public utility to the REN and RAN regimes, 'nomeadamente o disposto nos artigos 21.º e 23.º do Decreto-Lei n.º 166/2008'. Decreto-Lei n.º 239/2012 repeals artigo 23.º of Decreto-Lei n.º 166/2008 and its republication prints 'Artigo 23.º (Revogado.)'. No clause redirecting references to it was found. Decreto-Lei n.º 123/2010 was not updated, so it names a repealed article.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2010-309323",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514"
+  ]
+}

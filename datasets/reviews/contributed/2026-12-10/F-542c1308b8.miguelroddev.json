@@ -1,0 +1,17 @@
+{
+  "finding": "F-542c1308b8",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 384/2007 as published, artigo 6.º, n.º 3, makes the central register of life-insurance contracts 'sujeito a notificação à Comissão Nacional de Protecção de Dados, nos termos do disposto no artigo 27.º da Lei n.º 67/98' (prior notification of processing). Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 without any clause on references to it, and the prior-notification system of artigo 27.º no longer exists under the GDPR. The register is not criminal-justice processing, so the redirection in Lei n.º 59/2019, artigo 67.º, does not apply.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-2007-628369",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

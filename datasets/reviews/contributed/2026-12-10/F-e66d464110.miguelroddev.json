@@ -1,0 +1,15 @@
+{
+  "finding": "F-e66d464110",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "An error of DRE's consolidated text. Decreto Legislativo Regional n.º 13/2017/M, artigo 7.º, n.º 2, republishes and renumbers the Estrutura Orgânica of Decreto Legislativo Regional n.º 24/89/M. In that republication, artigo 73.º, n.º 2, ends 'sem prejuízo da faculdade prevista na alínea c) do artigo 15.º', and artigo 15.º (Atribuições do Conselho Consultivo), alínea c), is 'Relatório e conta da Assembleia', which is what the sentence means. The consolidated text keeps the pre-renumbering 'artigo 12.º-B', which the act as published does not print.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814"
+  ]
+}

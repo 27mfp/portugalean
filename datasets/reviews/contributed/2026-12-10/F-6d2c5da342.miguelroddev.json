@@ -1,0 +1,15 @@
+{
+  "finding": "F-6d2c5da342",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 48/2011, artigo 10.º, n.º 3, waives the communication on ceasing to occupy public space when the establishment closes, 'bastando para esse efeito a mencionada no n.º 6 do artigo 4.º'. Decreto-Lei n.º 10/2015, artigo 7.º, amends artigos 1.º, 2.º, 12.º, 15.º, 16.º, 25.º, 28.º and 29.º of Decreto-Lei n.º 48/2011 but not artigo 10.º. Its norma revogatória, alínea m), repeals 'os artigos 4.º a 9.º' of Decreto-Lei n.º 48/2011. Artigo 10.º was left in force citing a communication rule that is repealed; the closure communication now comes from the regime Decreto-Lei n.º 10/2015 approves, which artigo 10.º does not name.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856"
+  ]
+}

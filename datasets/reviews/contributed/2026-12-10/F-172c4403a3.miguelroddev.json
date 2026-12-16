@@ -1,0 +1,16 @@
+{
+  "finding": "F-172c4403a3",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Decreto-Lei n.º 168/84, artigo 4.º, n.º 1, says the Paisagem Protegida is to be managed under 'o plano de ordenamento a elaborar [...] tendo em atenção o disposto nos artigos 3.º e 8.º'. Artigo 8.º was an interim building ban in a 70 m strip east of the cliff. Decreto-Lei n.º 142/2008, artigo 53.º, n.º 1, alínea g), repeals 'Os artigos 7.º, 8.º e 9.º do Decreto-Lei n.º 168/84', but its n.º 2 makes that repeal take effect only 'a partir da data da entrada em vigor dos planos de ordenamento das respectivas áreas protegidas'. The repeal is tied to the very plan artigo 4.º, n.º 1, is about. Once the plan is in force the instruction to the planners is spent, and until then artigo 8.º is not yet repealed (DRE dates the repeal from 2008). Whether this is a live defect depends on the plan's entry into force, which was not checked.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1984-383996",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502"
+  ]
+}

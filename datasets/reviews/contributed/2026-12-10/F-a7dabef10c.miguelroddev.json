@@ -1,0 +1,16 @@
+{
+  "finding": "F-a7dabef10c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Código Administrativo, artigo 83.º, § 3.º, provides an appeal to the governador civil from 'decisões das autoridades mencionadas no § 1.º do artigo 80.º' taken by his delegation. Lei n.º 79/77, artigo 114.º, n.º 1, expressly repeals artigos 66.º a 82.º and 84.º a 98.º of the Código, so artigo 80.º is repealed and artigo 83.º is skipped. The structural fact holds. But n.º 3 of the same article also repeals 'todas as disposições do Código Administrativo [...] contrárias à presente lei', and the police powers and the system of administrative appeal this paragraph presupposes were replaced, so whether § 3.º itself survived is doubtful. The citation may be in a provision no longer operative.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277"
+  ]
+}

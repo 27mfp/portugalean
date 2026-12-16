@@ -1,0 +1,16 @@
+{
+  "finding": "F-3da0860426",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Regulamento da CMVM n.º 3/2015 as published, artigo 3.º (Ficha técnica da avaliação), requires valuation criteria to be justified and filed 'nos termos do disposto na alínea a) do n.º 1 e no n.º 3 do artigo 307.º-B do Código dos Valores Mobiliários'. Lei n.º 35/2018 gave artigo 307.º-B new wording and prints its n.os 2 and 3 as '(Revogado.)'; record-keeping now follows the delegated acts of Diretiva 2014/65/UE. The regulation was not updated and cites a repealed número.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2015-70890433",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680"
+  ]
+}

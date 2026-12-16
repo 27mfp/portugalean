@@ -1,0 +1,15 @@
+{
+  "finding": "F-67b1acb20a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Regulamento n.º 47/2025 (Município da Moita) as published, artigo 21.º, n.º 2, alínea b), refers to candidaturas 'sujeitas a atualização de dados por parte dos candidatos nos termos do n.º 2 do artigo 1.º do presente Regulamento'. Artigo 1.º (Lei Habilitante) has no números: an opening sentence and alíneas a) to h) listing the enabling laws, and it says nothing about updating applicants' data. The citation points at a provision that does not exist in the regulation as published.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/regulamento/47-2025-902793537"
+  ]
+}

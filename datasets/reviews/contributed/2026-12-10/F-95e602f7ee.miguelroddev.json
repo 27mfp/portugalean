@@ -1,0 +1,15 @@
+{
+  "finding": "F-95e602f7ee",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Same sentence as F-8d57b4a155. Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 244.º, n.º 2, 'licenças indicadas sob os n.os 5), 8), [...]' continues n.º 1, which lists the licences by their items 'da alínea ss) do n.º 1 do artigo 10.º'. Item 8) is an item of that alínea, not a número 8 of artigo 244.º. The program misreads the list.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513"
+  ]
+}

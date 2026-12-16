@@ -1,0 +1,17 @@
+{
+ "finding": "F-7f2dec96ce",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent 1992 staff-transition provision (matching sibling readings F-0c693616f3, F-d0f8167ec6, F-729c2058cb and F-8e5dd03e39). Decreto-Lei n.º 90/92, artigo 16.º ('Transição de pessoal'), n.º 5, counted prior service for staff 'das instituições referidas no artigo 16.º da Lei n.º 108/91, de 17 de Agosto' transitioning into the newly created Conselho Económico e Social upon the extinction of those three bodies in 1992. Lei n.º 81/2017, artigo 5.º, repealed artigo 16.º of Lei n.º 108/91 twenty-five years later, long after the transition had been completed.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1992-522994",
+  "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+  "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+ ]
+}

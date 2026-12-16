@@ -1,0 +1,9 @@
+{
+ "finding": "F-3547f9fc17",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The repealing act redirects references. Decreto-Lei n.º 110/85, artigo 6.º, n.º 2, applies 'o disposto nos artigos 13.º, 14.º e 16.º do Decreto-Lei n.º 220/83' when the houses financed for rent are put to another use (n.º 1), which may be sale. Artigo 13.º (five-year bar on reselling) and artigo 14.º, as to the inalienability charge, were repealed by Decreto-Lei n.º 109/97, artigo 9.º, n.º 1, alínea a). Its n.º 2 provides: 'As remissões efectuadas noutros diplomas para as disposições revogadas nos números anteriores consideram-se feitas, com as devidas adaptações, para o presente diploma.' The citation is read as made to Decreto-Lei n.º 109/97, which sets its own inalienability regime (artigos 2.º to 6.º).",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-1985-325566", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1983-451825", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1997-383437"]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-acbf277d7b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent transitional temporal-application rule. Lei n.º 52/2008, artigo 176.º, as published, states only 'O disposto no n.º 1 do artigo 51.º aplica-se apenas aos mandatos que se iniciem a partir da data da entrada em vigor da presente lei.' Lei n.º 62/2013, artigo 187.º, alínea a), repealed artigos 1.º to 159.º of Lei n.º 52/2008 (including artigo 51.º). Artigo 176.º merely demarcated the starting point of artigo 51.º, n.º 1, in 2008 and has no ongoing work once artigo 51.º was repealed.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514"
+ ]
+}

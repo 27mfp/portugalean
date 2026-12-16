@@ -1,0 +1,18 @@
+{
+ "finding": "F-9a0326c6ac",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent pandemic implementing regulation citing the temporary COVID-19 law it regulated. Portaria n.º 91/2020, artigo 6.º-A, n.º 5 (wording of Portaria n.º 325/2021, artigo 2.º), sets a presumption for converting rent-deferral loans into non-repayable grants 'nos termos previstos nos n.os 2, 3 e 5 do artigo 5.º da Lei n.º 4-C/2020, de 6 de abril'. Lei n.º 31/2023, artigo 2.º, alínea d), declared Lei n.º 4-C/2020 no longer in force among COVID-19 measures, while artigo 3.º, n.º 2, expressly preserved future effects of facts occurred during its period of validity.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/91-2020-131393119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-2021-176714559",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-c-2020-131193441",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639"
+ ]
+}

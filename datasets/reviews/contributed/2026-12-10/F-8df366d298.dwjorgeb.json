@@ -1,0 +1,16 @@
+{
+ "finding": "F-8df366d298",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 145/2009, artigo 45.º, n.º 1 (Capítulo XIII), as published, prohibits advertising of medical devices that have not undergone conformity assessment 'nos termos dos artigos 8.º a 10.º'. Decreto-Lei n.º 29/2024, artigo 53.º, repealed Decreto-Lei n.º 145/2009 'Sem prejuízo do disposto no artigo anterior'; its artigo 52.º, n.º 5, keeps Capítulo XIII (including artigo 45.º) in force until new advertising legislation is published, while artigo 52.º, n.º 2, alínea a), keeps 'os artigos 9.º, 10.º e os n.os 1, 2, 3 e 5 do artigo 11.º' transitorily applicable until EUDAMED is operational. Because artigo 10.º remains transitorily applicable for some cases while artigo 8.º is repealed, the verdict is uncertain (matching sibling readings F-3551069f3e, F-8ebed8468b and F-4356cdf44b).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+ ]
+}

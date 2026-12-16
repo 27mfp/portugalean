@@ -1,0 +1,18 @@
+{
+ "finding": "F-1a32662f68",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código Penal, artigo 118.º, n.º 1, alínea a), subalínea v), in the wording of Lei n.º 94/2021, artigo 7.º (left unchanged as '1 - [...]' by Lei n.º 4/2024, artigo 2.º), sets a 15-year limitation period for 'Crimes previstos nos artigos 8.º, 9.º, 10.º, 10.º-A, 11.º e 12.º da Lei n.º 50/2007, de 31 de agosto'. Lei n.º 14/2024, artigo 37.º, alínea b), expressly repealed Lei n.º 50/2007 as a whole with no transitional rule and no clause redirecting references to it (matching sibling readings F-01a935c0f1 and F-57be032391 on the same subalínea).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2007-641157",
+  "https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334"
+ ]
+}

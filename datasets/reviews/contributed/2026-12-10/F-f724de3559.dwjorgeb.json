@@ -1,0 +1,19 @@
+{
+ "finding": "F-f724de3559",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 236/98, artigo 73.º, n.º 2, as published (left in force by later partial repeals in Decreto-Lei n.º 135/2009 and Decreto-Lei n.º 83/2011), preserves private damages claims 'fundada no n.º 4 do artigo 40.º da Lei n.º 11/87, de 7 de Abril'. Lei n.º 19/2014, artigo 24.º ('Norma revogatória'), expressly repealed Lei n.º 11/87 as a whole with no clause redirecting statutory references to it, and artigo 73.º of Decreto-Lei n.º 236/98 was never updated.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1998-430457",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2011-670030",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-1987-666148",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037"
+ ]
+}

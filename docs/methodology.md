@@ -27,6 +27,9 @@ The grammar reads:
   artigo 65.º e c) do n.º 1 do artigo 67.º`, the second citation starts at `c)`. In
   `subalíneas ii) da alínea a) e v) e vi) da alínea c)`, both `v)` and `vi)` belong to
   `c)`. A new group needs a comma, `e` or `ou` and an explicit parent of its own.
+- An alínea does not contain alíneas. In `alínea i) da alínea a) do artigo 54.º` and
+  `alíneas i) das alíneas a) e b)`, the first label, when it is a roman numeral, is read as
+  a subalínea of the second (Portaria n.º 196/98, art. 55.º).
 
 It records the exact words and their offsets in the article, and what the text leaves
 unsaid. It never looks at the corpus.
@@ -299,8 +302,8 @@ marked 12 uncertain and rejected none. The cross-check found the citing words fo
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,230 of the 2,627 on the board. Nobody has read that evidence, except for six
-samples, 600 candidates in all, whose readings are in `datasets/reviews/contributed/`
+were found: 2,224 of the 2,621 on the board. Nobody has read that evidence, except for seven
+samples, 650 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 
 Two patterns were removed during the review because reading them showed they were not

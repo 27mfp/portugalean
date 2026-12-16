@@ -1,0 +1,17 @@
+{
+ "finding": "F-781ca6572b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Redirected by the repealing act. Decreto-Lei n.º 84/2022, artigo 9.º (wording of Decreto-Lei n.º 23/2023, artigo 4.º), requires monthly reporting 'Para efeitos de monitorização do cumprimento das obrigações previstas no artigo anterior' (artigo 8.º). Decreto-Lei n.º 85/2025, artigo 3.º, n.º 1, repealed 'os artigos 5.º e 8.º do Decreto-Lei n.º 84/2022' (producing effects six months after its 24 June 2025 publication under artigo 4.º), but artigo 3.º, n.º 2, expressly redirects references: 'As remissões feitas para os artigos revogados no número anterior têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.os 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001, na sua redação atual, aplicáveis na ordem jurídica nacional por efeito do presente diploma.' (Decreto-Lei n.º 219-A/2026, artigos 65.º, alínea c), and 68.º, later repealed Decreto-Lei n.º 84/2022 as a whole after the 2026-12-10 snapshot.)",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

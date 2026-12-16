@@ -1,0 +1,16 @@
+{
+ "finding": "F-456dbe5494",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent legislative authorization law that expired sixteen years before the target's repeal. Lei n.º 61/93 authorized the Government to revise the RJIFNA, citing '488.º e 489.º do Código de Processo Penal' in artigo 5.º, alínea c). Its artigo 12.º ('Duração da autorização legislativa') expressly fixed a 90-day duration ('tem a duração de 90 dias contados a partir da sua entrada em vigor'), expiring in 1993 — long before Lei n.º 115/2009, artigo 8.º, n.º 2, alínea a), repealed artigo 488.º of the Código de Processo Penal.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-1993-324486",
+  "https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690"
+ ]
+}

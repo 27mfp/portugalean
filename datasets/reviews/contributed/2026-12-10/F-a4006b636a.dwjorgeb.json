@@ -1,0 +1,17 @@
+{
+ "finding": "F-a4006b636a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 180/2009, artigo 20.º, n.º 2, as published, allows public authorities to restrict public access through the services 'referidos nas alíneas b) a e) do n.º 1 do artigo 15.º'. In artigo 15.º as published, n.º 1 is a single sentence with no alíneas; the list of services in alíneas a) to e) is in n.º 2. Neither Decreto-Lei n.º 84/2015 nor Decreto-Lei n.º 29/2017 amended artigo 15.º or artigo 20.º (matching sibling readings F-af41349a7b, F-10ac6c630b and F-3620b9b0d1 on artigo 18.º).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+ ]
+}

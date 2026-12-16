@@ -1,0 +1,17 @@
+{
+ "finding": "F-b19dddae75",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program resolved 'artigo 9.º' to the portaria's own artigo 9.º instead of Decreto-Lei n.º 220/2006 (matching sibling reading F-24444bd91b). Portaria n.º 8-B/2007, artigo 1.º, n.º 2, as published, expressly provides: 'As referências aos artigos constantes da presente portaria respeitam ao Decreto-Lei n.º 220/2006, de 3 de Novembro.' Artigo 19.º, n.º 1 ('As situações a que se refere o n.º 6 do artigo 9.º são comprovadas com declaração do empregador em que este comprova que o trabalhador requereu a renovação do contrato e que esta não lhe foi concedida'), therefore refers to Decreto-Lei n.º 220/2006, artigo 9.º, n.º 6, which exists and governs precisely those contract-renewal situations (and was not repealed by Decreto-Lei n.º 166/2026).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/8-b-2007-236922",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556"
+ ]
+}

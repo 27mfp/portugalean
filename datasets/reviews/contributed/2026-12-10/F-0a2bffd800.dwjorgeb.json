@@ -1,0 +1,16 @@
+{
+ "finding": "F-0a2bffd800",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent legislative authorization in an annual State Budget law. Lei n.º 2/2020 (Orçamento do Estado para 2020), artigo 187.º, n.º 2, alínea a), set the scope of the 2020 authorization to restrict residence-by-investment rules referring to 'subalíneas iii) e iv) da alínea d) do n.º 1 do artigo 3.º da Lei n.º 23/2007, de 4 de julho'. Under artigo 187.º, n.º 4 ('tem a duração do ano económico a que respeita a presente lei'), the authorization expired at the end of 2020, years before Lei n.º 56/2023 repealed those subalíneas.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

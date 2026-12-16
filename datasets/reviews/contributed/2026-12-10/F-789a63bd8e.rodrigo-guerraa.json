@@ -1,0 +1,9 @@
+{
+ "finding": "F-789a63bd8e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento aprovado pelo Decreto-Lei n.º 139/2002, artigo 12.º, n.º 3, as published: 'O disposto no número anterior pode não ser exigível quando, por parecer da Comissão de Explosivos, ...'. N.º 2 (the 60 m minimum distance) was repealed by Decreto-Lei n.º 87/2005, artigo 11.º, alínea b), which names 'o n.º 2 do artigo 12.º do Regulamento' and has no transitional rule for it. The same decree-law left n.º 3 as it was and even charges a fee for 'o parecer previsto no n.º 3 do artigo 12.º' (artigo 9.º, n.º 2, alínea a)), so n.º 3 still exists and now exempts from a rule that is gone. A stale reference.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2002-158636", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2005-692396"]
+}

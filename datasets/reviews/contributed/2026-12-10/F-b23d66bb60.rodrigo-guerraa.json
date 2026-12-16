@@ -1,0 +1,9 @@
+{
+ "finding": "F-b23d66bb60",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código dos Regimes Contributivos, artigo 58.º, n.º 1, as published with Lei n.º 110/2009: 'Sem prejuízo do disposto no n.º 3 e no artigo 101.º, ...'. N.º 3 (the more favourable rate is cumulable with the reduction of artigo 55.º, n.º 1) was repealed, together with artigo 55.º, by Lei n.º 93/2019, artigo 10.º, alínea b). That law did not touch n.º 1, and its rules on application in time (artigo 11.º) concern the Código do Trabalho only; artigo 13.º, n.º 3, is about the new artigo 55.º-A. The exception in n.º 1 now points at a repealed número.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249", "https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106"]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-ee498b1557",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Registo Comercial (Decreto-Lei n.º 403/86), artigo 78.º-J, n.º 1, added by Decreto-Lei n.º 76-A/2006, artigo 6.º, requires adopting the security measures 'referidas no n.º 1 do artigo 15.º da Lei n.º 67/98, de 26 de Outubro'. Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 as a whole with no clause redirecting statutory references, and Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references to Lei n.º 67/98 only for criminal-enforcement processing, which the commercial register is not.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

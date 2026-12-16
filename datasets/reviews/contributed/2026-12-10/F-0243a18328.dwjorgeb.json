@@ -1,0 +1,15 @@
+{
+ "finding": "F-0243a18328",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 191/98, Anexo n.º 1 (Regulamento dos Meios de Salvação), artigo 133.º, n.º 2, alínea a), as published, specifies 'O equipamento indicado nas alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º'. In artigo 114.º as published, n.º 2 is a single sentence on 'Pack A' marking with no alíneas; the equipment list with alíneas a) to z') is n.º 1 (matching sibling reading F-b43872196a on the same provision).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046"
+ ]
+}

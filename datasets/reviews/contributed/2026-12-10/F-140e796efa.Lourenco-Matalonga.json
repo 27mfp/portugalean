@@ -1,0 +1,16 @@
+{
+ "finding": "F-140e796efa",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 83/2021, artigo 5.º, as published had two números: n.º 1 with alíneas a) to e), and n.º 2 requiring, for veterinary wholesale, the elements of 'artigo 2.º e alíneas a) e d) do número anterior'. Portaria n.º 14/2022, artigo 2.º, inserted a new n.º 2 (wholesale of the plant or active substances, a número without alíneas) and moved the old one down as '3 - (Anterior n.º2.)' without changing its words. The 'número anterior' of n.º 3 is now the new n.º 2, which has no alíneas a) or d); the elements meant are those of n.º 1.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2021-161433504",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2022-177160275"
+ ]
+}

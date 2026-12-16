@@ -1,0 +1,16 @@
+{
+ "finding": "F-a434856fd0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 207-A/2008, Regulamento, artigo 18.º, n.º 2, ties the DTT coverage obligations to 'artigo 32.º, n.º 1, alínea b), da Lei n.º 5/2004'. Lei n.º 16/2022, artigo 11.º, alínea a), repeals Lei n.º 5/2004 as a whole, but artigo 8.º of the same act provides that 'Todas as remissões para a Lei n.º 5/2004, de 10 de fevereiro, consideram-se feitas para as correspondentes disposições da Lei das Comunicações Eletrónicas'. The repealing act therefore redirects this reference, so it is not a broken citation. The citing regulation also governs a single 2008 tender.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2008-161119",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+ ]
+}

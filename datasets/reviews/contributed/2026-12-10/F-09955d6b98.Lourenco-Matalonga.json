@@ -1,0 +1,16 @@
+{
+ "finding": "F-09955d6b98",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Lei n.º 22/2012, artigo 19.º ('Arredondamentos'), says the result of applying the percentages of 'n.º 1 do artigo 6.º e n.º 1 do artigo 7.º' is rounded by the general rules. Lei n.º 39/2021, artigo 29.º, alínea a), repeals 'os artigos 4.º a 10.º da Lei n.º 22/2012' by name, does not touch artigo 19.º and has no clause on references. The structural fact holds. But those percentages fixed how many freguesias each municipality had to merge in the one reorganisation of 2012-2013, carried out by Lei n.º 11-A/2013, so artigo 19.º may be read as a rule that did its work once rather than as a live rule left without its object. Two readers differed (rejected as spent, confirmed); the text allows both readings.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2012-177812",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198"
+ ]
+}

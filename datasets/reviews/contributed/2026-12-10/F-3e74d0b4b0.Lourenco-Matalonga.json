@@ -1,0 +1,15 @@
+{
+ "finding": "F-3e74d0b4b0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent legislative authorization in an annual budget law. Lei n.º 107-B/2003 (Orçamento do Estado para 2004), artigo 32.º, n.º 1, alínea b), item 8), speaks of income 'referidos no n.º 5 da alínea anterior'. Alínea a) is one line with no items; the list 1) to 10) is inside alínea b) itself, and item 5) of that list is plainly what is meant. The words slip, but the provision only gave the sense of an authorization to transpose Directive 2003/48/EC, which lapsed with the 2004 budget year; it did its work once. An earlier reading of the same article (F-fa0ff120cb) was rejected on the same ground. Of two readers here, one rejected and the other held it uncertain.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556"
+ ]
+}

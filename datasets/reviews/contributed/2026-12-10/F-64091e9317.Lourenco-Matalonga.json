@@ -1,0 +1,17 @@
+{
+ "finding": "F-64091e9317",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program misread the anaphora. Decreto-Lei n.º 64/2007, artigo 41.º, n.º 5 (wording given by Decreto-Lei n.º 33/2014), exempts 'a tramitação dos procedimentos regidos pelo RJUE, que fazem uso do sistema informático previsto no artigo 8.º-A do mesmo regime'. 'Mesmo regime' is the RJUE (Decreto-Lei n.º 555/99), not Decreto-Lei n.º 92/2010. RJUE artigo 8.º-A exists: Lei n.º 60/2007 added it ('Sistema informático') and Decreto-Lei n.º 136/2014 rewrote it ('Tramitação do procedimento através de sistema eletrónico').",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680"
+ ]
+}

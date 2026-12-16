@@ -1,0 +1,16 @@
+{
+ "finding": "F-652ebe317d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 105/2017, regulation of the SI2E, artigo 8.º, n.º 3, as published refers to beneficiaries accused in criminal proceedings 'pelos factos referidos na alínea anterior'. N.º 3 is not inside an alínea and the passage before it is n.º 2 (a número without alíneas, on convictions involving FEEI funds), so 'alínea anterior' names nothing; the facts meant are those of n.º 2. Portaria n.º 178/2018, artigo 2.º, amended only alínea i) of n.º 1 of artigo 8.º and printed n.º 3 as '3 - [...]', and DRE's current consolidated text still carries the same words. No act read corrects it.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/105-2017-106579662",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2018-115552977"
+ ]
+}

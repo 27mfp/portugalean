@@ -1,0 +1,16 @@
+{
+ "finding": "F-ddd449bd94",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 23/2010, artigo 2.º-A, alínea i), added by Decreto-Lei n.º 68-A/2015, artigo 27.º (as published), defines the 'Comercializador de último recurso (CUR)' as 'a entidade referida no n.º 1 do artigo 73.º do Decreto-Lei n.º 29/2006'. Decreto-Lei n.º 15/2022, artigo 305.º, alínea b), repeals Decreto-Lei n.º 29/2006 as a whole. It has no clause redirecting references to it: artigo 306.º keeps only the regulations of the repealed decree-laws in force. Its artigo 2.º, n.º 2, alínea a) leaves cogeneration under Decreto-Lei n.º 23/2010, so the citing definition is still in force and points to a repealed provision. The CUR activity is now governed by Decreto-Lei n.º 15/2022.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

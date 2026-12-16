@@ -1,0 +1,15 @@
+{
+ "finding": "F-6276cefe5e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 86-A/2010, Regulamento em anexo, artigo 121.º ('Definições'), is one sentence followed by alíneas a) to l), with no números. Its alínea b) as published defines 'Espelho retrovisor interior' as 'um dispositivo definido no número anterior', while alínea c) correctly says 'um dispositivo definido na alínea a)'. There is no número before alínea b); the definition meant is alínea a). DRE records no amendment of artigo 121.º, so the slip stands in the official text.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

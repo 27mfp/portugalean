@@ -1,0 +1,16 @@
+{
+ "finding": "F-eb2b238bc4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 52/2008, artigo 178.º, is a transitional rule of the 2008 law on the organisation of the courts: until the portaria of artigo 96.º, n.º 3, is approved, the court administrator may be appointed without the requirement of artigo 95.º. Lei n.º 62/2013, artigo 187.º, alínea a), repeals 'os artigos 1.º a 159.º da Lei n.º 52/2008', artigos 95.º and 96.º included, and sets its own regime for the administrador judiciário. The condition of artigo 178.º (a portaria under the repealed artigo 96.º) can no longer happen and the appointments it concerned no longer exist: it is a spent transitional provision of a regime replaced as a whole, not a live rule. Of two readers, one rejected and the other held it uncertain.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514"
+ ]
+}

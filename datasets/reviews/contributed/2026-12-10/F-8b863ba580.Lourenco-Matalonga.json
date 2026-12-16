@@ -1,0 +1,16 @@
+{
+ "finding": "F-8b863ba580",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 12/2022 (Orçamento do Estado para 2022), artigo 228.º, n.º 4, as published, lets rents of contracts not transitioned to the NRAU be updated during the 2022 suspension period 'para efeitos do n.º 4 do artigo 35.º da Lei n.º 6/2006'. That número existed in 2022 and was repealed only later by Lei n.º 56/2023, artigo 36.º (new wording printing '4 - (Revogado.)') and its norma revogatória ('os n.os 3 a 6 do artigo 35.º ... do NRAU'). The citing provision belongs to a one-year budget act and governs a suspension tied to 2022, so it cited the law of its time correctly; this is the 'budget act citing the law of its time' false alarm, not a defect of the law.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-3ec2cac0d7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An act made for one occasion citing the law of its time. Decreto-Lei n.º 182/91 approved the 1991 reprivatization of Banco Fonsecas & Burnay. Its artigo 1.º, n.º 2, describes the second phase, a sale reserved for workers, small subscribers and emigrants, 'conforme previsto no artigo 10.º da Lei n.º 11/90', which was in force then. Lei n.º 50/2011 repealed that artigo 10.º twenty years later, long after the operation was done, so the reference no longer governs anything.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-1991-283918",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-1990-332183",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2011-671005"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-7105cf213c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 18/2004/A, artigo 7.º, refers to the observations and checks in 'n.º 1 do artigo 4.º do Decreto-Lei n.º 554/99'. Decreto-Lei n.º 144/2012, artigo 17.º, repeals Decreto-Lei n.º 554/99 (artigo 15.º, n.º 2 only keeps regulations made under it) and has no clause redirecting references to it. Decreto Legislativo Regional n.º 13/2025/A amended artigos 9.º and 14.º and annexes I and II of the regional act, but not artigo 7.º and contains no redirect either, so artigo 7.º still cites the repealed provision.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-653dd80be6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 274/2022, Regulamento de Uniformes da AT in its annex, artigo 2.º, n.º 3, lists pieces 'previstas na alínea i) do n.º 1 do artigo 7.º e nas alíneas b), e), f), e h) do n.º 1 do artigo 8.º do presente Regulamento'. Artigo 8.º ('Outras peças e equipamentos de proteção e segurança') as published has no números: it is one sentence followed by alíneas a) to i). Portaria n.º 351/2024/1, artigo 2.º, reworded artigo 8.º and kept that structure (an unnumbered '[...]' opening and alíneas), and did not touch artigo 2.º of the Regulamento. The alíneas meant are plain, but the número cited has never existed.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/274-2022-203338119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/351-2024-901014290"
+ ]
+}

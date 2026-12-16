@@ -1,0 +1,18 @@
+{
+ "finding": "F-1b7271f7b7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Publicidade (Decreto-Lei n.º 330/90), artigo 40.º, gives the media regulator supervision of 'o disposto no artigo 24.º na actividade de televisão e, bem assim, nos artigos 25.º e 25.º-A'. This wording was enacted as n.º 2 by Lei n.º 32/2003, artigo 91.º, and renumbered without textual change to n.º 3 by Decreto-Lei n.º 66/2015 ('[Anterior n.º 2]') and to n.º 4 by Lei n.º 30/2019 ('(Anterior n.º 3.)'). Lei n.º 8/2011, artigo 8.º, alínea b), repealed 'os n.os 1 a 4 do artigo 24.º e os artigos 25.º e 25.º-A do Código da Publicidade', moving TV advertising rules into the Lei da Televisão, and it has no clause redirecting references. The renumbering acts carried the reference forward after the repeal, so the citation now points at repealed articles.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2003-656087",
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2019-122151046"
+ ]
+}

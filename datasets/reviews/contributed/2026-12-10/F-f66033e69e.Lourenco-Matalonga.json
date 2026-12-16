@@ -1,0 +1,16 @@
+{
+ "finding": "F-f66033e69e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Regulamentar n.º 41/90, artigo 17.º, n.º 1, puts on the ADSE budget the costs of the junta médica, including those arising from 'o artigo 7.º' (medical boards for accidents in service). Decreto-Lei n.º 503/99, artigo 57.º, n.º 1, alínea e), repeals 'O artigo 7.º do Decreto Regulamentar n.º 41/90' by name. But its artigo 56.º applies the new regime only to accidents after its entry into force (n.º 1), and n.º 3 says services 'continuam a suportar os encargos da sua responsabilidade, nos termos da legislação anterior' for accidents and situations not covered by n.º 1. The repealing act thus keeps the old rules on costs for earlier accidents, so the reference may still do its job for those. One of two readers confirmed it; artigo 56.º, n.º 3, decides for uncertain.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-1990-564850",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-96c1ad8257",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Regulamento of the PROF de Centro Litoral (Anexo A to Portaria n.º 56/2019), artigo 13.º, n.º 1, refers to the areas 'a que se refere o artigo 6.º do Decreto-Lei n.º 124/2006 ... na sua redação atual'. Decreto-Lei n.º 82/2021, artigo 80.º, alínea c), repeals Decreto-Lei n.º 124/2006. The citing Regulamento, however, has its own clause, artigo 48.º ('Remissões'): when the legal norms it cites are changed, 'as remissões expressas que para elas forem feitas consideram-se automaticamente remetidas para a nova legislação que resultar daquelas alterações'. Decreto-Lei n.º 82/2021, artigo 79.º, n.º 8, also reads references to 'zonas críticas', the subject of the cited artigo 6.º, as made to its own APPS. The reference is redirected, not dangling. One of two readers held it uncertain, on artigo 79.º, n.º 8, alone.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/56-2019-119386289",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491"
+ ]
+}

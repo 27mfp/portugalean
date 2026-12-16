@@ -1,0 +1,15 @@
+{
+ "finding": "F-c84623ef6d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 83/2001, Regulamento da Medida n.º 9 do Programa AGRO, artigo 10.º ('Beneficiários'), is a single paragraph that speaks of 'a rede de centros referida na alínea b) do número anterior'. There is no número before it: the network is in alínea b) of artigo 9.º, the article before, so 'número anterior' is a slip for 'artigo anterior', and no act amends it. The slip is real, but the regulation applies a measure of the Programa AGRO, of the 2000-2006 programming period, which is long closed. Rejected as a spent regulation, as the project did for the same kind of slip in another regulation of that period (F-164cc9a49d); of two readers, one held it uncertain and the other confirmed.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2001-319912"
+ ]
+}

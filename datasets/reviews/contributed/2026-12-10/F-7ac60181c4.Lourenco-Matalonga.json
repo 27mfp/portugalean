@@ -1,0 +1,16 @@
+{
+ "finding": "F-7ac60181c4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 278/2013, artigo 3.º, alínea a), as published, lets the notary assess at the pre-filing interview whether a lawyer is mandatory 'nos termos previstos no n.º 1 do artigo 13.º da Lei n.º 23/2013'. Lei n.º 117/2019, artigo 10.º, revokes the regime of Lei n.º 23/2013 as a whole 'sem prejuízo do disposto no artigo seguinte'. Artigo 11.º, n.º 2, of the same law keeps that regime applicable to inventories pending at notaries on 1 January 2020 that stay there. Its annexed new regime (artigo 2.º, n.º 2) still applies Portaria n.º 278/2013 to the new notarial inventory. The reference is dead for new proceedings but the old artigo 13.º stays applicable to pending ones.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2013-499512",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589"
+ ]
+}

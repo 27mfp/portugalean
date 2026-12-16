@@ -1,0 +1,17 @@
+{
+ "finding": "F-6a2470fd96",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 265/93 (Estatuto dos Militares da GNR), artigo 74.º, n.º 2, makes 'o militar dispensado nos termos do número anterior' indemnify the State; n.º 1 was the dispensa at the soldier's request. Decreto-Lei n.º 297/2009, artigo 303.º, repeals Decreto-Lei n.º 265/93 'com excepção das normas correspondentes aos n.os 2 e 3 do artigo 74.º'. N.º 1 is therefore repealed only by not being among the exceptions, not by name, and n.º 2 is kept on purpose, which suggests it was meant to work with the dispensa of the new Estatuto (artigo 82.º), though no clause says so. Decreto-Lei n.º 30/2017 repeals Decreto-Lei n.º 297/2009 and is silent on the saved números. The structural fact holds, but the repealing act does not name the provision; two readers differed (uncertain, confirmed).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-4454b64369",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program misread the structure. Portaria n.º 334/84 is divided into numbered paragraphs '1.º', '2.º', '3.º' and so on, which are números, not artigos. Its n.º 2.º lists the general promotion conditions in alíneas a) to d), and n.º 3.º, alínea a), refers to 'as alíneas a), b) e c) do número anterior', i.e. n.º 2.º, alíneas a) to c); alínea c) of 3.º likewise refers to 'alínea d) do número anterior'. The cited provisions exist as published.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-1b8eeb26ae",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 81/2009, artigo 8.º, n.º 2, as published, refers to 'as funções atribuídas pelo n.º 1 do artigo 12.º do Decreto-Lei n.º 28/2008' (the USP functions within ACES). Decreto-Lei n.º 52/2022 (Estatuto do SNS), artigo 105.º, alínea c), repeals 'O Decreto-Lei n.º 28/2008, de 22 de setembro, na sua redação atual'. The date is misprinted (the act is of 22 February), but the number identifies it unambiguously. Decreto-Lei n.º 52/2022 contains no clause redirecting references to the repealed act. Its artigo 103.º, n.º 2 keeps only acts still in force, and its artigo 104.º covers only mandates and appointments. The USP functions now sit in Decreto-Lei n.º 52/2022, artigo 38.º, n.º 9, but the citing provision was never updated.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881"
+ ]
+}

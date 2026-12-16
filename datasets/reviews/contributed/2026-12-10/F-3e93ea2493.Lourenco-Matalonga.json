@@ -1,0 +1,17 @@
+{
+ "finding": "F-3e93ea2493",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 178-B/2016, artigo 9.º, has ERSE set the financing and payment procedures of the social tariff 'tendo em consideração o estabelecido nos artigos 3.º e 4.º do Decreto-Lei n.º 138-A/2010'. Decreto-Lei n.º 15/2022, artigo 305.º, alínea h), repeals Decreto-Lei n.º 138-A/2010 as a whole and regulates the social tariff itself. Its artigo 306.º keeps 'a regulamentação vigente e relativa aos decretos-leis revogados' in force in all that does not contradict the new decree-law, until it is updated. The portaria is therefore kept alive on purpose, but no clause says its references to the repealed decree-law are read as made to the new one. Two readers differed (uncertain, confirmed); whether the reference still works under artigo 306.º allows both readings.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880"
+ ]
+}

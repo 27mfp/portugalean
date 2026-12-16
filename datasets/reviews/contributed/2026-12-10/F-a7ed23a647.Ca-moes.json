@@ -1,0 +1,16 @@
+{
+ "finding": "F-a7ed23a647",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 40.º, n.º 11, alínea a), do Decreto-Lei n.º 310/82 trata dos médicos já integrados nos quadros à entrada em vigor do diploma. Conta dessa data os três meses previstos no artigo 33.º, n.º 2. Esse prazo de transição terminou muito antes da revogação do artigo 33.º pelo artigo 33.º, alínea a), do Decreto-Lei n.º 128/92.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258"
+ ]
+}

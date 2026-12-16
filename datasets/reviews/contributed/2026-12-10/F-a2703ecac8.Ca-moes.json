@@ -1,0 +1,21 @@
+{
+ "finding": "F-a2703ecac8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 3, da Portaria n.º 54/2021 usa o horário de trabalho das USF definido no artigo 23.º do Decreto-Lei n.º 298/2007. O incentivo foi prorrogado até junho de 2023 (Portaria n.º 22/2023, artigo 3.º). A Portaria n.º 189/2023, artigo 3.º, prorrogou só o outro regime. A revogação pelo Decreto-Lei n.º 103/2023, artigos 23.º, alínea a), e 24.º, é posterior.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/54-2021-159174082",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2007-640665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2017-107541409",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/264-2021-174824636",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2023-205822994",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/189-2023-215097643",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279"
+ ]
+}

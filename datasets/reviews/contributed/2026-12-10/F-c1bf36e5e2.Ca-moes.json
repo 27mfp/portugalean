@@ -1,0 +1,16 @@
+{
+ "finding": "F-c1bf36e5e2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 99.º, alínea a), da Lei n.º 58/2005 fixou um prazo de seis meses após a entrada em vigor da lei (artigo 107.º). Nesse período, o artigo 9.º, n.º 6, alínea i), atribuía à ARH a identificação das zonas de captação. O artigo 3.º do Decreto-Lei n.º 130/2012 revogou o artigo 9.º anos depois de terminado o prazo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-a69abcf9b7",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 109.º, n.º 4, do RJUE remetia expressamente para o artigo 108.º no Decreto-Lei n.º 555/99. A republicação pela Lei n.º 60/2007 diz «artigo anterior». Na republicação pelo Decreto-Lei n.º 108/2026, o artigo imediatamente anterior é o 108.º-C, revogado pelo artigo 3.º do Decreto-Lei n.º 43/2024. O programa aponta para o 108.º-A, também revogado. A redação inicial permite outra leitura quanto às despesas de realojamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2024-870515825"
+ ]
+}

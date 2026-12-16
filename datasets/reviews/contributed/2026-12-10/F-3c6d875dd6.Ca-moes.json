@@ -1,0 +1,15 @@
+{
+ "finding": "F-3c6d875dd6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º do Decreto-Lei n.º 97/2026 introduz no artigo 101.º, n.º 1, alínea f), do Código do IRS a referência ao artigo 45.º-C, n.º 1, do Estatuto dos Benefícios Fiscais. O artigo 9.º adita o artigo citado e o artigo 18.º, n.º 2, determina a mesma data de produção de efeitos para ambas as normas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227"
+ ]
+}

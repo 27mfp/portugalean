@@ -1,0 +1,15 @@
+{
+ "finding": "F-e160fc98e7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º da Lei n.º 26/2026 dá nova redação ao artigo 45.º, n.º 3, do Regime do Imposto Mínimo Global. A notificação aí referida está prevista no n.º 5 do artigo 6.º-F do Decreto-Lei n.º 61/2013, aditado pelo artigo 11.º da mesma lei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702"
+ ]
+}

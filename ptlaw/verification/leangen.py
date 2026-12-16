@@ -310,7 +310,7 @@ def generate(*, log=print) -> dict:
     for stale in data_dir.glob("*.lean"):
         stale.unlink()
 
-    manifest = {"toolchain": (paths.ROOT / "lean-toolchain").read_text().strip(), "instruments": {}, "findings": {}, "not_encoded": not_encoded, "provisions_not_encoded": skipped, "provisions_not_encodable": unencodable}
+    manifest = {"toolchain": (paths.ROOT / "lean-toolchain").read_text(encoding="utf-8").strip(), "instruments": {}, "findings": {}, "not_encoded": not_encoded, "provisions_not_encoded": skipped, "provisions_not_encodable": unencodable}
     audit: list[str] = []
     modules: dict[str, str] = {}  # compared without case: the file system may not tell `Ab` from `AB`
     for inst in instruments:

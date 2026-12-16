@@ -50,13 +50,13 @@ def main() -> int:
             failures.append(f"{path.relative_to(ROOT)}: forbidden `{match.group(1)}`")
     print(f"source guard: {len(files)} file(s), {len(failures)} violation(s)")
 
-    build = subprocess.run(["lake", "build"], cwd=ROOT, capture_output=True, text=True)
+    build = subprocess.run(["lake", "build"], cwd=ROOT, capture_output=True, encoding="utf-8")
     print(f"lake build: exit {build.returncode}")
     if build.returncode != 0:
         print(build.stdout[-4000:], build.stderr[-4000:])
         return 1
 
-    audit = subprocess.run(["lake", "env", "lean", "verification/PtLaw/Audit.lean"], cwd=ROOT, capture_output=True, text=True)
+    audit = subprocess.run(["lake", "env", "lean", "verification/PtLaw/Audit.lean"], cwd=ROOT, capture_output=True, encoding="utf-8")
     if audit.returncode != 0:
         print(audit.stdout[-4000:], audit.stderr[-4000:])
         return 1
@@ -73,7 +73,7 @@ def main() -> int:
             theorems += 1
         elif line.strip():
             failures.append(f"unexpected audit output: {line[:200]}")
-    expected = sum(1 for line in (ROOT / "verification/PtLaw/Audit.lean").read_text().splitlines() if line.startswith("#print axioms"))
+    expected = sum(1 for line in (ROOT / "verification/PtLaw/Audit.lean").read_text(encoding="utf-8").splitlines() if line.startswith("#print axioms"))
     if theorems != expected:
         failures.append(f"audit covered {theorems} theorems, expected {expected}")
     print(f"axiom audit: {theorems} theorem(s); axioms used: {sorted(used)}")
@@ -84,7 +84,7 @@ def main() -> int:
     record = {
         "ok": not failures, "theorems_audited": theorems, "axioms": sorted(used), "failures": failures,
         "manifest_sha256": hashlib.sha256(manifest.read_bytes()).hexdigest() if manifest.exists() else None,
-        "lean": subprocess.run(["lake", "env", "lean", "--version"], cwd=ROOT, capture_output=True, text=True).stdout.strip(),
+        "lean": subprocess.run(["lake", "env", "lean", "--version"], cwd=ROOT, capture_output=True, encoding="utf-8").stdout.strip(),
     }
     build_dir = Path(os.environ.get("PTLAW_BUILD_DIR", ROOT / "build"))
     build_dir.mkdir(parents=True, exist_ok=True)

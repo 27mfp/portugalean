@@ -173,7 +173,7 @@ class PortalGraph(unittest.TestCase):
           edges: hood.data.edges,
         }}));
         """
-        out = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        out = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         self.assertTrue(out["same"])
         self.assertTrue(out["inside"])
         self.assertEqual(out["focus"], out["middle"])
@@ -227,7 +227,7 @@ class PortalGraph(unittest.TestCase):
           inside: L.nodes.every((n) => n.x >= 0 && n.x <= L.width && n.y >= 0 && n.y <= L.height),
         }}));
         """
-        out = json.loads(subprocess.run(["node", "--input-type=module", "-e", script], capture_output=True, text=True, check=True).stdout)
+        out = json.loads(subprocess.run(["node", "--input-type=module"], input=script, capture_output=True, encoding="utf-8", check=True).stdout)
         self.assertEqual(out["overlaps"], 0)
         self.assertLess(out["labelled"], out["total"])
         self.assertEqual(out["labelled"] + out["unlabeled"], out["total"])

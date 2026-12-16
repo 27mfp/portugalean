@@ -1,0 +1,17 @@
+{
+ "finding": "F-ed96c72574",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Printed in an annexed republication of another act, since replaced. Lei n.º 19/80 amended by ratification Decreto-Lei n.º 448/79 (Estatuto da Carreira Docente Universitária) and republished the Statute in its annex, where artigo 84.º, n.º 5, cites 'n.º 4 do artigo 87.º' (artigo 87.º had only n.os 1 to 3; the 1980 Rectificação corrected only artigo 74.º). Whether a citation in a republication is a defect is decided in the act republished (Decreto-Lei n.º 448/79), and Decreto-Lei n.º 205/2009 replaced artigo 84.º, repealed artigo 87.º (artigo 20.º, n.º 1) and republished the Statute anew in its annex (artigo 21.º).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325",
+  "https://diariodarepublica.pt/dr/detalhe/rectificacao/1980-425923",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485"
+ ]
+}

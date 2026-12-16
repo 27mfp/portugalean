@@ -1,0 +1,18 @@
+{
+ "finding": "F-4652915a59",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 272/2013, artigo 4.º, n.º 2, as published (and unchanged by Portaria n.º 105/2015, which amended only artigos 6.º, 8.º and 9.º), exempts EEA-accredited entities subject to a regime identical to the one 'previsto no n.º 3 do artigo 12.º da Lei n.º 34/2013, de 16 de maio'. Lei n.º 46/2019, artigo 5.º, expressly repealed 'os artigos 12.º e 13.º' of Lei n.º 34/2013 (its annexed republication prints 'Artigo 12.º (Revogado.)') and moved the prior-registration requirement to a new artigo 4.º-A, with no clause redirecting references from artigo 12.º to artigo 4.º-A.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/272-2013-499241",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/105-2015-66970719",
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202"
+ ]
+}

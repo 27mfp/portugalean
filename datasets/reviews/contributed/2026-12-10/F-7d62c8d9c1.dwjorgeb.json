@@ -1,0 +1,18 @@
+{
+ "finding": "F-7d62c8d9c1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citing decree-law is spent. Decreto-Lei n.º 43/98, artigo 2.º, as published, is an unnumbered paragraph directing ministerial approval of tax forms for 'Regulamento referido no número anterior' (a drafting slip for 'artigo anterior', where artigo 1.º approves the Regulamento). However, artigo 4.º, n.º 1, expressly gave the special contribution a fixed 20-year duration ('A contribuição especial criada nos termos do presente diploma constitui receita do Estado e tem uma duração de 20 anos'), which expired in March 2018. Later amendments (Decreto-Lei n.º 472/99, artigo 6.º; Lei n.º 64-B/2011, artigo 167.º; Lei n.º 66-B/2012, artigo 235.º) touched only the annexed Regulamento and never extended artigo 4.º (matching precedent F-164cc9a49d).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1998-218486",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448"
+ ]
+}

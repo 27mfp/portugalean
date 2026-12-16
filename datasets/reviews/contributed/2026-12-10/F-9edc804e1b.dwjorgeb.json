@@ -1,0 +1,17 @@
+{
+ "finding": "F-9edc804e1b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An act made for one academic year. Portaria n.º 195/2012, artigo 1.º, approves the Regulamento do Concurso Nacional de Acesso e Ingresso no Ensino Superior Público exclusively 'para a matrícula e inscrição no ano letivo de 2012-2013', whose artigo 52.º cited 'n.os 4 do artigo 18.º do Decreto-Lei n.º 64/2006' as in force for that cycle. Decreto-Lei n.º 113/2014, artigo 27.º, alínea b), repealed artigo 18.º of Decreto-Lei n.º 64/2006 after the 2012-2013 admission cycle had ended.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/195-2012-178850",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010"
+ ]
+}

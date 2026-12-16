@@ -1,0 +1,19 @@
+{
+ "finding": "F-9375b384e4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent temporary wildfire-relief measure, whose target's repeal also saved pending applications. Portaria n.º 347-A/2017 (October 2017 fires), artigo 21.º, n.º 1, alínea b), adapted the internship grant in 'n.os 1 e 2 do artigo 15.º da Portaria n.º 131/2017'. Artigo 19.º, n.º 2, limited Secção IV of Capítulo II to three years, and artigo 55.º, n.º 3 — amended by Portaria n.º 178/2019, artigo 3.º, and Portaria n.º 383/2019, artigo 3.º — limited Secção IV to applications submitted up to 'o final de julho de 2020', closing the application window before Portaria n.º 206/2020 (artigos 25.º and 27.º) repealed Portaria n.º 131/2017 on 28 August 2020, while artigo 26.º, n.º 1, kept Portaria n.º 131/2017 governing pending applications until completion.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/347-a-2017-114200691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2019-122529723",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/383-2019-125633668",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624"
+ ]
+}

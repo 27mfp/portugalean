@@ -1,0 +1,16 @@
+{
+ "finding": "F-db7853891c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Ação Social dos Açores, approved in annex to Decreto Legislativo Regional n.º 16/2012/A, artigo 45.º ('Contratos de cooperação'), as published, is a single unnumbered paragraph beginning 'Para efeitos do número anterior, a Região Autónoma dos Açores...'. The article has no números; the intended target is artigo 44.º ('Objetivo'), so 'número anterior' is a slip for 'artigo anterior'. The only amendment recorded by DRE, Decreto Legislativo Regional n.º 21/2013/A, does not alter artigo 45.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-554387",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2013-503827"
+ ]
+}

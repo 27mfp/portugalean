@@ -1,0 +1,16 @@
+{
+ "finding": "F-e72ef8443b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 307/2023, artigo 2.º, n.º 3, as published, provides 'Com exceção do disposto no artigo 4.º, as taxas cobradas ao abrigo da presente portaria revertem integralmente para o orçamento das entidades que procedem à respetiva cobrança'. Decreto-Lei n.º 126/2025, artigo 6.º, alínea c), expressly repealed 'O artigo 4.º da Portaria n.º 307/2023, de 13 de outubro' (effective 2025-12-05), while its artigo 4.º ordered only a one-off transfer within 30 days for amounts calculated up to 31 July 2025. Artigo 2.º, n.º 3, was left unchanged and still carves out the repealed artigo 4.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/307-2023-222779383",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2025-962603402"
+ ]
+}

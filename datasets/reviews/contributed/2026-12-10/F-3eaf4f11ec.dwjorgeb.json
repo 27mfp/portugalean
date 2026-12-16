@@ -1,0 +1,16 @@
+{
+ "finding": "F-3eaf4f11ec",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the citing provision is itself repealed. Decreto-Lei n.º 34/2011, artigo 14.º, n.º 1 (wording of Decreto-Lei n.º 25/2013, artigo 3.º), cites 'n.º 5 do artigo 10.º'. Decreto-Lei n.º 153/2014, artigo 47.º, alínea b), repealed the entire Decreto-Lei n.º 34/2011, and its artigo 45.º, n.º 7, kept in force only 'o disposto no n.º 4 do artigo 14.º' (the VAT rule), not n.º 1. DRE's consolidated text wrongly leaves the whole of artigo 14.º marked in force.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974"
+ ]
+}

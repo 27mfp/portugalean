@@ -1,0 +1,17 @@
+{
+ "finding": "F-8fd5b0d962",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 62/2020 (Sistema Nacional de Gás), artigo 131.º, n.º 2, alínea a), as published, refers to 'A atividade prevista no artigo 70.º do Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual' (transitional management of power-purchase agreements, last amended by Decreto-Lei n.º 76/2019). Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 as a whole with no clause redirecting references in other statutes (artigo 306.º keeps only implementing regulations of the repealed decrees in force), and artigo 131.º of Decreto-Lei n.º 62/2020 was not updated.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-3a842b9f7b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Redirected by the repealing act. Decreto-Lei n.º 55/2009, artigo 32.º, n.º 1, alínea b), grants full transport coverage to pupils attending the reference schools and specialised units 'a que se referem as alíneas a) e b) dos n.os 2 e 3 do artigo 4.º do Decreto-Lei n.º 3/2008, de 7 de Janeiro'. Decreto-Lei n.º 54/2018, artigo 40.º, alínea a), repealed Decreto-Lei n.º 3/2008 as a whole, and its artigo 38.º, n.º 1, expressly redirects all references: 'Todas as remissões feitas para o Decreto-Lei n.º 3/2008, de 7 de janeiro, alterado pela Lei n.º 21/2008, de 12 de maio, consideram-se feitas para o presente decreto-lei' (matching sibling reading F-d11c08ada4 on the same phrase).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2009-604644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2008-386871",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-fbb70a6f81",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The transitional rule of the very act that repealed the cited provision. Decreto Legislativo Regional n.º 17/2009/A, artigo 6.º ('Conversão das substituições em cargos não dirigentes'), transitions the workers 'a que se refere o n.º 3 do artigo 7.º do Decreto Legislativo Regional n.º 26/2008/A' to the new temporary-assignment regime, while artigo 22.º, alínea d), of the same Decreto Legislativo Regional n.º 17/2009/A simultaneously repealed 'o n.º 3 do artigo 7.º' of Decreto Legislativo Regional n.º 26/2008/A (whose remaining artigo 7.º was later repealed by Decreto Legislativo Regional n.º 12/2018/A, artigo 4.º).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2008-454496",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928"
+ ]
+}

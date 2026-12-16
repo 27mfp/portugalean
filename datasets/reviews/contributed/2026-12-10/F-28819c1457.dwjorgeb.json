@@ -1,0 +1,16 @@
+{
+ "finding": "F-28819c1457",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Decreto-Lei n.º 5/78 (Estatutos da Academia das Ciências de Lisboa), artigo 37.º, n.º 1, in the wording of Decreto-Lei n.º 18/2022, artigo 2.º, refers to the duties in 'alíneas c), d) e e) e na primeira parte da alínea f) do n.º 1 do artigo 36.º'. In Decreto-Lei n.º 18/2022 as published (both artigo 2.º and the republication in its annex), artigo 36.º was amended and republished with n.º 1 ('1 - São deveres dos sócios eméritos e dos sócios efetivos:', with alíneas a) to h)) and n.º 2, so n.º 1 and its alíneas c), d) and e) exist in the official text; DRE's consolidated text still displays the 1978 unnumbered wording of artigo 36.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2022-177847668"
+ ]
+}

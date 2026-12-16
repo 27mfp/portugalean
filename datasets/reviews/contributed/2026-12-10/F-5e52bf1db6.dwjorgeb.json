@@ -1,0 +1,17 @@
+{
+ "finding": "F-5e52bf1db6",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 97/2015, artigo 1.º, n.º 2, states that the portaria approves the end dates for transitional tariffs in n.º 1 of artigo 4.º of Decreto-Lei n.º 74/2012 (natural gas, artigo 4.º, still live and extended to 2027 by Portaria n.º 121-B/2025/1) and 'no n.º 1 do artigo 4.º do Decreto-Lei n.º 75/2012' (BTN electricity, originally fixed at 31 December 2017 in artigo 5.º). Decreto-Lei n.º 15/2022, artigo 305.º, alínea i), repealed Decreto-Lei n.º 75/2012 as a whole and its artigo 289.º, n.º 1, alínea b), directly set the new BTN deadline (31 December 2025), while artigo 306.º keeps regulations of the repealed decrees in force only 'em tudo o que não contrarie o disposto no presente decreto-lei'. Because Portaria n.º 97/2015 remains live as an instrument with artigo 1.º, n.º 2, unamended, yet its electricity limb was superseded directly by Decreto-Lei n.º 15/2022, artigos 289.º, n.º 1, alínea b), and 306.º, whether the clause still has any live defect is open.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/97-2015-66868374",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/121-b-2025-911850393"
+ ]
+}

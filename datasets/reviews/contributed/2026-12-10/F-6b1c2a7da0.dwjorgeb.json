@@ -1,0 +1,17 @@
+{
+ "finding": "F-6b1c2a7da0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 306/2007, artigo 31.º, n.º 2, alínea p), in the wording of Decreto-Lei n.º 152/2017, artigo 2.º (preserved by Decreto-Lei n.º 9/2021, artigo 82.º), punishes failure to make records available to the public 'nos termos previstos no n.º 4 do artigo 15.º'. While Decreto-Lei n.º 69/2023, artigo 54.º, alínea a), repealed Decreto-Lei n.º 306/2007 as a whole (including artigo 15.º) on 22 August 2023, its artigo 55.º, n.º 2, expressly deferred the repeal until 1 January 2028 'no que respeita ao artigo 14.º-A e às alíneas m), n), o) e p) do n.º 2 do artigo 31.º' (within n.º 2, only alíneas m) and n) sanction artigo 14.º-A, whereas o) and p) sanction artigo 15.º). Unlike the other alíneas of n.º 2 repealed immediately, alínea p) remains formally in force until 2028 while pointing at the repealed n.º 4 of artigo 15.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

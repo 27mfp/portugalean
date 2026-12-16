@@ -1,0 +1,19 @@
+{
+ "finding": "F-8c72473f46",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei das Comunicações Eletrónicas, approved in annex to Lei n.º 16/2022, artigo 178.º, n.º 3, alínea a), as published, makes a very serious offence of non-compliance with ARN decisions in dispute-resolution proceedings 'previstos no n.º 1 do artigo 12.º e no n.º 2 do artigo 130.º'. Artigo 130.º ('Incumprimento dos níveis de desempenho do serviço') is a single unnumbered paragraph with no n.º 2 and does not deal with dispute resolution. Declaração de Retificação n.º 25/2022, Decreto-Lei n.º 114/2024, Decreto-Lei n.º 125/2025 (which revokes only alíneas m) to t) of n.º 3 of artigo 178.º) and Decreto-Lei n.º 5/2026 leave both artigo 130.º and artigo 178.º, n.º 3, alínea a), unchanged.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2026-1006464119"
+ ]
+}

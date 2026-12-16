@@ -1,0 +1,17 @@
+{
+ "finding": "F-76ee9742a6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 109/94, artigo 46.º, n.º 2, as published, reads 'Ocorrendo a integração prevista na alínea anterior, o Governo resgatará, total ou parcialmente, as concessões afectadas pela integração'. Because n.º 2 is a número rather than an alínea, 'alínea anterior' has no antecedent at its level (it means alínea d) of n.º 1, which itself carries the sibling slip F-9cdd572106). Declaração de Rectificação n.º 64/94 rectified only a word in artigo 46.º, alínea a), and Lei n.º 82/2017 amended only artigo 5.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1994-265543",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1994-468804",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2017-108021177"
+ ]
+}

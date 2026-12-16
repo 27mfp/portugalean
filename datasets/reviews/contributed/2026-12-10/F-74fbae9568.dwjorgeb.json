@@ -1,0 +1,16 @@
+{
+ "finding": "F-74fbae9568",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento approved in annex to Decreto-Lei n.º 86-A/2010, artigo 296.º, n.º 2, alínea a), as published, requires a description of the moped model regarding 'às características referidas no n.º 1 do artigo 280.º'. In Decreto-Lei n.º 86-A/2010 as published, artigo 280.º ('Definições') has no numbered paragraphs — only an unnumbered lead-in followed by alíneas a) to d). The only subsequent amendment recorded by DRE, Decreto-Lei n.º 139/2014, does not touch artigo 280.º or artigo 296.º.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090"
+ ]
+}

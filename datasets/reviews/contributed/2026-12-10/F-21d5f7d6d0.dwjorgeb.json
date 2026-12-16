@@ -1,0 +1,17 @@
+{
+ "finding": "F-21d5f7d6d0",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 243/2013, artigo 34.º, as published, sets administrative fees by pointing to 'a portaria a que se refere o n.º 1 do artigo 68.º do Decreto-Lei n.º 172/2006, de 23 de agosto'. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 as a whole with no clause redirecting statutory references to it, and its artigo 275.º, n.º 1, now provides for administrative fees by ministerial portaria. However, artigo 306.º keeps the implementing regulations of the repealed decrees in force 'em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização', so whether Portaria n.º 243/2013, artigo 34.º, still operates to identify the saved fees portaria is open (as in sibling reading F-86c4355e34).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

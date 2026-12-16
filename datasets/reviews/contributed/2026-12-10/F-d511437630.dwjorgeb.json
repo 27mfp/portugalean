@@ -1,0 +1,17 @@
+{
+ "finding": "F-d511437630",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent one-off migration provision. Lei n.º 47/2008, artigo 3.º ('Actualização do recenseamento'), governed the one-time 2008 automatic integration of citizens into the electoral roll (BDRE) upon entry into force of that law (with a 30-day final cutoff in n.º 5), and its n.º 4 referred to the Citizen Card address in 'alínea b) do n.º 1 do artigo 8.º da Lei n.º 7/2007' as it stood in 2008. Lei n.º 61/2021, artigo 5.º, repealed that alínea thirteen years later, long after artigo 3.º had done its work.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2007-518073",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468"
+ ]
+}

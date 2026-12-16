@@ -1,0 +1,16 @@
+{
+ "finding": "F-bfec594103",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 142/73 (Estatuto das Pensões de Sobrevivência), artigo 74.º, n.º 2, as published, provides that 'As taxas mencionadas no n.º 3 do artigo 50.º, n.º 3 do artigo 55.º e n.º 2 do artigo 58.º poderão ser revistas mediante portaria do Ministro das Finanças'. Decreto-Lei n.º 214/83, artigo 6.º, expressly repealed 'os artigos 55.º, 56.º, 57.º e 58.º' of Decreto-Lei n.º 142/73 with no transitional or savings clause, leaving artigo 74.º, n.º 2, pointing at a repealed provision.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1973-236477",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

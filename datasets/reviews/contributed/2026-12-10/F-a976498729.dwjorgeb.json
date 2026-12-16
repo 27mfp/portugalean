@@ -1,0 +1,16 @@
+{
+ "finding": "F-a976498729",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 18/2004/A, artigo 14.º, n.º 2, as published, makes the vehicle driver responsible 'Pelas contra-ordenações previstas nas alíneas a) e b) do número anterior'. Decreto Legislativo Regional n.º 13/2025/A, artigo 4.º, alínea a), expressly repealed 'a alínea a) do n.º 1 do artigo 14.º' of Decreto Legislativo Regional n.º 18/2004/A, and its artigo 2.º and annexed republication print 'a) (Revogada.)' while leaving n.º 2 unchanged and still citing 'alíneas a) e b) do número anterior'. Although alínea b) remains in force, n.º 2 continues to name a repealed alínea.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-3930b5d059",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Redirected by Lei n.º 59/2019. Decreto-Lei n.º 299/99 regulates the Procuradoria-Geral da República database on the provisional suspension of criminal proceedings; its artigo 9.º grants data-subject access without prejudice to 'artigo 11.º, n.º 2, da Lei n.º 67/98'. Although Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 with no redirection clause, Lei n.º 59/2019 (published the same day), artigo 67.º, n.º 3, provides that all references to Lei n.º 67/98 'consideram-se feitas para o regime da presente lei' where they concern data processed by competent authorities for criminal prevention, investigation or prosecution — where artigos 15.º and 16.º govern access and its limitations (matching sibling reading F-30e27b2753).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-1999-426746",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

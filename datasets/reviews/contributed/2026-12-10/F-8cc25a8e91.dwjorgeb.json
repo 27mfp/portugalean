@@ -1,0 +1,16 @@
+{
+ "finding": "F-8cc25a8e91",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 99/2001, artigo 11.º, n.º 2, as published, allocates State property used by the nursing and health-technology schools 'no caso daquelas a que se referem os artigos 2.º e 3.º, a estar afecto aos institutos politécnicos e à universidade respectivos e, no caso daquelas a que se refere o artigo 4.º, às mesmas'. Decreto-Lei n.º 175/2004, artigo 13.º, n.º 2, repealed 'os artigos 2.º, 4.º e 5.º e o n.º 1 do artigo 6.º' of Decreto-Lei n.º 99/2001 and left artigo 11.º untouched. As in sibling reading F-ef18217477 on the same sentence, artigo 11.º, n.º 2, carried out a one-time 2001 property allocation and the 2004 decree reorganized those schools' assets, so whether the sentence has any remaining legal work is open.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2001-344966",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637"
+ ]
+}

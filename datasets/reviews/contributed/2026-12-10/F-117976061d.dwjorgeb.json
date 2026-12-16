@@ -1,0 +1,16 @@
+{
+ "finding": "F-117976061d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 307/2009 (Regime Jurídico da Reabilitação Urbana), artigo 77.º-C, added by Lei n.º 32/2012, artigo 3.º, provides in n.º 4 that 'A contraordenação prevista na alínea c) do n.º 1 é punível com coima de (euro) 500 a (euro) 100 000...'. Decreto-Lei n.º 10/2024, artigo 24.º, alínea g), expressly repealed 'a alínea c) do n.º 1 do artigo 77.º-C do Decreto-Lei n.º 307/2009' (and its artigo 23.º applies the decree-law's changes to pending proceedings), while leaving n.º 4 untouched and pointing solely at the repealed offence.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484"
+ ]
+}

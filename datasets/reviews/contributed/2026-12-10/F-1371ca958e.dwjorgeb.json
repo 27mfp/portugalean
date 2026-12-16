@@ -1,0 +1,16 @@
+{
+ "finding": "F-1371ca958e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent transitional provision. Portaria n.º 138-D/2021, artigo 7.º ('Norma transitória'), n.º 3, provides that the toll discounts in artigo 4.º do not cumulate with the benefits in n.º 2; under n.º 2, those prior benefits were maintained only 'até 31 de dezembro de 2021'. The transitional rule was therefore spent two years before Portaria n.º 418/2023, artigo 4.º, repealed artigos 3.º and 4.º of Portaria n.º 138-D/2021 with effect from 1 January 2024.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/138-d-2021-166153631",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694"
+ ]
+}

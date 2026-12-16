@@ -1,0 +1,20 @@
+{
+ "finding": "F-10ff9269c0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A spent temporary wildfire-relief measure, whose target's repeal also saved pending applications. Portaria n.º 254/2017 (June 2017 fires), artigo 47.º, n.º 2, alínea b), disapplies 'o n.º 1 do artigo 3.º da Portaria n.º 131/2017' for internship contracts under the temporary programme in artigo 31.º. Artigo 31.º, n.º 2, limited those supports to three years (from 1 August 2017 under artigo 51.º, n.º 1), and artigo 51.º, n.º 4 — amended by Portaria n.º 178/2019, artigo 2.º, and Portaria n.º 383/2019, artigo 2.º — limited Secção IV of Capítulo IV to applications submitted up to 'o final de julho de 2020', before Portaria n.º 206/2020 (artigos 25.º and 27.º) repealed Portaria n.º 131/2017 on 28 August 2020 while artigo 26.º, n.º 1, saved pending applications (matching sibling reading F-5cea394d73).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (gemini-4-neon)"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/254-2017-107995244",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-2017-108284889",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2019-122529723",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/383-2019-125633668",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624"
+ ]
+}

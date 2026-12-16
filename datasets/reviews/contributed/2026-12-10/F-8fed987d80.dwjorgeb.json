@@ -1,0 +1,21 @@
+{
+  "finding": "F-8fed987d80",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 26.º do DRR n.º 9/2024/M revogou o DRR n.º 11/2020/M, mas a norma citante também deixou de reger a integração orgânica da DRA. Os artigos 1.º e 9.º, n.º 1, alínea a), e n.º 2, do DRR n.º 29/2024/M substituíram a orgânica do DRR n.º 37/2020/M por etapas. A vertente veterinária passou para a nova direção (DRR n.º 30/2024/M, artigo 9.º); para a sidra, a reestruturação do IVBAM prevista no artigo 18.º, n.º 4, do DRR n.º 13/2025/M concretizou-se pelos artigos 101.º e 131.º do DLR n.º 8/2025/M, com efeitos em 1 de janeiro de 2026.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/37-2020-135056059",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2020-128326625",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2024-848804210",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2024-896297378",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/30-2024-896349666",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2025-935613494",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-993031451"
+  ]
+}

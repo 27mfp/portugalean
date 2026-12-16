@@ -1,0 +1,16 @@
+{
+  "finding": "F-dddaff8b04",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Erro da consolidação do DRE. O artigo 6.º do Decreto-Lei n.º 99/2014 revogou tanto o artigo 6.º dos estatutos da SULDOURO anexos ao Decreto-Lei n.º 89/96 como o n.º 3 do artigo 10.º que para ele remetia. A republicação assinala a revogação do n.º 3; a consolidação mantém o texto antigo.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-1996-424342",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2014-25345601"
+  ]
+}

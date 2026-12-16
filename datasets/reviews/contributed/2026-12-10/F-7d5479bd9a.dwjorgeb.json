@@ -1,0 +1,18 @@
+{
+  "finding": "F-7d5479bd9a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 58.º, n.º 5, do Decreto-Lei n.º 84/2022, na redação do artigo 4.º do Decreto-Lei n.º 23/2023, admite títulos de biocombustível para cumprir as metas do artigo 8.º. O artigo 3.º do Decreto-Lei n.º 85/2025 revogou os artigos 5.º e 8.º mas redirecionou as remissões para o artigo 22.º-A, n.º 1, e o artigo 25.º, n.os 1 e 2, da Diretiva (UE) 2018/2001. O Decreto-Lei n.º 219-A/2026, de 3 de dezembro, só entra em vigor no décimo dia após a publicação (artigo 68.º), depois da data de referência.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515"
+  ]
+}

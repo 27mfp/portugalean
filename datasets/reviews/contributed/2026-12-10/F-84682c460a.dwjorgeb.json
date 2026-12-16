@@ -1,0 +1,17 @@
+{
+  "finding": "F-84682c460a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 14.º, n.º 1, alínea a), do Decreto-Lei n.º 125/97 sanciona a infração ao artigo 10.º, n.º 2, sobre a resolução de anomalias. O artigo 4.º do Decreto-Lei n.º 389/2007 alterou o artigo 10.º, não o artigo 14.º. O artigo 63.º, alínea b), da Lei n.º 15/2015 revogou os artigos 10.º e 17.º sem dar novo destino à remissão sancionatória.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1997-400399",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828",
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-2015-66528824"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-cda5212a36",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 5.º, n.º 1, da Portaria n.º 140/2012, mantido pela Portaria n.º 325-A/2012, calcula o prémio de eficiência do artigo 4.º, n.º 3, alínea c), do Decreto-Lei n.º 23/2010. A Lei n.º 19/2010 conservou a alínea, mas o artigo 25.º do Decreto-Lei n.º 68-A/2015 substituiu o n.º 3 por uma regra de prazo sem alíneas. O artigo 37.º, n.os 4 e 7, remete, para certas cogerações, para o artigo 10.º da portaria e mantém o prémio para certas renováveis. A fórmula pode ainda servir esses casos transitórios.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/325-a-2012-316477",
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-4ab0401253",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 12.º, n.º 5, do DLR n.º 17/2009/A identifica os trabalhadores que mantiveram a nomeação ao abrigo do artigo 7.º do DLR n.º 26/2008/A. Este previa uma opção de transição no prazo de 90 dias. A revogação pelo artigo 4.º do DLR n.º 12/2018/A não apaga essa opção passada: a norma de mobilidade identifica o grupo, não manda repetir a transição.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2023-205758501",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2008-454496",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051"
+  ]
+}

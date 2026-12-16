@@ -1,0 +1,16 @@
+{
+  "finding": "F-f97ad773ee",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 164.º, n.º 4, do Código do Notariado atribui força probatória de certidão aos documentos recebidos por telecópia nos termos do artigo 4.º, n.º 2, alínea l), se cumprirem o artigo 160.º. O artigo 10.º, alínea a), da Lei n.º 69/2023 revogou todo o artigo 4.º do Código, sem substituir essa remissão.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1995-478043",
+    "https://diariodarepublica.pt/dr/detalhe/lei/69-2023-225397115"
+  ]
+}

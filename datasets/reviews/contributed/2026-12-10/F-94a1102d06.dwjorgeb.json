@@ -1,0 +1,20 @@
+{
+  "finding": "F-94a1102d06",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Os artigos 11.º e 12.º da Portaria n.º 102-A/2021 regulavam um apoio de seis meses a microempresas que haviam recebido determinados apoios em 2020. A condição de crise empresarial do artigo 11.º, n.º 1, afere-se pelo artigo 3.º do Decreto-Lei n.º 46-A/2020 na redação então aplicável (artigo 3.º do Decreto-Lei n.º 6-C/2021). A cessação de vigência declarada pelo artigo 2.º, n.º 1, alínea ll), do Decreto-Lei n.º 66-A/2022 não prejudica os efeitos futuros dos factos ocorridos na vigência do regime (artigo 5.º, n.º 2).",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-a-2020-139209038",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-a-2021-169529634"
+  ]
+}

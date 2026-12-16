@@ -1,0 +1,19 @@
+{
+  "finding": "F-ef5e111fff",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 183.º da Lei n.º 66-B/2012 deu ao artigo 1.º, n.º 1, da Lei n.º 75/98 a remissão para os meios de cobrança do artigo 189.º do Decreto-Lei n.º 314/78. O artigo 6.º da Lei n.º 24/2017 não alterou o n.º 1. A Lei n.º 141/2015 revogou o diploma de 1978 (artigo 6.º, alínea a)) e aplicou o novo regime aos processos pendentes (artigo 5.º). O artigo 48.º do novo regime trata da cobrança, mas não encontrei norma que para ele redirecione a remissão.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-1998-230700",
+    "https://diariodarepublica.pt/dr/detalhe/lei/24-2017-107061862",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823",
+    "https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-9f9ee0b998",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A remissão do artigo 3.º, n.º 5, do Decreto-Lei n.º 483-D/88 ficou desatualizada: o artigo único do Decreto-Lei n.º 179/91 deslocou a lista de projetos, incluindo a alínea b), do n.º 5 para o n.º 4 do artigo 1.º. Mas a exceção ao limite do incentivo respeitava ao SINPEDIP, criado pelo artigo 1.º, n.º 1, ao abrigo do Regulamento (CEE) n.º 2053/88. O artigo 1.º, n.os 1 e 2, do regulamento delimitava o PEDIP a cinco anos, com financiamento de 1988 a 1992. Trata-se de uma regra de concessão de incentivos desse programa já terminado.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/483-d-1988-274274",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950"
+  ]
+}

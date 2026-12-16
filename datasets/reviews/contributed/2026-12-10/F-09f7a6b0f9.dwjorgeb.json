@@ -1,0 +1,18 @@
+{
+  "finding": "F-09f7a6b0f9",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 21.º, n.º 1, do Decreto-Lei n.º 3/74 remete para o final do artigo 3.º, n.º 1, que distingue produtos vínicos e não vínicos (Decreto-Lei n.º 58/84, artigo 1.º). O artigo 9.º, alínea h), do Decreto-Lei n.º 178/99 só revoga essa regra para o setor vitivinícola. O artigo 10.º liga a produção de efeitos a uma portaria que atribui ao artigo 2.º, mas a Portaria n.º 8/2000 invoca o artigo 5.º. Mesmo lendo esta como a portaria prevista, a remissão pode subsistir para produtos não vínicos.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1974-303114",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/8-2000-509197"
+  ]
+}

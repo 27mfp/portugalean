@@ -1,0 +1,16 @@
+{
+  "finding": "F-eaa7d2f3a8",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 484.º, n.º 2, do Código das Sociedades Comerciais remete o registo de aquisição de ações para os artigos 330.º e seguintes. O artigo 15.º, n.º 1, alínea d), do Decreto-Lei n.º 486/99 revogou os artigos 330.º a 340.º, mas o artigo 14.º manda ler estas remissões como feitas para as disposições correspondentes do Código dos Valores Mobiliários, salvo interpretação diferente imposta pelo contexto.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1986-220107",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983"
+  ]
+}

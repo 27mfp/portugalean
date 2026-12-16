@@ -1,0 +1,16 @@
+{
+  "finding": "F-a7586c91ee",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 4.º, n.º 1, do Decreto-Lei n.º 218/95 ainda inclui na descrição da contraordenação a violação do n.º 1 do artigo 1.º. O artigo 26.º, n.º 1, alínea b), do Decreto-Lei n.º 159/2012 revogou esse artigo 1.º. O n.º 2 preserva planos de ordenamento da orla costeira, não o preceito a que a sanção remete.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1995-432458",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2012-179368"
+  ]
+}

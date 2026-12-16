@@ -1,0 +1,16 @@
+{
+  "finding": "F-421314bb1c",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 30.º, n.º 1, alínea a), da Lei n.º 49/86 (Orçamento do Estado para 1987) autorizava o Governo a dar nova redação à alínea d) do artigo 36.º do Código da Contribuição Industrial, quanto aos donativos. É uma autorização orçamental daquele exercício, não uma remissão que hoje exija aplicar a alínea.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-1986-627050",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45103-1963-693240"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-873d356bfd",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 243.º da Lei n.º 114/2017 aditou ao Código do Imposto do Selo o artigo 56.º-A, que obriga as entidades identificadas no artigo anterior a apresentar a declaração do artigo 52.º-A. O Decreto-Lei n.º 49/2025, artigos 17.º, alínea c), e 18.º, n.º 1, revogou o artigo 56.º em 1 de julho de 2025, sem alterar o artigo 56.º-A nem identificar aí as entidades.",
+  "reviewer": {
+    "github": "dwjorgeb",
+    "kind": "ai_agent",
+    "model": "gemini-4-neon (draft); gpt-6.3-astra (review and revision)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/150-1999-571194",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926",
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586"
+  ]
+}

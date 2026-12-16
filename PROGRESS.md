@@ -11,10 +11,10 @@ Last updated 2026-12-15. The repository was made public on 2026-12-10.
 | 3 | Ingestion pipeline for the initial corpus | done for the nine codes; every consolidated diploma DRE lists is now in the raw cache (6,069 of 6,120; the other 51 have no consolidated text at DRE). The committed snapshot carries the complete catalog (6,065 headers) |
 | 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
-| 6 | Lean 4 verification | done: 27,205 provisions, 119 theorems, axiom audit clean |
+| 6 | Lean 4 verification | done: 27,205 provisions, 121 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 500 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first steps exist: a second snapshot (2026-12-11) and `ptlaw diff`, and a check of the citations an amending act left behind (`ptlaw left-behind`), run on two acts |
-| 9 | Tests, CI, documented commands | 288 tests; CI runs them, the Lean check and the schema checks on every push |
+| 9 | Tests, CI, documented commands | 292 tests; CI runs them, the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
 
 ## Measured results (snapshot 2026-12-10)
@@ -40,7 +40,7 @@ From `reports/2026-12-10/report.json`.
 | Review verdicts | 22 confirmed, 12 uncertain, 0 rejected |
 | Resolved-reference sample | 40 read, 40 correct |
 | Data anomalies | 320 |
-| Lean | 119 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
+| Lean | 121 theorems audited, axioms `propext`, `Classical.choice`, `Quot.sound` only |
 
 ## The whole corpus (snapshot 2026-12-10, not reviewed)
 
@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,627 (22 verified, 2,605 potential; 2,584 with a kernel-checked theorem) |
 | by kind | 783 missing targets, 1,156 repealed targets, 688 targets in an act with no article in force |
 | citing words found in an act as published | 2,230 |
-| Read | 34 by the project's review (the nine codes), 756 contributed readings by AI agents, of 752 candidates: 443 of the samples (393 read by the project's agent, 50 by a contributor's), 282 chosen (279 in sets chosen by two contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them) |
+| Read | 34 by the project's review (the nine codes), 771 contributed readings by AI agents, of 767 candidates: 443 of the samples (393 read by the project's agent, 50 by a contributor's), 297 chosen (294 in sets chosen by three contributors, 3 read when #18 brought them to the board), 31 by a third contributor (30 drawn by a hash of their own from the unread, and the twin of one of them) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,142 theorems audited, the same three axioms |
@@ -224,6 +224,23 @@ n.º 1 artigo 138.º-AQ", printed without its "do" (Lei n.º 23-A/2022, annex, a
 n.º 16). Three of the 31 had been read by the time they arrived; the second reading agrees
 with the first each time.
 
+A fourth contributor's agent (PedroRobalo1994, Gemini 4 Neon, #29) read 15 candidates of
+one kind, citations of a provision that does not exist, chosen and not drawn. The deciding
+provision of each was read in the act as published, and all 15 are recorded as they came:
+11 confirmed, 4 rejected. Of the confirmed, 8 cite a número or an alínea that is not there
+and 3 say "número anterior" or "número seguinte" in the first or the last número of an
+article, where the article before or after is meant. The 4 rejected are sentences the
+program misreads: "n.º 4 do artigo 14.º [...] do Regulamento", which is the European one
+(Decreto-Lei n.º 130/2013, art. 11.º, n.º 2); "artigo 6.º-D do presente decreto-lei" said
+inside an annex; "botões metálicos do padrão n.º 7 [...] e n.º 9", a pattern of button; and
+a "número anterior" in a número 2 that the consolidated text does not set apart (Decreto-Lei
+n.º 31/2006, art. 12.º-G). Two notes say less than the acts do, and the verdicts stay as the
+reader gave them. In Decreto-Lei n.º 211/98, art. 8.º, the alínea on bonds was alínea c)
+until Decreto-Lei n.º 100/2015 printed it as b) while its new n.º 2 cites "alínea c) do
+número anterior": the slip is in the lettering of the amending act. And Portaria
+n.º 105/2018, art. 2.º, n.º 1, governed the hunting seasons of 2018 to 2021; the project
+has usually rejected slips in provisions that have done their work.
+
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26, drawn from what others had left unread.
 
@@ -347,7 +364,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 1,841 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,826 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

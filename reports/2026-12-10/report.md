@@ -56,7 +56,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 ## Formal verification
 
 - Lean toolchain `leanprover/lean4:v4.36.0`; build and axiom audit passed.
-- 119 theorems audited; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
+- 121 theorems audited; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
 - 27,205 provisions encoded (1,262 are not: structural containers such as chapters and annexes, and 0 provisions whose designation the key cannot hold); for each instrument Lean proves that identifiers are unique, that every unit has its parent, and that every encoded reference outside a recomputed list of exceptions points at a provision in force.
 - References that could not be encoded: 0.
 

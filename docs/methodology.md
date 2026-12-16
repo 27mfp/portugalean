@@ -371,6 +371,13 @@ pipeline left out a broken reference or listed a sound one, the kernel would com
 different list and the build would fail. The tests do exactly that to a copy of the data
 and expect the failure.
 
+Two general theorems of the model state the other direction (#30). `mem_exceptions_iff`:
+a row is on the recomputed list exactly when some reference with that id has that lookup
+result and the result is not "in force". `target_of_mem_exceptions`: in a well-formed tree,
+a row marked missing names a key that no provision has, and a row marked revoked or
+suspended names a provision that exists with that status. They speak of the encoded data,
+not of whether the citation is a defect.
+
 ### Trust boundary
 
 Checked by the Lean kernel: the statements above, about the generated data.
@@ -392,7 +399,7 @@ Not checked by Lean, and therefore trusted:
 1. a source guard: no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `opaque`,
    `implemented_by`, `extern`, `partial` or `csimp` anywhere under `verification/`;
 2. `lake build` with the pinned toolchain (`leanprover/lean4:v4.36.0`, no dependencies);
-3. `#print axioms` for all 119 theorems: only `propext`, `Classical.choice` and `Quot.sound`
+3. `#print axioms` for all 121 theorems: only `propext`, `Classical.choice` and `Quot.sound`
    may appear, which are the axioms `decide` and `omega` rely on.
 
 Data theorems are closed by `decide +kernel`, which evaluates in the kernel itself and

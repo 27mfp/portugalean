@@ -3,7 +3,7 @@
 # portugalean
 
 <!-- progress: written by `make readme`, not by hand -->
-`█████████░░░░░░░░░░░░░░░░░░░░░` **29% read.** 786 of the 2,627 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 786 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+`█████████░░░░░░░░░░░░░░░░░░░░░` **30% read.** 801 of the 2,627 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 801 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
 <!-- /progress -->
 
 Static analysis of the cross-references in Portuguese legislation, with the structural
@@ -71,7 +71,7 @@ this output; AI agents read four samples of it. It is published so that it can b
 | Theorems checked by the Lean kernel | 51,142 |
 | Defect candidates | 2,627 |
 | of which the citing words were found in an act as published | 2,230 |
-| of which read by anyone | the 34 above, and 752 by AI agents |
+| of which read by anyone | the 34 above, and 767 by AI agents |
 
 **Expect false alarms among them.** AI agents read four samples drawn by hash, 500
 candidates in all, against the acts as published: they confirmed 211, found 74 uncertain and
@@ -105,7 +105,9 @@ of a candidate already read, and agrees with the first. A third contributor's ag
 more: 30 drawn by a hash of the contributor's own from the candidates still unread, and the
 twin of one of them. 10 are confirmed, 4 uncertain and 17 rejected, checked the same way and
 recorded as they came; three had been read in the meantime, and the second reading agrees
-with the first each time. A chosen sample says nothing about the rate, a draw from what
+with the first each time. A fourth contributor's agent read 15 more of one kind, chosen and
+not drawn: 11 confirmed and 4 rejected, checked the same way and recorded as they came. A
+chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, and none of these are in the table.
 
 The candidates are on the [board](https://microchipgnu.github.io/portugalean/quadro.html) and, with their evidence, in

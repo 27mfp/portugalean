@@ -1,0 +1,9 @@
+{
+ "finding": "F-21ff3d159d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The program misread the sentence. Estatuto dos Militares das Forças Armadas (Decreto-Lei n.º 90/2015, annex), artigo 171.º, n.º 4, as published: 'A forma do cálculo das indemnizações referidas na alínea c) do n.º 1 e no n.º 7 do artigo 80.º'. 'alínea c) do n.º 1' is of artigo 171.º itself: its n.º 1, alínea c), is the request to leave the QP 'mediante indemnização ao Estado', and n.º 3 of the same article cites it the same way. Only 'n.º 7' takes 'do artigo 80.º'. Artigo 171.º, n.º 1, alínea c) exists.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942"]
+}

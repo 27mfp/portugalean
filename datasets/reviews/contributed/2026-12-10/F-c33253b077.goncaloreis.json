@@ -1,0 +1,9 @@
+{
+ "finding": "F-c33253b077",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 78-A/98, artigo 12.º, as published: the DGCI extensions at the CFE depend on the district finance office 'sem prejuízo do disposto nos artigos 13.º, 14.º e 15.º' of the same decree; this candidate is artigo 15.º (management of the CFE network by a manager and deputies, their powers, and the interministerial team). Decreto-Lei n.º 116/2007, artigo 21.º, alínea b), repeals 'os artigos 1.º, 2.º, 13.º, 14.º, 15.º, 19.º, n.º 2, e 20.º do Decreto-Lei n.º 78-A/98' and leaves artigo 12.º in force. It has no clause on references to what it repeals and no transitional rule for them. The safeguard now points at repealed articles. Whether the CFE extensions themselves still operate was not checked.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-1998-276058", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024"]
+}

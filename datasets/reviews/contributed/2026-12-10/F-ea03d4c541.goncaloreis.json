@@ -1,0 +1,9 @@
+{
+ "finding": "F-ea03d4c541",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Regulamentar Regional n.º 8/2015/M, artigo 8.º, n.º 3, alínea g), gives the Gabinete of the regional secretariat the task of 'Assegurar o desenvolvimento das atribuições cometidas às Unidades de Gestão, a que se refere o n.º 3 do artigo 12.º do Decreto Regulamentar Regional n.º 2/2015/M'. That n.º 3, as published, required each department to have a service for the Unidades de Gestão 'previstas no artigo 52.º do Decreto Legislativo Regional n.º 18/2014/M', the regional budget act for 2015. DRE marks Decreto Regulamentar Regional n.º 2/2015/M (organisation of the XII Regional Government) as no longer in force, and 8/2015/M as in force. I did not identify the repealing act or any clause on references in it. The citation only describes which units are meant, and they rest on a budget act of its year, so whether the reference has lost its object depends on later budget and organisation acts not read here.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100", "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2015-67191204"]
+}

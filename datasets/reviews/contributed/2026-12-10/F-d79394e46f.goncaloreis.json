@@ -1,0 +1,9 @@
+{
+ "finding": "F-d79394e46f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 86-A/2010, Regulamento annexed, artigo 181.º, n.º 3, alínea a), as published, asks for a description of the vehicle model 'no que respeita às características referidas no n.º 1 do artigo 143.º ou no n.º 1 do artigo 158.º'. Artigo 158.º (Definições) of the Regulamento as published has no números: it is one sentence, 'Para efeitos do disposto no presente capítulo, entende-se por:', followed by alíneas, and the characteristics meant are in its alínea a). The citation is printed in the official act and n.º 1 of artigo 158.º does not exist; the intended target (alínea a)) is clear, but the provision cited is missing.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"]
+}

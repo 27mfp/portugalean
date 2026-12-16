@@ -1,0 +1,9 @@
+{
+ "finding": "F-34222554b1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An act made for one occasion. Decreto-Lei n.º 28-B/2020, artigo 1.º, n.º 2 (left '[...]' by Decreto-Lei n.º 99/2020), sets the sanctions for breach of the duties in 'artigos 12.º e 13.º do Decreto-Lei n.º 10-A/2020', the COVID-19 emergency measures. Decreto-Lei n.º 78-A/2021 repealed n.º 1 of artigo 12.º, and Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea a), declares artigos 12.º and 13.º of Decreto-Lei n.º 10-A/2020 no longer in force, by lapse or repeal; its artigo 5.º, n.º 2, keeps the future effects of facts that occurred while they were in force. The citing provision is the sanctions regime of that temporary duty and cites it as it stood.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2020-149220108", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-a-2021-172153527", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"]
+}

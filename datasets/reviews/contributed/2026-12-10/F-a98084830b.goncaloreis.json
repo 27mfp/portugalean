@@ -1,0 +1,9 @@
+{
+ "finding": "F-a98084830b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "NRAU artigo 33.º, n.º 5, alínea b), in the wording of Lei n.º 31/2012 (republished there), lets the landlord 'atualizar a renda de acordo com os critérios previstos nas alíneas a) e b) do n.º 2 do artigo 35.º' (1/15 of the value of the property, the value being the IMI valuation). Lei n.º 79/2014 and Lei n.º 13/2019 left n.º 2 of artigo 35.º with its alíneas a) to c) (13/2019 added d)). Lei n.º 56/2023 then gave artigo 35.º new wording: n.º 2 now reads only 'A renda pode ser atualizada nos termos do artigo 24.º', with no alíneas, and its artigo 38.º, alínea c), repealed n.os 3 to 6. No act found changes artigo 33.º, n.º 5, and Lei n.º 56/2023 says nothing of references to the old alíneas, so the criteria cited no longer exist in the official text.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305", "https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851", "https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715", "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"]
+}

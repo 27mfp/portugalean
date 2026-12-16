@@ -1,0 +1,9 @@
+{
+ "finding": "F-dc30105ced",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 15/93, artigo 57.º, n.º 1, in the wording of Decreto-Lei n.º 81/95, presumes the Polícia Judiciária competent for 'os crimes tipificados nos artigos 21.º, 22.º, 23.º, 27.º e 28.º do presente diploma'. Lei n.º 11/2004, artigo 55.º, n.º 1, alínea a), repealed artigo 23.º (conversion of proceeds) and moved laundering to the Código Penal; its artigo 54.º amended only artigo 24.º of the decree. Artigo 55.º, n.º 2, redirects to the new law only 'as remissões feitas por outros diplomas', so it does not reach this reference, which is in Decreto-Lei n.º 15/93 itself. No transitional rule keeps artigo 23.º alive.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-1995-223469", "https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422"]
+}

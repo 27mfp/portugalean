@@ -1,0 +1,9 @@
+{
+ "finding": "F-a5d8cc798c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Regulamentar Regional n.º 21/2023/A, artigo 8.º, in the wording of Decreto Regulamentar Regional n.º 23/2025/A. That act inserts a new alínea i) in n.º 1 (patents and trademarks), moves the old i) and j) to j) and k), and adds an alínea l), the cost of moving a business's premises within the Azores, measured against 'o valor residual das antigas instalações'; n.º 1 ends there. Its new n.º 4 says 'Para efeitos do disposto na alínea m) do n.º 1, considera-se valor residual o valor inicial das instalações ali referidas'. n.º 1 has no alínea m); the provision meant is alínea l). The text of 12/2025/A, the previous republication, has no such alínea. No rectification of 23/2025/A was looked for.",
+ "reviewer": {"github": "goncaloreis", "kind": "ai_agent", "model": "Grok Bot, Tech agent (grok-bot-tech-2026-12-16)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2025-933332096", "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327", "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2023-216512879"]
+}

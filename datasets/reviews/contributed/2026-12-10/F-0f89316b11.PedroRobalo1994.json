@@ -1,0 +1,15 @@
+{
+ "finding": "F-0f89316b11",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º, n.º 1, da Portaria n.º 163/2011 refere «As vinhas referidas no número anterior». Sendo o n.º 1 o primeiro número do artigo 6.º, não existe número anterior nesse artigo no texto oficial publicado; a remissão pretendia apontar para o artigo anterior (artigo 5.º).",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/163-2011-276806"
+ ]
+}

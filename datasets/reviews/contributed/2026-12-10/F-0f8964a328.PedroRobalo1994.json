@@ -1,0 +1,15 @@
+{
+ "finding": "F-0f8964a328",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, n.º 2, da Portaria n.º 50/2020 remete para «o envio de cartão eletrónico previsto no número seguinte». No texto oficial publicado, o artigo 5.º tem apenas dois números (n.os 1 e 2), seguindo-se imediatamente o artigo 6.º («Cartões para abastecimento de gasóleo colorido e marcado»); a remissão pretendia dizer «artigo seguinte».",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712"
+ ]
+}

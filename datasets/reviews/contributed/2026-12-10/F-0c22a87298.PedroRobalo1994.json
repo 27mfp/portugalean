@@ -1,0 +1,15 @@
+{
+ "finding": "F-0c22a87298",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 15.º, n.º 4, alínea d), do Decreto-Lei n.º 66/2003 exige demonstrar o sistema referido na «alínea a) do n.º 1 do artigo 20.º». No texto oficial publicado, o artigo 20.º («Deveres do titular do certificado de tipo») não está dividido em números, sendo composto por um corpo único não numerado seguido diretamente das alíneas a) a e).",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2003-224003"
+ ]
+}

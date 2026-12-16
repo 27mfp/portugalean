@@ -1,0 +1,15 @@
+{
+ "finding": "F-12a4424bf0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Falso alarme de segmentação de números no texto consolidado/parser. Na Lei n.º 65/2026 publicada, o artigo 12.º-G aditado ao Decreto-Lei n.º 31/2006 divide-se em n.º 1 e n.º 2, e a expressão «previstas no número anterior» consta do n.º 2, remetendo corretamente para o n.º 1.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/65-2026-1191346238"
+ ]
+}

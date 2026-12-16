@@ -1,0 +1,15 @@
+{
+ "finding": "F-082f12e105",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 61.º, n.º 1, alínea j), do Decreto Legislativo Regional n.º 23/2010/A pune o não cumprimento da ordem de cessação da incomodidade emitida nos termos do «n.º 2 do artigo 37.º» (e a alínea i) remete para o «n.º 1 do artigo 37.º»). No texto oficial publicado, o artigo 37.º («Ruído de vizinhança») é um único parágrafo não numerado, sem n.º 1 nem n.º 2.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2010-334973"
+ ]
+}

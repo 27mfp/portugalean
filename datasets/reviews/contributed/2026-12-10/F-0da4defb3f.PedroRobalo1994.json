@@ -1,0 +1,15 @@
+{
+ "finding": "F-0da4defb3f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 248.º, n.º 1, alínea c), do Regulamento aprovado pelo Decreto-Lei n.º 86-A/2010 remete para «os modos de polarização definidos na alínea c) do n.º 1 do artigo 267.º». No texto oficial publicado, o n.º 1 do artigo 267.º é um parágrafo único sem alíneas.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-12e7cc9db3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 49.º, n.º 1, do Decreto-Lei n.º 309/2009 determina que a decisão final de fixação de zona especial de proteção «é divulgada nos termos do previsto no n.º 4 do artigo 32.º». No texto oficial publicado, o artigo 32.º tem apenas três números (n.os 1 a 3), seguindo-se imediatamente o artigo 33.º.",
+ "reviewer": {
+  "github": "PedroRobalo1994",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153"
+ ]
+}

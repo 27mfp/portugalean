@@ -7,7 +7,7 @@ What the results do not show, and what a reader should check before relying on t
 - **The consolidated text has no legal value.** Decreto-Lei n.º 83/2016, art. 2.º, describes
   it as "texto consolidado, sem valor legal". It is an editorial product of INCM. An error
   in the consolidation appears here as an error in the law. The acts as published were read
-  for the 34 candidates of the nine codes and for six samples, 600 in all, of the whole
+  for the 34 candidates of the nine codes and for seven samples, 650 in all, of the whole
   corpus; for the other candidates the evidence was gathered and nobody has read it.
 - **DRE has no documented API.** The pipeline uses the internal endpoints of the website
   (docs/research.md, Part 2). They can change without notice; the client then stops with an
@@ -96,17 +96,17 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,627 candidates, 34 have the
-  project's review and 911 a contributed reading by an AI agent. Of those, 341 were chosen,
-  not drawn, and 27 were drawn by a contributor from what was still unread: neither is a
-  measure of the rate on the board. Twice, 200 were drawn
+- **Most of it was not read, and none of it by a lawyer.** Of 2,621 candidates, 34 have the
+  project's review and 969 a contributed reading by an AI agent. Of those, 339 were chosen,
+  not drawn, and 38 were drawn by two contributors, each by a hash of their own, from what was
+  still unread: neither is a measure of the rate on the board. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
   uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and
-  one in two were false alarms, and the rules written since remove 48 of those 178. Three more
-  samples of 50, each read by a different contributor's agent from what was then unread, had
-  27, 23 and 32 confirmed, 4 uncertain each, and 19, 23 and 14 rejected. Among the sample
-  readings on the board, 103 of 172 missing targets are confirmed, 95 of 233 repealed targets
-  and 68 of 138 targets in an act with no article in force. A confirmed
+  one in two were false alarms, and the rules written since remove 48 of those 178. Four more
+  samples of 50, each read by a contributor's agent from what was then unread, had
+  27, 23, 32 and 27 confirmed, 4, 4, 4 and 6 uncertain, and 19, 23, 14 and 17 rejected. Among
+  the sample readings on the board, 112 of 186 missing targets are confirmed, 106 of 255 repealed
+  targets and 75 of 151 targets in an act with no article in force. A confirmed
   reading says that the acts as published show what the program says, not that a lawyer
   would call it a defect.
 - **A reading is only as good as the acts its reader opened.** Readings that called a
@@ -203,7 +203,7 @@ nine codes applies there, and more:
   CPU time) on the laptop it was developed on. Kernel evaluation costs roughly
   0.3 ms per tree node per theorem, so the design of a few large theorems per instrument
   matters at scale. The whole consolidated corpus builds too (`make full`: 1,035,359
-  provisions, 51,142 theorems). There 43 candidates have no theorem, all of them relative
+  provisions, 51,138 theorems). There 43 candidates have no theorem, all of them relative
   citations ("alínea anterior" inside a subalínea, "número seguinte") for which the model
   has neither a target key nor a proof on the citing side.
 

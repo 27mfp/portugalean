@@ -1,0 +1,9 @@
+{
+ "finding": "F-60e1547297",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Decreto-Lei n.º 23/2010, artigo 20.º, as reworded by Decreto-Lei n.º 68-A/2015, applies to cogeneration 'o disposto nos artigos 15.º, 18.º, 20.º-A, 20.º-B, 21.º, ... e 30.º do Decreto-Lei n.º 172/2006'. Artigo 20.º-B (Licença de exploração) exists: it was added to Decreto-Lei n.º 172/2006 by Decreto-Lei n.º 215-B/2012. DRE's consolidated text files it under the wrong number, as 'Artigo 21.º-B', between 20.º-A and 21.º, which is why the program finds no 20.º-B. What the citation does have is a different problem, judged in the sibling candidates of the same sentence: Decreto-Lei n.º 172/2006 was repealed as a whole by Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), whose artigo 2.º, n.º 2, alínea a), leaves cogeneration under Decreto-Lei n.º 23/2010.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"]
+}

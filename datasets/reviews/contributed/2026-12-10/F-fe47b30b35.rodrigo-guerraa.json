@@ -1,0 +1,9 @@
+{
+ "finding": "F-fe47b30b35",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A provision that did its work once, kept on purpose. Lei n.º 43/2004, artigo 34.º, n.º 1, under 'Disposições finais e transitórias', moves to the new staff plan 'os funcionários e agentes que prestam actualmente serviço na CNPD e que beneficiam do regime do n.º 3 do artigo 26.º da Lei n.º 67/98': it identifies the staff in service in 2004 by the regime they had then. Lei n.º 58/2019, which repealed Lei n.º 67/98 (artigo 66.º, n.º 1), amended Lei n.º 43/2004 (artigos 63.º and 64.º) and republished it (artigo 67.º) with artigo 34.º, n.º 1, still citing 'n.º 3 do artigo 26.º da Lei n.º 67/98'.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-16",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/43-2004-480712", "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"]
+}

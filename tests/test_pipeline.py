@@ -37,6 +37,7 @@ from ptlaw.analysis.pipeline import (
     _REFERENCES_TO,
     _REPUBLISHED,
     _REPUBLISHES,
+    _redirected_by_number,
     _TEMPORAL_HEADING,
     _THEN_ARTICLE,
     ArticleContext,
@@ -480,6 +481,101 @@ class NotTodaysText(unittest.TestCase):
             "As referências ao ISP em diplomas legais ou regulamentares, atos administrativos, documentos contratuais ou de outra natureza, consideram-se correspondentemente feitas para a ASF.",
         ):
             self.assertFalse(_REDIRECTS.search(clause), clause)
+
+    def test_act_that_names_by_number_the_act_whose_references_it_redirects(self):
+        def redirected(text: str) -> list[str]:
+            return [f"{info['type']} {info['number']}/{info['year']}" for info in _redirected_by_number(text)]
+
+        for clause, acts in (
+            ("referências realizadas à Lei n.º 53/2006, de 7 de dezembro, e à «mobilidade especial», consideram-se feitas, respetivamente, para a presente lei e à «requalificação».", ["lei 53/2006"]),  # Lei n.º 80/2013, artigo 48.º
+            ("remissões para a Lei n.º 5/2004, de 10 de fevereiro, consideram-se feitas para as correspondentes disposições da Lei das Comunicações Eletrónicas aprovada em anexo à presente lei.", ["lei 5/2004"]),  # Lei n.º 16/2022, artigo 8.º
+            ("remissões constantes de disposições legais, regulamentares ou administrativas para o Decreto-Lei n.º 94-B/98, de 17 de abril, consideram-se feitas para as correspondentes normas do RJASR.", ["dec-lei 94-b/1998"]),  # Lei n.º 147/2015, artigo 33.º
+            ("remissões feitas para o Decreto-Lei n.º 3/2008, de 7 de janeiro, alterado pela Lei n.º 21/2008, de 12 de maio, consideram-se feitas para o presente decreto-lei.", ["dec-lei 3/2008"]),  # Decreto-Lei n.º 54/2018, artigo 38.º: Lei n.º 21/2008 only amended it
+            ("remissões legais ou regulamentares efetuadas para a Portaria n.º 149-A/2014, de 24 de julho, e para a Portaria n.º 34/2017, de 18 de janeiro, alterada pela Portaria n.º 95/2019, de 29 de março, designadamente no âmbito da legislação dos financiamentos comunitários, consideram-se efetuadas para o regime estabelecido na presente portaria.", ["port 149-a/2014", "port 34/2017"]),  # Portaria n.º 207/2020, artigo 22.º
+            ("referências legais ao Decreto-Lei n.º 460/77, de 7 de novembro, na sua redação atual, devem considerar-se feitas à lei-quadro aprovada em anexo à presente lei, com as necessárias adaptações.", ["dec-lei 460/1977"]),  # Lei n.º 36/2021, artigo 18.º
+            ("referências ou remissões feitas ao Decreto-Lei n.º 30/2006, de 15 de fevereiro, na sua redação atual e ao Decreto-Lei n.º 140/2006, de 26 de julho, na sua redação atual, consideram-se efetuadas para o presente decreto-lei.", ["dec-lei 30/2006", "dec-lei 140/2006"]),  # Decreto-Lei n.º 62/2020, artigo 159.º
+            ("remissões constantes de disposições legais, regulamentares ou administrativas para o Decreto-Lei n.º 12/2006, de 20 de janeiro, consideram-se feitas para as correspondentes normas do RJFP.", ["dec-lei 12/2006"]),  # Lei n.º 27/2020, artigo 9.º
+            ("remissões para o Decreto-Lei n.º 121/2002, de 3 de maio, na sua redação atual, devem entender-se como feitas para o Regulamento e para o presente decreto-lei.", ["dec-lei 121/2002"]),  # Decreto-Lei n.º 140/2017, artigo 20.º
+            ("remissões feitas para o Decreto-Lei n.º 228/2012, de 25 de outubro, na sua redação atual, consideram-se feitas para o presente decreto-lei.", ["dec-lei 228/2012"]),  # Decreto-Lei n.º 36/2023, artigo 7.º
+        ):
+            self.assertEqual(redirected(clause), acts, clause)
+        for clause in (
+            # References made in the old act, about a body or a term of it.
+            "referências feitas ao ICP - Autoridade Nacional de Comunicações (ICP-ANACOM) na Lei n.º 55/2012, de 6 de setembro, consideram-se feitas à Autoridade Nacional de Comunicações ou ANACOM.",  # Lei n.º 74/2020, artigo 8.º
+            "referências a «zonas críticas», constantes do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual, consideram-se realizadas para as APPS definidas no presente decreto-lei.",  # Decreto-Lei n.º 82/2021, artigo 79.º
+            "referências feitas pela Lei n.º 3/2004, de 15 de janeiro, aos ministérios e aos membros do Governo, reportam-se aos departamentos governamentais da administração regional autónoma da Madeira.",  # Decreto Legislativo Regional n.º 17/2007/M, artigo 30.º
+            # To particular articles.
+            "referências feitas nos n.os 4 a 8 do artigo 5.º do Decreto-Lei n.º 10-A/2020, de 13 de março, enquanto estes vigorarem por força do n.º 3 do artigo 3.º do Decreto-Lei n.º 15/2024, de 17 de janeiro, consideram-se feitas às unidades locais de saúde.",  # Decreto-Lei n.º 54/2024, artigo 27.º
+            # Named only as the act amended, or reached through a description of it.
+            "referências e remissões feitas nos diplomas regulamentares referidos no número anterior, bem como em quaisquer diplomas legais, a disposições do Decreto-Lei n.º 12/2004, de 9 de Janeiro, alterado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, e do Decreto-Lei n.º 211/2004, de 20 de Agosto, consideram-se reportadas às disposições equivalentes dos mesmos diplomas com as redacções conferidas pelo presente decreto-lei.",  # Decreto-Lei n.º 69/2011, artigo 10.º
+            "referências feitas, em qualquer diploma em vigor, ao regime jurídico que regula o acesso à atividade das instituições de pagamento, aprovado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, consideram-se feitas às normas correspondentes do Regime Geral.",  # Decreto-Lei n.º 91/2018, artigo 2.º: the act is named through its regime, and the rule does not follow that
+            # Some references only.
+            "referências ao Decreto-Lei n.º 550/99, de 15 de Dezembro, constantes das normas que se mantêm em vigor na Portaria n.º 1165/2000, de 9 de Dezembro, consideram-se feitas para as correspondentes disposições da presente lei.",  # Lei n.º 11/2011, artigo 37.º
+            # Written after Lei n.º 59/2019, artigo 67.º, n.º 3, as docs/limitations.md describes it (the act is not in the corpus): only data processed to prevent, investigate or punish crime.
+            "remissões para a Lei n.º 67/98, de 26 de outubro, consideram-se feitas para a presente lei quando respeitem a dados tratados para efeitos de prevenção, investigação ou repressão de infrações penais.",
+            # A subject, not the act.
+            "referências feitas na legislação em vigor à equivalência de graus académicos, nos termos previstos no Decreto-Lei n.º 283/83, de 21 de junho, alterado pelo Decreto-Lei n.º 341/2007, de 12 de outubro, consideram-se feitas para o reconhecimento específico previsto no presente decreto-lei.",  # Decreto-Lei n.º 66/2018, artigo 27.º
+            # An act that only amends: the old act goes on.
+            "referências legais ao Decreto-Lei n.º 555/99, de 16 de dezembro, nomeadamente no que respeita ao procedimento de comunicação prévia, consideram-se feitas às correspondentes disposições legais decorrentes das alterações introduzidas pelo presente decreto-lei.",  # Decreto-Lei n.º 136/2014, artigo 7.º
+            "referências ao Decreto-Lei n.º 555/99, de 16 de dezembro, consideram-se feitas às correspondentes disposições legais decorrentes das alterações introduzidas pelo presente decreto-lei.",
+        ):
+            self.assertEqual(redirected(clause), [], clause)
+
+    def test_citation_of_what_an_act_repealed_and_a_clause_names_by_number(self):
+        """The clause counts for the instruments it names, in the act that repealed their articles."""
+        from ptlaw.db import SCHEMA
+
+        conn = sqlite3.connect(":memory:")
+        conn.row_factory = sqlite3.Row
+        conn.executescript(SCHEMA)
+        clause = "As remissões para a Lei n.º 90/2000, de 1 de março, e para a Lei n.º 93/2000, de 1 de março, consideram-se feitas para a presente lei."
+        elsewhere = clause.replace("90/2000", "92/2000")
+        ord_ = 0
+
+        def add(slug: str, numero: str, text: str = "", repealed_by: str | None = None, earlier: str | None = None) -> str:
+            nonlocal ord_
+            ord_ += 1
+            inst = f"pt/lei/{numero.split('/')[0]}/{numero.split('/')[1]}"
+            conn.execute(
+                "INSERT INTO instrument (id, slug, name, tipo_diploma, acronimo, numero, ano, publication_date, dre_tipo, dre_key, source_url, original_url, as_of, principal_body, bodies)"
+                " VALUES (?, ?, ?, 'Lei', 'lei', ?, ?, '2000-01-01', 'lei', ?, '', ?, '2026-12-10', 0, '[]')",
+                (inst, slug, f"Lei n.º {numero}", numero.split("/")[0], int(numero.split("/")[1]), slug, f"https://dre.example/{slug}"),
+            )
+            art = f"{inst}#b0/art-1"
+            conn.execute(
+                "INSERT INTO provision (id, instrument_id, article_id, kind, body, label, designation, text, ord, level, status, version_date, provenance, content_hash)"
+                " VALUES (?, ?, ?, 'artigo', 0, 'Artigo 1.º', '1', ?, ?, 3, ?, '2020-01-01', 'dre:fragment', '')",
+                (art, inst, art, text or "Texto.", ord_, "revoked" if repealed_by else "in_force"),
+            )
+            if repealed_by:
+                conn.execute("INSERT INTO amendment (provision_id, seq, action, amending_url, raw) VALUES (?, 0, 'revogado', ?, '')", (art, f"https://dre.example/{repealed_by}"))
+            if earlier:
+                conn.execute("INSERT INTO amendment (provision_id, seq, action, amending_url, raw) VALUES (?, 1, 'revogado', ?, '')", (art, f"https://dre.example/{earlier}"))
+            return art
+
+        # Lei n.º 90/2000 and Lei n.º 91/2000 are repealed by Lei n.º 100/2020, whose clause names the first only.
+        # Lei n.º 92/2000 is repealed by Lei n.º 101/2020, which has no clause; Lei n.º 102/2020 has one for it and repealed nothing.
+        # Lei n.º 93/2000 is named by the clause too, but Lei n.º 101/2020 had repealed its article before Lei n.º 100/2020 did.
+        named, not_named, other_repealer = add("a", "90/2000", repealed_by="r"), add("b", "91/2000", repealed_by="r"), add("c", "92/2000", repealed_by="s")
+        repealed_twice = add("d", "93/2000", repealed_by="r", earlier="s")
+        add("r", "100/2020", clause)
+        add("s", "101/2020")
+        add("t", "102/2020", elsewhere)
+        citing = add("u", "103/2020", "Aplica-se o disposto no artigo 1.º da Lei n.º 90/2000.")
+        corpus = Corpus(conn)
+        self.assertEqual(corpus.redirected[named], "Artigo 1.º of Lei n.º 100/2020")
+        self.assertEqual((corpus.redirected[not_named], corpus.redirected[other_repealer], corpus.redirected[repealed_twice]), ("", "", ""))
+
+        def status(number: str, art: str) -> str:
+            ctx = ArticleContext(corpus, dict(corpus.prov[citing], text=f"o disposto no artigo 1.º da Lei n.º {number}."))
+            ref, = [r for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
+            self.assertEqual(ref.target_id, art)
+            return ref.status
+
+        self.assertEqual(status("90/2000", named), M.AMBIGUOUS)
+        self.assertEqual(status("91/2000", not_named), M.RESOLVED_REVOKED)
+        self.assertEqual(status("92/2000", other_repealer), M.RESOLVED_REVOKED)
+        self.assertEqual(status("93/2000", repealed_twice), M.RESOLVED_REVOKED)
 
     def test_clause_that_reprints_another_act(self):
         # Decreto-Lei n.º 136/2014, artigo 10.º

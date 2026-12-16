@@ -140,6 +140,91 @@ _REDIRECTS = re.compile(
     r"[^.;:]{0,160}?(?:\b(?:consideram|entendem|têm)-se\b|\bdevem\s+(?:considerar|entender|ter)-se\b)",
     re.IGNORECASE,
 )
+# The same clause may name the old act by its number instead of calling it repealed: "As remissões
+# constantes de disposições legais, regulamentares ou administrativas para o Decreto-Lei n.º 94-B/98,
+# de 17 de abril, consideram-se feitas para as correspondentes normas do RJASR" (Lei n.º 147/2015,
+# art. 33.º); "remissões feitas para o Decreto-Lei n.º 3/2008, de 7 de janeiro, alterado pela Lei
+# n.º 21/2008, de 12 de maio, consideram-se feitas para o presente decreto-lei" (Decreto-Lei
+# n.º 54/2018, art. 38.º: the second act is named as the amendment of the first and is not redirected).
+# What counts is that the act named is what the references are made TO, as a whole, and that they are
+# read as references to the new act or to its corresponding provisions. Each of these is something
+# else: "referências feitas ao ICP [...] na Lei n.º 55/2012 [...] consideram-se feitas à Autoridade
+# Nacional de Comunicações" (Lei n.º 74/2020, art. 8.º) and "referências a «zonas críticas», constantes
+# do Decreto-Lei n.º 124/2006" (Decreto-Lei n.º 82/2021, art. 79.º) are about a term of the old act;
+# "referências feitas nos n.os 4 a 8 do artigo 5.º do Decreto-Lei n.º 10-A/2020" (Decreto-Lei n.º 54/2024,
+# art. 27.º) are to articles; "referências ao Decreto-Lei n.º 550/99 [...], constantes das normas que se
+# mantêm em vigor na Portaria n.º 1165/2000" (Lei n.º 11/2011, art. 37.º) are limited to some places;
+# "referências legais ao Decreto-Lei n.º 555/99 [...] consideram-se feitas às correspondentes disposições
+# legais decorrentes das alterações introduzidas pelo presente decreto-lei" (Decreto-Lei n.º 136/2014,
+# art. 7.º) leaves the old act in force. So the words between the keyword and the act, and between the
+# act and the verb, are a short list of known ones, and any other word makes it a clause not read.
+_BY_NUMBER_TO = r"(?:para|ao|aos|à|às|a)\s+(?:[oa]s?\s+)?"
+_BY_NUMBER_HEAD = re.compile(
+    r"(?:[\s,]+(?:referências|remissões|feitas?|efetuadas?|efectuadas?|realizadas?|legais|regulamentares|administrativas|contratuais|ou|e|"
+    r"existentes|constantes|de|em|na|disposições|lei|regulamento|qualquer|outro|ato|acto|diplomas?|legislativos|legislação|vigor))*"
+    rf"[\s,]+{_BY_NUMBER_TO}",
+    re.IGNORECASE,
+)
+# What may follow an act before the next one or the verb: "na sua redação atual", the act that
+# amended it (named, not redirected), "designadamente no âmbito da legislação dos financiamentos
+# comunitários" (Portaria n.º 207/2020, art. 22.º). A term in guillemets may take the place of an
+# act: "e à «mobilidade especial»" (Lei n.º 80/2013, art. 48.º).
+_BY_NUMBER_TAIL = re.compile(
+    r",?\s+na\s+(?:sua\s+)?(?:(?:atual|actual)\s+reda[çc][ãa]o|reda[çc][ãa]o\s+(?:atual|actual))"
+    r"|,?\s+designadamente\s+no\s+âmbito\s+d[ao]s?\s+[^,.;:()]{1,80}",
+    re.IGNORECASE,
+)
+_BY_NUMBER_AMENDED = re.compile(r",?\s+alterad[oa]\s+pel[oa]\s+", re.IGNORECASE)
+_BY_NUMBER_NEXT = re.compile(rf",?\s+(?:e|ou)\s+{_BY_NUMBER_TO}", re.IGNORECASE)
+_BY_NUMBER_TERM = re.compile(r"«[^»]{1,60}»")
+_BY_NUMBER_SKIP = re.compile(r"[\s,]*")
+# What the clause says the references become: the new act or its corresponding provisions, and not
+# what the act changes in another one, and not for some cases only.
+_BY_NUMBER_BECOME = re.compile(r"\b(?:presente|correspondentes|equivalentes)\b", re.IGNORECASE)
+_BY_NUMBER_NOT_BECOME = re.compile(
+    r"\balteraç|\bintroduzid|\b(?:apenas|somente|unicamente|exceto|exceção|salvo|desde\s+que|quando|enquanto|sempre\s+que|na\s+medida|na\s+parte|no\s+que\s+respeita|relativamente)\b",
+    re.IGNORECASE,
+)
+
+
+def _redirected_by_number(text: str) -> list[dict]:
+    """The acts that a clause in ``text`` names by number and says references to them are to be
+    read as references to what replaces them (act info as ``_act_info`` gives it; [] if none)."""
+    acts: list[dict] = []
+    for keyword in re.finditer(r"\b(?:refer[êe]ncias|remiss[õo]es)\b", text, re.IGNORECASE):
+        head = _BY_NUMBER_HEAD.match(text, keyword.end())
+        if not head:
+            continue
+        pos, found = head.end(), []
+        while True:
+            act = _ACT.match(text, pos)
+            term = None if act else _BY_NUMBER_TERM.match(text, pos)
+            if not (act or term):
+                break
+            if act:
+                found.append(_act_info(act))
+            pos = (act or term).end()
+            while True:
+                step = _BY_NUMBER_TAIL.match(text, pos)
+                if step:
+                    pos = step.end()
+                    continue
+                amended = _BY_NUMBER_AMENDED.match(text, pos)
+                by = _ACT.match(text, amended.end()) if amended else None
+                if not by:
+                    break
+                pos = by.end()
+            following = _BY_NUMBER_NEXT.match(text, pos)
+            if not following:
+                break
+            pos = following.end()
+        verb = _READ_AS.match(text, _BY_NUMBER_SKIP.match(text, pos).end())
+        if not (found and verb):
+            continue
+        become = re.split(r"[.;]\s", text[verb.end() : verb.end() + 300], maxsplit=1)[0]
+        if _BY_NUMBER_BECOME.search(become) and not _BY_NUMBER_NOT_BECOME.search(become):
+            acts.extend(info for info in found if info not in acts)
+    return acts
 # An act that amends another may print the whole of it again: "É republicado, em anexo ao presente
 # decreto-lei, do qual faz parte integrante, o Decreto-Lei n.º 555/99, de 16 de dezembro, com a
 # redação atual" (Decreto-Lei n.º 136/2014, art. 10.º). The act named first is the one reprinted:
@@ -339,6 +424,10 @@ class Corpus:
         # Acts that say how references to what they repeal are to be read, by the address under
         # which DRE's notes name them, and the articles each of them repealed last.
         redirecting: dict[str, str] = {}
+        # The same, where the clause names the old act by its number: the address of the act with the
+        # clause -> the instruments it names -> the label. An act that names Lei A and repeals Lei B
+        # too says nothing of B. A number that two instruments carry names neither.
+        redirecting_acts: dict[str, dict[str, str]] = {}
         for (inst_id, body), ids in self.articles.items():
             inst = self.instruments[inst_id]
             if (inst_id, body) in self.reprints or not inst["original_url"]:
@@ -346,6 +435,10 @@ class Corpus:
             for art in ids:
                 if _REDIRECTS.search(self.prov[art]["text"] or ""):
                     redirecting.setdefault(inst["original_url"], f"{self.prov[art]['label']} of {inst['name']}")
+                for info in _redirected_by_number(self.prov[art]["text"] or ""):
+                    named = _acts_numbered(self, info)
+                    if len(named) == 1 and named[0]["id"] != inst_id:
+                        redirecting_acts.setdefault(inst["original_url"], {}).setdefault(named[0]["id"], f"{self.prov[art]['label']} of {inst['name']}")
         self.redirected: dict[str, str] = {}
         self.repealed_by: dict[str, str] = {}  # provision -> the address of the act that repealed it
         # DRE's newest note on each article, and the day the first act that changed it took effect.
@@ -364,8 +457,18 @@ class Corpus:
                 run = days[: next((i for i, (action, _) in enumerate(newest_first) if action != "revogado"), len(newest_first))]
                 self.first_repealed[article] = tuple("" if None in some or not some else min(some) for some in (run, days))
         self._repealed_whole: dict[str, str] = {}
+        # A clause that names the act by number is not read for an article that another act had
+        # repealed before: Decreto-Lei n.º 94-B/98, artigo 178.º, which Decreto-Lei n.º 72/2008,
+        # artigo 6.º, n.º 2, alínea d), repealed in 2009, is cited by Decreto-Lei n.º 183/88, artigo 8.º,
+        # n.º 1, and Lei n.º 147/2015, artigo 33.º, which repealed the rest in 2016, says nothing
+        # of what was already gone. So every repeal note of the article has to be the clause's act.
+        repealers: dict[str, set[str]] = defaultdict(set)
+        for row in conn.execute("SELECT provision_id, amending_url FROM amendment WHERE action = 'revogado'"):
+            repealers[row["provision_id"]].add(row["amending_url"])
         for row in conn.execute("SELECT provision_id, amending_url FROM amendment WHERE action = 'revogado' ORDER BY provision_id, seq DESC"):
-            self.redirected[row["provision_id"]] = redirecting.get(row["amending_url"], "")  # the newest note is the first
+            # The newest note is the first.
+            by_number = redirecting_acts.get(row["amending_url"], {}).get(self.prov[row["provision_id"]]["instrument_id"], "") if repealers[row["provision_id"]] == {row["amending_url"]} else ""
+            self.redirected[row["provision_id"]] = redirecting.get(row["amending_url"]) or by_number
             self.repealed_by[row["provision_id"]] = row["amending_url"]
 
     def _reprints_by_text(self) -> None:

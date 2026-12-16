@@ -81,6 +81,11 @@ When the text allows two readings, the answer is `uncertain`, not a guess.
 
 **No claiming.** Take any candidate. A second independent reading of the same one is welcome.
 
+To read the next candidates by the project's draw, update your checkout from `main` and run
+`python -m ptlaw next`. It prints 50 ids, split across the kinds as on the board, and leaves
+out every candidate read in your checkout or in an open pull request. It asks GitHub for the open pull requests; set
+`GITHUB_TOKEN` if GitHub limits the requests, or pass `--offline` to skip them.
+
 ### People: the form
 
 Press "Rever" on the card. The form asks for your reading, one or two sentences, and the act

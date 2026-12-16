@@ -13,6 +13,7 @@ make full-offline # the same from an exported full snapshot (FULL_SNAPSHOT or SN
 make full-export  # export build/full/build/ptlaw.sqlite to FULL_SNAPSHOT for full-offline
 make site         # the web pages, from the committed reports and readings
 make readme       # the progress bar at the top of README.md; run it when readings are merged
+python -m ptlaw next  # the next 50 unread candidates by the project's draw, skipping open pull requests
 ```
 
 Pipeline order: `fetch → normalize → references → lean → check → analyze → report`, then

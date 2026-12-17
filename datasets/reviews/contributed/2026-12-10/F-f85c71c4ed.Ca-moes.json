@@ -1,0 +1,16 @@
+{
+  "finding": "F-f85c71c4ed",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 5.º, n.º 1, refere as pensões «referidas no número anterior», mas é o primeiro número do artigo. As pensões atribuídas estão no artigo 4.º. Não encontrei retificação do Decreto-Lei n.º 28/2005. A Lei n.º 10/2010, única alteração listada pela DRE, altera só o artigo 2.º e acrescenta disposições próprias; não toca nos artigos 4.º e 5.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2005-618118",
+    "https://diariodarepublica.pt/dr/detalhe/lei/10-2010-335418"
+  ]
+}

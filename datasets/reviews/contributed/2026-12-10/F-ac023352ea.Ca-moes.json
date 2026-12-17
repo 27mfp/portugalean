@@ -1,0 +1,17 @@
+{
+ "finding": "F-ac023352ea",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 38.º, n.º 2, da Lei 9/2009 diz que o certificado de prática profissional é o das «alíneas b) e d) do número anterior». O art. 2.º da Lei 26/2017 reescreveu o n.º 1 com três alíneas (a: três anos e 4600 horas; b: dois anos e 3600 horas; c: 18 meses e 3000 horas, seguida de um ano de prática «certificada nos termos do número seguinte») e a al. d) ficou «(Revogada.)» (art. 6.º, que revoga a al. d) do n.º 1 do art. 38.º); o n.º 2 foi mantido («2 - ...»). A Lei 31/2021 não alterou o art. 38.º e limitou-se a republicá-lo no anexo II, com o n.º 2 igual e a al. d) «(Revogada.)». A remissão para a al. d) aponta assim para uma alínea revogada; a al. b), que existe, é apreciada à parte (já não exige prática certificada), e a única alínea que remete para o certificado é a c), pelo que o destino pretendido é claro e não há segunda leitura que dê sentido à al. d). Não há cláusula de remissão nem retificação encontrada (a consolidação não liga nenhuma).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779",
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213"
+ ]
+}

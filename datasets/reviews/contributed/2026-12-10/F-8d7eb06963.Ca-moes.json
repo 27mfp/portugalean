@@ -1,0 +1,17 @@
+{
+ "finding": "F-8d7eb06963",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 7.º, n.º 1, aditado pela Lei 22/2000, manda promover discussão pública das medidas com base nos relatórios referidos nos arts. 4.º e 5.º. O art. 4.º do DL 175/2002 revogou os arts. 4.º e 5.º e extinguiu a comissão que os elaborava, sem redirecionamento. A remissão aponta para artigos revogados, mas o art. 7.º pode ter ficado esgotado, o que admite outra leitura.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-1999-544775",
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2000-339838",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2002-197363"
+ ]
+}

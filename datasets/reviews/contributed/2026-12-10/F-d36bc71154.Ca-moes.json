@@ -1,0 +1,18 @@
+{
+ "finding": "F-d36bc71154",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 26.º, n.º 8, da Lei 11/2011 (redação do DL 139-E/2023, numeração renovada) diz que as contraordenações das «alíneas d) a j) do n.º 2» são imputáveis ao inspetor em comparticipação com as entidades gestoras. O art. 47.º do DL 132/2026 revogou os n.os 1 a 4 e 6 do art. 26.º, logo o n.º 2 e as suas alíneas; o n.º 8 não foi revogado nem reescrito. O DL 132/2026 não contém cláusula de remissão para a Lei 11/2011 e o seu art. 34.º só imputa infrações à entidade gestora, ao diretor técnico e ao proprietário do veículo, sem regra equivalente para inspetores, pelo que não há leitura concorrente. DL 139-E/2023 e DL 132/2026 lidos; não se verificaram declarações de retificação do DL 132/2026 (a consolidação não as liga) nem posteriores alterações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531"
+ ]
+}

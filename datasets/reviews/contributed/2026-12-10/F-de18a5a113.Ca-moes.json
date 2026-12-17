@@ -1,0 +1,17 @@
+{
+ "finding": "F-de18a5a113",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O texto publicado pelo Decreto-Lei n.º 52/2014, artigo 69.º, dá ao artigo 4.º os n.os 1 e 2, e o n.º 2 diz «A aplicação do disposto no número anterior». A consolidação do DRE perdeu a numeração do n.º 2; é um erro dela a comunicar ao DRE.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2002-284358",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2014-25344734",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-f-2002-303472"
+ ]
+}

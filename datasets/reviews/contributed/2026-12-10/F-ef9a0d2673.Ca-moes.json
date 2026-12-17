@@ -1,0 +1,17 @@
+{
+ "finding": "F-ef9a0d2673",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A Portaria n.º 178/2012 deu ao artigo 16.º os n.os 1 a 3. O n.º 3 fala da «alínea b) do número anterior», mas o n.º 2 não tem alíneas; os prazos de início e conclusão estão na alínea b) do n.º 1. Não encontrei retificação da Portaria n.º 178/2012.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/424-b-2008-551627",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2012-177793",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1175-2010-308726"
+ ]
+}

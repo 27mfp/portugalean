@@ -1,0 +1,16 @@
+{
+ "finding": "F-f18c015512",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O Decreto-Lei n.º 32/2017 aditou o artigo 4.º-B, cujo n.º 1 não tem alíneas, e imprime no artigo 24.º, n.º 5, alínea a), a remissão para a «alínea a) do n.º 1 do artigo 4.º-B». O prazo de 30 dias está no corpo do n.º 1. Não encontrei retificação do Decreto-Lei n.º 32/2017.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2006-539227",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2017-106647822"
+ ]
+}

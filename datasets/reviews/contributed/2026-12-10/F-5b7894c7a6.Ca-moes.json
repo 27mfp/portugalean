@@ -1,0 +1,17 @@
+{
+ "finding": "F-5b7894c7a6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 11.º, n.º 1, da Lei 9/2009 abre com «Sem prejuízo do disposto no artigo seguinte», isto é, o art. 12.º (plataforma comum, que dispensava estágio ou prova de aptidão). O art. 6.º da Lei 26/2017 revogou o art. 12.º, mas o mesmo diploma reimprimiu o art. 11.º, n.º 1 com a remissão intacta, e a Lei 31/2021 (arts. 2.º e 4.º e anexo II) voltou a alterar o art. 11.º e a republicar a lei, com o art. 12.º como «(Revogado.)» e o n.º 1 do art. 11.º com as mesmas palavras. Nenhum desses atos traz cláusula de remissão ou artigo substituto (não há art. 11.º-A ou 12.º-A com a plataforma comum), pelo que a ressalva fica sem destino; o facto de a ressalva ter sido mantida em duas alterações não lhe dá um alvo vivo. Declarações de retificação: a consolidação não liga nenhuma e não se encontrou nenhuma sobre estes artigos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2009-604779",
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2017-107094721",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2021-163866213"
+ ]
+}

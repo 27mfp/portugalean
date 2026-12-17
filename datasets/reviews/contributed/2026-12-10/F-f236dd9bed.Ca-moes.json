@@ -1,0 +1,16 @@
+{
+ "finding": "F-f236dd9bed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 13.º, n.º 3, remete para a «alínea b) do n.º 2», mas o n.º 2 não tem alíneas. A liquidação física, exclusiva de agentes de mercado, é a alínea b) do n.º 1. A Declaração de Retificação n.º 389/2025/2 corrige só o fecho da diretiva.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/diretiva/6-2025-912463988",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/389-2025-915098853"
+ ]
+}

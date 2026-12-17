@@ -1,0 +1,16 @@
+{
+ "finding": "F-085a8d043d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 31.º, n.º 6, da Lei n.º 35/2014 refere as «alíneas b), c) e d) do número anterior», mas o n.º 5 não tem alíneas; essas alíneas são as do n.º 1, que o n.º 5 menciona. A Declaração de Retificação n.º 37-A/2014 corrige só a numeração do artigo 185.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-a-2014-56303285"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-d0328b6a86",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 15.º, n.º 1, refere as eleições «a que se refere o número anterior», mas é o primeiro número do artigo. As eleições estão no artigo 14.º. A Declaração de Rectificação n.º 16/2009 reproduz os artigos 14.º e 15.º com a mesma remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1449-2008-443876",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-2009-601373"
+ ]
+}

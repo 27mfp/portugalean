@@ -1,0 +1,18 @@
+{
+ "finding": "F-89b5144f4f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 20.º, n.º 9, da Lei 11/2011 (redação do DL 26/2013) impede o diretor técnico de um centro cujo contrato foi resolvido «nos termos do artigo 12.º» de ser designado noutro centro durante dois anos. O art. 47.º do DL 132/2026 revoga os arts. 2.º a 17.º da Lei 11/2011, incluindo o art. 12.º (cessação do contrato), e entrou em vigor 90 dias após a publicação de 2026-07-03, antes do snapshot; o art. 20.º não é revogado e não há cláusula de remissão. Mas o novo regime reproduz a mesma regra no art. 13.º, n.º 7, com remissão para o novo art. 23.º (resolução do contrato). Duas leituras plausíveis: o n.º 9 ficou com remissão vazia para um artigo revogado, ou o n.º 9 é um duplicado tacitamente substituído pelo art. 13.º, n.º 7 do DL 132/2026. O texto não permite escolher; não se verificaram declarações de retificação do DL 132/2026 (a consolidação não as liga).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531"
+ ]
+}

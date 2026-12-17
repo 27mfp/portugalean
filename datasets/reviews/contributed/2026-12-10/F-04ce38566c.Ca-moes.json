@@ -1,0 +1,17 @@
+{
+  "finding": "F-04ce38566c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 21.º do DL n.º 106/2002 (bombeiros profissionais) condiciona a autorização de acumulação do «n.º 1 do art. 32.º do DL n.º 427/89» à disponibilidade permanente. O art. 116.º da Lei n.º 12-A/2008 revogou o DL n.º 427/89 e regula agora a autorização de acumulação (art. 29.º), mas sem cláusula que redirecione esta remissão. O art. 21.º não foi alterado desde 2002 (registo consolidado).",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2002-303237",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+  ]
+}

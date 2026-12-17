@@ -1,0 +1,17 @@
+{
+  "finding": "F-f4f28ce66b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 115.º, n.º 1, refere o que foi dito «no número anterior», mas é o primeiro número do artigo. O cadastro contraordenacional está no artigo 114.º, que tem um único parágrafo. Não encontrei retificação do Decreto Legislativo Regional n.º 14/2024/A. O Decreto Legislativo Regional n.º 6/2026/A (segunda alteração) altera os artigos 3.º, 5.º e 11.º e aditou o 5.º-A do DLR 14/2024/A; a republicação do DLR 28/2011/A no seu anexo mantém o artigo 115.º, n.º 1, com o mesmo texto e os artigos 114.º e 115.º com a mesma sequência. O DLR 22/2025/A não foi aberto diretamente; a republicação de 2026, que o incorpora, foi lida.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2011-146488",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2026-1065236029"
+  ]
+}

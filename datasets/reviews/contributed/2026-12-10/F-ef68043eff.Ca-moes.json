@@ -1,0 +1,17 @@
+{
+  "finding": "F-ef68043eff",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 94.º, n.º 1, al. c), do Código das Expropriações permite alienar terrenos para os fins prosseguidos pelos «n.os 1 e 5 do artigo 48.º do Decreto-Lei n.º 794/76»; este achado diz respeito em concreto ao n.º 1 (expropriação por falta de aproveitamento urbano de prédios rústicos, terrenos e prédios urbanos), e o n.º 5 é o objeto de outro achado (F-50c3280146). O art. 83.º, al. b), da Lei n.º 31/2014 revogou o DL n.º 794/76; não há cláusula de remissões nem norma transitória que o mantenha. O Código não foi alterado neste ponto (registo consolidado).",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938"
+  ]
+}

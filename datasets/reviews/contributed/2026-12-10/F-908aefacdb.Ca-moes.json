@@ -1,0 +1,17 @@
+{
+ "finding": "F-908aefacdb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 6.º, n.º 3, aditado pela Lei 22/2000, fixa como prazo a publicação da legislação referida no n.º 6 do art. 5.º. O art. 4.º do DL 175/2002 revogou os arts. 4.º e 5.º da Lei 20/99, sem cláusula de redirecionamento nem regime transitório. O prazo ficou sem referente, mas o dever de rever o PESGRI pode ter-se esgotado com a revogação; ficam duas leituras.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-1999-544775",
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2000-339838",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2002-197363"
+ ]
+}

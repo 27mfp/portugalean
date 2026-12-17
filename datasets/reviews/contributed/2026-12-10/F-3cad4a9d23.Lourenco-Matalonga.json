@@ -1,8 +1,8 @@
 {
  "finding": "F-3cad4a9d23",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "Código dos Valores Mobiliários (annex to Decreto-Lei n.º 486/99), artigo 44.º, n.º 3 reproduces the issue record as to \"alíneas a), b) e c) do número anterior\". The número anterior is n.º 2, which has no alíneas; alíneas a) to c) exist only in n.º 1, and the same wording is printed in the act as published, so the reference is a drafting slip. None of the amending acts read or the Declarações de Rectificação n.º 23-F/99 and n.º 1-A/2000 touches artigo 44.º, and no clause redirects the reference.",
+ "verdict": "uncertain",
+ "note": "Código dos Valores Mobiliários (annex to Decreto-Lei n.º 486/99), artigo 44.º, n.º 3, as published: the issue record is reproduced as to 'alíneas a), b) e c) do número anterior'. The número anterior is n.º 2, which has no alíneas; they are in n.º 1, so the words are a drafting slip. Neither Declaração de Rectificação n.º 23-F/99 nor n.º 1-A/2000 touches the article. Lei n.º 35/2018 republishes the Código in annex IV (artigo 30.º, n.º 1: 'com a redação introduzida pela presente lei') and prints n.º 3 as 'alíneas a), b) e c) do n.º 1 e suas alterações'; its artigo 3.º, which lists the articles of the Código it amends, does not include artigo 44.º. This reading takes the text of 1999 as the law, because no act gave n.º 3 a new wording and, unlike other republications, this one does not say it makes corrections. But the annex is part of a law and has printed the right citation since 2018, so the slip can also be read as cured. Two texts, two readings: uncertain. An earlier version of this reading said confirmed: it had not read Lei n.º 35/2018.",
  "reviewer": {
   "github": "Lourenco-Matalonga",
   "kind": "ai_agent",
@@ -12,6 +12,7 @@
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
   "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989",
-  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253"
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680"
  ]
 }

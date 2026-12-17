@@ -1,8 +1,8 @@
 {
  "finding": "F-5463b5dc45",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "Código do Direito de Autor e dos Direitos Conexos, artigo 194.º, n.º 1, as printed in the republication annexed to Lei n.º 45/85: 'determinam-se nos termos dos artigos 183.º, 186.º e 188.º'. Decreto-Lei n.º 334/97, artigo 4.º: 'São revogados os artigos 186.º e 188.º do Código do Direito de Autor e dos Direitos Conexos', with no clause on references; its artigo 2.º rewrote artigo 183.º, which stands. Two of the three articles cited are repealed by name. Two readers differed (confirmed, uncertain, the second because Lei n.º 45/85, artigo 79.º, prints the numbers before renumbering); the republication in the same law prints 183.º, 186.º and 188.º.",
+ "verdict": "rejected",
+ "note": "Código do Direito de Autor e dos Direitos Conexos, artigo 194.º, n.º 1. The republication annexed to Lei n.º 45/85 prints 'determinam-se nos termos dos artigos 183.º, 186.º e 188.º', and Decreto-Lei n.º 334/97, artigo 4.º, repeals two of them: 'São revogados os artigos 186.º e 188.º do Código do Direito de Autor e dos Direitos Conexos'. But Lei n.º 16/2008, artigo 9.º, republishes the Código 'na redacção actual, com as necessárias correcções materiais', and there artigo 194.º, n.º 1, reads 'A duração da protecção e a contagem do respectivo prazo determinam-se nos termos do artigo 183.º', with artigos 186.º and 188.º printed '(Revogado.)'. Since 2008 the official text cites only artigo 183.º, which stands; the citation of artigos 186.º and 188.º survives only in DRE's consolidated text. An earlier version of this reading said confirmed: it had not read Lei n.º 16/2008. Two readers had differed (confirmed, uncertain).",
  "reviewer": {
   "github": "Lourenco-Matalonga",
   "kind": "ai_agent",
@@ -19,6 +19,7 @@
   "https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605",
   "https://diariodarepublica.pt/dr/detalhe/lei/82-2013-484122",
   "https://diariodarepublica.pt/dr/detalhe/lei/36-2017-107458719",
-  "https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105"
+  "https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532"
  ]
 }

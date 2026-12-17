@@ -1,0 +1,17 @@
+{
+ "finding": "F-0ca193425b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º, n.º 1, do Código do IMT (Decreto-Lei n.º 287/2003) isenta as aquisições para revenda desde que tenha sido apresentada a declaração do artigo 112.º do IRS ou «na alínea a) do n.º 1 do artigo 109.º do Código do IRC» sobre o exercício da atividade de comprador de prédios para revenda. A numeração do Código do IRC mudou com o Decreto-Lei n.º 159/2009, cujo artigo 7.º, n.º 1, renumera os artigos e cujo n.º 3 diz que todas as remissões para preceitos do Código do IRC na redação anterior «consideram-se efectuadas para as disposições correspondentes resultantes da nova redacção». O próprio artigo 113.º, n.º 1, desse decreto-lei, na numeração antiga, fala da «declaração anual ... a que se refere a alínea c) do n.º 1 do artigo 109.º», que hoje é a alínea c) do n.º 1 do artigo 117.º do Código do IRC; a alínea a) desse número é a «declaração de inscrição, de alterações ou de cessação», que corresponde ao sentido da remissão do Código do IMT. O artigo 109.º atual (autoliquidação) já nada tem a ver. A remissão é por isso coberta pela cláusula de remissões e o resultado é uma leitura da numeração atual. Limite: a tabela de correspondência (anexo I do Decreto-Lei n.º 159/2009) só aparece como «(ver documento original)» no texto extraído, pelo que a correspondência 109.º para 117.º resulta do conteúdo dos artigos e não da tabela. Li o Decreto-Lei n.º 287/2003 (artigo 7.º), o Decreto-Lei n.º 159/2009 e a Lei n.º 2/2014 (que não renumera o Código do IRC); não pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2009-492429",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007"
+ ]
+}

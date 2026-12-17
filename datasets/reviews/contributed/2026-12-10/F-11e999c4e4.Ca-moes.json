@@ -1,0 +1,17 @@
+{
+ "finding": "F-11e999c4e4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 3.º, n.º 2, da Portaria n.º 298/2020 exclui do novo ciclo de compromissos da ação 7.8.1 os beneficiários que tenham candidatado «nos termos da faculdade concedida pelo n.º 1 do artigo 21.º-A da Portaria n.º 55/2015, na sua redação atual». O artigo 21.º-A foi aditado pelo artigo 3.º da Portaria n.º 90/2017 («Novos compromissos») como um único parágrafo, sem números, que permite excecionalmente, nos anos de 2017 a 2019, candidaturas de beneficiários da ação «Jovens Agricultores». Há duas leituras: a remissão aponta para um n.º 1 que a versão de 2017 não tem, ou o texto único é tratado como n.º 1 (o sentido é inequívoco) ou a redação atual do artigo, que não li, foi entretanto numerada. Não abri alterações posteriores da Portaria n.º 55/2015 (a de 2018 e outras) nem consolidação. Li a Portaria n.º 298/2020, a Portaria n.º 55/2015 (texto original, sem artigo 21.º-A) e a Portaria n.º 90/2017.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/298-2020-152015943",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/55-2015-66619894",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/90-2017-106531325"
+ ]
+}

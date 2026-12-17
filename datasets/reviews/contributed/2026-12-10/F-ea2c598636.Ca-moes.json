@@ -1,0 +1,18 @@
+{
+ "finding": "F-ea2c598636",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea j) do n.º 1 do artigo 27.º do Regulamento de Licenças para Instalações Eléctricas (DL 26852, de 1936) dispensa de licença «as instalações indicadas nos n.os 2 e 4 do artigo 9.º, quando de serviço público»; estas palavras constam do texto dado pelo anexo do DL 446/76, onde o n.º 4 do artigo 9.º regulava o licenciamento das instalações da alínea e) do n.º 1 como de 5.ª categoria. O artigo 5.º, n.º 1, do DL 101/2007 revoga a alínea e) do n.º 1 e o n.º 4 do artigo 9.º do regulamento, em vigor 60 dias após a publicação de 2 de abril de 2007 (artigo 6.º; a consolidação indica 1 de junho de 2007). O artigo 1.º do mesmo decreto-lei altera o artigo 27.º, em que a alínea j) aparece como «j) ...», isto é, mantida sem rever a remissão, e dá nova redação ao artigo 9.º, cujo n.º 2 subsiste com conteúdo diferente. O n.º 4 citado fica sem texto e o decreto-lei não tem cláusula de remissões nem norma transitória. O n.º 2 do artigo 9.º subsistia em 2007; o artigo 34.º, alínea a), do DL 96/2017 (em vigor em 1 de janeiro de 2018, artigo 35.º) revoga depois as disposições do RLIE só «na parte respeitante às instalações elétricas de serviço particular reguladas pelo presente decreto-lei», sem tocar no artigo 27.º, cuja alínea j) se limita a instalações «de serviço público»; a revogação parcial de 2017 não repõe o n.º 4, já revogado, nem dá redação nova à alínea j), e não há remissões nem norma transitória para ela. Li o DL 446/76 (anexo, artigos 9.º e 27.º), o DL 101/2007 (artigos 1.º, 5.º e 6.º), o DL 96/2017 (artigos 34.º e 35.º) e o DL 26852 (texto de 1936, sem as palavras citadas); não verifiquei retificações do DL 101/2007.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2007-520208",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26852-1936-360077",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277"
+ ]
+}

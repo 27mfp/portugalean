@@ -1,0 +1,16 @@
+{
+ "finding": "F-92bb080a7f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 2 do artigo 22.º do Estatuto da Aposentação (DL 498/72) manda inscrever de novo o antigo subscritor readmitido «em quaisquer funções públicas previstas nos artigos 1.º e 2.º». O artigo 1.º (inscrição obrigatória na Caixa Geral de Aposentações) foi revogado pelo artigo 9.º da Lei 60/2005, em vigor em 1 de janeiro de 2006 (artigo 10.º); o artigo 2.º (direito de inscrição atribuído por lei especial) mantém-se no estatuto. A Lei 60/2005 não extingue a Caixa: o artigo 2.º, n.º 1, só a faz deixar de inscrever subscritores a partir de 2006, e o n.º 2 manda inscrever no regime geral da segurança social o pessoal que inicie funções depois dessa data, sem cláusula de remissões; o artigo 7.º salvaguarda direitos de aposentação dos subscritores existentes. Duas leituras plausíveis: remissão a artigo revogado, que torna o n.º 2 sem objeto para readmissões posteriores a 2006; ou remissão ainda parcialmente válida pelo artigo 2.º, que subsiste, e útil para quem seja readmitido com direito de inscrição por lei especial anterior. O texto do artigo 22.º é o de 1972, com a retificação de 1973 por abrir. Li o DL 498/72 (artigo 22.º e consolidação dos artigos 1.º, 2.º e 22.º) e a Lei 60/2005 (artigos 1.º a 3.º, 7.º, 9.º e 10.º); não abri a retificação de 1973 nem verifiquei outras.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-be1c427ec9",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 128.º, n.º 2, alínea a), da Lei n.º 64-B/2011 (Orçamento do Estado para 2012) delimita uma autorização legislativa ao Governo para derrogar a «regra geral referida na alínea b) do n.º 1 do artigo 6.º do Código do IVA» quanto à locação de meios de transporte a não sujeitos passivos. A regra geral para os serviços prestados a não sujeitos passivos (prestador com sede em Portugal) estava, depois do Decreto-Lei n.º 186/2009, na alínea b) do n.º 6 do artigo 6.º do Código, e esse decreto-lei não imprime alíneas no n.º 1; o número citado (n.º 1) não corresponde a essa regra. Mas a norma é uma autorização esgotada: foi usada pelo Decreto-Lei n.º 197/2012, de 24 de agosto, que transpõe o artigo 4.º da Diretiva n.º 2008/8/CE e reescreve o artigo 6.º do Código do IVA (n.os 9 a 13, locação de meios de transporte). A frase delimita apenas o sentido e a extensão de uma lei de autorização já exercida, e nenhuma norma em vigor depende do número citado. Li a Lei n.º 64-B/2011 (artigo 128.º), os Decretos-Leis n.º 186/2009 e n.º 197/2012 (preâmbulo e artigo 6.º); não pesquisei declarações de retificação, nem li o Código do IVA consolidado de 2011.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548"
+  ]
+}

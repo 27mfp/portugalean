@@ -1,0 +1,20 @@
+{
+  "finding": "F-85f986f1b2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 31.º, n.º 2, alínea f), da portaria de dezembro de 2011 sobre a estrutura nuclear da Autoridade Tributária e Aduaneira, que manda colaborar com o Conselho de Prevenção da Corrupção «no âmbito do artigo 9.º da Lei n.º 52/2008, de 4 de setembro». A Lei n.º 52/2008 (aberta) é a lei de organização dos tribunais judiciais, de 28 de agosto, e o seu artigo 9.º trata das «Decisões dos tribunais». A lei de 4 de setembro de 2008 é a Lei n.º 54/2008 (aberta), que cria o Conselho de Prevenção da Corrupção, e o seu artigo 9.º é o «Dever de colaboração com o CPC», o que identifica o destino pretendido; o número da lei está errado, e a republicação de 2018 (aberta) repete a citação. O artigo 27.º do Decreto-Lei n.º 109-E/2021 (aberto) revoga a Lei n.º 54/2008, com efeitos a partir da instalação do Mecanismo Nacional Anticorrupção (artigo 28.º, n.º 3), declarada definitiva, com efeitos a 6 de junho de 2023, pela portaria de junho de 2023 (aberta); não encontrei cláusula que redirecione as remissões para a lei revogada. Lida à letra, a remissão aponta para outra lei; lida pela matéria, aponta para uma lei revogada sem redirecionamento. Em ambas as leituras há um defeito. Não encontrei declaração de retificação do decreto-lei de 2021 (pesquisa dirigida).",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/320-a-2011-243734",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034",
+    "https://diariodarepublica.pt/dr/detalhe/lei/54-2008-453985",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-e-2021-175659840",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/155-b-2023-214119139"
+  ]
+}

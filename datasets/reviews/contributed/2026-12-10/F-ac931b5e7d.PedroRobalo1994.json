@@ -1,0 +1,15 @@
+{
+  "finding": "F-ac931b5e7d",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In the Regime Jurídico da Distribuição de Seguros e de Resseguros (Anexo of Lei n.º 7/2019) as published, artigo 101.º, n.º 2, alínea b) cites 'alíneas b), s) e u) do artigo 114.º', but artigo 114.º, n.º 1 only has alíneas a) through t), with no alínea u).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873"
+  ]
+}

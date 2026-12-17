@@ -1,0 +1,15 @@
+{
+  "finding": "F-abd7f432dd",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 169-B/2019 as published, artigo 74.º, n.º 3 cites 'n.º 2 do artigo 2.º', but artigo 2.º ('Ministras/os') has no numbered paragraphs (only an unnumbered body listing alíneas a) to s)).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-b-2019-126869983"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-dfd845453e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 151/2019 as published, artigo 18.º, n.º 1 cites 'n.º 2 do artigo 22.º', but artigo 22.º ('Norma revogatória') has no numbered paragraphs; the entry-into-force rule for artigo 18.º, n.º 1 is in artigo 23.º, n.º 2.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2019-125234992"
+  ]
+}

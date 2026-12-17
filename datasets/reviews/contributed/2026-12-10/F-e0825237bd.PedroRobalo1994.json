@@ -1,0 +1,15 @@
+{
+  "finding": "F-e0825237bd",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 91/2020 as published, artigo 45.º, n.º 3 cites 'n.º 1 do artigo 42.º', but artigo 42.º ('Contestação da competência dos organismos notificados') consists of a single unnumbered paragraph with no n.º 1.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116"
+  ]
+}

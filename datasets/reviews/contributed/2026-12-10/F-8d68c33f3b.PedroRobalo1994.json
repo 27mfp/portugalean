@@ -1,0 +1,15 @@
+{
+  "finding": "F-8d68c33f3b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Portaria n.º 152/2016 as published, artigo 23.º, n.º 1, alínea d) cites 'subalínea i) do n.º 1 do artigo 22.º', but artigo 22.º, n.º 1 has no subalíneas; the agricultural holding requirement is alínea i) of n.º 1 of artigo 22.º.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/152-2016-74539108"
+  ]
+}

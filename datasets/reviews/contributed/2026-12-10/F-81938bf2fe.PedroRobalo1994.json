@@ -1,0 +1,16 @@
+{
+  "finding": "F-81938bf2fe",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Not a DRE consolidation omission. Decreto Regulamentar n.º 10/2015 had alínea a) in artigo 146.º, n.º 2 as published in 2015, but Decreto Regulamentar n.º 2/2023 (6 June) gave artigo 146.º a new wording: n.º 1 has alíneas a) to d) and n.º 2 (\"A CDMI pode ainda integrar, a convite do presidente, personalidades de reconhecido mérito ...\") has none. Artigo 148.º is not among the articles the decree amends and still cites \"alínea a) do n.º 2 do artigo 146.º\". Uncertain, not confirmed: the republication annexed to the same decree prints artigo 148.º with \"alíneas a) e c) do n.º 1 do artigo 146.º\", which no amending article enacted, so the text allows two readings (a citation left behind by the amendment, or a corrected citation in the republication).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2015-69920322",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2023-214042394"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-8de847059a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 184/2004, artigo 30.º, n.º 2: a formação para mudança de nível de auxiliar de ação educativa «prevista no n.º 1 do artigo 19.º». O mapa VIII do Decreto-Lei n.º 121/2008 revoga os artigos 8.º a 20.º; a exceção abrange só as categorias de capataz agrícola e de chefe de serviço de administração escolar. O artigo 30.º mantém-se e não há redirecionamento. Não foram procuradas retificações do Decreto-Lei n.º 121/2008.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396"
+ ]
+}

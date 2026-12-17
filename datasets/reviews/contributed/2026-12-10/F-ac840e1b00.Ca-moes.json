@@ -1,0 +1,17 @@
+{
+ "finding": "F-ac840e1b00",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 985/2009, artigo 11.º-C, alínea b): remete para o apoio técnico «previsto no n.º 5 do artigo 11.º». A Portaria n.º 157/2015, artigo 14.º, n.º 1, revoga o artigo 11.º da Portaria n.º 985/2009, mas o n.º 2 diz que todas as remissões para as normas revogadas se consideram efetuadas, com as devidas adaptações, para a Portaria n.º 157/2015. Falso alarme: há redirecionamento expresso.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/157-2015-67332418",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/95-2012-554385",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/985-2009-489507"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-079e67fc68",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 40/89, artigo 46.º, n.º 1: a cobertura das eventualidades «referidas no n.º 1 do artigo anterior» (artigo 45.º, n.º 1, revogado). A Lei n.º 110/2009, artigo 5.º, n.º 1, alínea f), revoga, com a entrada em vigor do Código, os artigos 2.º a 17.º, 18.º, n.º 1, 19.º a 21.º, 35.º a 44.º e 45.º, n.º 1, do Decreto-Lei n.º 40/89, e mantém o artigo citante; não há redirecionamento nem regra transitória que mantenha o que é citado. O consolidado do Decreto-Lei n.º 40/89 não assinala retificação nem nova redação do artigo citante; não foram procuradas em separado retificações ou alterações posteriores ao artigo 5.º da Lei n.º 110/2009.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1989-610416"
+ ]
+}

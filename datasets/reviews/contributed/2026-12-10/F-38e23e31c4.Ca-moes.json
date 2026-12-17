@@ -1,0 +1,17 @@
+{
+ "finding": "F-38e23e31c4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 17.º, n.º 1, alínea a), da Lei n.º 35/2012 remete para o artigo 97.º da Lei n.º 5/2004, citado em conjunto com o artigo 96.º, revogada pela Lei n.º 16/2022. O artigo 8.º da Lei n.º 16/2022 manda considerar todas as remissões para a Lei n.º 5/2004 feitas para as correspondentes disposições da Lei das Comunicações Eletrónicas, pelo que a remissão está redirecionada por lei. A Declaração de Retificação n.º 25/2022 não altera esse artigo. Não foi verificada qual é a disposição correspondente na nova lei nem alterações posteriores à Lei n.º 16/2022.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2012-175331",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-83ad9659ac",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Registo Civil, artigo 81.º, n.º 4: «Para efeitos do disposto no número anterior». O Decreto-Lei n.º 36/97 aditou o n.º 4, quando o n.º 3 tratava do suprimento por iniciativa dos interessados. O Decreto-Lei n.º 324/2007 revogou o n.º 3, deixou o n.º 4 como estava e não redireciona a remissão; a matéria está hoje no n.º 2. A Declaração de Retificação n.º 107/2007 não menciona estes artigos, e o consolidado não regista nova redação posterior do artigo 81.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488"
+ ]
+}

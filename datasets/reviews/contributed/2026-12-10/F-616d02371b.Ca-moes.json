@@ -1,0 +1,17 @@
+{
+ "finding": "F-616d02371b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 109-H/2021, Anexo I, artigo 68.º, n.º 4, como publicado: 'alíneas a) a c) do n.º 4 do artigo anterior'. O n.º 4 do artigo 67.º não tem alíneas, por isso a alínea a) não existe aí. O n.º 10 do mesmo artigo tem alíneas a) a d) sobre a avaliação pela CMVM, o que indica lapso por 'n.º 10'. A Lei n.º 73/2025 só altera, neste Regime, o artigo 83.º, e o Decreto-Lei n.º 171/2026 adita o artigo 133.º-A; nenhum muda os artigos 67.º ou 68.º. O texto consolidado não regista retificações (não procurei fora dele).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-h-2021-175744218",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2025-992402107",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915"
+ ]
+}

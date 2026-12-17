@@ -1,0 +1,16 @@
+{
+ "finding": "F-3a0400d63e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Regulamentar n.º 34/95, Regulamento anexo, artigo 105.º: 'alíneas a), c) e d) do n.º 6 do artigo 92.º'. No texto publicado em 1995 o artigo 92.º (Fosso de orquestra) só tem os n.os 1 e 2: o n.º 6, e com ele as alíneas a), c) e d) citadas, nunca existiu nesse artigo. Provável lapso por artigo 91.º, cujo n.º 6 tem alíneas a) a d). Mesmo nessa leitura, o Decreto-Lei n.º 220/2008, artigo 36.º, alínea f), manteve em vigor o artigo 105.º mas só as alíneas b) e d) do n.º 6 do artigo 91.º. O texto consolidado só regista, neste artigo 92.º, a alteração do Decreto-Lei n.º 220/2008, e não regista retificações; não procurei declarações de retificação de 1995 fora dele, o que limita a leitura.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/34-1995-634904",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866"
+ ]
+}

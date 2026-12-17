@@ -1,0 +1,19 @@
+{
+ "finding": "F-0c06d985b1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 74-A/2017, artigo 29.º, alínea a): 'alíneas a) a d) do n.º 1 do artigo 5.º'. O n.º 1 do artigo 5.º publicado tem só alíneas a), b) e c), mas a alínea b) junta duas frases ('...tolerado pelo mutuante; São compatíveis com a estratégia empresarial...'), o que sugere quatro requisitos com uma letra em falta. A remissão abrange todos os requisitos do n.º 1; por isso incerto. As Leis n.os 32/2018, 57/2020 e 24/2023 e o Decreto-Lei n.º 103/2025 alteraram o artigo 29.º sem reescrever a alínea a) (publicada como omitida). O texto consolidado não regista retificações (não procurei fora dele).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2018-115712241",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232",
+  "https://diariodarepublica.pt/dr/detalhe/lei/57-2020-141377977",
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800"
+ ]
+}

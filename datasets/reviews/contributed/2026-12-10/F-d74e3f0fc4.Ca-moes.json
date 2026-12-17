@@ -1,0 +1,17 @@
+{
+ "finding": "F-d74e3f0fc4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Registo Civil, artigo 172.º, n.º 2: «nos casos a que se refere o n.º 3 do artigo 174.º». O Decreto-Lei n.º 324/2007 revogou o n.º 3 do artigo 174.º, imprimiu o n.º 2 do artigo 172.º como «...» e não redireciona a remissão. A Declaração de Retificação n.º 107/2007 não menciona estes artigos; o consolidado não regista nova redação posterior do artigo 172.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238"
+ ]
+}

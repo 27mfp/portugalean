@@ -1,0 +1,17 @@
+{
+ "finding": "F-f58cd33a3f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 123.º, n.º 4, do Decreto Regulamentar Regional n.º 7/2013/A diz que «os inspetores indicados na alínea anterior» exercem ainda as competências que lhes sejam delegadas. O n.º 3 é que fala dos inspetores («coadjuvado por inspetores, superiores ou técnicos»); o artigo não tem alíneas depois do n.º 3 e a «alínea anterior» é o n.º 3 por lapso. O destino é único. As palavras são as da publicação e os Decretos Regulamentares Regionais n.os 11/2021/A e 19/2021/A, que alteraram o diploma, não tocam no artigo 123.º. Não verifiquei outros atos posteriores.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2013-498093",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2021-166153637",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2021-168184701"
+ ]
+}

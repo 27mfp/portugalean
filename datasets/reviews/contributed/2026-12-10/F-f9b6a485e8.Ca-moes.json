@@ -1,0 +1,17 @@
+{
+ "finding": "F-f9b6a485e8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 10.º da Portaria 92/2024/1 exige a presença do diretor clínico ou, «no caso previsto no número anterior», do diretor de serviço; o n.º 3 original dizia que cada tipologia deve dispor de um diretor de serviço. A Portaria 166/2025/1 (artigo 2.º, em vigor desde 10 de abril de 2025) revogou o n.º 3 e reescreveu o n.º 2, que passou a dizer que a responsabilidade técnica da unidade é assumida por um diretor de serviço, também médico; o n.º 4 ficou «[...]», sem alteração. A Portaria 328/2025/1 (segunda alteração) não toca no artigo 10.º: só altera os artigos 2.º e 20.º, n.º 2, e anexos. O texto publicado deixa, portanto, uma remissão relativa («número anterior») para um número revogado, sem cláusula de remissões nem retificação que a corrija. A leitura alternativa, «número anterior» como n.º 2, onde o ato deslocou o caso do diretor de serviço, é um argumento de regime sucessor: o n.º 4 diz «número anterior», não foi reescrito, e o ato que revogou o n.º 3 teve ocasião de o ajustar.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/92-2024-854635722",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/166-2025-914375911",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/328-2025-938108823"
+ ]
+}

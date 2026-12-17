@@ -1,0 +1,18 @@
+{
+  "finding": "F-1e6859ba75",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 26.º do Decreto-Lei n.º 88/2006, que remete para a alínea b) do n.º 2 do artigo 3.º do Decreto-Lei n.º 393-B/99. O Decreto-Lei n.º 196/2006 revogou apenas a alínea c) do n.º 2 do artigo 3.º e os artigos 13.º a 15.º. Quem revogou todo o Decreto-Lei n.º 393-B/99 foi o Decreto-Lei n.º 113/2014 (artigo 27.º, alínea a)), cuja alínea c) revoga também os artigos 26.º a 28.º do Decreto-Lei n.º 88/2006. A norma citante está, portanto, ela própria revogada pelo mesmo ato, que recria o concurso especial dos titulares de diploma de especialização tecnológica (artigo 3.º, n.º 2, alínea b), e artigos 6.º a 8.º do Decreto-Lei n.º 113/2014). Não há referência pendente a corrigir. No texto original do Decreto-Lei n.º 393-B/99, que abri, a alínea b) do n.º 2 do artigo 3.º previa o concurso especial para titulares de cursos superiores, pós-secundários e médios referidos no artigo 10.º, que é o concurso a que o artigo 26.º se refere.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2006-541251",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-b-1999-159115"
+  ]
+}

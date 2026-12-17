@@ -1,0 +1,16 @@
+{
+ "finding": "F-400ba720bd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O DLR 15/2025/A revoga o artigo 68.º do DLR 41/2008/A (artigos 66.º a 69.º impressos como «(Revogado.)») e, no mesmo ato, imprime o n.º 5 do artigo 45.º como «[...]», ou seja, mantém o texto que manda aplicar o «artigo 68.º» na escolha das competências. Não há norma transitória nem remissão para outro artigo no ato. O n.º 5 manteve-se sem alteração, pelo que remete para um artigo revogado. O texto do n.º 5 consta do DLR 26/2015/A: «Na escolha das 'Competências' aplica-se o disposto nos n.os 6 e 7 do artigo 35.º, e no artigo 68.º».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281"
+ ]
+}

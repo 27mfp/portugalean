@@ -1,0 +1,15 @@
+{
+ "finding": "F-47f0fbae09",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Mesma frase do artigo 96.º, n.º 2, do DL 519-F2/79, agora quanto ao artigo 90.º: regra de entrada em vigor de 1979/80 sobre as listas de transição do pessoal, já esgotada. A remissão para o «artigo 90.º» serve para datar o início de um regime que se cumpriu uma vez, pelo que a revogação posterior do artigo não a torna um defeito.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050"
+ ]
+}

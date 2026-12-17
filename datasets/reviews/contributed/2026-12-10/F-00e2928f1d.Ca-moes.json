@@ -1,0 +1,16 @@
+{
+ "finding": "F-00e2928f1d",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 27.º, n.º 4, da Lei 55/2012 (disposição transitória: se o operador público alienar um canal, a percentagem do «n.º 3 do artigo 14.º» passa a 5 %) não foi alterado. A Lei 74/2020 revoga o artigo 14.º inteiro, mas no mesmo ato aditou o artigo 14.º-A («Obrigações de investimento»), que reescreve o regime das obrigações de investimento. A remissão pode, por isso, ler-se como feita ao novo regime, ou como caduca por o regime a que se referia ter sido revogado, e o n.º 4 depende de um facto futuro (alienação de um canal) que não verifiquei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298"
+ ]
+}

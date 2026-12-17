@@ -1,0 +1,17 @@
+{
+  "finding": "F-b4c7ad0864",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 9.º do Decreto-Lei n.º 76/2019 (eletricidade; epígrafe «Processos pendentes»): os procedimentos iniciados sem prévia reserva de capacidade de injeção na RESP suspendem-se até obtenção do título previsto no «artigo 6.º do Decreto-Lei n.º 172/2006, de 23 de agosto, na redação que lhe é conferida pelo presente decreto-lei». A frase está impressa no texto aberto. O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revoga o Decreto-Lei n.º 172/2006 e não tem cláusula de remissão. Mas o artigo 9.º é norma transitória de 2019, para os processos pendentes na DGEG nessa data, e prende a remissão à redação que o próprio decreto-lei dá ao artigo 6.º (também aberto); descreve o quadro do seu tempo e esgotou-se com a resolução desses processos, sem que a revogação de 2022 a torne um defeito de norma em vigor. Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

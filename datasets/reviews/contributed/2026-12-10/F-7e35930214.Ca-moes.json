@@ -1,0 +1,18 @@
+{
+ "finding": "F-7e35930214",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 12.º da Lei 56/2012 (reorganização administrativa de Lisboa) atribui às juntas de freguesia novas competências próprias «além das competências próprias de que dispõem, nos termos da legislação em vigor, nomeadamente no artigo 34.º da Lei n.º 169/99». A Lei 75/2013, artigo 3.º, n.º 1, alínea d), revogou o artigo 34.º da Lei 169/99 em 2013. A Lei 85/2015 reescreveu depois o artigo 12.º da Lei 56/2012: o corpo anterior passou a n.º 1 («Anterior corpo do artigo») e acrescentou-se um n.º 2, mantendo-se a remissão após a revogação. Duas leituras plausíveis: «nomeadamente» torna a remissão meramente ilustrativa da legislação em vigor, sem a qual o artigo se aplica igualmente; ou a Lei 85/2015 reafirmou conscientemente a remissão a uma norma já revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2012-191865",
+  "https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023",
+  "https://diariodarepublica.pt/dr/detalhe/lei/85-2015-69968703"
+ ]
+}

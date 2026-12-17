@@ -1,0 +1,18 @@
+{
+  "finding": "F-30745e4966",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 4.º, n.º 7, do Decreto-Lei n.º 28-B/2020 remete para «o n.º 2 do artigo anterior». Depois de o Decreto-Lei n.º 6-A/2021 ter aditado o artigo 3.º-A, o «artigo anterior» passou a ser o 3.º-A, que não tem números. O Decreto-Lei n.º 104/2021 (artigo 6.º) reescreveu o artigo 4.º e voltou a imprimir «n.º 2 do artigo anterior», mas a republicação anexa ao mesmo decreto-lei (artigo 19.º) imprime «n.º 2 do artigo 3.º» (a contraordenação pretendida). Há dois textos oficiais diferentes e a Declaração de Retificação n.º 41/2021 só corrige o artigo 5.º, n.º 2, alínea a), e o artigo 8.º, n.º 2, alínea c), da republicação, não o artigo 4.º. Duas leituras plausíveis: prevalece a norma que altera ou prevalece o texto republicado.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-a-2021-153959842",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/41-2021-175780032"
+  ]
+}

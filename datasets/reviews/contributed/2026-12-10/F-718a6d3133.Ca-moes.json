@@ -1,0 +1,20 @@
+{
+ "finding": "F-718a6d3133",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 3.º do DL 3/74 (bebidas espirituosas e fermentadas) manda fixar por portaria os requisitos das entidades e instalações «para efeitos do registo a que se refere o número anterior». A consolidação mostra o n.º 1 como «(Revogado)», mas o DL 178/99, artigo 9.º, alínea h), revoga apenas «o n.º 1 do artigo 3.º do Decreto-Lei n.º 3/74 […] para os produtos do sector vitivinícola». O n.º 1 (registo a cargo da AGA para bebidas espirituosas e outros produtos destilados não vínicos, na redação do DL 58/84) não foi revogado para esses produtos, pelo que o alvo existe e a remissão do n.º 2 não está quebrada. A revogação parcial por âmbito de produto foi lida no texto do DL 178/99; os DL 58/84, DL 117/92, DL 376/97 e a Lei 61/79 não revogam o n.º 1.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1974-303114",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1992-437210",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-1997-421633",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-1979-369838"
+ ]
+}

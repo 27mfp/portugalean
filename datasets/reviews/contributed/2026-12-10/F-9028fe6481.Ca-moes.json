@@ -1,0 +1,19 @@
+{
+ "finding": "F-9028fe6481",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 186.º, n.º 2, do Regulamento de Uniformes dos Militares da Marinha (Portaria n.º 1445-A/95) diz «para as platinas referidas no número anterior». O artigo 186.º, tal como publicado, tem dois números e o n.º 1 trata precisamente dos distintivos a usar nas platinas; o «número anterior» existe e é o n.º 1. A remissão está certa. As Portarias n.os 51/2000 e 1425/2004 e a Declaração de Retificação n.º 3-C/96 não tocam no artigo 186.º; a Portaria n.º 234/2022 revogou o regulamento mas manteve transitoriamente em vigor os uniformes e artigos nele previstos até 1 de janeiro de 2027.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1445-a-1995-658459",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/234-2022-200860991",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/51-2000-402095",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1425-2004-534414",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-c-1996-559874"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-a5e8b549ab",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 22.º, n.º 4, do anexo I da Portaria n.º 1213/2010 exige, no pedido de transmissão da licença, os elementos referidos nas «alíneas a) e c) e subalíneas i), ii), iii) e v) do n.º 2 do artigo 3.º». O artigo 3.º, n.º 2, alínea c), tal como publicado, só tem as subalíneas i) a iv); não há subalínea v). O mesmo texto consta da publicação original, pelo que não é erro de consolidação. A remissão tem um número de subalínea que não existe, quaisquer que sejam os elementos pretendidos (por exemplo, a iv)). A Portaria n.º 193-A/2013 alterou os artigos 3.º (subalínea iii)) e 17.º, mas não o artigo 22.º nem a referência; não encontrei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1213-2010-306888",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/193-a-2013-499046"
+  ]
+}

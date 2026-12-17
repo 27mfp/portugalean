@@ -1,0 +1,19 @@
+{
+  "finding": "F-bed84a8377",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea e) do n.º 1 do artigo 3.º do Decreto-Lei n.º 158/2009 (SNC): as cooperativas, exceto as que não possam distribuir excedentes, designadamente as de solidariedade social «previstas na alínea m) do n.º 1 do artigo 4.º da Lei n.º 51/96, de 7 de setembro». A frase foi escrita pelo artigo 2.º do Decreto-Lei n.º 98/2015 (aberto), de 2 de junho de 2015, que reimprime o artigo 3.º com a alínea e) por extenso (a alínea original do Decreto-Lei n.º 158/2009, aberto, dizia só «Cooperativas»), e o Decreto-Lei n.º 192/2015 (aberto), de 11 de setembro de 2015, reimprimiu a alínea como «e) [...]». O artigo 122.º, n.º 1, da Lei n.º 119/2015 (aberta) revoga o Código Cooperativo (Lei n.º 51/96) e entra em vigor 30 dias após a publicação de 31 de agosto, ou seja depois da reimpressão, sem cláusula de remissão. Não identifiquei o ato de 2023 a que a consolidação do DRE atribui a versão do artigo; não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2009-492428",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2015-70262478",
+    "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955",
+    "https://diariodarepublica.pt/dr/detalhe/lei/51-1996-241472",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342"
+  ]
+}

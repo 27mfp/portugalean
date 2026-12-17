@@ -1,0 +1,16 @@
+{
+ "finding": "F-c9120f3b6f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 14.º dos estatutos da NAV (anexo I do Decreto-Lei n.º 404/98) diz, na alínea d), subalínea V), «atividades não incluídas no número anterior». A frase refere a subalínea IV), antes designada com algarismos romanos; no texto original os itens eram numerados I) a ..., e o «número anterior» era o IV). O Decreto-Lei n.º 74/2003 (artigo 8.º) publicou em anexo os estatutos com as alterações e passou a escrever «na subalínea anterior», com subalíneas em minúsculas. A remissão tem destino claro e a redação vigente já foi corrigida; não encontrei retificações dos dois diplomas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/404-1998-191111",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2003-239590"
+ ]
+}

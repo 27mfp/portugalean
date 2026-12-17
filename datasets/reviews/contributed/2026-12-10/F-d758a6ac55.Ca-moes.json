@@ -1,0 +1,19 @@
+{
+  "finding": "F-d758a6ac55",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 6 do artigo 3.º da Lei n.º 30/2010 (exposição a campos eletromagnéticos): o planeamento de futuras linhas faz-se em plano setorial «a elaborar nos termos do artigo 38.º do Decreto-Lei n.º 380/99, de 22 de Setembro, com a redacção constante do Decreto-Lei n.º 316/2007». A frase está impressa no texto aberto. O artigo 205.º, alínea a), do Decreto-Lei n.º 80/2015 revoga o Decreto-Lei n.º 380/99 por inteiro (entrada em vigor 60 dias após a publicação, artigo 206.º); a única remissão geral do diploma (artigo 201.º, n.º 3) é para a Comissão Nacional da REN, o artigo 200.º, n.º 1, só reconduz os planos setoriais e regionais existentes aos novos programas, e o artigo 202.º, n.º 4, só mantém as contraordenações dos artigos 104.º e 113.º. A Lei n.º 20/2018 (aberta) reescreveu o artigo 3.º da Lei n.º 30/2010 depois da revogação (2015) e reimprimiu o n.º 6 como «6 - ...», pelo que a remissão foi mantida por ato posterior, sem a atualizar. O Decreto-Lei n.º 316/2007 (aberto) deu ao artigo 38.º do decreto de 1999 a redação em que o n.º 2 trata da elaboração dos planos setoriais, o que corresponde à remissão. Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/30-2010-344375",
+    "https://diariodarepublica.pt/dr/detalhe/lei/20-2018-115221281",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219"
+  ]
+}

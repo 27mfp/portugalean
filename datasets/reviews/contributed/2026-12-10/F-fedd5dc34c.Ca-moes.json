@@ -1,0 +1,16 @@
+{
+  "finding": "F-fedd5dc34c",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 11.º da Lei n.º 147/2015, norma de aplicação no tempo dos regimes contraordenacionais: aos factos previstos nos «artigos 96.º-N a 96.º-P do Decreto-Lei n.º 12/2006» praticados antes da produção de efeitos da lei e puníveis nos termos da legislação revogada, ainda sem processo instaurado, aplica-se o disposto nesse diploma e no anexo II, sem prejuízo da lei mais favorável. A frase está impressa no texto aberto. A remissão é a razão de ser da norma: mantém o regime sancionatório antigo (o do Decreto-Lei n.º 12/2006, que a Lei n.º 147/2015 altera e revoga em parte, artigo 34.º) para factos anteriores, e o n.º 3 faz o mesmo para os processos pendentes. A revogação posterior dos artigos citados é o efeito pretendido, não um defeito da remissão. Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2006-538999"
+  ]
+}

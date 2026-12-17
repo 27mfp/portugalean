@@ -1,0 +1,18 @@
+{
+  "finding": "F-fe8f6641bc",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea a) do n.º 3 do artigo 16.º do Decreto-Lei n.º 154/2013 (projetos PIN): a decisão de reconhecimento identifica os instrumentos de gestão territorial cuja elaboração, alteração ou suspensão seja necessária «nos termos previstos na alínea a) do n.º 2 do artigo 100.º do Decreto-Lei n.º 380/99, de 22 de setembro». A frase está impressa no texto aberto, escrito em 2013, e o artigo 100.º, n.º 2, alínea a), do decreto de 1999 (aberto) previa a suspensão de planos municipais por decreto regulamentar. O artigo 205.º, alínea a), do Decreto-Lei n.º 80/2015 revoga o Decreto-Lei n.º 380/99 por inteiro (entrada em vigor 60 dias após a publicação, artigo 206.º); a única remissão geral do diploma (artigo 201.º, n.º 3) é para a Comissão Nacional da REN, o artigo 200.º, n.º 1, só reconduz os planos setoriais e regionais existentes aos novos programas, e o artigo 202.º, n.º 4, só mantém as contraordenações dos artigos 104.º e 113.º. O artigo 16.º não foi alterado depois de 2013: o único ato alterador registado na consolidação do DRE (consultada sem a incluir nas fontes) é o Decreto-Lei n.º 152-B/2017, cujo artigo 7.º, alínea c), só revoga o n.º 2 do artigo 24.º (aberto). Segue a leitura de F-1f92f4093b (n.º 3 do artigo 27.º do mesmo decreto-lei, mesma revogação). Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013"
+  ]
+}

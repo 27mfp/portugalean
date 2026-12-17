@@ -1,0 +1,18 @@
+{
+  "finding": "F-e0fcaa7c4b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 150.º do regime anexo ao Decreto-Lei n.º 10/2015 (cadastro comercial): o diretor-geral da DGAE é o responsável pelo tratamento da base de dados «para os efeitos do disposto na alínea d) do artigo 3.º da Lei n.º 67/98, de 26 de outubro» (a definição de responsável pelo tratamento). A frase está impressa no texto aberto, escrito em 2015 e sem alteração posterior do artigo. A Lei n.º 58/2019 revoga a Lei n.º 67/98 no artigo 66.º, n.º 1, sem cláusula geral que reencaminhe as remissões; o artigo 62.º, n.º 1, só mantém as normas de proteção de dados de legislação especial em tudo o que não contrarie o RGPD e a própria lei. A Lei n.º 59/2019, artigo 67.º, n.º 3, reencaminha as referências à Lei n.º 67/98 apenas quando respeitem ao tratamento por autoridades competentes para fins penais. O tratamento do cadastro comercial não é de fins penais, e o RGPD (artigo 4.º) tem a definição própria, sem que a Lei n.º 58/2019 designe a nova fonte para esta remissão. Não procurei retificações do Decreto-Lei n.º 10/2015 nem das Leis n.os 58/2019 e 59/2019.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-6e2f294db2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 6 do artigo 15.º do DL 96/2013 (reincidência) eleva os limites mínimos das contraordenações «previstas nos n.os 1 e 2». O n.º 6 foi escrito pelo DL 12/2019. A Lei 18/2026, artigo 4.º, republicou o artigo 15.º com o n.º 2 como «[Revogado.]» e o n.º 6 como [...], e o artigo 9.º, alínea b), revogou os n.os 2 e 4 do artigo 15.º; a lei entra em vigor no dia seguinte ao da publicação e produz efeitos a 2026-01-01. O mesmo ato que revogou o n.º 2 manteve a remissão, e não há cláusula de remissão nem regime transitório. O n.º 1 continua em vigor; a remissão é confirmada quanto ao n.º 2. Os DL 32/2020 e Lei 77/2017 não alteram o n.º 6 (imprimem-no como ...).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122",
+  "https://diariodarepublica.pt/dr/detalhe/lei/18-2026-1103945165",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2019-118051705",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2020-136990467",
+  "https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873"
+ ]
+}

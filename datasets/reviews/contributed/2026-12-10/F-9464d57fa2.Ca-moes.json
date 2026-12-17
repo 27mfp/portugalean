@@ -1,0 +1,17 @@
+{
+ "finding": "F-9464d57fa2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 1.º do DL 111/2011 (portagens nas SCUT) estabelece o regime de cobrança de taxas «sem prejuízo do disposto no artigo 14.º», que limitava no tempo o regime de isenções e descontos do artigo 4.º (até 2012-06-30 para todas as autoestradas e depois só para regiões com PIB per capita inferior a 80 % da média). A Lei 75-B/2020 (OE 2021), artigo 426.º, n.º 2, revogou o artigo 14.º, com efeitos a 2021-07-01 (n.º 3), e no n.º 1 reescreveu o artigo 4.º com descontos uniformes de 50 % e 75 %; não alterou o artigo 1.º, e não há cláusula de remissão nem regime transitório que mantenha o artigo 14.º. A Declaração de Retificação 34/2011 só republica o anexo. A ressalva aponta para um artigo que já não existe. O n.º 3 do artigo 426.º da Lei 75-B/2020 apenas fixa os efeitos da revogação a 2021-07-01 e não mantém o artigo 14.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2011-146186",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/34-2011-145256"
+ ]
+}

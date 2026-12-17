@@ -1,0 +1,22 @@
+{
+  "finding": "F-5673c76481",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea d) do artigo 2.º do Decreto-Lei n.º 68-A/2015 (eficiência energética): «Comercializador», nos setores elétrico ou do gás natural, as entidades referidas na «alínea k) do artigo 3.º do Decreto-Lei n.º 30/2006, de 15 de fevereiro» (a parte do gás). A frase está impressa no texto aberto. O artigo 160.º, alínea a), do Decreto-Lei n.º 62/2020 revoga o Decreto-Lei n.º 30/2006, mas o artigo 159.º, n.º 1, manda considerar efetuadas para o Decreto-Lei n.º 62/2020 as referências e remissões feitas àquele; a remissão tem, por isso, destino expresso. Não é o caso da remissão à parte elétrica da mesma alínea (Decreto-Lei n.º 29/2006, revogado pelo Decreto-Lei n.º 15/2022, onde, no texto aberto, não encontrei cláusula equivalente; o texto aberto do Decreto-Lei n.º 29/2006 é o original e não mostra a alínea j) citada na redação atual). A letra citada confere: no Decreto-Lei n.º 30/2006 original (aberto) «Comercializador» é a alínea l), e na republicação em anexo ao Decreto-Lei n.º 230/2012 (aberto), a redação a que a referência de 2015 se reporta, é a alínea k). A remissão do artigo 159.º, n.º 1, vale para o diploma e não para a alínea, e o novo artigo 3.º do Decreto-Lei n.º 62/2020 tem outra numeração, o que não afasta a redireção expressa. A Declaração de Retificação n.º 40-C/2020 (aberta) retifica o Decreto-Lei n.º 62/2020 mas não toca nos artigos 159.º e 160.º. Não procurei outras retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2006-683861",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-c-2020-146805481",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2006-683858",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436"
+  ]
+}

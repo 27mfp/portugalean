@@ -1,0 +1,17 @@
+{
+ "finding": "F-c34c485504",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 3, do Código Fiscal do Investimento (Decreto-Lei n.º 162/2014, anexo) diz que «os ativos previstos na alínea a) do número anterior» podem ser adquiridos em locação financeira. O n.º 2 não tem alíneas; os ativos fixos tangíveis estão na alínea a) do n.º 1 (o n.º 5 do mesmo artigo fala em «alínea a) do n.º 1 e no n.º 2»). A unidade está mal nomeada, mas o destino é único. A Declaração de Retificação n.º 49/2014 só corrige a numeração das subalíneas da alínea a) do n.º 1, e a Lei n.º 82/2023 (artigo 264.º) alterou o artigo 11.º (alínea c) do n.º 1 e n.º 8) sem tocar no n.º 3.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2014-59231564",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042"
+ ]
+}

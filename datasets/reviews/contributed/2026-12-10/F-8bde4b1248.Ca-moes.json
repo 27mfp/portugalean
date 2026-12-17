@@ -1,0 +1,18 @@
+{
+ "finding": "F-8bde4b1248",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 3 do artigo 16.º da Portaria 134/2015 aplica a modalidade de tabelas de custos unitários «com as limitações previstas nos n.os 4 e 5 do artigo 7.º do Decreto-Lei n.º 159/2014». O DL 127/2019 (artigo 5.º, alínea b)) revogou os n.os 5 a 10 do artigo 7.º do DL 159/2014, em vigor desde o dia seguinte ao da publicação; o n.º 4 manteve-se (custos reais quando a operação é executada por contratação pública). O n.º 5 original admitia modalidades simplificadas quando a contratação pública só abrangia certas categorias de custos. A Portaria 227/2019 reimprimiu o artigo 16.º, antes da revogação, e o DL 127/2019 não alterou a portaria. O artigo 4.º, n.º 1, do DL 127/2019 manda aplicar as alterações a candidaturas pendentes só quando mais favoráveis ao beneficiário. A remissão cobre um elemento em vigor (n.º 4) e outro revogado (n.º 5), por ato diferente do que a citou, com regra transitória; por isso a leitura não é única.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/134-2015-67232588",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/227-2019-123328902"
+ ]
+}

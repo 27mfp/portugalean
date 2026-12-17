@@ -1,0 +1,25 @@
+{
+  "finding": "F-b121b3763e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 13.º, n.º 1, alínea c), do Decreto-Lei n.º 41-A/2010, na redação do Decreto-Lei n.º 204/2026, manda conservar cópia do documento de transporte «sem prejuízo do disposto no artigo 11.º-A». O artigo 11.º-A («Documentação de transporte») existe desde 2017: foi aditado pelo artigo 3.º do Decreto-Lei n.º 111-A/2017, que entrou em vigor 30 dias após a publicação. Os Decretos-Leis n.os 19-A/2014, 246-A/2015, 41/2018, 24-B/2020, 9/2021, 99/2021 e 206-A/2012 não o alteram nem o revogam, e o Decreto-Lei n.º 204/2026 só altera os artigos 1.º, 2.º, 12.º, 13.º e 14.º e adita o artigo 20.º-C (novo em 2026); a republicação anexa reproduz o artigo 11.º-A. A consolidação do DRE não mostra o artigo 11.º-A, o que é uma lacuna dela. A Declaração de Retificação n.º 18/2010 só corrige o artigo 18.º, n.º 2, e o anexo III; não encontrei retificação do Decreto-Lei n.º 204/2026 (pesquisa no Diário da República, não exaustiva). A remissão tem destino.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-a-2010-300828",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-a-2017-108086598",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2026-1184326800",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-a-2012-138983",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-a-2014-660369",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-a-2015-70765717",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-b-2020-135391590",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2021-174480990",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-2010-334921"
+  ]
+}

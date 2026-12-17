@@ -1,0 +1,17 @@
+{
+ "finding": "F-9b3db470cf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 2, do Decreto Regulamentar Regional n.º 21/2023/A (medida «Base Económica Local») refere «o princípio a que se refere a alínea anterior». O artigo 3.º não tem alíneas: o princípio «não prejudicar significativamente» é descrito no n.º 1. O destino (n.º 1) é único, apesar de a unidade estar mal nomeada. Os Decretos Regulamentares Regionais n.os 12/2025/A e 23/2025/A, que o alteram e republicam, reproduzem a mesma frase sem a corrigir; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/21-2023-216512879",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-914891327",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2025-933332096"
+ ]
+}

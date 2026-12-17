@@ -1,0 +1,17 @@
+{
+ "finding": "F-b96e70381d",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 227/2019, de 19 de julho, Anexo (republishing Portaria n.º 134/2015), artigo 27.º, n.º 3, as published, provides that the modality in alínea b) do n.º 1 is applicable 'com as limitações previstas nos n.os 4 e 5 do artigo 7.º do Decreto-Lei n.º 159/2014, de 27 de outubro'. Decreto-Lei n.º 159/2014 as published had artigo 7.º, n.os 4 and 5 (n.º 5 allowed simplified costs in procurement cases). Decreto-Lei n.º 127/2019, de 29 de agosto, artigo 3.º rewrote artigo 7.º with '5 - (Revogado.)', and artigo 5.º, alínea b), expressly revoked 'os n.os 5 a 10 do artigo 7.º' of Decreto-Lei n.º 159/2014, in force from 30 August 2019 (artigo 6.º). However, artigo 4.º, n.º 1, provides that the amendments apply to 'candidaturas apresentadas e ainda não decididas, sempre que sejam mais favoráveis ao beneficiário'; the earlier wording of n.º 5 may therefore still govern pending applications where the change is not more favourable. The structural revocation holds but the transitional rule can keep the old rule applicable to some cases. Uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/227-2019-123328902",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151"
+ ]
+}

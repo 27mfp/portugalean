@@ -1,0 +1,16 @@
+{
+ "finding": "F-e0121dd482",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código dos Regimes Contributivos (annex to Lei n.º 110/2009), artigo 46.º, n.º 4, in the wording given by Lei n.º 55-A/2010, artigo 69.º, n.º 2: 'Para as prestações a que se referem as alíneas p), q), v) e z) do número anterior, o limite previsto no Código do Imposto sobre o Rendimento das Pessoas Singulares pode ser acrescido até 50 %'. The número anterior is n.º 3, one sentence with no alíneas; the alíneas p), q), v) and z) are those of n.º 2, the list of prestações. In 2010, n.º 3 at least named 'alíneas l), p), q), u), v) e z) do número anterior'; Lei n.º 82-B/2014, artigo 175.º, rewrote n.º 3 to 'alíneas l), q), u), v), z) e bb)' and printed n.º 4 as '4 - ...', so even p) is no longer named in n.º 3. DRE's consolidated text prints the same words. A drafting slip in a provision in force: the reference can be followed to n.º 2, but as printed it cites alíneas of a número that has none.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527"
+ ]
+}

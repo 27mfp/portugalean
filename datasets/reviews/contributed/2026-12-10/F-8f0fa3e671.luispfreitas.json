@@ -1,0 +1,18 @@
+{
+ "finding": "F-8f0fa3e671",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 118/2019, artigo 6.º, as published, gives artigo 180.º, n.º 3, alínea b), of the Código de Processo nos Tribunais Administrativos its wording, citing «n.º 5 do artigo 476.º do Código dos Contratos Públicos». Decreto-Lei n.º 177/2026, artigo 8.º, alínea a), as published, repeals «o artigo 476.º» of the Código dos Contratos Públicos (the article added by Decreto-Lei n.º 111-B/2017, whose n.º 5 set the threshold of litígios 'de valor superior a (euro) 500 000') and its Anexo II republication prints Artigo 476.º as «[Revogado.]»; artigo 11.º sets entry into force on 1 October 2026. The new arbitration regime in artigos 464.º-B a 464.º-G has no equivalent threshold, artigo 10.º, n.º 2, alínea b), applies it to pending procedures and contracts, and no transitional rule keeps the old n.º 5 alive. Artigo 180.º of the CPTA has not been amended since 2019, so the citation now points at a repealed provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621"
+ ]
+}

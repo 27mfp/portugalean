@@ -1,0 +1,18 @@
+{
+ "finding": "F-dc60ef9640",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 2/2020 (Orçamento do Estado para 2020), artigo 187.º, as published, is a legislative authorisation to the Government to revise the investment-residence regime of Lei n.º 23/2007 'para futuros pedidos de concessão' (n.º 1); its n.º 2, alínea a), only states its sense and extent ('Restringindo ao território das Comunidades Intermunicipais (CIM) do interior e das Regiões Autónomas ... os investimentos previstos nas subalíneas iii) e iv) da alínea d) do n.º 1 do artigo 3.º da Lei n.º 23/2007'), and n.º 4 says 'A presente autorização legislativa tem a duração do ano económico a que respeita a presente lei'. Those subalíneas were in force in 2020 (printed in the republication of Lei n.º 23/2007 annexed to Lei n.º 102/2017, whose artigo 2.º left them unchanged). They were repealed only later, by Lei n.º 56/2023, artigo 53.º, alínea d), in force the day after its publication (artigo 55.º), and its artigos 42.º and 43.º still allow renewals of permits granted under the former regime and keep pending requests valid. A one-year budget authorisation citing the law of its time, spent before the repeal: not a defect of the law.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

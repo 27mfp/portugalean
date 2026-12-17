@@ -1,0 +1,17 @@
+{
+ "finding": "F-7386e946cb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 15/2019, artigo 11.º, n.º 3, as published and still in force, cites 'artigo 17.º da Lei n.º 62/2012, de 10 de dezembro' (the taxa por custos de gestão on cession contracts of the Bolsa de terras). Lei n.º 49/2023, artigo 24.º, n.º 1, revoked Lei n.º 62/2012 as a whole (and article 25.º puts it in force on 1 December 2023), but the same n.º 1 also provides 'estabelecendo o Governo um regime transitório que determine, à data da sua revogação, a situação dos contratos de arrendamento que se encontrem em vigor no âmbito da lei em causa'. Since the cited taxa attaches to those cession contracts, the transitional regime reserved for contracts in force may keep the old artigo 17.º applicable to pre-existing lease contracts; whether it does is open on the text read, so the reference may still be doing its job.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2019-118051708",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2012-190577",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193"
+ ]
+}

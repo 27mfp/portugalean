@@ -1,0 +1,18 @@
+{
+ "finding": "F-d7ebafdfad",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 15/2001, Regime Geral das Infracções Tributárias, artigo 104.º, n.º 1, alínea e), as published: 'O agente usar os livros ou quaisquer outros elementos referidos no número anterior sabendo-os falsificados ou viciados por terceiro'. The words are in an alínea of n.º 1, the first número of the article, so there is no número anterior; the elements meant are those of alínea d) ('livros, programas ou ficheiros informáticos e quaisquer outros documentos ou elementos probatórios'): the text says 'número' where it means the alínea before. Lei n.º 64-B/2011, artigo 155.º, rewrote artigo 104.º but printed n.º 1 as '1 - ...'; DRE's consolidated text keeps alínea e) as printed in 2001. The rectifications on record, Declaração de Rectificação n.º 15/2001 (artigos 26.º and 117.º) and Declaração de Retificação n.º 11/2012 (artigo 22.º), do not touch artigo 104.º. A drafting slip in a provision in force: the reference can be followed, but as printed it cites a número that does not exist.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2001-522862",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2012-542587"
+ ]
+}

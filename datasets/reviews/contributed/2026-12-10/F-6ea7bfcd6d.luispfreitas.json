@@ -1,0 +1,15 @@
+{
+ "finding": "F-6ea7bfcd6d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 39/2008/A, artigo 2.º, added artigos 48.º-F and 48.º-I to Decreto Legislativo Regional n.º 18/2003/A, and the republication in the same act prints them the same way. Artigo 48.º-I, n.º 1, makes a cession of land compulsory 'Nas construções a que se referem as alíneas a) e b) do n.º 1 do artigo 48.º-F'. Artigo 48.º-F ('Regime de servidão') has no números: one unnumbered opening sentence followed by alíneas a) to o). DRE's consolidated text, last consolidated on 2008-08-12, prints the same words. The n.º 1 cited does not exist; alíneas a) and b) of the article do, so the reference can still be followed. Same reading as F-83685930e6, on the same words in n.º 6.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655"
+ ]
+}

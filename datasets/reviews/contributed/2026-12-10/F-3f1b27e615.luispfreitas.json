@@ -1,0 +1,18 @@
+{
+ "finding": "F-3f1b27e615",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 146/2014, artigo 19.º, n.º 1, obliges persons with access to personal data under that decree-law to professional secrecy 'de acordo com o disposto no artigo 17.º da Lei n.º 67/98, de 26 de outubro' (Lei n.º 67/98, artigo 17.º, 'Sigilo profissional'). Lei n.º 58/2019, artigo 66.º, n.º 1, repealed Lei n.º 67/98 as a whole, with effect from the day after publication (artigo 68.º, n.º 1). Lei n.º 58/2019 has no general rule redirecting references to Lei n.º 67/98 (artigo 62.º only keeps special data-protection rules in force), and Lei n.º 59/2019, artigo 67.º, n.º 3, redirects such references only for data processed by competent authorities for prevention, detection, investigation or repression of criminal offences or execution of criminal penalties, including public-security threats; Decreto-Lei n.º 146/2014 concerns private parking concessionaires inspecting parking under the contraordenações of artigo 71.º do Código da Estrada (artigo 2.º), not criminal law enforcement. DRE's consolidated Decreto-Lei n.º 146/2014 shows artigo 19.º unchanged since 2014 and in force, so the citation points to a repealed provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2014-58228086",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+ ]
+}

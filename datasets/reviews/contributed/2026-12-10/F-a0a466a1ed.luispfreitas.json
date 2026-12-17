@@ -1,0 +1,18 @@
+{
+ "finding": "F-a0a466a1ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 49/2005, artigo 3.º, gave artigo 16.º of Lei n.º 37/2003 its new wording; n.º 5 provides that the doctoral propina is fixed by the organs 'a que se referem as alíneas a) e c) do artigo 17.º'. In Lei n.º 37/2003 as published, artigo 17.º ('Fixação das propinas') lists those organs in alíneas a), b) and c). Lei n.º 62/2007, artigo 182.º, n.º 1, alínea d), expressly repealed 'artigo 17.º da Lei n.º 37/2003, de 22 de Agosto', in force 30 days after publication (artigo 184.º, n.º 1), and neither its transitional rules nor any rule on references keeps that article applicable. Lei n.º 68/2017, artigo 2.º, rewrote artigo 16.º but left n.º 5 unchanged ('5 - ...'), adding n.os 9 and 10, so the citation remains in a provision in force while its target is repealed.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651"
+ ]
+}

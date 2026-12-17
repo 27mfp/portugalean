@@ -1,0 +1,18 @@
+{
+ "finding": "F-f0ed73a84c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto Regulamentar n.º 8/90, artigo 7.º, is in force and prints the reference to 'alínea b) do n.º 3 do artigo 309.º do Código Penal'. When it was published in 1990 the Código Penal was the 1982 Code (Decreto-Lei n.º 400/82), whose artigo 309.º, n.º 3, alínea b) reads 'Destinadas à decoração ou ao uso ou utilidade públicos'. Decreto-Lei n.º 48/95, artigo 3.º, provides that references to the 1982 Code are deemed made to the corresponding provisions of the 1995 Code; the corresponding provision is artigo 213.º, n.º 1, alínea c) ('Coisa destinada ao uso e utilidade públicos'), which is in force. The 1995 Code's artigo 309.º ('Serviço militar em forças armadas inimigas'), revoked by Lei n.º 100/2003, artigo 2.º, n.º 3, is a different offence, so the program resolved the citation by number to the wrong provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-1990-332060",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1982-319744",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1995-185720",
+  "https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475"
+ ]
+}

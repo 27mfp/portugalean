@@ -1,0 +1,18 @@
+{
+ "finding": "F-b7b507781a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 566/90, artigo 4.º, n.º 2, as published, states «Ao abrigo do disposto no n.º 4 do artigo 53.º do Decreto Regulamentar n.º 43/87, de 17 de Julho». That provision existed in Decreto Regulamentar n.º 43/87 as published (artigo 53.º, n.º 4, kept in the wording given by Decreto Regulamentar n.º 3/89). Decreto-Lei n.º 73/2020, artigo 52.º, alínea c), repeals Decreto Regulamentar n.º 43/87 as a whole (in force from 1 January 2021, artigo 53.º), but artigo 49.º, n.º 4, as published, provides that «a regulamentação aprovada ao abrigo do ... Decreto Regulamentar n.º 43/87 ... mantém-se em vigor até à sua revisão». Portaria n.º 566/90 is such a local regulation and remains in force, so the «ao abrigo do disposto» reference is the spent legal basis of the preserved local rules, not a defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/566-1990-572898",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/43-1987-420460",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1989-610965",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213"
+ ]
+}

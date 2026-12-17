@@ -1,0 +1,17 @@
+{
+ "finding": "F-9433e4ebce",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 68-A/2015, artigo 25.º, gave Decreto-Lei n.º 23/2010, artigo 4.º, the wording in which n.º 2 tells the energy minister to approve 'por portaria' the terms for allocating injection capacity in the RESP 'tendo por referência o regime de acesso à rede aplicável no âmbito do regime de remuneração garantida [...] previsto no n.º 4 do artigo 33.º-G do Decreto-Lei n.º 172/2006', and n.º 3 says that portaria 'é aprovada no prazo de 60 dias após a entrada em vigor do presente decreto-lei'. Decreto-Lei n.º 76/2019, artigo 10.º, alínea b), repealed artigo 33.º-G (its republication prints 'Regimes remuneratórios (Revogado.)'), and Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repealed Decreto-Lei n.º 172/2006 as a whole with no clause on references to it (artigo 306.º only keeps existing regulations in force); its artigo 2.º, n.º 2, alínea a), leaves cogeneration under Decreto-Lei n.º 23/2010. The structural fact holds, but the citing número is a mandate to regulate within a period that ran out in 2015: if the portaria was made, the reference did its work before the repeal; if it was not, or if it is to be revised, the criterion points at a repealed provision. No act read shows which, so two readings remain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

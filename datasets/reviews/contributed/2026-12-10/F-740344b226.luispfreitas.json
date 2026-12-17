@@ -1,0 +1,17 @@
+{
+ "finding": "F-740344b226",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Confirmed reference to a revoked provision. Portaria n.º 242/2026/1, artigo 2.º, gave new wording to artigo 3.º, n.º 2, of Portaria n.º 155/2013, making young interns aged 18-35 eligible if they meet the situations in 'artigo 3.º da Portaria n.º 131/2017, de 7 de abril, na sua redação atual'. That artigo 3.º ('Destinatários') was revoked with the whole Portaria n.º 131/2017 by Portaria n.º 206/2020, artigo 25.º, in force from 2020-08-28. Portaria n.º 206/2020, artigo 26.º, n.º 1, only preserves the old portarias for applications already submitted under them until the end of their processes; n.º 3 redirects references to them only in the scope of Decreto-Lei n.º 290/2009 and EU funding legislation, not this IDA citation made under Decreto-Lei n.º 98/2011. No transitional rule keeps artigo 3.º applicable to this reference.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/242-2026-1128002429",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624"
+ ]
+}

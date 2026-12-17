@@ -1,0 +1,22 @@
+{
+ "finding": "F-8031010d12",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 82-C/2020, artigo 7.º, n.º 5, cites 'n.os 4 a 6 do artigo 13.º da Portaria n.º 128/2009, de 30 de janeiro, na sua redação atual'; the same words are in the republications annexed to Portarias n.os 302/2020 and 128/2021. Those números existed when it was made (Portaria n.º 164/2011, artigo 2.º, revoked only n.º 2 of that artigo 13.º). Portaria n.º 82-C/2020 was a temporary COVID-19 measure: its artigo 10.º, n.º 1, set three months; Portarias n.os 162/2020, 302/2020 and 128/2021 extended it, and Portaria n.º 314/2021, artigo 2.º, gave artigo 10.º, n.º 1, the wording 'produz efeitos até 31 de março de 2022'. Portaria n.º 118/2025/1, artigo 19.º, revoked Portaria n.º 128/2009 as a whole in 2025, three years after the citing measure stopped producing effects; the later repeal of the law of its time does not make this spent reference a defect of the law.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/82-c-2020-130956136",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/128-2009-601747",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/164-2011-276811",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/302-2020-152197940",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/128-2021-165723204",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/314-2021-176317415"
+ ]
+}

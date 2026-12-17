@@ -1,0 +1,17 @@
+{
+ "finding": "F-a87e26bae9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 84/2022, artigo 52.º, n.º 1, as published, cites 'n.os 1 ou 3 do artigo 8.º'. Decreto-Lei n.º 85/2025, artigo 3.º, n.º 1, repealed 'os artigos 5.º e 8.º do Decreto-Lei n.º 84/2022, de 9 de dezembro, na sua redação atual', but its n.º 2 redirects the references: 'As remissões feitas para os artigos revogados no número anterior têm-se por referentes, com as devidas adaptações, ao n.º 1 do artigo 22.º-A e aos n.os 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001', applicable in the national legal order by that decree-law. The citation is therefore redirected, not broken. Decreto-Lei n.º 219-A/2026, artigo 65.º, alínea c), later repealed Decreto-Lei n.º 84/2022 as a whole; it was published on 2026-12-03 and enters into force on the tenth day after publication (artigo 68.º), after the snapshot.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

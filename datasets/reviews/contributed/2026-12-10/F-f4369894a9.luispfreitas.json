@@ -1,0 +1,17 @@
+{
+ "finding": "F-f4369894a9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Confirmed dangling cross-reference. Decreto-Lei n.º 78/2020, artigo 20.º, gave new wording to artigo 14.º, n.º 1, alínea e), of Decreto-Lei n.º 86/2010, which now punishes use of equipment without a valid inspection certificate 'em violação do disposto no n.º 5 do artigo 9.º'. The same artigo 20.º rewrites artigo 9.º with '5 - (Revogado.)', and artigo 28.º, n.º 6, expressly revokes 'o n.º 5 do artigo 9.º' of Decreto-Lei n.º 86/2010. The reservation 'sem prejuízo do disposto no n.º 3 do artigo 25.º' covers only the transitional application of anexo II principles to equipment under artigo 10.º until reinspection, not n.º 5 of artigo 9.º. The as-published PDF prints both the citation and the repeal; no later act changes the wording.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2010-334338",
+  "https://files.diariodarepublica.pt/1s/2020/09/19000/0000300191.pdf"
+ ]
+}

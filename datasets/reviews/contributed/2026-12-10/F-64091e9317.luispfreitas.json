@@ -1,0 +1,19 @@
+{
+ "finding": "F-64091e9317",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 64/2007, artigo 41.º, n.º 5, in the wording of Decreto-Lei n.º 33/2014 and kept in the republication annexed to Decreto-Lei n.º 126-A/2021, reads 'Excetua-se do disposto no n.º 3 a tramitação dos procedimentos regidos pelo RJUE, que fazem uso do sistema informático previsto no artigo 8.º-A do mesmo regime'. 'Mesmo regime' is the RJUE, not Decreto-Lei n.º 92/2010: artigo 7.º, n.º 1, of Decreto-Lei n.º 64/2007 defines 'regime jurídico da urbanização e edificação (RJUE), estabelecido pelo Decreto-Lei n.º 555/99, de 16 de dezembro', and n.º 3 of that artigo 7.º uses 'artigo 8.º-A do RJUE'. Decreto-Lei n.º 555/99, artigo 8.º-A (Sistema informático, added by Lei n.º 60/2007, artigo 2.º, as published) exists and is in force. The program misresolved the anaphora to Decreto-Lei n.º 92/2010; the cited provision exists.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2014-572157",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2021-176907514",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138"
+ ]
+}

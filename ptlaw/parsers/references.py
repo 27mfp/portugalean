@@ -129,6 +129,9 @@ _NORM_NUMBER = re.compile(r"\b\d{1,2}\.\d{2,4},\s*$")
 # n.º 26" (Decreto-Lei n.º 62/93, art. 1.º). Not "as licenças indicadas sob os n.os 1), 2) ... da
 # alínea ss) do n.º 1 do artigo 10.º" (Decreto-Lei n.º 265/72, art. 244.º), which cites.
 _REGISTER_ENTRY = re.compile(r"\b(?:descrit|inscrit|registad)[oa]s?\b[^;]{0,400}\bsob\s+os?\s*$", re.IGNORECASE)
+# "inscrito na matriz predial urbana da freguesia de Alcântara sob o artigo n.º 452"
+# (Decreto-Lei n.º 20/2012, art. 12.º): the register entry itself is called an artigo.
+_MATRIZ_ENTRY = re.compile(r"\bmatriz\s+predial\b[^;]{0,120}\bsob\s+o\s+artigo\s+$", re.IGNORECASE)
 _ORDINAL_NUMBER = re.compile(r"\d+\.[ºo°]")
 _SUFFIXED_ARTICLE = re.compile(rf"\d{{1,4}}{_ORD}{_SUFFIX}")
 # DRE places the space inside the superscript (Decreto-Lei n.º 108/2026, annex,
@@ -421,6 +424,7 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
         if (
             _NUMBER_OWNERS.search(text, *before)
             or _REGISTER_ENTRY.search(text, max(0, match.start() - 420), match.start())
+            or _MATRIZ_ENTRY.search(text, max(0, match.start() - 160), match.start())
             or (_STREET_BEFORE_NUMBER.search(text, *before) and not _OF_AN_ARTICLE.match(text, match.end()))
             or (
                 owner

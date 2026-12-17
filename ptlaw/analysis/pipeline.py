@@ -43,6 +43,9 @@ _AMENDING = re.compile(
     re.IGNORECASE,
 )
 _TABLE = re.compile(r"\b(?:tabelas?|anexos?|quadros?|listas?|mapas?|colunas?)\b", re.IGNORECASE)
+# "n.º 1 da base xiii da concessão" (DL 394-A/98, annex III, art. 10.º)
+# and "n.º 4 das bases XI" (DL 94/2015, art. 25.º) use the bases' own numbering.
+_OF_BASE = re.compile(r"\s+(?:da\s+base|das\s+bases)\s+[ivxlcdm]+\b", re.IGNORECASE)
 # "nos termos fixados no despacho a que se refere o n.º 2 da presente portaria" (Portaria
 # n.º 4/2019, art. 5.º-A); "na alínea d) do n.º 2.º desta portaria": older portarias number their
 # provisions 1.º, 2.º with no "artigo", and the wording survives in acts that have articles.
@@ -134,6 +137,11 @@ _REFERENCES_TO = re.compile(r"\b(?:refer[êe]ncias|remiss[õo]es)\b[^;:]{0,200}?
 # Regional n.º 29/2010/A, art. 207.º), and not those to European law ("para as Diretivas revogadas
 # pela Diretiva 2009/138/CE", Lei n.º 147/2015, art. 33.º).
 _REDIRECTS = re.compile(
+    # "remeterem para preceitos legais revogados pelo presente decreto-lei, entende-se
+    # que a remissão vale ..." (DL 10/2015 and DL 486/99, both art. 14.º).
+    r"\bremeterem\s+para\s+(?:os\s+)?preceitos\s+(?:legais\s+)?revogados\s+"
+    r"(?:pel[oa]\s+presente|por\s+est[ae])\s+(?:decreto-lei|lei),\s+"
+    r"entende-se\s+que\s+a\s+remissão\s+(?:vale|valerá)\s+para\s+as\s+correspondentes\s+disposições\b|"
     r"\b(?:refer[êe]ncias|remiss[õo]es)\b(?!\s+d[oa]\s+presente\s+\w+\s+para\b)[^.;:]{0,220}?"
     r"(?:\b(?:diplomas?|normas?|preceitos?|disposições|legislação|ac?tos\s+legislativos|decretos-leis|leis|portarias|regimes?)\b[^.;:]{0,60}?"
     r"\b(?:revogad[oa]s?|que\s+(?:agora|ora)\s+se\s+revogam)\b|\bidentificad[oa]s\s+no\s+artigo\s+(?:seguinte|anterior)\b)"
@@ -875,6 +883,12 @@ def resolve_citation(ctx: ArticleContext, index: int) -> list[tuple[Target, bool
         if target.approved_by and target.status in (M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED):
             target.note = f"the text says the thing named was approved by {target.approved_by}, which is not the instrument found; was: {target.status} ({target.note})".replace(" ()", "")
             target.status = M.AMBIGUOUS
+        # Preserve named owners and historical readings. Even a successful local
+        # lookup can be a coincidence when the número belongs to a base.
+        if (target.status in (M.RESOLVED, M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED)
+                and citation.numero and citation.artigo is None and citation.inst is None
+                and _OF_BASE.match(ctx.text, citation.end)):
+            target = Target(M.AMBIGUOUS, "explicit", note="the número belongs to a numbered base, whose provisions are not indexed")
         if target.status == M.RESOLVED_REVOKED:
             cited = ctx.corpus.prov[target.target_id]
             clause = ctx.corpus.redirected.get(cited["article_id"] or cited["id"])

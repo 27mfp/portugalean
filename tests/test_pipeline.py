@@ -87,6 +87,14 @@ class Pipeline(unittest.TestCase):
             ctx = ArticleContext(corpus, article)
             return [r for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
 
+        for text in ("sem prejuízo do disposto na parte final do n.º 1 da base xiii da concessão.",
+                     "Sem prejuízo do disposto no n.º 4 das bases XI aprovadas pelos Decretos-Leis"):
+            ref, = targets(text)
+            self.assertEqual((ref.status, ref.target_id), (M.AMBIGUOUS, None), text)
+
+        ref, = targets("nos termos do n.º 2 da Base XVIII da Lei n.º 52/2012, de 5 de setembro.")
+        self.assertEqual(ref.status, M.EXTERNAL_NAMED)
+
         # DL 157/2019, art. 10.º n.º 1. Register the cited resolution in the fixture.
         act = "pt/resolconsmin/13-a/2013"
         corpus.by_number[("resolconsmin", "13-a")].append({
@@ -487,6 +495,8 @@ class NotTodaysText(unittest.TestCase):
 
     def test_act_that_redirects_references_to_what_it_repeals(self):
         for clause in (
+            "Quando disposições legais ou contratuais remeterem para preceitos legais revogados pelo presente decreto-lei, entende-se que a remissão vale para as correspondentes disposições do RJACSR, salvo se a interpretação daquelas impuser solução diferente.",
+            "remeterem para preceitos revogados por este decreto-lei, entende-se que a remissão vale para as correspondentes disposições do Código dos Valores Mobiliários",
             "3 - Todas as referências aos diplomas ora revogados entendem-se feitas para as correspondentes normas da presente lei.",  # Lei n.º 35/2014, artigo 42.º
             "As remissões legais e regulamentares para os diplomas identificados no artigo seguinte consideram-se feitas para o presente decreto-lei",  # Decreto-Lei n.º 102-D/2020, artigo 16.º
             "As referências feitas para os decretos-leis que agora se revogam consideram-se efectuadas para o presente decreto-lei.",  # Decreto-Lei n.º 194/2006, artigo 46.º

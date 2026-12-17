@@ -1,0 +1,17 @@
+{
+ "finding": "F-54cf1f3e06",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Leitura sobre o artigo 14.º, n.º 1, do Decreto-Lei n.º 55/2020 (ação social), na redação do Decreto-Lei n.º 87-B/2022, que manda definir a transferência de recursos «nos termos a definir pelas portarias referidas nos artigos 8.º, 10.º e 11.º». Os artigos 8.º (n.º 5) e 10.º (n.º 2) continuam a prever portaria; o artigo 11.º, n.º 2, previa a portaria sobre os acordos de inserção do rendimento social de inserção. O Decreto-Lei n.º 166/2026 revoga o artigo 11.º (artigo 62.º, alínea p)), entra em vigor no dia útil seguinte à publicação e produz efeitos a 31 de dezembro de 2026 (artigo 63.º). No dia 10 de dezembro e hoje (17 de dezembro) a revogação está publicada e ainda não se aplica; só então um dos três artigos citados desaparece e a remissão fica em parte sem alvo. O decreto de 2026 converte o rendimento social de inserção na prestação social única (artigo 57.º), tem regra geral de remissão apenas para as prestações convertidas (artigo 58.º) e não altera o artigo 14.º nem redireciona a remissão ao artigo 11.º. Duas leituras plausíveis: remissão parcialmente quebrada a partir de 31 de dezembro; ou remissão ainda válida porque dois dos três artigos permanecem e o artigo 11.º é mero acessório. Não abri a portaria do artigo 11.º nem retificações do decreto de 2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2020-140087205",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-b-2022-205493467",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556"
+ ]
+}

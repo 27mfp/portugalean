@@ -1,0 +1,17 @@
+{
+ "finding": "F-87cdb57548",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Leitura sobre o artigo 23.º, n.º 3, alínea a), do Decreto-Lei n.º 139-B/2023, que fixa o sentido de «horário anual» «para efeitos da verificação do limite previsto no n.º 2 do artigo 42.º do Decreto-Lei n.º 32-A/2023». O artigo 23.º regula o concurso externo extraordinário de vinculação que se realiza «em 2023» (n.º 1), com vagas fixadas por portaria (n.º 5, alínea b)): é regime de execução única, já esgotado em dezembro de 2026, e a remissão serve só esse concurso. O artigo 42.º foi revogado pelo Decreto-Lei n.º 209/2026 (artigo 28.º, em vigor a 4 de novembro) e o artigo 27.º, n.º 2, apenas mantém o decreto de 2023 para os procedimentos de 2026/2027; o concurso de 2023 não está entre eles. A remissão não deixa nenhuma regra viva sem alvo, ao contrário da do artigo 16.º, n.º 2, do mesmo diploma, que é regra corrente. Não abri o aviso nem a portaria do concurso de 2023 nem retificações do decreto de 2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-b-2023-835994078",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+ ]
+}

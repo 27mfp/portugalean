@@ -1,0 +1,15 @@
+{
+ "finding": "F-621d081175",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 27.º, n.º 5, fala dos montantes das coimas «referidos no número seguinte», mas o n.º 5 é o último número do artigo. As coimas estão no artigo 28.º. O texto consolidado não regista alterações ao artigo 27.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2009-603264"
+ ]
+}

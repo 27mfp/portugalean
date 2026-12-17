@@ -1,0 +1,18 @@
+{
+ "finding": "F-edca29ad61",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 13.º, n.º 3, do DL 203/2004 remete para o «número anterior», revogado pelo art. 4.º, n.º 2, do DL 45/2009. Contudo, o art. 36.º, n.º 1, do DL 86/2015 revogou o DL 203/2004, ressalvando apenas o art. 4.º, n.os 2 e 3 (via art. 35.º, n.º 3) e a matéria remuneratória. O art. 13.º, n.º 3, já não vigora: a remissão pertence a um preceito revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2015-67250272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2018-114766032"
+ ]
+}

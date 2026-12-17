@@ -1,0 +1,17 @@
+{
+  "finding": "F-79671d5757",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O art. 54.º do DL n.º 94-B/98 foi revogado pelo art. 34.º da Lei n.º 147/2015, mas o art. 33.º, n.º 1, da mesma lei manda que as remissões para o DL n.º 94-B/98 se considerem feitas para as normas correspondentes do RJASR. A remissão do art. 27.º do DL n.º 145/2006 tem, por isso, destino.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478",
+    "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675"
+  ]
+}

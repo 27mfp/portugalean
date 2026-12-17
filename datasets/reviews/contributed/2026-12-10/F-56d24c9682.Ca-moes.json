@@ -1,0 +1,16 @@
+{
+ "finding": "F-56d24c9682",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 27.º do Regulamento remete para a alínea c) do n.º 3 do artigo 25.º, mas o n.º 3 não tem alíneas. A alínea c), «A aguardar classificação», é a do n.º 2. A Declaração de Retificação n.º 16-T/2000 só corrige o preâmbulo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/289-2000-615041",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-t-2000-315512"
+ ]
+}

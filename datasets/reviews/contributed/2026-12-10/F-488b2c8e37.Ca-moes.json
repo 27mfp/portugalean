@@ -1,0 +1,19 @@
+{
+  "finding": "F-488b2c8e37",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 12.º do Decreto Regulamentar n.º 3/2009 impõe sigilo profissional nos termos do art. 17.º da Lei n.º 67/98. A Lei n.º 58/2019, art. 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o art. 62.º, n.º 1, só mantém as normas de legislação especial. O art. 67.º, n.º 3, da Lei n.º 59/2019 não abrange a base de dados de procurações. O DL n.º 209/2012 não altera este artigo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2009-601699",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

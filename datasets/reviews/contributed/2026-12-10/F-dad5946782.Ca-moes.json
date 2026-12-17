@@ -1,0 +1,20 @@
+{
+  "finding": "F-dad5946782",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 4.º, n.º 1, al. l), do DL n.º 42-A/2016 inclui as compensações do art. 27.º do DL n.º 117/2010. O DL n.º 84/2022, art. 57.º, revogou o DL n.º 117/2010; o art. 58.º só mantém os anexos. A redação da al. l) foi lida no art. 2.º do DL n.º 114/2021, que lhe deu a forma atual (dezembro de 2021, com o DL n.º 117/2010 ainda em vigor), e o DL n.º 122/2024, ao republicar o DL n.º 42-A/2016, voltou a imprimi-la. O DL n.º 207/2026 só altera o art. 10.º-A. Não foi encontrada retificação nos registos consolidados abertos; não foi feita pesquisa exaustiva.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2010-307650",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328"
+  ]
+}

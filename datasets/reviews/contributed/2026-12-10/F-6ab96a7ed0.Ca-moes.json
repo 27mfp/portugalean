@@ -1,0 +1,15 @@
+{
+ "finding": "F-6ab96a7ed0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 39.º do Regulamento remete para o n.º 1 do artigo 19.º, mas o artigo 19.º tem um único parágrafo, sem números. O conteúdo desse artigo é o visado. O texto consolidado não regista alterações aos artigos 19.º e 39.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2007-629114"
+ ]
+}

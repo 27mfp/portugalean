@@ -1,0 +1,19 @@
+{
+  "finding": "F-c97f043405",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 12.º, n.º 1, do DL n.º 39/2000 rege o estágio da polícia municipal pelo art. 6.º do DL n.º 427/89. O capítulo IV do DL n.º 39/2000 mantém-se (art. 9.º do DL n.º 197/2008), mas o art. 116.º da Lei n.º 12-A/2008 revogou o DL n.º 427/89 sem cláusula sobre estas remissões. O DL n.º 6/2024 não altera o art. 12.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2024-836117868",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "finding": "F-e464e7c12d",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 4.º, n.º 4, do DL n.º 42-A/2016 ressalva a transferência de receitas prevista no art. 7.º do DL n.º 93/2010. O art. 33.º do DL n.º 98/2024 revogou o DL n.º 93/2010, sem cláusula sobre remissões. O n.º 4 foi aditado pelo art. 2.º do DL n.º 114/2021 (lido), quando o DL n.º 93/2010 ainda vigorava; o DL n.º 122/2024, publicado depois da revogação, republicou o DL n.º 42-A/2016 com a mesma remissão. O DL n.º 207/2026 só altera o art. 10.º-A. Não foi encontrada retificação dos DL n.º 98/2024, 122/2024 e 207/2026 nos registos consolidados abertos; não foi feita pesquisa exaustiva.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2026-1190056897",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2010-333859",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2024-898378509"
+  ]
+}

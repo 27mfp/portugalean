@@ -1,0 +1,18 @@
+{
+  "finding": "F-02ccbf12b3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A ressalva do art. 15.º da Lei n.º 67/98 no art. 11.º do DL n.º 299/99 (segurança da base de dados de suspensões provisórias do processo penal) está coberta pela cláusula do art. 67.º, n.º 3, da Lei n.º 59/2019: trata-se de dados tratados pela Procuradoria-Geral da República para fins de repressão de infrações penais. A remissão passa para o regime dessa lei, pelo que não fica sem alvo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/299-1999-426746",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

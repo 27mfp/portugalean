@@ -1,0 +1,18 @@
+{
+  "finding": "F-d65f8d779e",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Em 10-12-2026, o art. 22.º, n.º 1, do DL n.º 165/2006 (redação do DL n.º 88/2019) contava o tempo para a 2.ª prioridade do art. 10.º, n.º 3, al. b), do DL n.º 132/2012, diploma revogado pelo art. 57.º do DL n.º 32-A/2023, cujo art. 54.º, n.º 6, ainda ordena certos candidatos a contratação por essa alínea: a norma antiga subsiste para alguns casos. Depois do instantâneo: o DL n.º 226/2026 (arts. 57.º e 60.º) revoga o DL n.º 165/2006 desde 11-12-2026; o art. 54.º não ressalva o art. 22.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2019-122869973",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298"
+  ]
+}

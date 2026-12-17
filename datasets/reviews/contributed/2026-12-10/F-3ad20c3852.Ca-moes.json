@@ -1,0 +1,17 @@
+{
+ "finding": "F-3ad20c3852",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O Decreto-Lei n.º 76-A/2006, artigo 14.º, deu nova redação ao artigo 10.º, n.º 2, do Decreto-Lei n.º 248/86, que passou a remeter para \"o n.º 2 do artigo 5.º\", número que existe e trata da publicação. A consolidação mantém a redação original, com \"artigo 5.º, n.º 3\". A Declaração de Retificação n.º 28-A/2006 não toca neste regime.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1986-219121",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705"
+ ]
+}

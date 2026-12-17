@@ -1,0 +1,20 @@
+{
+  "finding": "F-ddbf719471",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Segunda remissão do art. 14.º, n.º 7: o cancelamento provisório do art. 16.º da Lei n.º 57/98, decidido pelo tribunal de execução das penas. A Lei n.º 37/2015 revogou a Lei n.º 57/98 (art. 46.º) e prevê agora o cancelamento provisório no art. 12.º, mas não diz que as remissões passam para ele. Quem obteve o cancelamento antes continua abrangido pela letra «tenham sido»; para decisões posteriores a referência não encontra o artigo. Duas leituras.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359",
+    "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/28-2015-67477874",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-1998-244888",
+    "https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690"
+  ]
+}

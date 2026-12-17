@@ -1,0 +1,18 @@
+{
+ "finding": "F-ea28c1852d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No art. 31.º, n.º 1, al. g), do Regulamento da Portaria 60-C/2015, a exceção remete para as ações da «alínea seguinte». A Portaria 159/2019 redigiu a al. g) e a al. h) (Direção-Geral da Educação, ações da tipologia da al. g) do art. 30.º); a Portaria 130/2021 revogou a al. h) sem tocar na al. g) nem prever redirecionamento. As Portarias 279/2021 e 445-A/2023 não repõem o texto. Verificadas as alterações posteriores das Portarias 279/2021 e 445-A/2023; não se encontrou retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/279-2021-175264443",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-a-2023-808130617"
+ ]
+}

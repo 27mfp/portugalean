@@ -1,0 +1,23 @@
+{
+ "finding": "F-294fa008fe",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 11/96, artigo 10.º, n.º 2: remete para os n.os 3 e 4 do artigo 3.º (lido aqui o n.º 3), revogado com os artigos 1.º a 4.º pela Lei n.º 169/99, artigo 100.º, n.º 2. O artigo 100.º, n.º 3, redireciona as remissões da Lei n.º 11/96 para as disposições correspondentes da Lei n.º 169/99 (artigo 27.º, n.os 3 e 4, na redação original). A redação posterior do artigo 27.º mudou o conteúdo desses números, mas a regra de redirecionamento mantém-se.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-1996-571653",
+  "https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886",
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2002-272194",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2002-253040",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023",
+  "https://diariodarepublica.pt/dr/detalhe/lei/87-2001-522223",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2004-508870",
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-a-2024-901667918"
+ ]
+}

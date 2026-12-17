@@ -1,0 +1,15 @@
+{
+ "finding": "F-2b2c08a5eb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, n.º 2, do Decreto-Lei n.º 222/2006 remete para prazo e condições \"a regulamentar nos termos do número seguinte\", mas é o último número do artigo. O artigo 19.º trata da seleção das candidaturas e não regula esse prazo, pelo que não há alvo alternativo evidente. Pesquisa dirigida não encontrou retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2006-546050"
+ ]
+}

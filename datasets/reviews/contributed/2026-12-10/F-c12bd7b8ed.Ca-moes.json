@@ -1,0 +1,20 @@
+{
+  "finding": "F-c12bd7b8ed",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A al. d) do n.º 1 do art. 2.º da Lei n.º 1/2005 (\"prevenção e repressão de infracções estradais\", aditada pelo art. 23.º da Lei n.º 39-A/2005 e mantida na republicação feita pela Lei n.º 9/2012) já não existe desde a Lei n.º 95/2021, cujo art. 27.º redireciona as referências à Lei n.º 1/2005 para o novo diploma. A matéria está no art. 3.º, n.º 1, al. h). A remissão do art. 15.º da orgânica da PJ continua, por isso, a ter destino.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/55-2019-125603192",
+    "https://diariodarepublica.pt/dr/detalhe/lei/95-2021-176714548",
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-2005-457049",
+    "https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459",
+    "https://diariodarepublica.pt/dr/detalhe/lei/9-2012-542867"
+  ]
+}

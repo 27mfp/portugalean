@@ -1,0 +1,19 @@
+{
+  "finding": "F-cb475e5383",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A al. a) do art. 15.º da orgânica da PJ (DL n.º 137/2019) remete, para a videovigilância, à al. b) do n.º 1 do art. 2.º da Lei n.º 1/2005 (\"proteção de instalações com interesse para a defesa e a segurança\", redação da Lei n.º 9/2012; o texto original de 2005 dizia \"defesa nacional\"). A Lei n.º 95/2021 revogou-a, mas o art. 27.º manda considerar as referências como feitas à nova lei, com as adaptações necessárias; o fim equivalente está no art. 3.º, n.º 1, al. b). A retificação n.º 55/2019 só corrige um anexo remuneratório.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/55-2019-125603192",
+    "https://diariodarepublica.pt/dr/detalhe/lei/95-2021-176714548",
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-2005-457049",
+    "https://diariodarepublica.pt/dr/detalhe/lei/9-2012-542867"
+  ]
+}

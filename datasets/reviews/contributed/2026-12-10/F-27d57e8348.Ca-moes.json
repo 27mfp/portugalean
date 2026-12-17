@@ -1,0 +1,16 @@
+{
+ "finding": "F-27d57e8348",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 31.º, n.º 4, do Decreto Legislativo Regional n.º 4/2021/M cita a \"segunda parte da alínea a) do n.º 1\", mas o n.º 1 não tem alíneas; a regra com duas partes é a alínea a) do n.º 2. A republicação pelo Decreto Legislativo Regional n.º 28/2022/M mantém o texto. Pesquisa dirigida não encontrou retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449"
+ ]
+}

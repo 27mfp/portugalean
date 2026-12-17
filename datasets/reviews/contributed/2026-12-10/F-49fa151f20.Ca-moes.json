@@ -1,0 +1,15 @@
+{
+ "finding": "F-49fa151f20",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Leitura errada do programa. No artigo 3.º, n.º 3, do Regulamento anexo à Portaria n.º 293/2009, \"a alínea c) do n.º 1 do artigo anterior\" é a do artigo 2.º do Regulamento, que existe e prevê o relatório de gestão e contas. O programa procurou-a no artigo 1.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/293-2009-605507"
+ ]
+}

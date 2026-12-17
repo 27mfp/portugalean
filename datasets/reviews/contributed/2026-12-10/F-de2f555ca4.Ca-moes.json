@@ -1,0 +1,16 @@
+{
+ "finding": "F-de2f555ca4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 73.º, n.º 4, do DL 194/2009 destina coimas ao Fundo de Intervenção Ambiental criado pelo art. 69.º, n.º 1, da Lei 50/2006. O art. 22.º, n.º 1, al. a), do DL 42-A/2016 revoga o art. 69.º, mas o art. 2.º, n.º 5, do mesmo diploma manda considerar feitas ao Fundo Ambiental todas as referências a esse fundo extinto. Há cláusula de redirecionamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234"
+ ]
+}

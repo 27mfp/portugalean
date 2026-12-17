@@ -1,0 +1,19 @@
+{
+  "finding": "F-ec642dcfcb",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 78.º-E, n.º 2, do Código do Registo Comercial manda que os modelos de pedido de registo contenham as informações do art. 10.º, n.º 1, da Lei n.º 67/98, lei revogada pelo art. 66.º, n.º 1, da Lei n.º 58/2019. O dever de informação consta hoje do RGPD, sem que haja cláusula geral que converta esta remissão; a do art. 67.º, n.º 3, da Lei n.º 59/2019 limita-se à área penal. A redação citada é a do DL n.º 76-A/2006, não tocada pela Declaração de Retificação n.º 28-A/2006.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

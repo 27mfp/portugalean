@@ -1,0 +1,16 @@
+{
+ "finding": "F-1aa9a4d1ec",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 29.º, n.º 5, do Decreto-Lei n.º 267/2007, na publicação original e na republicação pelo Decreto-Lei n.º 185/2015, remete para os montantes das coimas \"referidos no número seguinte\", mas é o último número do artigo; as coimas estão no artigo 30.º (\"artigo seguinte\"). Pesquisa dirigida não encontrou retificação que corrija o número.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/267-2007-636749",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2015-70171999"
+ ]
+}

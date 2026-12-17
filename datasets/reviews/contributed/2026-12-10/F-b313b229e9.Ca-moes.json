@@ -1,0 +1,17 @@
+{
+  "finding": "F-b313b229e9",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O art. 24.º, n.º 7, do Estatuto remete para as orientações sobre vencimentos da al. c) do n.º 2 do art. 11.º do DLR n.º 13/2010/M. O DLR n.º 15/2021/M revogou esse diploma (art. 3.º), mas o art. 61.º do regime anexo manda considerar as remissões feitas para as disposições equivalentes do novo regime. Há equivalente: o art. 23.º prevê resolução do Governo Regional com critérios de vencimento dos gestores. A remissão está redirecionada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2010-333368"
+  ]
+}

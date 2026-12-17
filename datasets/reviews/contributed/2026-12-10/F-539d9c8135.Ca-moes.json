@@ -1,0 +1,18 @@
+{
+  "finding": "F-539d9c8135",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Na parte relativa ao art. 35.º (reinício de funções em associações públicas e entidades públicas empresariais), o art. 2.º, n.º 4, do DL n.º 78/2003 cita a Lei n.º 53/2006, revogada pelo art. 45.º da Lei n.º 80/2013. O art. 48.º desta substituía a referência; a Lei n.º 25/2017 revogou depois a Lei n.º 80/2013 sem cláusula sobre remissões para artigos, apenas sobre o termo «requalificação». Não é claro se o preceito segue para o regime de valorização profissional.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575"
+  ]
+}

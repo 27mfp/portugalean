@@ -1,0 +1,18 @@
+{
+ "finding": "F-c687357b67",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 309/2002, artigo 9.º, n.º 4: remete para as entidades qualificadas «nos termos do n.º 3 do artigo 14.º», número revogado pelo Decreto-Lei n.º 204/2012, artigo 6.º, n.º 1, que não alterou o artigo 9.º; o novo n.º 2 do artigo 14.º passou a falar em entidades acreditadas. A remissão está num regime provisório, até à entrada em vigor da portaria do n.º 3 do artigo 9.º: não se apurou se essa portaria foi publicada, caso em que a norma já teria esgotado os seus efeitos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2002-405759",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-2009-490708",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799"
+ ]
+}

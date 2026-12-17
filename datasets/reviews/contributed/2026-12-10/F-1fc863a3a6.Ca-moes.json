@@ -1,0 +1,18 @@
+{
+  "finding": "F-1fc863a3a6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 219.º, n.º 1, da Lei Tutelar Educativa remete a retificação de dados do registo de medidas tutelares para o art. 11.º, n.º 1, al. d), da Lei n.º 67/98, revogada pelo art. 66.º da Lei n.º 58/2019. Há, porém, o art. 67.º, n.º 3, da Lei n.º 59/2019: as remissões para a Lei n.º 67/98 passam para o novo regime quando respeitem a tratamentos para prevenção, investigação ou repressão de infrações penais ou execução de sanções penais. Não é seguro que as medidas tutelares educativas, aplicadas a menores não imputáveis, caibam nesse âmbito. Duas leituras plausíveis.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

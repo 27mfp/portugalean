@@ -1,0 +1,15 @@
+{
+ "finding": "F-1d3ea3b427",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 64.º, alínea o), do Regulamento n.º 47/2025 ressalva \"o disposto no n.º 10 do artigo 28.º\", mas o artigo 28.º publicado (vencimento e local de pagamento) só tem os n.os 1 a 7. A matéria da falta de declarações de rendimentos está no n.º 10 do artigo 27.º, cujo n.º 11 remete de volta para esta alínea o). Pesquisa dirigida não encontrou retificação ao regulamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/47-2025-902793537"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-c6adac385d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, n.º 5, do Decreto-Lei n.º 24/2014, na redação do Decreto-Lei n.º 109-G/2021, cita \"as alíneas a), d), e), f), g), h), i), m) e r) do n.º 1 do artigo anterior\". O mesmo diploma aditou os artigos 4.º-A e 4.º-B, passando o artigo anterior a ser o 4.º-B, cujo n.º 1 só tem as alíneas a) a d): não há alínea g). A remissão visava o artigo 4.º. Pesquisa dirigida não encontrou retificação ao Decreto-Lei n.º 109-G/2021.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207"
+ ]
+}

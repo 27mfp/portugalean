@@ -1,0 +1,18 @@
+{
+  "finding": "F-69b9f30e33",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Quanto ao art. 36.º (instituições particulares de solidariedade social), citado no mesmo art. 2.º, n.º 4, do DL n.º 78/2003: a Lei n.º 53/2006 foi substituída pela Lei n.º 80/2013, que no art. 48.º acolhia as remissões anteriores, mas essa lei foi por sua vez revogada em 2017. A Lei n.º 25/2017 converte «requalificação» em valorização profissional sem dizer onde fica a faculdade das IPSS. Admite leitura de remissão atualizada ou de remissão sem alvo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575"
+  ]
+}

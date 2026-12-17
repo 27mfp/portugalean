@@ -1,0 +1,17 @@
+{
+ "finding": "F-974d0f8676",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º-A, n.º 4, do Decreto-Lei n.º 157/2006, aditado pela Lei n.º 42/2017, manda calcular a indemnização pelos critérios das alíneas a) e b) do n.º 2 do artigo 35.º do NRAU, que então existiam (Lei n.º 43/2017). A Lei n.º 56/2023 substituiu esse n.º 2 por \"A renda pode ser atualizada nos termos do artigo 24.º\", sem alíneas (incluindo a alínea a)), e não adaptou a remissão nem previu norma transitória para ela. Pesquisa dirigida não encontrou retificação à Lei n.º 42/2017 nem à Lei n.º 56/2023 que reponha as alíneas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/42-2017-107514239",
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-12e59e7ab7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na subalínea ii) da alínea a) do n.º 2 do artigo 6.º do Regulamento n.º 944/2023, \"o prazo referido na alínea anterior\" não tem alínea anterior a que se referir, pois a alínea a) é a primeira; o prazo é o da subalínea i). O texto é igual na publicação original e nos Regulamentos n.os 1007/2025 e 1125/2026, e o mesmo artigo usa \"subalínea anterior\" na subalínea ii) da alínea do PTA-Fatura. O lapso é na unidade citada e não há outro alvo possível.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/944-2023-220259578",
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1007-2025-932558991",
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1125-2026-1160201523"
+ ]
+}

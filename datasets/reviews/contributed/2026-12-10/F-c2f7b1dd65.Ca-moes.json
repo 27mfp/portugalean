@@ -1,0 +1,16 @@
+{
+ "finding": "F-c2f7b1dd65",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Código da Propriedade Industrial (anexo ao Decreto-Lei n.º 110/2018), artigo 307.º, n.º 1: a nulidade do registo remete para a alínea b) do artigo 302.º (lida com as alíneas d) e f)). O Decreto-Lei n.º 194/2026, artigo 19.º, alínea b), revogou o artigo 302.º, «sem prejuízo do disposto no artigo anterior». O artigo 307.º não foi alterado. A remissão pode continuar a servir: a invalidade mede-se pelo que foi infringido «na sua concessão», sob o direito então em vigor, e o artigo 18.º do Decreto-Lei n.º 194/2026 mantém o artigo 302.º para pedidos de indicações geográficas artesanais e industriais anteriores a 1 de dezembro de 2025 ainda não decididos. Para concessões futuras fora desses casos, remete para norma revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2026-1173491823"
+ ]
+}

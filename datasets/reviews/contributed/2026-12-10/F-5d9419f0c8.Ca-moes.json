@@ -1,0 +1,18 @@
+{
+  "finding": "F-5d9419f0c8",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 19.º, n.º 1, da Portaria n.º 195-A/2015 manda realizar a avaliação ou reavaliação oficiosa nos termos dos «n.os 4 e 5 do artigo 5.º do Decreto-Lei n.º 97/2015». O Decreto-Lei n.º 118/2026 revoga o Decreto-Lei n.º 97/2015 (artigo 61.º, com exceção do artigo 38.º) e o artigo 62.º determina que as referências ao diploma revogado se consideram feitas às correspondentes disposições do novo decreto-lei. O n.º 4 do artigo 5.º (procedimentos regulados por portaria) corresponde ao artigo 53.º, n.º 1, alínea a), e a avaliação oficiosa ao artigo 21.º, n.º 4. A remissão está assim redirecionada por cláusula expressa e não é defeito. A Portaria n.º 270/2017, que lhe deu a redação atual, imprime a mesma remissão. Verifiquei as Portarias n.º 195-A/2015 e n.º 270/2017 e os Decretos-Leis n.º 97/2015 e n.º 118/2026.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/195-a-2015-67644324",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/270-2017-108132046"
+  ]
+}

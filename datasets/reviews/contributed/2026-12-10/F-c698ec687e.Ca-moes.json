@@ -1,0 +1,18 @@
+{
+ "finding": "F-c698ec687e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 21.º, n.º 2, alínea a), do DL 113/2014 (concursos especiais de acesso ao ensino superior) exclui da creditação a «formação adicional a que se refere o artigo 16.º do Decreto-Lei n.º 88/2006». O DL 39/2022 revogou o artigo 16.º do DL 88/2006 (artigo 5.º), com entrada em vigor no dia seguinte ao da publicação (maio de 2022), e não tem cláusula de remissões. O DL 64-A/2023 (31 de julho de 2023), artigo 32.º, n.º 3, republicou o DL 113/2014 no anexo II, que faz parte integrante, com o artigo 21.º, n.º 2, alínea a), inalterado; o artigo 29.º desse decreto-lei não altera o artigo 21.º. A remissão foi, portanto, reimpressa depois de o artigo 16.º ter sido revogado. A regra transitória do artigo 3.º, n.º 1, do DL 39/2022 só mantém os cursos de especialização tecnológica em funcionamento à data de entrada em vigor, e não mostrei que algum ainda esteja em curso à data do instantâneo; sem isso, a remissão aponta a norma revogada. Li o DL 113/2014, o DL 39/2022 e o DL 64-A/2023; não abri retificações dos dois últimos. Abri o DL 88/2006: o artigo 16.º tem a epígrafe «Créditos e carga horária para os formandos não titulares do ensino secundário».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289"
+ ]
+}

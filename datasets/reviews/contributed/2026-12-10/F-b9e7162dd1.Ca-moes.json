@@ -1,0 +1,17 @@
+{
+ "finding": "F-b9e7162dd1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 26.º n.º 3 do DL 215/2012 manda aplicar à DGRSP «os n.os 7 e 8 do artigo 31.º da Lei n.º 2/2004». O DL 12/2024 (artigo 3.º) reescreveu o n.º 7 do artigo 31.º (prémios de desempenho nos termos da Lei 66-B/2007) e imprime «8 - (Revogado.)», confirmado pelo artigo 7.º a). A remissão mistura um número em vigor (n.º 7, com novo conteúdo) e um revogado (n.º 8), e não há nenhuma norma de remissão que a reconduza ao novo regime; duas leituras plausíveis, por isso incerto. Não verifiquei se o próprio artigo 26.º do DL 215/2012 foi alterado por diploma posterior. A Lei 2/2004 que abri é o texto de 2004, cujo artigo 31.º («Estatuto remuneratório») ainda não tinha n.os 7 e 8; estes vêm de alterações posteriores que não abri, e a leitura do n.º 8 assenta no DL 12/2024.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2012-175545",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476"
+ ]
+}

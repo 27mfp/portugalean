@@ -1,0 +1,17 @@
+{
+  "finding": "F-0c37e941da",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 7.º do Decreto-Lei n.º 20/96 (SIPAC) remete para «a portaria a que se refere o artigo 18.º», que previa a portaria sobre os termos do fundo de calamidades. O Decreto-Lei n.º 162/2015 revoga o Decreto-Lei n.º 20/96 (artigo 12.º, alínea a)) mas expressamente com exceção dos artigos 6.º a 11.º, mantendo o artigo 7.º, e «sem prejuízo da sua aplicação às campanhas executadas até dezembro de 2013 para efeitos do respetivo encerramento» (o que mantém o artigo 18.º aplicável a essas campanhas), e não substitui o artigo 18.º: o seu artigo 10.º cria portarias só sobre seguros de colheita e o diploma não menciona o fundo de calamidades. Pode ler-se a remissão como defeito (norma que manda cumprir uma portaria prevista num artigo revogado) ou como remissão para as portarias já emitidas ao abrigo do artigo 18.º, que a norma transitória mantém aplicável; o texto não decide. Verifiquei os Decretos-Leis n.º 20/96, n.º 23/2000 e n.º 162/2015.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-1996-535012",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2000-408475",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2015-70014794"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-fff43ba737",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 10.º, n.º 1, do Decreto-Lei n.º 139/2004 remete para os limites do «artigo anterior» (o artigo 9.º, com os quadros n.os 1 e 2). O Decreto-Lei n.º 25/2022 revoga o Decreto-Lei n.º 139/2004 (artigo 33.º, alínea b), em vigor desde 14 de abril de 2022) mas mantém os artigos 10.º, 11.º, 13.º e 18.º e os quadros n.os 3 a 5, e só para as operações do artigo 2.º, n.º 2 (táxi aéreo, emergência médica e aviões monopiloto); o artigo 9.º foi revogado, e o artigo 7.º do novo diploma fixa os limites para a tripulação de um piloto. Pode ler-se a remissão como defeito (remete para artigo revogado) ou como remissão que o novo regime preenche para essas operações; o texto não designa o sucessor. O artigo 30.º, n.º 1, do Decreto-Lei n.º 25/2022 mantém em vigor até ao fim do prazo de validade as normas operacionais excecionais aprovadas pela ANAC ao abrigo do artigo 8.º do Decreto-Lei n.º 139/2004, «em conjugação com o regime constante do referido decreto-lei», o que mantém viva parte do regime antigo ao lado do novo. Verifiquei os Decretos-Leis n.º 139/2004 e n.º 25/2022.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2004-277850",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163"
+  ]
+}

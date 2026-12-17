@@ -1,0 +1,17 @@
+{
+ "finding": "F-656140cf20",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 22.º, n.º 4, alínea b), do DL 1/2013 (Balcão Nacional do Arrendamento) manda calcular a taxa de justiça pela «apresentação do pedido de diferimento da desocupação de imóvel arrendado para habitação, nos termos do artigo 15.º-N da Lei n.º 6/2006». A Lei 56/2023, artigo 53.º, alínea c), revogou os artigos 15.º-N a 15.º-P do NRAU, e na alínea e) revogou do mesmo artigo 22.º só o n.º 3 e a alínea c) do n.º 4, deixando a alínea b); o artigo 38.º, que altera o DL 1/2013, não toca no artigo 22.º. A mesma lei revogou o alvo e deixou intacta a alínea que o cita; não há cláusula de remissões. Os efeitos das alíneas c) e e) do artigo 53.º ocorrem 120 dias após a entrada em vigor (artigo 54.º, n.º 1, alínea b)), isto é, antes do instantâneo de 2026-12-10. Li o DL 1/2013 (texto publicado) e a Lei 56/2023; não abri retificações da Lei 56/2023 nem alterações posteriores ao artigo 22.º. Abri a Lei 6/2006 no texto publicado, anterior ao aditamento do artigo 15.º-N; o aviso de «outro ato posterior» sobre o n.º 4 refere-se ao próprio DL 1/2013, não a um diploma que reescreva a alínea b).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2013-588827",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853"
+ ]
+}

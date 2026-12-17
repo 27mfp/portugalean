@@ -1,0 +1,18 @@
+{
+  "finding": "F-f0ed73a84c",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 7.º do Regulamento do Serviço de Receptáculos Postais (Decreto Regulamentar n.º 8/90) considera os receptáculos de utilidade pública «para efeitos do disposto na alínea b) do n.º 3 do artigo 309.º do Código Penal». A remissão é ao Código Penal de 1982 (Decreto-Lei n.º 400/82), cujo artigo 309.º, n.º 3), alínea b), agravava o dano sobre coisas «destinadas à decoração ou ao uso ou utilidade públicos». O Decreto-Lei n.º 48/95, que aprovou o Código Penal em vigor, determina no artigo 3.º que as remissões para normas do Código de 1982 se consideram feitas às correspondentes disposições do novo código, que é o artigo 213.º, n.º 1, alínea c) («coisa destinada ao uso e utilidade públicos»). A remissão está redirecionada por cláusula expressa e não é defeito. O artigo 309.º do Código Penal de 1995 é outra norma e foi revogado pela Lei n.º 100/2003 (Código de Justiça Militar), o que mostra que a leitura automática para o código atual é errada. Verifiquei o Decreto Regulamentar n.º 8/90, os Decretos-Leis n.º 400/82 e n.º 48/95 e a Lei n.º 100/2003.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-1990-332060",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/400-1982-319744",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1995-185720",
+    "https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475"
+  ]
+}

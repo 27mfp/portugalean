@@ -1,0 +1,16 @@
+{
+ "finding": "F-b42be1f0cd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 54.º da Portaria 258/2011 integra o Regulamento do Concurso Nacional de Acesso e Ingresso no Ensino Superior Público para a matrícula e inscrição no ano letivo de 2011-2012 e dispõe sobre a utilização das vagas sobrantes da 2.ª e 3.ª fases, remetendo para o n.º 4 do artigo 18.º do DL 64/2006. O DL 113/2014 revogou o artigo 18.º do DL 64/2006 (artigo 27.º, alínea b)), mas a norma citante regula um concurso de um único ano letivo (2011-2012), há muito concluído, pelo que a remissão não tem aplicação atual. Li a Portaria 258/2011 (artigo 54.º) e o DL 113/2014 (norma revogatória e entrada em vigor); não verifiquei retificações nem se o regulamento foi repetido em anos seguintes por outras portarias.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/258-2011-669313",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010"
+ ]
+}

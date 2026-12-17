@@ -1,0 +1,21 @@
+{
+ "finding": "F-6e1ce1ed44",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The repealing act says what becomes of references. Decreto-Lei n.º 10/2010, artigo 3.º, alínea n), defines the operator 'nos termos do disposto no artigo 5.º do Decreto-Lei n.º 178/2006'. Decreto-Lei n.º 102-D/2020, artigo 17.º, alínea a), repeals Decreto-Lei n.º 178/2006, and its artigo 16.º ('Referências legais') says: 'As remissões legais e regulamentares para os diplomas identificados no artigo seguinte consideram-se feitas para o presente decreto-lei e para a legislação e regulamentação complementar nele prevista.' The first reader had not opened Decreto-Lei n.º 102-D/2020 (uncertain); the second had (rejected).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2010-617112",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2013-258479",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/14-2021-162834698"
+ ]
+}

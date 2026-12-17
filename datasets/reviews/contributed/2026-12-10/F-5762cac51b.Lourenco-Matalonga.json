@@ -1,0 +1,17 @@
+{
+ "finding": "F-5762cac51b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 53/2015, artigo 8.º, n.º 1, allows non-professional partners 'observado o disposto nos n.os 2 e 3 do artigo seguinte'. Lei n.º 12/2023, artigo 7.º, alínea b), repeals 'o n.º 2 do artigo 9.º' (the rule that the majority of capital and votes belongs to professional partners), and neither it nor Lei n.º 64/2023 alters artigo 8.º or contains a reference or transitional clause about it (Lei n.º 12/2023, artigo 5.º, deals with the public professional associations' statutes). The sentence still printed in artigo 8.º, n.º 1, therefore points partly at a repealed número; n.º 3 of artigo 9.º remains in force, so only half of the citation is dead.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2015-67458279",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2023-224461523"
+ ]
+}

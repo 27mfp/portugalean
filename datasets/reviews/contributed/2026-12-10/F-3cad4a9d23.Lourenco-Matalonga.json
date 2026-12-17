@@ -1,0 +1,17 @@
+{
+ "finding": "F-3cad4a9d23",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código dos Valores Mobiliários (annex to Decreto-Lei n.º 486/99), artigo 44.º, n.º 3 reproduces the issue record as to \"alíneas a), b) e c) do número anterior\". The número anterior is n.º 2, which has no alíneas; alíneas a) to c) exist only in n.º 1, and the same wording is printed in the act as published, so the reference is a drafting slip. None of the amending acts read or the Declarações de Rectificação n.º 23-F/99 and n.º 1-A/2000 touches artigo 44.º, and no clause redirects the reference.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-7b0f9256fe",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 101-F/2020, artigo 9.º gives Decreto-Lei n.º 116/97 a new artigo 10.º, n.º 2 that punishes the breach of \"n.os 1, 2 e 5 do artigo 9.º-A\". The same decree-law adds an artigo 9.º-A only to Lei n.º 15/97 (its artigo 3.º), with two números and not five; its artigo 9.º lists the articles of Decreto-Lei n.º 116/97 that it rewrites (2.º, 4.º to 12.º) and adds no artigo 9.º-A there. Decreto-Lei n.º 116/97 as published and as amended by Lei n.º 113/99 and Lei n.º 3/2014 has no artigo 9.º-A, and no clause redirects the citation. The intended target may be the Lei n.º 15/97 provision, but \"n.º 5\" does not fit it either, hence medium confidence.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1997-385205",
+  "https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052",
+  "https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124"
+ ]
+}

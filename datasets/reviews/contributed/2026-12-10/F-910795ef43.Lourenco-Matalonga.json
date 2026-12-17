@@ -1,0 +1,19 @@
+{
+ "finding": "F-910795ef43",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 519-F2/79, artigo 63.º, n.º 1, speaks of the emoluments for 'requerimentos a que se refere o n.º 1 do artigo 68.º do presente diploma'. Decreto-Lei n.º 145/2019, artigo 14.º, alínea b), repeals artigo 68.º by name ('Os artigos 52.º a 55.º, 61.º, 68.º, 80.º a 84.º, 93.º e 95.º'), with no clause on references. The same act, artigo 6.º, n.º 1, keeps the right to 'emolumentos pessoais previstos no artigo 63.º', so the citing article stands and half of its sentence cites a repealed article. Two readers differed (confirmed, uncertain); the repeal names the article and nothing keeps it alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2019-124917021",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/397-1983-443686",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+ ]
+}

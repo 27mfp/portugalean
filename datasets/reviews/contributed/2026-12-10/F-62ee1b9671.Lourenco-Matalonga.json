@@ -1,0 +1,16 @@
+{
+ "finding": "F-62ee1b9671",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 244.º, n.º 1 refers to licences listed in \"n.os 1), 2), 5) ... da alínea ss) do n.º 1 do artigo 10.º\". Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1 repeals artigo 10.º as a whole, and artigo 244.º is not repealed by name. However, artigo 23.º, n.º 2 provides that \"até à entrada em vigor da regulamentação prevista no presente diploma, mantêm-se em vigor todas as disposições legais correspondentes, desde que não contrariem o disposto no presente diploma\". That may keep the old licensing rules alive, so the reference may still operate. The acts read do not show whether the regulation announced in that act has been issued. The reference is therefore not clearly dead.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-40544c525e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 15/2014, artigo 5.º, n.º 2, says that 'artigo 5.º da Lei n.º 67/98, de 26 de outubro' applies to health data processing, and the sentence is printed that way in the act as published; none of the later amending acts read (Decreto-Lei n.º 44/2017, Leis n.os 110/2019, 33/2025, 19/2026, 57/2026) touches it. Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 outright. Neither Lei n.º 58/2019 (artigo 62.º only keeps special data-protection rules in force; artigo 60.º is about pre-existing processing) nor Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references to Lei n.º 67/98 for health data: the latter covers only processing by authorities for the prevention, detection, investigation or prosecution of criminal offences.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2014-571943",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2017-106901297"
+ ]
+}

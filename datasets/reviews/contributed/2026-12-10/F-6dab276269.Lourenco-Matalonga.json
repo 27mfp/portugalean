@@ -1,0 +1,17 @@
+{
+ "finding": "F-6dab276269",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Regulamentar Regional n.º 8/2015/M, artigo 5.º, n.º 3 refers to the service in \"alínea b) do número anterior\", but n.º 2 has no alíneas; the alíneas a) and b) are in n.º 1, so the slip is printed in the act as published. Decreto Regulamentar Regional n.º 5/2020/M, artigo 23.º, repeals Decreto Regulamentar Regional n.º 8/2015/M as a whole \"exceto no respeitante às normas que se prendam com as atribuições no setor do mar\", pending the organic law of the sea department. The service named in alínea b), the Direção Regional do Ordenamento do Território e Ambiente, is tied to the coast and sea in the act's preamble, so it is not clear that artigo 5.º is repealed rather than kept alive by that exception.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2020-128277508"
+ ]
+}

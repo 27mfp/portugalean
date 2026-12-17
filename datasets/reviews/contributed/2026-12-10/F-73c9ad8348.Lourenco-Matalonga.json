@@ -1,0 +1,18 @@
+{
+ "finding": "F-73c9ad8348",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 306/2007, artigo 31.º, n.º 2, alínea o), punishes the lack of a record 'nos termos previstos no n.º 2 do artigo 15.º'. Decreto-Lei n.º 69/2023, artigo 54.º, alínea a), repeals Decreto-Lei n.º 306/2007 as a whole, and artigo 55.º, n.º 2, says that repeal, 'no que respeita ao artigo 14.º-A e às alíneas m), n), o) e p) do n.º 2 do artigo 31.º', only takes effect on 1 January 2028. The citing alínea is kept on purpose; artigo 15.º is not named among what is kept, and the repeal does not name it either. Whether the offence still reads with the old artigo 15.º, n.º 2, is not settled by the text. Two readers differed (confirmed, uncertain).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-2007-640931",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

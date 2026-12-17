@@ -1,0 +1,18 @@
+{
+ "finding": "F-1d082e87ad",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Decreto-Lei n.º 52/2006, artigo 12.º, alínea a), repeals 'os artigos 116.º, 120.º, 123.º, 144.º, ... 213.º, 237.º, 239.º ... do Código dos Valores Mobiliários', and the CVM republished with Decreto-Lei n.º 357-A/2007 prints 'Artigo 237.º Reconhecimento mútuo e cooperação (Revogado.)'; Decreto-Lei n.º 357-A/2007, artigo 9.º, only reorganises headings and does not revive it. DRE nevertheless still serves the original 1999 wording of n.º 1 ('é aplicável ... o disposto no artigo 145.º') as active text dated 2007-10-31. The citing sentence is therefore not law in force; that artigo 145.º was itself later repealed (Lei n.º 99-A/2021, artigo 21.º, alínea g)) is immaterial.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

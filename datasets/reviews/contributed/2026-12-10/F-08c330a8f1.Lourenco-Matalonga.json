@@ -1,0 +1,17 @@
+{
+ "finding": "F-08c330a8f1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto Legislativo Regional n.º 22/2021/M, artigo 4.º, n.º 9 (as worded by DLR n.º 23/2023/M, artigo 13.º) speaks of nurses holding the \"categorias subsistentes que se encontravam previstas no n.º 1 do artigo 6.º do Decreto-Lei n.º 122/2010\" and who \"transitaram automaticamente ... nos termos do Decreto-Lei n.º 71/2019\". The past tense identifies the category by its former source. This mirrors Decreto-Lei n.º 71/2019, artigo 8.º, n.º 1, which uses the same words, and that act is the one that repealed artigo 6.º. The citation is made on purpose and in time, so it is not a dead reference.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214870723",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2010-309024"
+ ]
+}

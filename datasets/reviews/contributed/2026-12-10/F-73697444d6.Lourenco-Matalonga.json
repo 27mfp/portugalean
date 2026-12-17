@@ -1,0 +1,18 @@
+{
+ "finding": "F-73697444d6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 336/89, artigo 13.º, n.º 2, submits the ACEA to the regime of the SAG 'com as excepções indicadas nas alíneas a) e b) do artigo anterior'. When published, the article before it was artigo 12.º, whose n.º 1 has alíneas a) to c). Decreto-Lei n.º 339/90 inserted artigo 12.º-A between the two and did not touch artigo 13.º; artigo 12.º-A has números and no alíneas, so the words as they stand point at alíneas that do not exist. The target meant, artigo 12.º, is plain. Two readers differed (confirmed, uncertain); settled as confirmed, as other relative references left behind by an inserted provision have been read in this project.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1989-548383",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1990-565862",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1993-676432",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

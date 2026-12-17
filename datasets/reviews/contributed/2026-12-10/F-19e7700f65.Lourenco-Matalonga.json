@@ -1,0 +1,20 @@
+{
+ "finding": "F-19e7700f65",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A citation of an act replaced as a whole, in a provision that is itself spent. Portaria n.º 3-A/2014, artigo 5.º, n.º 2, cites 'subalínea iv) da alínea a) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013' for the adjustment of 2013-2016 and 2017-2020, to be made 'até 30 de abril de 2017 e 2021'. Decreto-Lei n.º 10/2019, artigo 2.º, rewrote that alínea without subalíneas, and Decreto-Lei n.º 12/2020, artigo 47.º, alínea a), repealed Decreto-Lei n.º 38/2013. Both adjustments are past. Two readers differed (rejected, uncertain).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2014-572147",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234"
+ ]
+}

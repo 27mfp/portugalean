@@ -1,0 +1,18 @@
+{
+ "finding": "F-96486e17e1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 170-A/2020, artigo 5.º, n.º 4, as published, grants a 50% social-security contribution relief 'nos termos estabelecidos no n.º 4 do artigo 4.º do Decreto-Lei n.º 27-B/2020'. Both acts are one-off COVID-19 measures, and Decreto-Lei n.º 27-B/2020 produced effects only until 31 December 2020. Decreto-Lei n.º 66-A/2022, artigo 2.º, alínea ff), declares it revoked as spent, and its artigo 5.º, n.º 2, says that the revocation does not prejudice effects in the future of facts that occurred while it was in force. The portaria cites the law of its own occasion, which stays the reference for those facts, so this is not a defect.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/205-2022-187351211"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-baefce0613",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código Penal, artigo 118.º, n.º 1, alínea a), subalínea v), in the wording given by Lei n.º 94/2021, artigo 7.º (as published), sets the 15-year limitation period for the 'Crimes previstos nos artigos 8.º, 9.º, 10.º, 10.º-A, 11.º e 12.º da Lei n.º 50/2007'. Lei n.º 4/2024 later amended artigo 118.º but printed n.º 1 as '[...]', so it left the subalínea unchanged. Lei n.º 14/2024, artigo 37.º, alínea b), repeals Lei n.º 50/2007 as a whole and creates new sports-integrity offences. It contains no clause redirecting references and no amendment to Código Penal artigo 118.º. The subalínea therefore names offences of a repealed act, and it does not name the offences in Lei n.º 14/2024. It may still govern the limitation period for acts committed before 3 February 2024 under general rules of criminal law in time.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893",
+  "https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334"
+ ]
+}

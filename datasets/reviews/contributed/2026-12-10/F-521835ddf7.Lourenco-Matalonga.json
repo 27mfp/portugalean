@@ -1,0 +1,17 @@
+{
+ "finding": "F-521835ddf7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. Decreto-Lei n.º 297/2009, artigo 303.º, repeals Decreto-Lei n.º 265/93 (the earlier GNR Military Statute) as a whole 'com excepção das normas correspondentes aos n.os 2 e 3 do artigo 74.º, ao n.º 3 do artigo 143.º, ao artigo 196.º, ao artigo 228.º e ao artigo 262.º'. The citing artigo 197.º (age limits for transfer to the reserve, citing artigo 77.º, n.º 1, alínea a)) is not among the exceptions, so it was repealed together with artigo 77.º from 1 January 2010. DRE still shows artigo 197.º in force. The exceptions are quoted as first published; Declaração de Rectificação n.º 92/2009 corrects 'n.º 3 do artigo 143.º' to 'n.º 3 do artigo 146.º', and artigo 197.º is in neither list.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/92-2009-482611"
+ ]
+}

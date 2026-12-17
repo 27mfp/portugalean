@@ -1,0 +1,17 @@
+{
+ "finding": "F-0493cd5ab5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 6/2006 (NRAU), artigo 15.º, n.º 3 (wording of Lei n.º 79/2014), accepts in the special eviction procedure 'cópia da certidão a que se refere o n.º 7 do artigo 8.º do Decreto-Lei n.º 157/2006'. That n.º 7 (the certificate from the urban-rehabilitation managing entity) was repealed by Lei n.º 43/2017, artigo 6.º ('É revogado o n.º 7 do artigo 8.º do Decreto-Lei n.º 157/2006'), with no transitional or redirect clause, and the republication annexed to that law prints it as revoked. Lei n.º 56/2023 later amended NRAU artigo 15.º and kept n.º 3 unchanged ('3 - [...]'), so the citation of the repealed número stays in force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851",
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

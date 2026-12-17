@@ -1,0 +1,18 @@
+{
+ "finding": "F-bdafe0df84",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 113/2020, Regulamento, artigo 9.º, n.º 4, alínea b), asks for proof of the situations 'a que alude a alínea b) do n.º 1 do artigo 6.º'. As first published artigo 6.º, n.º 1, had alíneas a) to d). Portaria n.º 204-A/2020, artigo 3.º, rewrote artigo 6.º, leaving n.º 1 without alíneas and moving the fishermen's conditions to n.º 2, alíneas a) to d), and printed artigo 9.º, n.º 4, as '[...]'; Portarias n.º 258/2020 and n.º 286-A/2020 did the same. The slip is real (it should read n.º 2, alínea b)), but the regulation is spent: it supports only stoppages of coastal trawlers 'entre 18 de março e 31 de dezembro de 2020' under the COVID-19 measures of Mar 2020. Rejected as an act made for one occasion, as the project did for a like slip in a spent programme regulation (F-164cc9a49d); of two readers, one held it uncertain and the other confirmed.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/113-2020-133459192",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/258-2020-147096352",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804"
+ ]
+}

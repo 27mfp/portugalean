@@ -1,0 +1,16 @@
+{
+ "finding": "F-cb2a377272",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "The Estatuto da Carreira Docente, as republished in the annex to Decreto-Lei n.º 41/2012 (artigo 6.º, republication of the statute approved by Decreto-Lei n.º 139-A/90), artigo 69.º, n.º 6, bars a teacher who returns 'após ter passado pela situação de licença prevista na alínea c) do n.º 3'. N.º 3 of artigo 69.º is a single sentence with no alíneas; the long unpaid leave is in alínea c) of n.º 4. Lei n.º 80/2013, the 2013 amendment of the statute, changed artigo 64.º and added 64.º-A but does not touch artigo 69.º, and DRE's current consolidated text keeps the same words.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2012-542994",
+  "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+ ]
+}

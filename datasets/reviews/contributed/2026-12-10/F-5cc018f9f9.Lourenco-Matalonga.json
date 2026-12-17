@@ -1,0 +1,17 @@
+{
+ "finding": "F-5cc018f9f9",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 78/2003, artigo 4.º, n.º 1, alínea d), in the wording given by Decreto-Lei n.º 40/2008 (as published), lists selection procedures for staff in mobilidade especial 'abertos nos termos do artigo 34.º da Lei n.º 53/2006'. Lei n.º 64-A/2008, artigo 32.º, n.º 4, repealed that artigo 34.º. Its n.os 2 and 3 replaced the references to the artigo 34.º procedure only inside Lei n.º 53/2006, by 'procedimento concursal'. Lei n.º 80/2013, artigo 45.º, alínea a), then repealed Lei n.º 53/2006 as a whole, and its artigo 48.º provides that 'Todas as referências realizadas à Lei n.º 53/2006 ... e à «mobilidade especial», consideram-se feitas ... para a presente lei e à «requalificação»'. That blanket redirect may cover this reference, but the article it names had already been repealed with no counterpart, so the text allows two readings. Lei n.º 80/2013 may itself have been replaced later.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+  "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+ ]
+}

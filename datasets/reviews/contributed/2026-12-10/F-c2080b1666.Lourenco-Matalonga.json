@@ -1,0 +1,18 @@
+{
+ "finding": "F-c2080b1666",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 310/2002, artigo 47.º, n.º 1, alínea a), as published, punishes 'a violação dos deveres a que se referem as alíneas b), c), d), e) e i) do artigo 8.º' (the duties of the guarda-nocturno); Decreto-Lei n.º 48/2011, artigo 35.º, and Decreto-Lei n.º 204/2012, artigo 3.º, both reprinted artigo 47.º and left alínea a) unchanged ('a) ...'). Lei n.º 105/2015, artigo 42.º, n.º 1, alínea b), expressly revokes 'os artigos 4.º a 9.º-I do Decreto-Lei n.º 310/2002', which includes artigo 8.º, but does not touch artigo 47.º. Lei n.º 105/2015 sets its own duties (artigo 8.º) and its own contraordenações (artigo 35.º) and contains no clause redirecting references to the repealed articles. The alínea is left pointing at a repealed article with no transitional rule keeping it alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693",
+  "https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799"
+ ]
+}

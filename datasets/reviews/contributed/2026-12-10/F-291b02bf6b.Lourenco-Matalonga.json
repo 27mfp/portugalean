@@ -1,0 +1,17 @@
+{
+ "finding": "F-291b02bf6b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 72-A/2010 sets the rules for executing the 2010 State Budget. Its artigo 48.º, n.º 1, denies any pay supplement to assistentes given professor-adjunto duties 'nos termos ... do n.º 2 do artigo 3.º do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico'. Decreto-Lei n.º 207/2009 had revoked artigo 3.º, n.os 1 a 3, of Decreto-Lei n.º 185/81 in 2009. Its artigo 7.º keeps the category of assistente for those who moved into it and keeps parts of the former Estatuto applicable to them, including artigo 9.º, n.º 4, which itself refers to artigo 3.º, n.º 2. The 2010 rule deliberately addresses those transitional assistentes and denies them the supplement the former artigo 3.º, n.º 3, granted. It is a one-year budget-execution act citing the law of its time, now spent.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678"
+ ]
+}

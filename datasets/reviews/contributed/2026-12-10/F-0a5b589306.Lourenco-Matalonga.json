@@ -1,0 +1,15 @@
+{
+ "finding": "F-0a5b589306",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 130/2015 (Estatuto da Vítima), artigo 11.º, n.º 8, as published says the information given 'nos termos das alíneas a) e c) do número anterior' must include the reasons for the decision. The número anterior, n.º 7, has no alíneas: it only lets the victim ask to be notified of all decisions. The alíneas meant are plainly those of n.º 6 (a) the outcome of the complaint and c) the judgment), which transposes the reasons rule of Directive 2012/29/EU. DRE's consolidated text still shows artigo 11.º in its 2015 wording with no amending act, so the misreference stands in the official text.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/130-2015-70186239"
+ ]
+}

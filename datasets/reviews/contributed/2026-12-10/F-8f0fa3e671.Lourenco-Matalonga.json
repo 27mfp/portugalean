@@ -1,0 +1,17 @@
+{
+ "finding": "F-8f0fa3e671",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "The CPTA (annex to Lei n.º 15/2002), artigo 180.º, n.º 3, alínea b), in the wording printed by Lei n.º 118/2019, grants an appeal from the arbitral award 'em litígios de valor igual ou inferior ao previsto no n.º 5 do artigo 476.º do Código dos Contratos Públicos'. That número (added by Decreto-Lei n.º 111-B/2017) set the €500 000 threshold. Decreto-Lei n.º 177/2026, artigo 8.º, alínea a), revokes 'o artigo 476.º' of the CCP as a whole, and the new artigo 464.º-C contains no value threshold. Artigo 10.º, n.º 2, applies the new rules on alternative dispute resolution even to pending procedures and contracts, so nothing keeps artigo 476.º alive. Decreto-Lei n.º 177/2026 does not amend the CPTA, so the alínea now refers to a value that no longer exists.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621"
+ ]
+}

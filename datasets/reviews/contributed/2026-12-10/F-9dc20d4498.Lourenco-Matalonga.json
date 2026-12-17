@@ -1,0 +1,17 @@
+{
+ "finding": "F-9dc20d4498",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An act made for one year citing the law of its time. Decreto-Lei n.º 29-A/2011 (budget execution rules for 2011), artigo 40.º, n.º 9, sets aside 'o n.º 2 do artigo 6.º do Decreto-Lei n.º 137/2010' for zone team leaders and supervisors only 'Durante o ano de 2011 e até ao termo do ano escolar de 2010-2011'. That número existed when the 2011 decree was published. Lei n.º 11/2014, artigo 7.º, n.º 5, repealed n.os 2 to 6 of that artigo 6.º only in 2014, years after the citing rule had run its course.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2010-306615",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144"
+ ]
+}

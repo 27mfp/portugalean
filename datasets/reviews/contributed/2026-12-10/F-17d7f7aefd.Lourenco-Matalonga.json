@@ -1,0 +1,16 @@
+{
+ "finding": "F-17d7f7aefd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 104/2021, artigo 11.º, added artigo 6.º-A to Decreto-Lei n.º 28-B/2020. Its n.º 1 lists accessory sanctions in alíneas a) to g) only, while n.º 2 as published limits 'As sanções referidas nas alíneas a) a h) do número anterior' to six months. Alínea h) does not exist. The sense is clear (all the sanctions of n.º 1), but the range cites a missing alínea. Decreto-Lei n.º 66-A/2022, which declared many COVID-19 decree-laws no longer in force, does not list Decreto-Lei n.º 28-B/2020, and DRE's consolidated text still prints 'a) a h)' beside seven alíneas.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

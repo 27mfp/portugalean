@@ -1,0 +1,18 @@
+{
+ "finding": "F-4121e83931",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. The citing sentence is in Decreto-Lei n.º 39/2000, artigo 10.º, n.º 1 ('Regime de estágio'), which DRE shows in force. Decreto-Lei n.º 121/2008, artigo 11.º, alínea a), repeals the provisions listed in its mapa VIII, which names 'N.º 1 do artigo 8.º, artigos 9.º e 10.º ... do Decreto-Lei n.º 39/2000', with effect from the start of the regime of contrato de trabalho em funções públicas (artigo 12.º). DRE records that repeal against another 'Artigo 10.º', that of Anexo I of the act, and leaves the traineeship article as it was. Decreto-Lei n.º 197/2008, artigo 9.º, repeals the rest of Decreto-Lei n.º 39/2000 'salvo o capítulo iv', which only keeps that chapter out of its own repeal. The citing article is itself repealed, so its reference to artigo 6.º of Decreto-Lei n.º 427/89 (repealed by Lei n.º 12-A/2008, artigo 116.º) is no defect of the law in force. One of two readers held it uncertain, without the mapa VIII entry.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928"
+ ]
+}

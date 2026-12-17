@@ -1,0 +1,17 @@
+{
+ "finding": "F-2f8226cb42",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 97-A/2015 (Regulamento Específico do Domínio da Inclusão Social e Emprego), artigo 25.º, n.º 1, alínea b), as published, makes INA the beneficiary 'no âmbito dos estágios previstos na alínea c) do n.º 1 do artigo anterior'. Portaria n.º 66/2019, artigo 5.º, n.º 3, alínea e), repeals 'a alínea c) do n.º 1 do artigo 24.º' and prints 'c) (Revogada.)', without amending artigo 25.º and with no transitional rule on this point. The republication annexed to Portaria n.º 66/2019 prints the sentence, in DRE's online text of the act (the PDF was not read), as 'na alínea do n.º 1 do artigo anterior', with the letter dropped; DRE's consolidated text keeps 'alínea c)'. In either wording the beneficiary rule is left pointing at internships that the same act repealed. One of two readers held it uncertain because of the dropped letter.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/97-a-2015-66888645",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-e6b42a12e4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 142/73 (Estatuto das Pensões de Sobrevivência), artigo 4.º, n.º 1, in the wording of Decreto-Lei n.º 191-B/79, covers staff 'abrangidos pelo disposto na alínea b) do n.º 2 do artigo 1.º do Estatuto da Aposentação'. Lei n.º 60/2005, artigo 9.º, repeals artigo 1.º of the Estatuto da Aposentação by name from 1 January 2006, with no clause on references to it, so the structural fact holds. But the repeal belongs to the closing of the Caixa Geral de Aposentações to new subscribers (artigo 2.º), and those already enrolled stay in the old regime: the citation may still identify that closed group. Two readers differed (uncertain, confirmed); the text allows both readings.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-b-1979-432672",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-a-1979-432671",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-f07eb2a3a4",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 76/2019, artigo 9.º, n.º 3 (as corrected by Declaração de Retificação n.º 36/2019, which replaced 'n.º 6 do artigo 5.º-A' with 'n.º 9 do artigo 5.º-B'), is a rule for proceedings pending at DGEG in 2019. It refers to Decreto-Lei n.º 172/2006 'na redação que lhe é conferida pelo presente decreto-lei', a wording in time. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), later repealed Decreto-Lei n.º 172/2006, and its own artigo 276.º ('Processos pendentes') now governs proceedings pending at DGEG. The citing provision is a spent transitional clause that speaks of the 2006 act as it stood in 2019, which is a listed false alarm.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2019-123578712",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

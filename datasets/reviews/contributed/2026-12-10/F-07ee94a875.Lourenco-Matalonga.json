@@ -1,0 +1,16 @@
+{
+ "finding": "F-07ee94a875",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 108/2007, artigo 5.º, n.º 1, alínea b), in the wording given by Decreto-Lei n.º 42-A/2016, artigo 16.º (as published), assigns 20 % of the lamp tax 'ao Fundo de Eficiência Energética, previsto no artigo 68.º do Decreto-Lei n.º 172/2006'. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repeals Decreto-Lei n.º 172/2006 as a whole. Its artigo 306.º keeps in force only the regulations and penalty provisions tied to the repealed decree-laws, and no clause redirects references to them. The citing alínea therefore points to a repealed article.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

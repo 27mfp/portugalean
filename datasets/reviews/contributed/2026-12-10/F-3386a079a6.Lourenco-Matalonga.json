@@ -1,0 +1,18 @@
+{
+ "finding": "F-3386a079a6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento Específico do Domínio do Capital Humano (anexo à Portaria n.º 60-C/2015), artigo 34.º, n.º 2, alínea c), sets a result indicator for 'as ações previstas na alínea k) do n.º 1 do artigo 30.º' (originally 'Promoção de contratos de desenvolvimento'). Portaria n.º 159/2019, artigo 4.º, alínea k), repealed 'as alíneas b) e k) do n.º 1 ... do artigo 30.º', and its republication prints 'k) (Revogada.)' while still printing artigo 34.º, n.º 2, alínea c) with the same reference. Portaria n.º 130/2021 left that alínea unchanged ('c) [...]'), and Portaria n.º 279/2021 did not touch it. No transitional or redirect clause in these acts keeps alínea k) alive, so the indicator points at a repealed type of operation.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-c-2015-66646042",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/279-2021-175264443"
+ ]
+}

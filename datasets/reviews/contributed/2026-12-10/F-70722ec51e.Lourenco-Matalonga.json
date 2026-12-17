@@ -1,0 +1,16 @@
+{
+ "finding": "F-70722ec51e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. The citing provision, artigo 7.º, n.º 1, of the Regulamento da Habilitação Legal para Conduzir (annex to Decreto-Lei n.º 138/2012, wording from Decreto-Lei n.º 37/2014), refers the tractor driving licence to 'n.º 5 do artigo 121.º do Código da Estrada'. Decreto-Lei n.º 102-B/2020, artigo 13.º, revokes both that número of the Código da Estrada (alínea a)) and 'o artigo 7.º ... do Regulamento da Habilitação Legal para Conduzir' (alínea e)). Its republication of the RHLC (anexo VI) prints 'Artigo 7.º [Revogado.]'. DRE still shows artigo 7.º of the RHLC as in force with its 2016 wording, but in the act as published the citing article was repealed together with its target.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913"
+ ]
+}

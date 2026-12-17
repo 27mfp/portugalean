@@ -1,0 +1,18 @@
+{
+ "finding": "F-b2e5c8ebff",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 37/2008/A, artigo 46.º, n.º 4, speaks of 'a comprovação do lapso de tempo referido na alínea d) do n.º 1'; as published in 2008 n.º 1, alínea d), was 'Deve realizar-se há, pelo menos, 15 anos', and the 2010 and 2011 amendments kept that. Decreto Legislativo Regional n.º 5/2018/A, artigo 1.º, rewrote artigo 46.º so that n.º 1 is a single sentence with no alíneas and the criteria moved to n.º 2, alíneas a) to c) (the 15-year rule is now n.º 2, alínea c)), while printing n.º 4 as '4 - [...]'. Its republication (Anexo I, under artigo 5.º) still prints 'alínea d) do n.º 1' in n.º 4, so the reference names a provision that no longer exists.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/37-2008-455391",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2010-612624",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2011-145251",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180"
+ ]
+}

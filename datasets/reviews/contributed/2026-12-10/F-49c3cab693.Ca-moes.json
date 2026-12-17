@@ -1,0 +1,17 @@
+{
+ "finding": "F-49c3cab693",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 19.º, n.º 1, do Decreto Legislativo Regional 19/90/A manda aplicar o regime de previdência mais favorável aos deputados e aos ex-deputados «que gozem da subvenção a que se refere o artigo 24.º da Lei n.º 4/85». A Lei 52-A/2005 revogou o artigo 24.º da Lei 4/85 (artigo 6.º, n.º 1), mas o seu artigo 8.º manda continuar a aplicar os regimes revogados aos titulares de cargos políticos que, até ao termo dos mandatos em curso, preencham os requisitos dos direitos que conferiam. A remissão pode, por isso, ler-se como referida a uma subvenção que ainda é paga ao abrigo do regime transitório a ex-deputados, ou como remissão para norma revogada que já não tem aplicação. Na redação publicada da Lei 4/85, o artigo 24.º é a «Subvenção mensal vitalícia» dos membros do Governo, deputados e outros titulares com 8 ou mais anos de funções. Não há cláusula de remissões na lei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-1990-564623",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-1985-325545"
+ ]
+}

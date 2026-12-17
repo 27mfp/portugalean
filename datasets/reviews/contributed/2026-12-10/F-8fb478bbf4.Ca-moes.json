@@ -1,0 +1,17 @@
+{
+ "finding": "F-8fb478bbf4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 13.º, n.º 7, do Decreto-Lei n.º 226-A/2007 remete para a «alínea a) do n.º 7 do artigo 9.º da Lei n.º 58/2005» (delegação das ARH em autarquias). O Decreto-Lei n.º 130/2012, artigo 3.º, revoga o artigo 9.º da Lei n.º 58/2005 (em vigor no dia seguinte ao da publicação); o artigo 4.º, n.º 2, só manda ler «autoridade nacional da água» na republicação e não altera o Decreto-Lei n.º 226-A/2007. O artigo 13.º não foi alterado depois. A remissão aponta para número revogado, sem cláusula de remissões.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+ ]
+}

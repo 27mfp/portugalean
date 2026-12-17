@@ -1,0 +1,18 @@
+{
+  "finding": "F-a58f45d27b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 16.º, n.º 1, alínea d), da Lei-Quadro das Fundações (Lei n.º 24/2012, republicada pela Lei n.º 67/2021) remete para a «alínea l) do n.º 2 do artigo 53.º da Lei n.º 169/99». No texto original da Lei n.º 169/99 essa alínea l) é a que competia à assembleia municipal autorizar a criação de empresas e fundações; a Lei n.º 75/2013, artigo 3.º, n.º 1, alínea d), revogou os n.os 2 a 8 do artigo 53.º, sem cláusula de remissões, e o artigo 25.º do novo regime não reproduz a autorização de fundações. A Lei n.º 67/2021 repete a remissão depois disso. A remissão aponta para número revogado sem sucessor identificável. Verifiquei a Lei n.º 24/2012, a Lei n.º 169/99, a Lei n.º 67/2021 e a Lei n.º 75/2013.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/24-2012-179571",
+    "https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-2021-170175410",
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023"
+  ]
+}

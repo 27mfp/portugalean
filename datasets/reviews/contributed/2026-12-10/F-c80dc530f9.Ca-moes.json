@@ -1,0 +1,17 @@
+{
+ "finding": "F-c80dc530f9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 26.º, alínea a), do DLR 41/2008/A (efeitos da distinção de mérito) determina o aumento das percentagens de diferenciação «na resolução a que se refere o n.º 5 do artigo 36.º». O DLR 26/2015/A, artigo 3.º, revogou o artigo 26.º por inteiro e os n.os 2 a 5 do artigo 36.º, isto é, a norma citante e o alvo no mesmo ato. A remissão consta só de um artigo já revogado, pelo que a citante deixou de ter vigência. A republicação do DLR 15/2025/A imprime o artigo 26.º do DLR 41/2008/A como «(Revogado.)».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2008-453266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"
+ ]
+}

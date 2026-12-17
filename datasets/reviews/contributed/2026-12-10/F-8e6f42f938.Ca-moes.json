@@ -1,0 +1,22 @@
+{
+  "finding": "F-8e6f42f938",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 7.º, n.º 3, alínea i), da Lei n.º 49/2008 (2008) lista o «artigo 23.º» do Decreto-Lei n.º 15/93 entre os crimes de tráfico. O artigo 23.º, branqueamento, foi revogado pela Lei n.º 11/2004, artigo 55.º, n.º 1, alínea a), cujo n.º 2 manda entender as remissões «feitas por outros diplomas» como feitas para essa lei. Mas a Lei n.º 25/2008, de 5 de junho, anterior à Lei n.º 49/2008 (27 de agosto), revogou a Lei n.º 11/2004 (artigo 65.º, n.º 1) e repetiu a cláusula, com «doravante», para si própria (n.º 2). Ler a remissão como redirigida à lei do branqueamento, ou como referência a norma já inexistente, são ambas leituras possíveis, e o branqueamento já consta do n.º 2, alínea i). As republicações (Leis n.º 34/2013, n.º 57/2015, n.º 73/2021 e n.º 2/2023, esta com versão citante de 2023-01-16) não reescrevem a alínea i) do n.º 3. Verifiquei as Leis n.º 49/2008, n.º 11/2004 e n.º 25/2008, o Decreto-Lei n.º 15/93 e as quatro leis alteradoras.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-2008-453255",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2008-449407",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178",
+    "https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-2015-67541738",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808",
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2023-206158533"
+  ]
+}

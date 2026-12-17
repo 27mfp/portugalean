@@ -1,0 +1,17 @@
+{
+ "finding": "F-a215316993",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Norma transitória e esgotada. O artigo 23.º (Portaria n.º 82-B/2020) derroga a alínea d) do n.º 4 do artigo 8.º apenas entre 18 de março e 31 de dezembro de 2020, por causa da COVID-19. O prazo terminou e a Portaria n.º 176/2021 revogou depois essa alínea. Não há defeito na norma em vigor. Verifiquei as portarias n.os 64/2016, 82-B/2020 e 176/2021.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/64-2016-73958563",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/82-b-2020-130954770",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/176-2021-169945280"
+ ]
+}

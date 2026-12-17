@@ -1,0 +1,16 @@
+{
+ "finding": "F-feaaa8e88e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 75.º, n.º 2, do DL 138/2019 reconhece aos trabalhadores das carreiras especiais da PJ um suplemento «a fixar em diploma próprio, sem prejuízo do disposto nos n.os 3 e 4 do artigo 98.º»; esses números mantinham, «até à regulamentação prevista no artigo 75.º», o suplemento de risco do regime anterior. O DL 139-C/2023 é precisamente esse diploma próprio (invoca o n.º 2 do artigo 75.º), cria o suplemento de missão que substitui o suplemento de risco, revoga os n.os 3 e 4 do artigo 98.º com efeitos a 1 de janeiro de 2023 (artigos 8.º e 10.º) e dá salvaguarda de valores no artigo 9.º; não altera o artigo 75.º. A remissão aponta a uma salvaguarda transitória que cumpriu o seu fim quando o regime foi fixado, e não a uma norma revogada por lapso.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-c-2023-835994079"
+ ]
+}

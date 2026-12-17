@@ -1,0 +1,18 @@
+{
+  "finding": "F-9a1035f0ac",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A remissão aos «artigos 14.º a 17.º da Lei n.º 55/2012» mantém sentido. A Lei n.º 74/2020 revogou o artigo 14.º (artigo 10.º, alínea b)), mas o intervalo continua a abranger os artigos 14.º-A, 14.º-B, 15.º, 16.º e 17.º, em vigor com as obrigações de investimento e retenção. A Declaração de Retificação n.º 2-A/2021, da Lei n.º 74/2020, só renumera remissões internas dos artigos 14.º-B a 17.º e não toca na remissão do Decreto-Lei n.º 25/2018. O Decreto-Lei n.º 25/2018 não foi alterado neste artigo. Verifiquei as duas leis, o decreto-lei e a declaração de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2018-115172414",
+    "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+    "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243"
+  ]
+}

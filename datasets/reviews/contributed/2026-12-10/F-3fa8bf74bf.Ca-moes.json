@@ -1,0 +1,16 @@
+{
+ "finding": "F-3fa8bf74bf",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 6.º-B, n.º 2, do DL 195/99 (aditado pelo DL 100/2007) manda depositar as cauções não reclamadas «nos dois meses posteriores ao prazo previsto no n.º 8 do artigo 6.º», que era o prazo de 180 dias para o consumidor reclamar a caução. O DL 2/2015 revogou os n.os 2, 3 e 5 a 10 do artigo 6.º (artigo 5.º) e republicou o diploma com o n.º 8 como «[Revogado]»; no mesmo ato deu nova redação ao artigo 6.º-C, n.º 1, que fixa agora a reclamação junto da Direção-Geral do Consumidor «até ao dia 31 de dezembro de 2015». O artigo 2.º do DL 2/2015 não alterou o artigo 6.º-B, que só foi republicado, pelo que a remissão para o n.º 8 se pode ler como lapso que ficou a apontar para número revogado, ou como referida ao prazo que passou a constar do artigo 6.º-C, n.º 1. Não há cláusula de remissões.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2007-520205",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2015-66041393"
+ ]
+}

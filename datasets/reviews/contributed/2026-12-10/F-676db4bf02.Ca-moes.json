@@ -1,0 +1,17 @@
+{
+  "finding": "F-676db4bf02",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 12.º, n.º 1, da lei de 2008 de reforço da solidez financeira das instituições de crédito (plano de recapitalização previsto no «n.º 1 do artigo 9.º»), na redação da Lei n.º 4/2012. O artigo 5.º da Lei n.º 1/2014 revogou, na mesma disposição, os n.os 1, 2 e 3 do artigo 9.º e o próprio artigo 12.º, e a republicação dessa lei em anexo à Lei n.º 23-A/2015 imprime o artigo 12.º como «(Revogado)» e o artigo 9.º, n.os 1 a 3, como «(Revogado.)». A norma que cita está, por isso, ela própria revogada, e a remissão para o artigo 9.º, n.º 1, não é um defeito do texto em vigor. A referência do artigo 12.º da Lei n.º 23-A/2015 ao artigo 12.º dessa lei limita-se a delimitar a secção IV na reorganização sistemática. Não abri o texto original dessa lei de 2008 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/4-2012-477151",
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-2014-571006",
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-645b4ccb69",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 13.º, n.º 1, alínea g), do Decreto-Lei n.º 320/2002, que pune o exercício da atividade de empresa de manutenção de ascensores sem a inscrição na DGE «prevista no artigo 6.º». A Lei n.º 65/2013 revogou o artigo 6.º (artigo 40.º) e os anexos I e IV, e passou a exigir o reconhecimento pela DGEG, sem alterar o artigo 13.º nem redirecionar a remissão. O artigo 38.º, n.º 1, manteve as inscrições existentes só até ao termo da sua validade, e o anexo I do decreto-lei fixava essa validade em cinco anos, renovável; a lei entrou em vigor 30 dias após 27 de agosto de 2013, pelo que todas essas inscrições terminaram muito antes do presente e a regra transitória se esgotou. Não abri alterações posteriores do Decreto-Lei n.º 320/2002 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196",
+    "https://diariodarepublica.pt/dr/detalhe/lei/65-2013-499523"
+  ]
+}

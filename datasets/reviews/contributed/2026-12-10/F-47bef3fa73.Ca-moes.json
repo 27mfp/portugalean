@@ -1,0 +1,17 @@
+{
+ "finding": "F-47bef3fa73",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 1.º, n.º 1, do DL 314/90 (redação do DL 248/98) define grande deficiente das Forças Armadas por referência à passagem à reforma extraordinária ou à pensão de invalidez «nos termos do n.º 2 do artigo 118.º e dos artigos 127.º e seguintes do Estatuto da Aposentação». O DL 503/99 revogou os artigos 127.º a 131.º do Estatuto (artigo 57.º, n.º 2), mas o seu artigo 56.º, n.º 2, mantém em vigor as disposições revogadas ou alteradas «em relação às pensões extraordinárias de aposentação ou reforma, bem como às pensões de invalidez atribuídas ou referentes a factos ocorridos antes da entrada em vigor» do diploma, e o novo regime de acidentes em serviço (artigos 34.º a 37.º) substitui o regime de reparação. A remissão pode ler-se como continuando a valer para as situações anteriores a 2000, ou como remissão para artigos revogados sem sucessor expresso. Na redação publicada do Estatuto da Aposentação (DL 498/72), os artigos 127.º a 131.º constituem o capítulo da pensão de invalidez de militares, o que mostra que são os artigos que o DL 314/90 tinha em vista. O DL 503/99 não tem cláusula geral de remissões para o Estatuto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1998-438071",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188"
+ ]
+}

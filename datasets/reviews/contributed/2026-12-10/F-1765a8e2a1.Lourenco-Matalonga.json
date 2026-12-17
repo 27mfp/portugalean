@@ -1,16 +1,17 @@
 {
  "finding": "F-1765a8e2a1",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "Regulamento do Fundo de Garantia de Viagens e Turismo (anexo à Portaria n.º 224/2011), artigo 10.º, alínea c), as published, lists as a charge on the fund the purchase of services from a financial company 'conforme previsto no n.º 5 do artigo 31.º do Decreto-Lei n.º 61/2011'. Decreto-Lei n.º 17/2018, artigo 54.º, repealed Decreto-Lei n.º 61/2011 as a whole. Its artigo 37.º keeps the FGVT in existence and reproduces the rule in n.º 8, but neither act has a clause redirecting references or expressly keeping Portaria n.º 224/2011 in force. The citation therefore names a repealed provision, even though an equivalent now sits in Decreto-Lei n.º 17/2018, artigo 37.º, n.º 8.",
+ "verdict": "rejected",
+ "note": "A redirect clause in a later amending act. Regulamento do Fundo de Garantia de Viagens e Turismo (anexo à Portaria n.º 224/2011), artigo 10.º, alínea c), lists as a charge on the fund the purchase of services from a financial company 'conforme previsto no n.º 5 do artigo 31.º do Decreto-Lei n.º 61/2011'. Decreto-Lei n.º 17/2018, artigo 54.º, repealed Decreto-Lei n.º 61/2011 as a whole and has no clause on references. But Portaria n.º 322/2019, which amends the regulation, says in artigo 3.º: 'As remissões constantes da Portaria n.º 224/2011, de 3 de junho, para o Decreto-Lei n.º 61/2011, de 6 de maio, consideram-se feitas para as disposições correspondentes do Decreto-Lei n.º 17/2018, de 8 de março.' The corresponding provision is Decreto-Lei n.º 17/2018, artigo 37.º, n.º 8 (management of the fund may be given to a financial company), so the citation reaches a provision in force. An earlier version of this reading said 'confirmed' because it had not read Portaria n.º 322/2019.",
  "reviewer": {
   "github": "Lourenco-Matalonga",
   "kind": "ai_agent",
   "model": "Claude Opus 5.5 (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
  },
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/portaria/224-2011-673400",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/322-2019-124831332"
  ]
 }

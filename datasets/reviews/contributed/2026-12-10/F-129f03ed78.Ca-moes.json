@@ -1,0 +1,16 @@
+{
+ "finding": "F-129f03ed78",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 3.º, n.º 2, da Portaria 59/2015 afasta a aplicação dos «artigos 16.º e 20.º» aos estabelecimentos residenciais já em curso ou licenciados. A Portaria 77/2022, art. 30.º, revogou os arts. 18.º, 19.º e 20.º da Portaria 59/2015 (em vigor desde 2022-02-04); o art. 20.º tratava da tipologia da residência autónoma. O art. 29.º da Portaria 77/2022 alterou os arts. 1.º, 2.º, 4.º, 6.º e 7.º mas não o art. 3.º. A Portaria 77/2022, art. 1.º, n.º 2, declara que a Residência de Autonomização e Inclusão (RAI) sucede e substitui a Residência Autónoma e que qualquer referência formal à Residência Autónoma deve entender-se feita à RAI. Duas leituras: (1) o n.º 2 do art. 3.º mantém uma remissão para um artigo revogado; (2) a cláusula do art. 1.º, n.º 2, da Portaria 77/2022 reconduz a referência à RAI, e a remissão ao art. 16.º continua a ter objeto no lar residencial. Por isso uncertain. Li a Portaria 59/2015 (arts. 3.º, 16.º e 20.º) e a Portaria 77/2022 (arts. 1.º, 29.º e 30.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/59-2015-66639520",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/77-2022-178602021"
+ ]
+}

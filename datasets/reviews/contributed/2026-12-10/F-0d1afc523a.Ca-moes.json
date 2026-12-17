@@ -1,0 +1,19 @@
+{
+ "finding": "F-0d1afc523a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 11.º, n.º 2, do DL 57-A/2024 integra o regime do concurso externo extraordinário «a realizar no ano letivo de 2024-2025» (art. 1.º, n.º 1) e manda graduar os candidatos com habilitação própria nos termos do n.º 9 do art. 40.º do DL 32-A/2023. O DL 209/2026, art. 28.º, revogou o DL 32-A/2023 (em vigor desde 2026-11-04), ressalvando apenas os arts. 39.º e 40.º «relativas à contratação de técnicos especializados», o art. 44.º e o anexo II; o n.º 9 do art. 40.º trata de docentes com habilitação própria, pelo que não está ressalvado. O art. 27.º, n.º 2, mantém o DL 32-A/2023 para os concursos de 2026/2027. Mas o concurso a que o art. 11.º, n.º 2, se aplica já se realizou em 2024-2025 e o preceito citado era então o aplicável; as alterações posteriores ao DL 57-A/2024 (DL 15/2025, Lei 38/2025, DL 108/2025) incidem sobre o apoio à deslocação e outros artigos, não prorrogam o concurso. Regime esgotado, a remissão não é um erro de citação. Li o DL 57-A/2024, o DL 209/2026 (arts. 27.º e 28.º), o DL 15/2025 (que aditou o art. 40.º-A ao DL 32-A/2023 sem alterar o n.º 9), o DL 108/2025 e a Lei 38/2025.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2024-887747449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2025-935913495",
+  "https://diariodarepublica.pt/dr/detalhe/lei/38-2025-913048482"
+ ]
+}

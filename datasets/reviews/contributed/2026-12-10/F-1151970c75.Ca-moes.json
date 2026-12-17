@@ -1,0 +1,19 @@
+{
+  "finding": "F-1151970c75",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 80.º do Decreto-Lei n.º 62/2020: a gestão de garantias do Sistema Nacional de Gás é assegurada «pelo operador definido no artigo 58.º-B do Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual». A frase está impressa no texto aberto do decreto-lei; a Declaração de Retificação n.º 40-C/2020 corrige outros artigos e não o 80.º. O artigo 58.º-B do Decreto-Lei n.º 172/2006 foi revogado pelo artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022, que não traz norma de redirecionamento: o artigo 306.º mantém a «regulamentação vigente» dos diplomas revogados, não os seus artigos. O artigo 170.º, n.º 2, do Decreto-Lei n.º 15/2022 designa o mesmo operador para o setor elétrico, mas só para esse setor e sem dizer que vale para o gás. A citação aponta para artigo revogado. O artigo 3.º do Decreto-Lei n.º 76/2019, aberto, aditou o artigo 58.º-B com a redação citada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-c-2020-146805481",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

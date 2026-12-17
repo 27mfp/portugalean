@@ -1,0 +1,22 @@
+{
+  "finding": "F-bbb536e3e1",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 6 do artigo 74.º da Resolução do Conselho de Ministros n.º 11-B/2011 (POPNSACV): os membros do Governo podem estabelecer condicionalismos à pesca profissional «através de portaria prevista no n.º 3 do artigo 3.º do Decreto Regulamentar n.º 43/87, de 17 Julho». A frase está impressa no texto aberto da resolução. O Decreto Regulamentar n.º 43/87 foi revogado «na sua redação atual» pelo artigo 52.º, alínea c), do Decreto-Lei n.º 73/2020 (em vigor desde 1 de janeiro de 2021); o artigo 51.º só redireciona as referências a «porto de registo». Mas o artigo 49.º, n.º 4, mantém em vigor, «até à sua revisão», a regulamentação aprovada ao abrigo do Decreto-Lei n.º 278/87 e do Decreto Regulamentar n.º 43/87. A Declaração de Retificação n.º 10-B/2011 corrige o n.º 6 do artigo 74.º só em «as áreas» para «pelas áreas», sem mexer na citação. O n.º 3 do artigo 3.º do Decreto Regulamentar n.º 43/87 foi dado pelo artigo 1.º do Decreto Regulamentar n.º 7/2000 (aberto): as disposições sobre as artes e as condições de pesca são aprovadas por portaria do membro do Governo responsável pelas pescas; o artigo 4.º do mesmo diploma só o fazia produzir efeitos na data da publicação dessas portarias. O Decreto Regulamentar n.º 15/2007 (aberto) só altera os artigos 75.º e 77.º do Decreto Regulamentar n.º 43/87. O artigo 5.º do Decreto-Lei n.º 278/87, na redação do Decreto-Lei n.º 383/98 (aberto, republicação em anexo), permite ao Governo estabelecer restrições ao exercício da pesca por motivos de saúde pública, ambiente, navegação ou outro interesse público; o Decreto-Lei n.º 73/2020 revogou o Decreto-Lei n.º 278/87 por inteiro (artigo 52.º, alínea b)). A salvaguarda do artigo 49.º, n.º 4, abrange a «regulamentação aprovada ao abrigo» desses diplomas, isto é, as portarias já aprovadas; o texto não diz que a habilitação para novas portarias subsiste. Duas leituras plausíveis: a habilitação para a portaria acabou com a revogação, ou as portarias e o seu fundamento transitam pelo n.º 4 do artigo 49.º; nenhum texto aberto escolhe.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-b-2011-178561",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/43-1987-420460",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2007-520253",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1987-420193",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213"
+  ]
+}

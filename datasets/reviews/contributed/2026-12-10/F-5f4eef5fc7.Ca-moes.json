@@ -1,0 +1,19 @@
+{
+  "finding": "F-5f4eef5fc7",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a subalínea v) da alínea a) do n.º 1 do artigo 118.º do Código Penal, que remete para os «crimes previstos nos artigos 8.º, 9.º, 10.º, 10.º-A, 11.º e 12.º da Lei n.º 50/2007, de 31 de agosto»; este achado trata do artigo 10.º-A. A frase está impressa no artigo 7.º da Lei n.º 94/2021, que deu ao artigo 118.º a redação em causa; a Lei n.º 4/2024 (artigo 2.º) só altera o n.º 5 do artigo 118.º e deixa os restantes números como estavam. A Lei n.º 14/2024 revoga a Lei n.º 50/2007 no artigo 37.º, alínea b), e não tem norma transitória nem de remissão que mantenha ou reencaminhe a lista do artigo 118.º; os crimes da lei nova têm outra numeração e o Código Penal não foi alterado para os indicar. O texto do Decreto-Lei n.º 48/95 aberto é a versão de aprovação e não contém esta redação. Como a lei citada deixou de existir, a subalínea v) fica a apontar para artigos revogados. Procurei retificações da Lei n.º 94/2021, da Lei n.º 4/2024 e da Lei n.º 14/2024 nas declarações em cache e por pesquisa no portal e não encontrei nenhuma; isso não prova que não exista.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/94-2021-176235804",
+    "https://diariodarepublica.pt/dr/detalhe/lei/4-2024-836604893",
+    "https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334",
+    "https://diariodarepublica.pt/dr/detalhe/lei/50-2007-641157",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-1995-185720"
+  ]
+}

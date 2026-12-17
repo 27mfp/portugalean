@@ -1,0 +1,19 @@
+{
+  "finding": "F-c53b59fb01",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea a) do n.º 2 do artigo 9.º da Resolução do Conselho de Ministros n.º 11-B/2011: a limpeza de matos e o corte de sebes ficam sujeitos a autorização do ICNB, exceto «nos termos do n.º 1 do artigo 15.º do Decreto-Lei n.º 124/2006, de 28 de Junho». A frase está impressa no texto aberto da resolução; a Declaração de Retificação n.º 10-B/2011 não corrige este artigo (só os artigos 4.º, 5.º, 39.º, 55.º, 56.º, 59.º e 74.º). O Decreto-Lei n.º 124/2006 foi revogado pelo artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021, «sem prejuízo do disposto nos n.os 3 e 4 do artigo anterior»; o artigo 79.º, n.º 4, mantém aplicáveis as disposições do Decreto-Lei n.º 124/2006 sobre os deveres de gestão de combustível na rede secundária (matéria do artigo 15.º) enquanto os planos municipais de defesa da floresta contra incêndios estiverem em vigor. O artigo 79.º, n.º 1, foi alterado pelo Decreto-Lei n.º 86/2026 (artigo 2.º, com efeitos a 1 de janeiro de 2026): os planos municipais produzem efeitos até 31 de dezembro de 2026, data posterior ao instantâneo de 2026-12-10, mas o n.º 1 prevê que os planos sejam «substituídos» pelos programas sub-regionais de ação e programas municipais de execução e o n.º 2 admite a sua revogação por estes. A salvaguarda do n.º 4 depende, por isso, do plano municipal em vigor em cada concelho, que pode ter sido substituído antes daquela data; o texto aberto não permite saber caso a caso. Duas leituras plausíveis: citação mantida enquanto o plano municipal de cada concelho vigorar, ou quebrada quando este for substituído ou o prazo legal se esgotar; nenhum texto aberto escolhe.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-b-2011-178561",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2026-1085738182"
+  ]
+}

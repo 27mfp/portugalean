@@ -1,0 +1,24 @@
+{
+ "finding": "F-f206d9ee9b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 221.º, n.º 3, do EMFAR, na consolidação da DRE, remete para o «n.º 4 do artigo 130.º» (graduação no posto de comodoro). No anexo publicado pelo Decreto-Lei n.º 197-A/2003 a remissão é para o «n.º 4 do artigo 129.º», onde o posto de comodoro ou brigadeiro-general é criado. O Decreto-Lei n.º 197-A/2003, artigo 8.º, republicou o EMFAR «renumerado»: o texto publicado do anexo já tem a remissão atualizada, e foi a consolidação da DRE que manteve, no texto da frase, o número de remissão de 1999 (os artigos já seguem a numeração de 2003) (a Declaração de Retificação n.º 10-BI/99 só corrige um quadro do anexo III). Além disso, o Decreto-Lei n.º 90/2015 (artigo 23.º) revogou o EMFAR de 1999, salvo as exceções que enumera. A leitura da consolidação é erro da DRE e a remissão do texto publicado está certa. Os Decretos-Leis n.os 166/2005, 310/2007, 70/2005, 330/2007 e 59/2009 e a Lei n.º 34/2008 não reescrevem este artigo nem o artigo citado, e não encontrei declaração de retificação do Decreto-Lei n.º 197-A/2003.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1999-393000",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-bi-1999-402712",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2007-640149",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2005-574568",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/330-2007-641716",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2009-604780",
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2008-454371"
+ ]
+}

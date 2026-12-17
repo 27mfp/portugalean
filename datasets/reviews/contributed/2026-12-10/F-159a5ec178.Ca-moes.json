@@ -1,0 +1,20 @@
+{
+  "finding": "F-159a5ec178",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 16.º-A do Decreto-Lei n.º 108/2009: as empresas de animação turística que exerçam atividades de agência pagam «a diferença entre o valor devido ao abrigo do n.º 4 do artigo 8.º do Decreto-Lei n.º 61/2011, de 6 de maio, alterado pelo Decreto-Lei n.º 199/2012» e as taxas pagas no regime da animação turística. A frase não consta do texto de aprovação do Decreto-Lei n.º 108/2009; está impressa no artigo 3.º do Decreto-Lei n.º 95/2013, que aditou o artigo 16.º-A, e no artigo 3.º do Decreto-Lei n.º 186/2015, que deu a redação atual. O Decreto-Lei n.º 61/2011 foi revogado pelo artigo 54.º do Decreto-Lei n.º 17/2018, sem norma transitória nem de remissão para a taxa do artigo 8.º, n.º 4, da lei nova (que tem montante próprio). A citação aponta para artigo revogado. O artigo 8.º, n.º 4, do Decreto-Lei n.º 199/2012, aberto, fixa a taxa de 1500 euros citada pela remissão; não encontrei retificação do Decreto-Lei n.º 186/2015 nem do Decreto-Lei n.º 17/2018 entre as declarações que consultei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2011-286770",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293"
+  ]
+}

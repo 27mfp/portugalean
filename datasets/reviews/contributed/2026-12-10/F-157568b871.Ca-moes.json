@@ -1,0 +1,21 @@
+{
+ "finding": "F-157568b871",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea i) do n.º 3 do art. 1.º do Código do Imposto do Selo (Lei 150/99), aditada pela Lei 24-D/2022 (art. 239.º), sujeita a imposto os «criptoativos, tal como definidos nos n.os 17 e 18 do artigo 10.º do Código do IRS». Quando foi escrita, os n.os 17 e 18 do art. 10.º do CIRS (fixados pelo art. 218.º da mesma lei) definiam criptoativo e excluíam os não fungíveis. O art. 5.º do DL 97/2026 (alteração ao CIRS, não confundir com o art. 10.º do mesmo decreto-lei, que regula a verba 2.42.1 do Código do IVA) reescreveu o art. 10.º do CIRS inserindo novos n.os 7 a 9 e renumerou os seguintes («17 - [Anterior n.º 14.]», «20 - [Anterior n.º 17.]», «21 - [Anterior n.º 18.]»), com efeitos desde 2026-01-01 (art. 18.º, n.º 2). A definição está agora nos n.os 20 e 21; os atuais n.os 17 e 18 tratam de outra matéria (declaração da alienação de ações; n.º 18 revogado). O art. 18.º, n.º 3, do DL 97/2026 só delimita no tempo a aplicação dos novos n.os 7 a 9 do art. 10.º do CIRS (transmissões de 2026 a 2029) e não trata a definição de criptoativo. O DL 97/2026, art. 14.º, só redireciona referências ao Programa de Apoio ao Arrendamento e ao DL 68/2019. A Declaração de Retificação n.º 26/2026/1 corrige o DL 97/2026 nos arts. 7.º e 10.º (verba 2.42.1) e no anexo, mas não o art. 5.º. Os atos posteriores que alteraram o art. 1.º do Código do Imposto do Selo (Lei 82/2023 e Lei 31/2024, art. 3.º) mantiveram o n.º 3 como [...], e as Declarações de Retificação 1-A/2023 e 7/2023, da Lei 24-D/2022, não tocam nestas normas. Por leitura literal, a remissão aponta para números diferentes dos pretendidos; confirmo. Li a Lei 24-D/2022 (arts. 218.º e 239.º), o DL 97/2026 (arts. 5.º, 10.º, 14.º, 17.º e 18.º), a Declaração de Retificação 26/2026/1, as Leis 82/2023 e 31/2024 e as Declarações de Retificação 1-A/2023 e 7/2023; o texto atual do art. 10.º do CIRS foi lido na consolidação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2024-870265813",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-a-2023-205690984",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2023-207485802"
+ ]
+}

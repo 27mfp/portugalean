@@ -1,0 +1,18 @@
+{
+ "finding": "F-10c5e94f00",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 63.º, n.º 1, do Estatuto do Ensino Particular (DLR 26/2005/A), na redação do DLR 11/2013/A, manda contar o tempo de serviço dos docentes do ensino particular que transitem para o público, designadamente para o «enquadramento na alínea a) do n.º 6 do artigo 9.º» do Regulamento de Concurso (DLR 22/2012/A). Essa alínea a) dava prioridade a quem fosse bolseiro dos Açores, tivesse três anos de serviço como docente profissionalizado em escola pública ou particular, cooperativa ou solidária, ou tivesse feito estágio profissionalizante. O DLR 3/2026/A, art. 4.º, revogou o n.º 6 do art. 9.º do Regulamento (em vigor desde o dia seguinte à publicação, 2026-01-21, e aplicável aos concursos de 2026/2027 e seguintes) e reescreveu o art. 9.º; a mesma prioridade (bolseiro, três anos de serviço docente profissionalizado em escola pública ou particular, cooperativa ou solidária, estágio profissionalizante) consta agora do n.º 5, al. c), do art. 9.º. O DLR 3/2026/A não alterou o art. 63.º do Estatuto nem tem cláusula de remissão. Duas leituras: (1) a remissão aponta para uma alínea revogada; (2) o regime sucessor, no próprio ato revogatório, mantém o critério a que o art. 63.º quer dar efeito, e a remissão é só um indicador desatualizado. Por isso uncertain. Li o DLR 26/2005/A (art. 63.º), o DLR 11/2013/A (art. 63.º), o DLR 22/2012/A (art. 9.º) e o DLR 3/2026/A (arts. 4.º, 5.º e art. 9.º reescrito).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2005-583787",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2013-499065",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2012-177813",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2026-1017369037"
+ ]
+}

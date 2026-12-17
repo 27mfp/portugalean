@@ -1,0 +1,19 @@
+{
+ "finding": "F-15d7d6de5d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 86.º, n.º 1, do Decreto Legislativo Regional n.º 27/2015/A atribui à IRAE as competências da «alínea b) do n.º 1 do artigo 461.º do Código dos Contratos Públicos». Na redação então em vigor o n.º 1 do artigo 461.º tinha as alíneas a) (presidente do conselho diretivo do Instituto da Construção e do Imobiliário, I. P., empreitadas e concessões de obras) e b) (Autoridade de Segurança Alimentar e Económica, restantes contratos), esta última já na redação da Declaração de Retificação n.º 18-A/2008 (ponto 37). O Decreto-Lei n.º 111-B/2017 deu ao n.º 1 uma redação sem alíneas (tudo para o IMPIC) e, pelo artigo 12.º, n.º 1, aplica-se aos procedimentos iniciados depois de 1 de janeiro de 2018: para os procedimentos novos não há alínea b), e o regime antigo só sobra para os anteriores. O Decreto Legislativo Regional n.º 3/2017/A só altera o artigo 44.º do diploma regional. A consolidação da DRE só regista a retificação e o Decreto-Lei n.º 111-B/2017 como alterações do artigo 461.º; não li separadamente as versões intermédias do Código.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2015-72970526",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915"
+ ]
+}

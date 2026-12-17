@@ -1,0 +1,18 @@
+{
+ "finding": "F-3dd8c7f560",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 10.º, n.º 1, al. c), do DL 1/2013 (Balcão Nacional do Arrendamento) remete para o «artigo 15.º-N da Lei n.º 6/2006» (pedido de diferimento da desocupação de imóvel arrendado para habitação, artigo aditado ao NRAU pela Lei 31/2012). A Lei 56/2023, art. 53.º, al. c), revogou os arts. 15.º-N a 15.º-P do NRAU, e a al. e) do mesmo artigo revogou no DL 1/2013 os arts. 6.º e 7.º, as alíneas a) e d) do n.º 1 do art. 10.º e o art. 11.º (conversão nos casos de pedido de diferimento), mas não a alínea c); a mesma lei reimprime o n.º 1 do art. 10.º com «c) [...]». Esses efeitos produzem-se 120 dias após a entrada em vigor da lei (art. 54.º, n.º 1, al. b)), já decorridos. A Lei 56/2023 não contém norma de remissão para a alínea c) nem regime transitório para pedidos de diferimento. A lei tratou o art. 10.º e deixou a alínea c) a apontar para artigo revogado. Confirmo. Li o DL 1/2013 (art. 10.º), a Lei 56/2023 (arts. 38.º, 53.º a 55.º) e a Lei 31/2012 (art. 15.º-N do NRAU).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2013-588827",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "finding": "F-33ae8f13f9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 4, da Portaria n.º 165/2015 aplica uma taxa fixa de 3 % das despesas com pessoal «de acordo com o previsto na subalínea ii) da alínea e) do n.º 2 do artigo 7.º do Decreto-Lei n.º 159/2014». Na versão publicada do decreto-lei a subalínea existia (taxa fixa de até 15 % dos custos diretos com pessoal), mas o Decreto-Lei n.º 127/2019 (artigos 3.º e 5.º) reescreveu a alínea e) sem subalíneas, pelo que para as candidaturas novas a subalínea ii) já não existe. O artigo 4.º, n.º 1, só mantém o texto antigo para candidaturas já apresentadas e não decididas, e apenas quando mais favorável ao beneficiário, o que não repara a remissão para as candidaturas novas. A Portaria n.º 141/2023 (artigo 2.º) renumerou este número (antigo n.º 3, agora n.º 4) já depois da retirada da subalínea e manteve-lhe o texto. Li a versão publicada da portaria, em que o texto citado está no n.º 3 do artigo 11.º; a consolidação mostra-o como n.º 4 por causa da renumeração de 2023. As Portarias n.os 249/2016, 46/2018, 303/2018 e 261/2025/1 alteram outros artigos (15.º, 22.º, 10.º e 18.º) e não o artigo 11.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/165-2015-67377972",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/141-2023-213558640",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/249-2016-75341997",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793"
+ ]
+}

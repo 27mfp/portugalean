@@ -1,0 +1,18 @@
+{
+  "finding": "F-12a1b9c47b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 25.º do Decreto-Lei n.º 262/2012: «sem prejuízo do disposto no artigo 9.º do Decreto-Lei n.º 174/2002, de 25 de junho, na sua redação atual», o operador elabora o plano de emergência interno. A data impressa («25 de junho») não coincide com a do Decreto-Lei n.º 174/2002, publicado a 25 de julho (como o cita o próprio Decreto-Lei n.º 135/2017 noutro artigo e o artigo 206.º, alínea g), do Decreto-Lei n.º 108/2018); o número do diploma e o artigo 9.º, que trata do plano de emergência interno, identificam-no sem dúvida. A frase não consta do texto de aprovação aberto; está impressa no artigo 3.º do Decreto-Lei n.º 135/2017, que deu a redação atual. O artigo 9.º do Decreto-Lei n.º 174/2002 (plano de emergência interno) foi revogado com o diploma inteiro pelo artigo 206.º, alínea g), do Decreto-Lei n.º 108/2018, sem norma de redirecionamento; a matéria passou para os artigos 122.º e 123.º do novo decreto-lei, que não o dizem como substituição das remissões. O artigo 204.º só derroga o Decreto-Lei n.º 29/2012. Não encontrei retificação do Decreto-Lei n.º 135/2017 nem do Decreto-Lei n.º 108/2018 entre as declarações que consultei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2012-189947",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2002-197360",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785"
+  ]
+}

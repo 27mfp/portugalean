@@ -1,0 +1,16 @@
+{
+ "finding": "F-89ef20f12f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 16.º do Regime do Registo de Fundações (DL 157/2019, anexo) manda efetuar oficiosamente os registos «a que se referem os artigos 8.º, 10.º e 14.º». A Lei 36/2021, artigo 19.º, alínea ee), revogou o artigo 10.º (registo do estatuto de utilidade pública) e, no mesmo artigo do regime, o n.º 5 do artigo 16.º, mas deixou o n.º 1 do artigo 16.º como estava; a lei entra em vigor em 2021-07-01. O artigo 4.º da Lei 36/2021 manda cancelar oficiosamente as inscrições de utilidade pública já feitas e não há cláusula de remissão nem regime que mantenha o registo do artigo 10.º. Os artigos 8.º e 14.º continuam em vigor; a confirmação respeita ao artigo 10.º, que o mesmo ato revogou ao mexer no artigo 16.º. Alterações e retificações posteriores: a consolidação só lista a Lei 36/2021 e não há retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2019-125560576",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155"
+ ]
+}

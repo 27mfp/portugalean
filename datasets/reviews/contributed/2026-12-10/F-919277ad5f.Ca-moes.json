@@ -1,0 +1,16 @@
+{
+ "finding": "F-919277ad5f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 4.º da Lei 49/2013 (crédito fiscal extraordinário ao investimento, CFEI) remete para os períodos dos «n.os 1 e 4 do artigo 3.º». O artigo 3.º foi revogado por inteiro pela Lei 2/2020 (artigo 386.º, alínea c), em vigor desde 2020-04-01), mas o regime era de aplicação única: as despesas elegíveis eram as feitas entre 2013-06-01 e 2013-12-31 (n.º 1) ou até ao sétimo mês do período não coincidente com o ano civil (n.º 4), e o n.º 6 só permitia reportar o excedente por cinco períodos de tributação seguintes, já esgotados antes de 2020. A lei de 2020 não repete o regime nem o substitui, e o artigo 4.º, n.º 2, só tinha função enquanto o crédito podia ser pedido; a remissão refere-se a um regime esgotado, não a uma referência que ficou por corrigir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

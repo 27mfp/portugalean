@@ -1,0 +1,20 @@
+{
+ "finding": "F-9441c7b3a3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea b) do n.º 3 do artigo 4.º do DL 141/2009 (instalações desportivas) exclui do regime as instalações integradas em empreendimentos turísticos, «excepto as que são citadas nas alíneas a), e) e g) do n.º 2 do artigo 15.º» do DL 39/2008 (campos de golfe, hipódromos e centros equestres, autódromos e kartódromos, na versão original do DL 39/2008, que lista os equipamentos de animação autónomos). O DL 15/2014, artigo 2.º, reescreveu o artigo 15.º do DL 39/2008, e o artigo 6.º revogou os n.os 2, 3, 5 e 7: o n.º 2 passou a «[Revogado]» e a definição de resort deixou de exigir equipamento de animação autónomo. O DL 15/2014 não repete a lista noutro artigo, e os DL 110/2012 e DL 9/2021 alteram outros artigos do DL 141/2009 (não o artigo 4.º). Não há cláusula de remissão nem regime transitório que mantenha o n.º 2; a Declaração de Retificação 19/2014 não toca o artigo 15.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2012-552010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/19-2014-572121"
+ ]
+}

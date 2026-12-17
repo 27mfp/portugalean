@@ -1,0 +1,16 @@
+{
+ "finding": "F-d278240736",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 2, do Regulamento do Departamento de Matemática do ISEG (anexo I da Portaria n.º 409/84) diz que a comissão executiva se extingue com a destituição do presidente «feita ao abrigo da alínea a) do artigo 8.º deste Regulamento». O artigo 8.º, tal como publicado, trata da eleição do presidente (n.os 1 a 7) e não tem alíneas nem destituição; a competência para «eleger e propor a destituição do respectivo presidente» está no artigo 9.º, alínea b). A remissão não tem destino no artigo indicado (o destino provável é o artigo 9.º, alínea b)). A Declaração de 1984 só retifica o artigo 6.º, n.º 5; não li alterações posteriores (a consolidação não lista nenhuma).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/409-1984-387304",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao/1984-520028"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-655babeb00",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 33.º do DL 73/2009 (RAN) manda o técnico da DRAP participar nas reuniões quanto aos pedidos de utilização previstos nos «artigos 22.º a 24.º». O DL 199/2015, artigo 4.º, revogou o artigo 24.º (comunicação prévia) e o anexo II (republicação) imprime o artigo 24.º como «[Revogado]» e o n.º 3 do artigo 33.º com o intervalo inalterado; o DL 36/2023, artigo 11.º, voltou a reescrever o artigo 33.º e imprimiu o n.º 3 como [...]. Os artigos 22.º e 23.º continuam em vigor, pelo que a confirmação respeita ao artigo 24.º. O artigo 5.º do DL 199/2015 limita a aplicação do novo regime aos procedimentos iniciados depois da sua entrada em vigor, o que só mantém o artigo 24.º para procedimentos anteriores a 2015; não há cláusula de remissão. O DL 11/2023 altera outros artigos (23.º, n.º 9).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2009-603209",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2015-70309902",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800"
+ ]
+}

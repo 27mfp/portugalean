@@ -1,0 +1,16 @@
+{
+ "finding": "F-d157f9292c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º da Lei n.º 73/2009 não tem números: o corpo e as alíneas a) a j) e l) enumeram as medidas de segurança. A alínea l) manda controlar a eficácia das medidas «referidas no presente número». A unidade correta é o próprio artigo (as medidas das alíneas anteriores), o que dá um destino único. A Lei n.º 38/2015 alterou apenas os artigos 2.º, 7.º, 10.º e 15.º da Lei n.º 73/2009; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2009-493508",
+  "https://diariodarepublica.pt/dr/detalhe/lei/38-2015-67185039"
+ ]
+}

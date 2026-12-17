@@ -1,0 +1,19 @@
+{
+  "finding": "F-2f9a8609ae",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 4.º do regulamento da Portaria n.º 566/90 (pesca na Baía de São Martinho do Porto): a pesca comercial só pode ser exercida com artes autorizadas e licenciadas «nos termos dos artigos 74.º e seguintes do Decreto Regulamentar n.º 43/87, de 17 de Julho». A frase está impressa no texto aberto, que remete também (n.º 2) para o n.º 4 do artigo 53.º do mesmo decreto regulamentar. O artigo 52.º, alínea c), do Decreto-Lei n.º 73/2020 revoga o Decreto Regulamentar n.º 43/87 (entrada em vigor a 1 de janeiro de 2021, artigo 53.º), e o artigo 51.º só reencaminha as referências a «porto de registo». Mas o artigo 49.º, n.º 4, mantém em vigor, «até à sua revisão», a regulamentação aprovada ao abrigo do Decreto-Lei n.º 278/87 e do Decreto Regulamentar n.º 43/87, que é o caso desta portaria. Duas leituras plausíveis: a remissão aponta para artigos revogados e ficou sem destino (confirmed); ou a regulamentação mantida por transição continua a operar com as remissões ao regime do seu tempo, até ser revista (rejected). O Decreto Regulamentar n.º 15/2007 (aberto) só alterou o licenciamento anual do decreto regulamentar de 1987, antes da revogação. A portaria diz-se feita ao abrigo do artigo 59.º do Decreto Regulamentar n.º 43/87 (preâmbulo aberto), e o Decreto-Lei n.º 278/87 (aberto, revogado pela alínea b) do mesmo artigo 52.º) é o decreto-lei que aquele regulamentava. Não procurei o regime de licenciamento que o substitui no Decreto-Lei n.º 73/2020 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/566-1990-572898",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/43-1987-420460",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-2007-520253",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-1987-420193"
+  ]
+}

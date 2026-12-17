@@ -1,0 +1,16 @@
+{
+ "finding": "F-4080cea1e2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 28.º da Lei 2/2013 (associações públicas profissionais) proíbe vedar o exercício em regime de subordinação «sem prejuízo do disposto no n.º 1 do artigo 33.º». Esse n.º 1 permitia, para profissões de interesse público ou de poderes de autoridade pública, estatutos com requisitos contrários ao n.º 2 do artigo 28.º, entre outros. A Lei 12/2023, artigo 7.º, alínea a), revogou o n.º 1 do artigo 33.º, com efeitos 90 dias após a publicação (artigo 8.º); a lei não altera o artigo 28.º (artigo 2.º não o lista) e o artigo 5.º (norma transitória) não mantém a derrogação, só impõe a adaptação dos estatutos. Não há cláusula de remissão; a ressalva fica a apontar para um número revogado, o que pode também ler-se como mera ressalva sem efeito útil.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-909164eed0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 51.º, alínea n), do Decreto-Lei n.º 91/2020 pune o incumprimento da obrigação de informar o IMT de qualquer modificação dos dados do registo da matrícula nacional, «conforme previsto no n.º 4 do artigo 42.º». O artigo 42.º («Contestação da competência dos organismos notificados») tem um só parágrafo, sem n.º 4; a obrigação descrita está no artigo 47.º («Registos de veículos»), n.º 4, que usa quase as mesmas palavras. O destino (artigo 47.º, n.º 4) é único e o artigo indicado é errado. O Decreto-Lei n.º 215/2026 só adita os artigos 8.º-A e 19.º-A; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2026-1194495725"
+ ]
+}

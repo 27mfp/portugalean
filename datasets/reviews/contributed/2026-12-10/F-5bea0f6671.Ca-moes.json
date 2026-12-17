@@ -1,0 +1,22 @@
+{
+  "finding": "F-5bea0f6671",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a definição de «Detentor» do artigo 3.º do Decreto-Lei n.º 270/2003 (serviços de transporte ferroviário): a pessoa ou entidade registada como tal «no Registo de Matrícula Nacional (RMN) previsto no artigo 31.º do Decreto-Lei n.º 27/2011, de 17 de fevereiro». A frase vem do artigo 38.º do Decreto-Lei n.º 27/2011 (aberto), que a escreveu na alínea ac); o Decreto-Lei n.º 151/2014 (aberto), que republicou o Decreto-Lei n.º 270/2003 em outubro de 2014, imprime-a como «aa) «Detentor»» com as mesmas palavras. O Decreto-Lei n.º 214-D/2015 (aberto) só substitui o anexo V, e o artigo 65.º do Decreto-Lei n.º 217/2015 e o artigo 12.º do Decreto-Lei n.º 124-A/2018 (ambos abertos) revogam outras alíneas do artigo 3.º sem tocar nesta. O texto aberto do Decreto-Lei n.º 270/2003 é o de 2003 e não a contém. O artigo 56.º do Decreto-Lei n.º 91/2020 (aberto) revoga o Decreto-Lei n.º 27/2011, com efeitos a 31 de outubro de 2020 (artigo 57.º), sem cláusula que reencaminhe as remissões; o artigo 55.º só mantém as autorizações de entrada em serviço, e o registo de veículos passou para o artigo 45.º do novo diploma sem que alguma norma o diga quanto a esta remissão. O Decreto-Lei n.º 85/2020 (aberto), da mesma data de efeitos, só revoga as alíneas u) e x) do artigo 3.º e não reimprime esta definição. Não encontrei declaração de retificação aos Decretos-Leis n.os 85/2020 e 91/2020 (pesquisa na web; as Declarações de Retificação n.os 40-C/2020 e 47-A/2020, abertas, respeitam a outros decretos-leis); não tenho meio de listar retificações no DRE.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2020-145875116",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-d-2015-70409926",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589"
+  ]
+}

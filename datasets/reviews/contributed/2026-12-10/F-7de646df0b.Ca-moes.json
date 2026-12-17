@@ -1,0 +1,20 @@
+{
+ "finding": "F-7de646df0b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º do DL 3/2010 proíbe o beneficiário de exigir encargo pela utilização de um instrumento de pagamento «para os efeitos do disposto na parte final da alínea b) do n.º 6 do artigo 63.º do Decreto-Lei n.º 317/2009». O DL 91/2018 revogou o regime do DL 317/2009 (artigo 3.º, n.º 1) mas o seu artigo 2.º, n.º 1, manda ler as referências feitas em qualquer diploma em vigor a esse regime como feitas às normas correspondentes do novo Regime Jurídico dos Serviços de Pagamento e da Moeda Eletrónica. A norma correspondente existe: o artigo 101.º, n.º 5, alínea c), do novo regime reproduz a faculdade de exigir encargo, salvo imposição de instrumento específico ou disposição legal limitativa, e começa por «Sem prejuízo do disposto no Decreto-Lei n.º 3/2010». O artigo 3.º do DL 3/2010 não foi alterado pelas Leis 53/2020 e 24/2023 (alteram os artigos 1.º, 3.º-A a 3.º-D e 4.º) nem pelo DL 72/2024 (artigo 3.º-A). A remissão está coberta por cláusula de redirecionamento, não por corrigir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2010-459967",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2020-141214377",
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-2023-213650800",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2024-891107796"
+ ]
+}

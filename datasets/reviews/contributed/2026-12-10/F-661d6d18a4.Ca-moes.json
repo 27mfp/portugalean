@@ -1,0 +1,17 @@
+{
+ "finding": "F-661d6d18a4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 25.º da Lei 39/2012 (sanções acessórias) fala da «coima que couber ao tipo de infração cometida nos termos do artigo anterior», isto é, do artigo 24.º (coimas). O DL 9/2021, artigo 181.º, alínea c), revogou o artigo 24.º, e no artigo 6.º reescreveu o artigo 23.º para que as contraordenações sejam «puníveis nos termos do Regime Jurídico das Contraordenações Económicas (RJCE)» e o artigo 29.º para aplicar o RJCE subsidiariamente; o artigo 25.º não foi alterado e não há cláusula de remissão. O DL entra em vigor 180 dias após a publicação e o artigo 182.º manda aplicar aos processos pendentes o regime mais favorável. Duas leituras plausíveis: remissão sem objeto por o artigo 24.º ter desaparecido, ou remissão que passa a valer para a coima fixada pelo RJCE, que o próprio DL 9/2021 introduziu como regime sucessor.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2012-174777",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2017-108041482"
+ ]
+}

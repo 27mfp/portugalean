@@ -1,0 +1,18 @@
+{
+ "finding": "F-88a16dde5f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 3 do artigo 30.º da Portaria 360/2024/1 (disposição transitória) deroga, «no ano de 2025», a alínea d) do artigo 13.º e a alínea e) do artigo 18.º quanto ao prazo para concluir ações de formação. A referência «artigo 13.º» foi fixada pela Declaração de Retificação 10/2025/1, que corrigiu «artigo 12.º». A Portaria 482-B/2025/1, artigo 4.º, revogou as alíneas c) e d) do n.º 1 do artigo 13.º (e a alínea e) do artigo 18.º) com efeitos a 2026-01-01 e, no mesmo artigo, voltou a imprimir o n.º 3 do artigo 30.º como [...]; a Portaria 246-A/2026/1 só acrescentou números ao artigo 30.º. A derrogação vale apenas para 2025, ano em que a alínea d) ainda estava em vigor, pelo que a remissão descreve corretamente o regime de 2025 e já esgotou o seu efeito; não é uma remissão por corrigir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2025-905458729",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/246-a-2026-1128770882"
+ ]
+}

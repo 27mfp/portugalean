@@ -1,0 +1,19 @@
+{
+  "finding": "F-50de110539",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 44.º da Lei n.º 34/2009 (tratamento de dados do sistema judicial): o disposto nos números anteriores «não prejudica o exercício, pela CNPD, dos poderes e das competências previstos nos artigos 22.º e 23.º da Lei da Protecção de Dados Pessoais, aprovada pela Lei n.º 67/98». A frase está impressa no texto aberto, que não foi alterado neste artigo (a consolidação do DRE, que consultei sem a incluir nas fontes, só regista a Lei n.º 30/2017, artigo 5.º, e que abri: o artigo 5.º só altera os artigos 22.º e 37.º da Lei n.º 34/2009). A Lei n.º 58/2019 revoga a Lei n.º 67/98 no artigo 66.º, n.º 1, sem cláusula geral que reencaminhe as remissões; o artigo 62.º, n.º 1, só mantém as normas de proteção de dados de legislação especial em tudo o que não contrarie o RGPD e a própria lei. A Lei n.º 59/2019, artigo 67.º, n.º 3, reencaminha as referências à Lei n.º 67/98 apenas quando respeitem ao tratamento por autoridades competentes para fins penais. Duas leituras plausíveis: o artigo 62.º, n.º 1 mantém a Lei n.º 34/2009 como legislação especial e a remissão para as competências da CNPD ficou sem destino, devendo ler-se o RGPD e o artigo 6.º da Lei n.º 58/2019 (confirmed); ou, como o artigo 68.º, n.º 2, da Lei n.º 59/2019 manda aplicar ao tratamento de dados do sistema judicial o regime da Lei n.º 34/2009 e muito desse tratamento é penal, a remissão é de ler, na parte penal, como feita à Lei n.º 59/2019 por força do artigo 67.º, n.º 3 (rejected). Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725"
+  ]
+}

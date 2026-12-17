@@ -1,0 +1,19 @@
+{
+  "finding": "F-31d4b43115",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 16.º do regulamento anexo à Portaria n.º 385-A/2003 (medida n.º 7, «Formação Profissional», do AGRO) aplica-se aos formandos das «alíneas b) e c) do n.º 2 do artigo 19.º da Lei n.º 46/86». Na redação de 1986 essas alíneas (acesso à formação profissional) correspondem ao sentido do artigo 16.º; a Lei n.º 49/2005 renumerou depois a Lei de Bases (a formação profissional passou ao artigo 22.º) sem cláusula de remissões. Mas o regulamento é de um programa do III Quadro Comunitário de Apoio, «para o período de 2000 a 2006» (Decreto-Lei n.º 163-A/2000, artigo 1.º), e a única alteração aberta, a Portaria n.º 445/2005, não republicou o regulamento nem mexeu no artigo 16.º; a citação é a de 2003, correta à data, e a norma é de um regime esgotado. Não encontrei revogação formal da portaria.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/385-a-2003-409092",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/445-2005-532425",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-a-2000-220892",
+    "https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418",
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336"
+  ]
+}

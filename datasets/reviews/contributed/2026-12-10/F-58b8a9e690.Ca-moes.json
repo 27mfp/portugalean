@@ -1,0 +1,16 @@
+{
+ "finding": "F-58b8a9e690",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 7.º da Lei 55/90 (marca coletiva dos bordados da Madeira) sujeita a marca ao Código da Propriedade Industrial «com as especialidades constantes do artigo 8.º da presente lei», que qualificava como contraordenações os ilícitos dos artigos 217.º e 218.º, n.º 3, do CPI e fixava as coimas. O DL 9/2021, artigo 181.º, alínea a), revogou o artigo 8.º; no artigo 2.º reescreveu os artigos 9.º e 10.º (competência para instrução e decisão, e repartição das coimas «nos termos do Regime Jurídico das Contraordenações Económicas») e não alterou o artigo 7.º. Não há cláusula de remissão. Duas leituras plausíveis: remissão sem objeto, por já não haver especialidades no artigo 8.º, ou remissão para as especialidades sancionatórias que o DL 9/2021 reencaminhou para o RJCE nos artigos 9.º e 10.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-1990-556616",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

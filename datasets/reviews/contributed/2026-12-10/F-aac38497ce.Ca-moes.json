@@ -1,0 +1,16 @@
+{
+ "finding": "F-aac38497ce",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 3, da Portaria n.º 220-A/2008 (Balcão Nacional de Injunções) diz «alíneas b) a d) do número anterior». O número anterior (n.º 2) não tem alíneas; as formas de apresentação da oposição, alíneas a) a d), estão no n.º 1, e o n.º 2 refere-se à alínea a) (CITIUS). O destino (alíneas b) a d) do n.º 1) é único, apesar de a unidade estar mal nomeada. A Portaria n.º 267/2018 só alterou os artigos 6.º, 13.º e 14.º; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/220-a-2008-482157",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035"
+ ]
+}

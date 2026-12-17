@@ -1,0 +1,17 @@
+{
+ "finding": "F-93e6d3dc77",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, n.º 1, do Decreto-Lei n.º 180/2009 (SNIG) remete para os serviços das «alíneas a) e b) do n.º 1 do artigo 15.º». O artigo 15.º, tal como publicado, tem um n.º 1 sem alíneas (a rede de serviços) e é o n.º 2 que enumera os serviços: a) pesquisa, b) visualização, c) descarregamento, d) transformação, e)... O destino (alíneas a) e b) do n.º 2) é único; o mesmo número errado aparece nos n.os 2 a 4 do artigo 18.º. Os Decretos-Leis n.os 84/2015 e 29/2017 não alteram os artigos 15.º nem 18.º; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2009-494010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2015-67250268",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2017-106616122"
+ ]
+}

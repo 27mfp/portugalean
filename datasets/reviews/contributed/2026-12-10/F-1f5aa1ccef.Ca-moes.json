@@ -1,0 +1,19 @@
+{
+  "finding": "F-1f5aa1ccef",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 11.º da Portaria n.º 102/2015 (sobre-equipamento de centros eólicos): a DGEG decide no prazo de 15 dias úteis «contados da receção do relatório da vistoria a emitir nos termos dos n.os 5 a 7 do artigo 21.º do Decreto-Lei n.º 172/2006, de 23 de agosto» (na redação do Decreto-Lei n.º 215-B/2012, aberto, cujo artigo 21.º tem n.os 5 a 7 sobre o relatório da vistoria, como a portaria pressupõe; o texto aberto do Decreto-Lei n.º 172/2006 é o original e o artigo 21.º só tem cinco números). A frase está impressa no texto aberto da portaria. O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revoga o Decreto-Lei n.º 172/2006 sem cláusula de remissão. Duas leituras plausíveis: remissão para norma revogada, sem destino (confirmed); ou, como o artigo 306.º do Decreto-Lei n.º 15/2022 mantém em vigor a regulamentação dos decretos-leis revogados «em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização», a portaria continua a operar e a remissão a ler pelo regime de vistorias que o novo diploma contém (rejected). O artigo 8.º, n.os 2 e 5, do Decreto-Lei n.º 94/2014 (aberto) manda aprovar por portaria, em 60 dias, os elementos instrutórios, a marcha e os prazos dos procedimentos de autorização do sobreequipamento, e é esta a portaria; o artigo 305.º, alínea k), do Decreto-Lei n.º 15/2022 revoga esse decreto-lei, pelo que a portaria é regulamentação de um decreto-lei revogado, o caso a que se aplica o artigo 306.º. Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2014-25676941"
+  ]
+}

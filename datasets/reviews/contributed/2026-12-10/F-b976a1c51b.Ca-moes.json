@@ -1,0 +1,16 @@
+{
+ "finding": "F-b976a1c51b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 13.º, n.º 3, do Decreto Legislativo Regional n.º 2/2016/M (conselho da concertação social da Madeira) manda fixar a remuneração do secretário-geral no despacho «a que se refere o artigo 14.º-A». O Decreto Legislativo Regional n.º 4/2025/M renumerou os artigos (o 14.º-A passou a 16.º, o 12.º-A a 13.º) e, no artigo 4.º, republicou o diploma «com as necessárias retificações materiais»; a republicação anexa já diz «artigo 16.º». A consolidação mantém a remissão antiga, mas o texto publicado remete para o artigo certo; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2016-73168880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2025-927416001"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-ae60307974",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O segundo parágrafo do artigo 160.º, n.º 2, remete para a alínea c) do n.º 1 do mesmo artigo. A linha c) da tabela trata da pesca com canas a partir de navios até 50 tab. Na p. 3032-(46) do Diário da República de 18-09-1985, a tabela do artigo 160.º, n.º 1, aparece no fac-símile; o texto HTML do Diário remete para o documento original em vez de reproduzir a tabela.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/22-1985-570523"
+  ]
+}

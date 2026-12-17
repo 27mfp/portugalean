@@ -1,0 +1,15 @@
+{
+  "finding": "F-5ccea419b8",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 163.º, n.º 1, remete expressamente para a alínea b) do n.º 1 do artigo 160.º. A linha b) consta da tabela e identifica os palangreiros inferiores a 100 tab. Na p. 3032-(46) do Diário da República de 18-09-1985, a tabela do artigo 160.º, n.º 1, aparece no fac-símile; o texto HTML do Diário remete para o documento original em vez de reproduzir a tabela.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/22-1985-570523"
+  ]
+}

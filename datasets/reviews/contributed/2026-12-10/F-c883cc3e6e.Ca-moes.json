@@ -1,0 +1,16 @@
+{
+ "finding": "F-c883cc3e6e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 15.º do Estatuto da Aposentação (DL 498/72) permite pedir dispensa de quotas pela contagem do tempo prestado a organismos de coordenação económica ou «a outras entidades referidas no artigo 1.º»; as palavras constam do texto original de 1972. O artigo 9.º da Lei 60/2005 revoga o artigo 1.º do Estatuto, em vigor em 1 de janeiro de 2006 (artigo 10.º); o artigo 2.º da lei só faz a Caixa Geral de Aposentações deixar de inscrever subscritores a partir dessa data e o n.º 2 manda inscrever no regime geral o pessoal que inicie funções depois, sem cláusula de remissões; o artigo 7.º salvaguarda condições de aposentação de subscritores existentes, não a remissão ao artigo 1.º. A Lei 60/2005 não extingue a Caixa. Cita só o artigo 1.º. Li o DL 498/72 (artigos 1.º, 2.º e 15.º) e a Lei 60/2005 (artigos 2.º, 7.º, 9.º e 10.º); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-cd5626e1f5",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 3 do artigo 4.º da Portaria 178-B/2016 manda o operador da rede repercutir o desconto da tarifa, salvo irregularidade, «nomeadamente por não se encontrar verificado o requisito estabelecido no n.º 2 do artigo 5.º do Decreto-Lei n.º 138-A/2010» (um só ponto de ligação por cliente); o texto citado mantém-se na Portaria 45-B/2021, que reproduz o n.º 3 como «[...]». O artigo 305.º, alínea h), do DL 15/2022 revoga todo o DL 138-A/2010 (em vigor em 15 de janeiro de 2022, artigo 307.º), sem cláusula de remissões; o artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados e as suas disposições sancionatórias «em tudo o que não contrarie» o novo decreto-lei, «até à respetiva atualização». O regime sucessor da tarifa social consta do artigo 186.º do DL 15/2022 (clientes economicamente vulneráveis), sem remeter a portaria para ele. A Portaria 178-B/2016 só foi alterada pela Portaria 45-B/2021 e não foi revogada nem atualizada depois. Duas leituras plausíveis: remissão a diploma revogado; ou portaria de execução mantida pelo artigo 306.º, cuja remissão se lê para o regime atual. Li a Portaria 178-B/2016, o DL 138-A/2010 e o DL 15/2022 (artigos 186.º e 305.º a 307.º), a Portaria 45-B/2021; não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440"
+ ]
+}

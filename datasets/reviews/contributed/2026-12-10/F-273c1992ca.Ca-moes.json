@@ -1,0 +1,16 @@
+{
+ "finding": "F-273c1992ca",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea b) do artigo 25.º do Estatuto da Aposentação (DL 498/72) conta, por acréscimo, o tempo de serviço prestado «em condições diversas das previstas no n.º 1 do artigo 1.º» às entidades abrangidas por esse número; as palavras constam do texto original de 1972. O artigo 9.º da Lei 60/2005 revoga o artigo 1.º do Estatuto, em vigor em 1 de janeiro de 2006 (artigo 10.º); o artigo 2.º da lei só faz a Caixa Geral de Aposentações deixar de inscrever subscritores a partir dessa data e o n.º 2 manda inscrever no regime geral o pessoal que inicie funções depois, sem cláusula de remissões; o artigo 7.º salvaguarda condições de aposentação de subscritores existentes, não a remissão ao artigo 1.º. A Lei 60/2005 não extingue a Caixa. Cita só o n.º 1 do artigo 1.º. Li o DL 498/72 (artigos 1.º, 2.º e 25.º) e a Lei 60/2005 (artigos 2.º, 7.º, 9.º e 10.º); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"
+ ]
+}

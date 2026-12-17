@@ -1,0 +1,19 @@
+{
+ "finding": "F-8e940fcd8c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 15 do artigo 33.º do Estatuto dos Benefícios Fiscais (EBF, DL 215/89) dispensa «as entidades referidas nas alíneas g) e h) do n.º 1» da comprovação da qualidade de não residente; as palavras constam do texto dado pelo DL 108/2008. O artigo 146.º, n.º 1, da Lei 64-B/2011 revoga os n.os 1, 2 e 3 do artigo 33.º, e o artigo que reproduz o artigo 33.º no mesmo ato mantém o n.º 15 como «15 - ...», sem rever a remissão. O n.º 2 do artigo 146.º prorroga os n.os 4 a 20 do artigo 33.º expressamente só «para efeitos da remissão do n.º 9 do artigo 36.º», regime cujo IRC terminou em 31 de dezembro de 2020; o n.º 4 limita-se à remissão do artigo 36.º, n.º 1, e o n.º 3 aos artigos 25.º e 26.º. A consolidação de 2026-12-10 ainda imprime o texto do n.º 15 (os n.os 6 e 19 foram revogados depois). O artigo 36.º-A, n.º 13, da Lei 64/2015 aplica em geral «os demais benefícios fiscais» vigentes na Zona Franca da Madeira, o que não mostra que prorrogue o n.º 15 por si. Duas leituras plausíveis: o n.º 15 está esgotado com o regime do artigo 36.º e a remissão ao n.º 1 revogado já não tem aplicação; ou o n.º 15 ficou em vigor, e então a remissão às alíneas g) e h) de um n.º 1 sem texto é um defeito literal. Li o DL 108/2008 (artigo 33.º, n.º 15), a Lei 64-B/2011 (artigo 33.º reproduzido e artigo 146.º), a Lei 20/2012 (artigo 15.º) e a Lei 64/2015; não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2015-67647961"
+ ]
+}

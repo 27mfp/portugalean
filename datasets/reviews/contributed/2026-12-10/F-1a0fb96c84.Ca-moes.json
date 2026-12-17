@@ -1,0 +1,20 @@
+{
+ "finding": "F-1a0fb96c84",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 10 do artigo 36.º do EBF permite que as entidades licenciadas «ao abrigo dos regimes previstos nos artigos 33.º e 34.º do presente Estatuto» beneficiem do novo regime a partir de 1 de janeiro de 2012; as palavras constam do texto dado pelo DL 108/2008. O artigo 146.º da Lei 64-B/2011 revoga o artigo 34.º e os n.os 1 a 3 do artigo 33.º; não há remissões para o n.º 10. Mas o n.º 10 é uma passagem única para 1 de janeiro de 2012: o regime do artigo 36.º, n.º 1, só abrangia licenças de 2007 a 2014 e tributava em IRC «até 31 de dezembro de 2020» (texto mantido pelas Leis 83/2013, 83-C/2013 e 75-A/2014, que reproduzem o n.º 10 como «10 - ...»), e o artigo 36.º-A, aditado pela Lei 64/2015, regula as licenças a partir de 2015 com o seu próprio n.º 16, para quem estivesse no regime do artigo anterior. Nenhum ato revoga o n.º 10; que o regime e esta passagem estão esgotados é inferência minha a partir dos prazos. Li o DL 108/2008 (artigo 36.º, n.º 10), a Lei 64-B/2011 (artigo 146.º), as Leis 83/2013, 83-C/2013 e 75-A/2014 (artigo 36.º reproduzido) e a Lei 64/2015 (artigos 2.º e 3.º); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-2013-484127",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2015-67647961"
+ ]
+}

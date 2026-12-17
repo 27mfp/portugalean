@@ -1,0 +1,17 @@
+{
+ "finding": "F-bc35fd05a0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 6/2006, artigo 26.º, n.º 4, alínea b) (texto da Lei n.º 31/2012; a Lei n.º 79/2014 não altera a frase), cita 'alíneas a) e b) do n.º 2 do artigo 35.º'; falta a alínea a). A Lei n.º 56/2023, artigo 36.º, deu ao artigo 35.º do NRAU nova redação: o n.º 2 passou a dizer apenas 'A renda pode ser atualizada nos termos do artigo 24.º', sem alíneas, e o artigo 53.º, alínea c), revogou os n.os 3 a 6. O artigo 54.º, n.º 1, alínea a), exclui o artigo 35.º do diferimento de 120 dias. Não há norma que mantenha as antigas alíneas a) e b) nem que redirecione a remissão. A Lei n.º 56/2023 não altera o artigo 26.º. Defeito confirmado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

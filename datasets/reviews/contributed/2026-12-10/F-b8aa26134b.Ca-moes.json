@@ -1,0 +1,17 @@
+{
+ "finding": "F-b8aa26134b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 5.º, n.º 2 (redação do Decreto-Lei n.º 78/2018): 'alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior'. O Decreto-Lei n.º 109-G/2021, artigo 12.º, aditou os artigos 4.º-A e 4.º-B ao Decreto-Lei n.º 24/2014, antes do artigo 5.º (em vigor a 28 de maio de 2022). 'Artigo anterior' passou a ser o 4.º-B, cujo n.º 1 só tem alíneas a) a d), como confirma a republicação anexa à Lei n.º 10/2023, que mantém a frase. A intenção era o artigo 4.º, mas a remissão escrita não o diz. Falta a alínea e).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207",
+  "https://diariodarepublica.pt/dr/detalhe/lei/10-2023-208124552"
+ ]
+}

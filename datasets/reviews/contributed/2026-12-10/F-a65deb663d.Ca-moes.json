@@ -1,0 +1,17 @@
+{
+ "finding": "F-a65deb663d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto da Aposentação, artigo 101.º, n.º 2: os prazos para requerer a revisão são os do n.º 1 do artigo 104.º. O Decreto-Lei n.º 214/83, artigo 3.º, revoga o artigo 104.º sem remeter para outro prazo (o novo artigo 103.º só prevê recurso contencioso nos termos gerais). O Decreto-Lei n.º 503/99, artigo 54.º, reescreveu depois o n.º 1 do artigo 101.º e manteve o n.º 2 («2 - ...»).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-7c943595e3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Artigo 154.º cita o artigo 90.º. O Decreto-Lei n.º 324/93, artigo 71.º, n.º 1, como publicado, revoga os artigos 149.º a 157.º do Decreto-Lei n.º 252-A/82, ou seja, revogou a própria disposição que cita. O texto consolidado do DRE continua a mostrá-la em vigor na redação de 1982: é um erro de consolidação a comunicar ao DRE, e não um defeito da lei. O Decreto-Lei n.º 132/2019, artigo 50.º, alínea c), revoga outras disposições do diploma e não volta a mencionar esta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-a-1982-306028",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704"
+ ]
+}

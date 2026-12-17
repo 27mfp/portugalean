@@ -1,0 +1,17 @@
+{
+ "finding": "F-2bcda2bcdb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 42.º, n.º 4, do Decreto-Lei n.º 55/2009 atribui competências às direções regionais «até à efetiva transferência» para os municípios nos termos do artigo 7.º do Decreto-Lei n.º 144/2008, que existia. O Decreto-Lei n.º 21/2019, artigo 70.º, alínea d), revogou-o, mas o artigo 71.º mantém os contratos de execução até à plena produção de efeitos. A norma é transitória e pode já estar esgotada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2009-604644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848"
+ ]
+}

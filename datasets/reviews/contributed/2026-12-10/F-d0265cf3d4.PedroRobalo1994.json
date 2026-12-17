@@ -1,0 +1,15 @@
+{
+  "finding": "F-d0265cf3d4",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (DRE consolidation discrepancy): in Lei n.º 6/2024 as published (pp. 22–23), artigo 194.º of the Estatuto da Ordem dos Advogados was explicitly renumbered into '1 — (Anterior corpo do artigo.)' and '2 — O requerimento...', so n.º 1 do artigo 194.º exists in the official text.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326"
+  ]
+}

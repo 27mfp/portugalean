@@ -1,0 +1,15 @@
+{
+  "finding": "F-a9eb2007ab",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 31-C/2026 as published, artigo 33.º, n.º 5 cites 'n.º 7 do artigo 30.º', but artigo 30.º ('Duração') consists of a single unnumbered paragraph with no n.º 7.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-c-2026-1039107607"
+  ]
+}

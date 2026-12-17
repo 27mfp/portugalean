@@ -1,0 +1,16 @@
+{
+  "finding": "F-d7bb0fb7ff",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Not a DRE consolidation omission. Decreto-Lei n.º 15/2022, artigo 19.º, n.º 8 had alíneas a) and b) in Decreto-Lei n.º 99/2024, but Decreto-Lei n.º 130/2026 (29 June) gave n.º 8 a new wording with no alíneas (\"... a DGEG, no prazo de cinco dias, quando o pedido incida sobre capacidade de injeção na RESP sem restrições, notifica o requerente para prestar caução no prazo de 20 dias ...\"). It did not amend artigo 13.º, whose n.º 4 still cites \"a alínea a) do n.º 8 do artigo 19.º\". DRE's consolidated text is right and the citation points to a provision that no longer exists.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687"
+  ]
+}

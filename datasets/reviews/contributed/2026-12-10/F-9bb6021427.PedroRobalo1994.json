@@ -1,0 +1,15 @@
+{
+  "finding": "F-9bb6021427",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Lei n.º 79/2021 as published (adding artigos 3.º-A to 3.º-G to Lei n.º 109/2009), artigo 3.º-F, alínea a) cites 'n.º 1 do artigo 3.º-C', but artigo 3.º-C ('Aquisição de cartões ou outros dispositivos de pagamento contrafeitos') has only a single unnumbered paragraph with no n.º 1.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631"
+  ]
+}

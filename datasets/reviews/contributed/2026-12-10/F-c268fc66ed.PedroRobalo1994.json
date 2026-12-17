@@ -1,0 +1,15 @@
+{
+  "finding": "F-c268fc66ed",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 72/2023 as published, artigo 68.º, n.º 4 cites 'alíneas f) e g) do artigo 23.º', but artigo 23.º, n.º 1 ('Deveres dos titulares cadastrais') only has alíneas a) to f), with no alínea g).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2023-220219335"
+  ]
+}

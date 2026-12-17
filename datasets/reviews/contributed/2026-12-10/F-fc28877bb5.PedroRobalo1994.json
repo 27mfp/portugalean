@@ -1,0 +1,15 @@
+{
+  "finding": "F-fc28877bb5",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm (DRE consolidation/parser omission): in Decreto-Lei n.º 18/2022 as published (both amending text and republication, pp. 8 and 19), artigo 48.º of the Estatutos da Academia das Ciências de Lisboa explicitly has n.º 1 (with alíneas a) to f)) and n.º 2.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2022-177847668"
+  ]
+}

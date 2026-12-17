@@ -1,0 +1,15 @@
+{
+  "finding": "F-5037a6b724",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 21/2024 as published, artigo 10.º, n.º 3, alínea b) cites 'n.º 1 do artigo 5.º', but artigo 5.º ('Comparticipação dos municípios') is a single unnumbered paragraph with no n.º 1 (artigo 10.º, n.º 5, alínea a) cites simply 'artigo 5.º').",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2024-856211138"
+  ]
+}

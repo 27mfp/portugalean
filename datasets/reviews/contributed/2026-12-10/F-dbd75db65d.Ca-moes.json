@@ -1,0 +1,19 @@
+{
+  "finding": "F-dbd75db65d",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 3.º, n.º 2, da Portaria n.º 3-A/2014, segundo o qual a APA transfere do orçamento do FPC para o comercializador de último recurso que adquire a eletricidade dos produtores em regime especial com remuneração garantida, «nos termos da alínea a) do n.º 2 do artigo 49.º do Decreto-Lei n.º 29/2006», alterado e republicado em 2012. A alínea a) do n.º 2 do artigo 49.º (na redação do decreto-lei de 2012, aberto) impõe essa aquisição ao comercializador de último recurso. O Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 29/2006 (artigo 305.º, alínea b)), sem cláusula de equiparação; o artigo 306.º mantém a regulamentação em vigor em tudo o que não contrarie o novo regime, e o artigo 287.º, n.º 2, mantém o comercializador de último recurso a adquirir a eletricidade de regimes de remuneração garantida já concedidos até à atribuição de nova licença de comercialização de último recurso (artigos 287.º, n.º 1, e 139.º). A portaria executa o artigo 17.º do decreto-lei de 2013 sobre o CELE (período 2013-2020), revogado em 2020 pelo Decreto-Lei n.º 12/2020 (aberto), que o conserva só quanto a certas disposições transitórias, cujo artigo 46.º, n.º 5, mantém as portarias emitidas ao abrigo do decreto-lei de 2013 até haver novas. Duas leituras: remissão sem destino numa medida do período CELE 2013-2020, ou portaria que ainda opera e cuja remissão identifica a obrigação hoje preservada no artigo 287.º. Não abri o decreto-lei de 2013 sobre o CELE como publicado, nem a retificação de 2014, que a consolidação indica corrigir só os anexos III e IV.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2006-683861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

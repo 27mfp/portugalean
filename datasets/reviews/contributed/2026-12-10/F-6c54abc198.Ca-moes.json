@@ -1,0 +1,17 @@
+{
+ "finding": "F-6c54abc198",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. Lei n.º 26/2015, artigo 29.º, n.º 3 (redação do Decreto-Lei n.º 89/2019, que imprime o n.º 1 como '[...]'), cita alíneas do n.º 1. O Decreto-Lei n.º 100/2017, artigo 2.º, tinha dado ao n.º 1 as alíneas a) a g) (também na republicação anexa), mas a consolidação mostra ainda o n.º 1 de 2015, sem alíneas. A alínea a) citada existe na lei publicada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2015-66970759",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2019-122920907"
+ ]
+}

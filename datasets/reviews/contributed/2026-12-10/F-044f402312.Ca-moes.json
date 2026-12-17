@@ -1,0 +1,16 @@
+{
+ "finding": "F-044f402312",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 274/2022, Regulamento de Uniformes anexo, artigo 2.º, n.º 3, publicado: 'nas alíneas b), e), f), e h) do n.º 1 do artigo 8.º'. O artigo 8.º, como publicado ('Outras peças e equipamentos de proteção e segurança'), é um corpo único seguido de alíneas, sem n.º 1. A Portaria n.º 351/2024/1 reescreveu o artigo 8.º, continuando sem números, e não altera o artigo 2.º. A intenção são as alíneas do artigo 8.º, mas o 'n.º 1' citado não existe (lapso de origem).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/274-2022-203338119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/351-2024-901014290"
+ ]
+}

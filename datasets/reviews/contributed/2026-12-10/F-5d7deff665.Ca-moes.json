@@ -1,0 +1,17 @@
+{
+ "finding": "F-5d7deff665",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "CCP, artigo 469.º, n.º 1, alínea a): «salvo o disposto no número seguinte». O Decreto-Lei n.º 177/2026, artigo 8.º, alínea a), revoga o n.º 2 do artigo 469.º e a republicação mantém a remissão. O artigo 10.º, n.º 1, do Decreto-Lei n.º 177/2026 só aplica as alterações aos procedimentos iniciados após a entrada em vigor (1 de outubro de 2026) e aos contratos deles resultantes, pelo que a regra antiga continua a aplicar-se aos anteriores; para os novos a remissão fica sem alvo. A Declaração de Retificação n.º 39-A/2026 não altera este artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186"
+ ]
+}

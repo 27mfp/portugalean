@@ -1,0 +1,18 @@
+{
+ "finding": "F-4a0c42e66d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Publicidade, artigo 34.º, n.º 1, alínea a): pune a violação do artigo 22.º-B. O Decreto-Lei n.º 57/2008, artigo 27.º, alínea a), revoga o artigo 22.º-B; a Lei n.º 30/2019 reimprimiu a remissão sem repor o artigo. O texto consolidado do DRE ainda mostra o artigo 22.º-B com texto, apesar de anotar a revogação: é uma incoerência a comunicar ao DRE, mas não altera a revogação publicada. Não há no diploma revogatório norma transitória nem de remissão que mantenha a disposição.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/330-1990-565417",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2019-122151046"
+ ]
+}

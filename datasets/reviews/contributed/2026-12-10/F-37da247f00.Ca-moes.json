@@ -1,0 +1,17 @@
+{
+ "finding": "F-37da247f00",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Publicidade, artigo 40.º, n.º 4 (antes n.º 2 na redação da Lei n.º 32/2003, renumerado por atos posteriores, a última vez pela Lei n.º 30/2019): a fiscalização dos artigos 25.º e 25.º-A. A Lei n.º 8/2011, artigo 8.º, alínea b), revoga os artigos 25.º e 25.º-A e não altera o artigo 40.º. Não há no diploma revogatório norma transitória nem de remissão que mantenha a disposição.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2003-656087",
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2019-122151046"
+ ]
+}

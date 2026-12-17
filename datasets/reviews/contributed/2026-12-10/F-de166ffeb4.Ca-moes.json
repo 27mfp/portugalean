@@ -1,0 +1,20 @@
+{
+ "finding": "F-de166ffeb4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 9.º, n.º 4, do Decreto-Lei n.º 15/2018 fixa o índice 112 para docentes sem licenciatura pela tabela do artigo 43.º, n.º 5, do Decreto-Lei n.º 132/2012 (redação do Decreto-Lei n.º 83-A/2014), que existia. O Decreto-Lei n.º 32-A/2023, artigo 57.º, revogou o Decreto-Lei n.º 132/2012 sem redirecionar remissões (o artigo 54.º só o mantém para os concursos de 2023), e o Decreto-Lei n.º 94/2023 não alterou este artigo. A norma está nas disposições transitórias: pode reger só os docentes integrados nos procedimentos de 2018, já esgotada, ou continuar a aplicar-se, caso em que a remissão fica sem alvo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2018-114825661",
+  "https://diariodarepublica.pt/dr/detalhe/lei/17-2018-115138847",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2023-222877158",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-5b1e9b49da",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "CCP, artigo 256.º-A, n.º 6: «nos casos previstos na alínea c)» (do n.º 3). O Decreto-Lei n.º 177/2026, artigo 8.º, alínea a), revoga a alínea c) do n.º 3 e a republicação mantém o n.º 6. O artigo 10.º, n.º 1, só aplica as alterações aos procedimentos iniciados após 1 de outubro de 2026, pelo que a alínea continua a aplicar-se aos anteriores. A Declaração de Retificação n.º 39-A/2026 não altera este artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186"
+ ]
+}

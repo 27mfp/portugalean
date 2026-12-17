@@ -130,6 +130,25 @@ class Site(unittest.TestCase):
         self.assertEqual((note["cited_article"], note["article"]), ("Artigo 28.º", "Artigo 3.º"))
         self.assertEqual(current, old)
 
+    def test_repeal_scope_uses_the_cited_act_and_keeps_the_published_words(self):
+        # DL 178/99, art. 9.º: adjacent entries both name artigo 3.º.
+        other = "g) Os artigos 2.º e 3.º do Decreto-Lei n.º 214/76, de 24 de Março;"
+        line = ("h) O n.º 1 do artigo 3.º do Decreto-Lei n.º 3/74, de 8 de Janeiro, com a nova redacção "
+                "dada pelo artigo 1.º do Decreto-Lei n.º 58/84, de 21 de Fevereiro, para os produtos do sector vitivinícola;")
+        url = "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573"
+        evidence = {"target": [{"url": url, "repeal_clauses": [other, line]}]}
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 3/74"), [[url, line]])
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 214/76"), [])
+        self.assertEqual(make_site.repeal_scope(evidence, "Lei n.º 3/74"), [])
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 58/84"), [])
+        self.assertEqual(make_site.repeal_scope(None, "Decreto-Lei n.º 3/74"), [])
+
+    def test_repeal_exception_is_evidence_even_when_it_names_another_paragraph(self):
+        line = "É revogado o Decreto-Lei n.º 33/2020, de 1 de julho, com exceção do n.º 5 do artigo 2.º"
+        url = "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-c-2021-169269297"
+        evidence = {"target": [{"url": url, "repeal_clauses": [line]}]}
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 33/2020"), [[url, line]])
+
     def test_pages_are_built_from_the_committed_reports(self):
         with tempfile.TemporaryDirectory() as out:
             subprocess.run([sys.executable, str(paths.ROOT / "scripts" / "make_site.py"), "--out", out], check=True, capture_output=True)

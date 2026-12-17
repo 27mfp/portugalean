@@ -82,6 +82,29 @@ def verdicts(nine: dict, as_of: str) -> dict[str, list[list[str]]]:
     return found
 
 
+_SCOPE = re.compile(
+    r"\b(?:com excep?ção|excep?to|sem prejuízo|na parte em que|na parte relativa|"
+    r"no que se refere|para os produtos do sector)\b", re.IGNORECASE,
+)
+
+
+def repeal_scope(published: dict | None, act: str) -> list[list[str]]:
+    """Show qualifications for a reader to check, without deciding whom they cover."""
+    # DL 178/99, art. 9.º, g) and h) both mention artigo 3.º. Only h) names
+    # DL 3/74 and limits the repeal to "produtos do sector vitivinícola".
+    found = []
+    for entry in (published or {}).get("target", []):
+        # Entries built without the cross-check's clauses (as in a test) have none to show.
+        for line in entry.get("repeal_clauses", ()):
+            if not _SCOPE.search(line):
+                continue
+            # The next act may just be an amendment. Keep the first named act.
+            named = re.search(r"(?<![\w-])(?:Decreto-Lei|Decreto Regulamentar|Lei) n\.º [\w/-]+", line, re.IGNORECASE)
+            if named and named.group().casefold() == act.casefold():
+                found.append([entry["url"], line])
+    return found
+
+
 def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> dict:
     """What quadro.html shows, with instruments listed once. `proofs` gives, for the findings
     of the nine codes, the line of their checked theorem and their verification status."""
@@ -116,6 +139,10 @@ def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> d
                 **note, "act": (note["act"] or "").split(" - ")[0],
                 "redirects": [clause for entry in entries if entry["url"] == note["url"] for clause in entry.get("possible_redirects", [])],
             }
+        if defect["rule"] in ("repealed_target", "repealed_act"):
+            scope = repeal_scope(defect["as_published"], coverage[target]["act"])
+            if scope:
+                candidates[-1]["scope"] = scope
         if defect["id"] in proofs:
             # The nine codes can have newer proofs than the full-corpus run.
             link, verified = proofs[defect["id"]]
@@ -426,6 +453,10 @@ function card(c) {
   <blockquote lang="pt">${context}</blockquote>
   ${cited}
   ${repealEvidence(c.repeal)}
+  ${c.scope ? `<details><summary>${both('Verificar o alcance da revogação', 'Check the scope of the repeal')}</summary>
+    <p>${both('A ressalva pode dizer respeito a outra disposição. Verifique o artigo e o número citados.', 'The qualification may concern a different provision. Check the cited article and paragraph.')}</p>
+    ${c.scope.map(([url, line]) => `<blockquote lang="pt">${esc(line)}${line.length === 400 ? '…' : ''}</blockquote><p><a href="${esc(url)}">${both('Diploma revogatório', 'Repealing act')}</a></p>`).join('')}
+  </details>` : ''}
   <dl>
     <div><dt>${both('Confiança do programa', 'Program confidence')}</dt><dd>${c.f === 'high' ? both('alta', 'high') : both('média', 'medium')}</dd></div>
     <div><dt>Lean</dt><dd>${c.l ? both('provado sobre os dados', 'proved on the data') : both('sem teorema', 'no theorem')}</dd></div>

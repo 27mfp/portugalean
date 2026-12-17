@@ -1,8 +1,8 @@
 {
   "finding": "F-fe79d9b069",
   "snapshot": "2026-12-10",
-  "verdict": "rejected",
-  "note": "False alarm (consolidation/parser omission): in Decreto-Lei n.º 135-B/2017 as published, artigo 10.º, n.º 3 explicitly has alínea a) ('85 %, no caso dos apoios até € 200 000...').",
+  "verdict": "uncertain",
+  "note": "Not a DRE consolidation omission. Decreto-Lei n.º 135-B/2017, artigo 10.º, n.º 3 had alínea a) as published in 2017, but Decreto-Lei n.º 31/2018 (artigo 2.º) gave n.º 3 a new wording in a single paragraph with no alíneas (financing up to 85 %, or 85 % up to 235 000 euros and 25 % above for non-SME). It amends only artigos 10.º and 11.º, and artigo 12.º, n.º 5 still cites \"alínea a) do n.º 3 do artigo 10.º\". Uncertain, not confirmed: artigo 3.º of the 2018 decree lets applications already submitted keep or ask for the new conditions, so the old alínea a) may still govern some of them.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",
@@ -10,6 +10,7 @@
   },
   "date": "2026-12-16",
   "checked_against": [
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-b-2017-114152783"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-b-2017-114152783",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2018-115226935"
   ]
 }

@@ -23,9 +23,12 @@ import re
 import sqlite3
 
 from ptlaw import paths
+from ptlaw.analysis import model as M
+from ptlaw.analysis.pipeline import _BY_NUMBER_NOT_BECOME, _act_number
 from ptlaw.db import connect
 from ptlaw.ingestion.dre import DreClient, DreError
 from ptlaw.ingestion.fetch import fetch_act
+from ptlaw.parsers.references import _ACT, _act_info
 
 _DETALHE = re.compile(r"/dr/detalhe/([^/]+)/([^/?#]+)")
 MAX_SOURCE_ACTS = 14
@@ -49,6 +52,69 @@ def squash(text: str) -> str:
 def _act_ref(url: str | None) -> tuple[str, str] | None:
     match = _DETALHE.search(url or "")
     return (match.group(1), match.group(2)) if match else None
+
+
+def repeal_note(conn: sqlite3.Connection, article_id: str) -> dict | None:
+    """The cited article's own repeal note. Do not choose between competing repeals."""
+    notes = conn.execute(
+        "SELECT p.label AS cited_article, amending_title AS act, amending_url AS url, amending_article AS article, effective_date"
+        " FROM amendment a JOIN provision p ON p.id = a.provision_id"
+        " WHERE p.id = ? AND p.status = 'revoked' AND a.action = 'revogado'", (article_id,),
+    ).fetchall()
+    if len(notes) != 1 or not re.fullmatch(r"https://diariodarepublica\.pt/dr/detalhe/[a-z-]+/[a-z0-9-]+-\d+", notes[0]["url"] or ""):
+        return None
+    return dict(notes[0])
+
+
+# Decreto Legislativo Regional n.º 15/2021/M, annex, art. 61.º, names the regime by
+# the act that approved it, then names an amendment. Decreto-Lei n.º 91/2018, art. 2.º,
+# n.º 1, goes on to a second regime. Only read the approving act of the first regime.
+_REGIME_HEAD = re.compile(
+    r"^(?P<article>Artigo \d+\.º(?:-[A-Z]+)?)\n+(?:Remissões|Atualização de referências)\n+"
+    r"(?P<clause>(?:\d+ - )?(?:Quaisquer remissões para o|As referências feitas, em qualquer diploma em vigor, ao)"
+    r" regime jurídico [^,.;:\n]{1,160}?,? aprovado pel[oa] )", re.IGNORECASE | re.MULTILINE,
+)
+_REGIME_NEXT = re.compile(r", e (?:alterado pel[oa]|ao regime jurídico [^,.;:\n]{1,160}, publicado em anexo ao) ", re.IGNORECASE)
+_REGIME_END = re.compile(
+    r"(?:, constantes de lei, regulamento ou qualquer outro ac?to)?, consideram-se feitas "
+    r"(?:para as disposições equivalentes do presente (?:diploma|decreto-lei)"
+    r"|às normas correspondentes do Regime Jurídico [^,.;:\n]{1,160} aprovado em anexo ao presente decreto-lei)\.$",
+    re.IGNORECASE | re.MULTILINE,
+)
+# The words before "aprovado pelo" can narrow the scope as well as name the regime.
+_REGIME_LIMIT = re.compile(r"\b(?:exclusivamente|só|para (?:os )?(?:efeitos|fins))\b", re.IGNORECASE)
+
+
+def _regime_redirects(text: str, instrument: dict) -> list[dict]:
+    """Published wording for the reader, without assuming any particular provision has an equivalent."""
+    clauses = []
+    for head in _REGIME_HEAD.finditer(text):
+        act = _ACT.match(text, head.end())
+        if not act:
+            continue
+        info = _act_info(act)
+        # A missing year, or an unspecified region shared by Madeira and the
+        # Açores, cannot identify the act even if the catalog lacks it too.
+        if info["year"] is None or (info["type"] in ("declegreg", "decregulreg") and not info["region"]):
+            continue
+        if (info["type"] != instrument["acronimo"] or info["year"] != instrument["ano"]
+                or (info["number"], info["region"] or info["series"]) != _act_number(instrument["numero"])):
+            continue
+        following = _REGIME_NEXT.match(text, act.end())
+        last = _ACT.match(text, following.end()) if following else act
+        end = _REGIME_END.match(text, last.end()) if last else None
+        if not end:
+            continue
+        line = text[head.start("clause") : end.end()]
+        if _BY_NUMBER_NOT_BECOME.search(line) or _REGIME_LIMIT.search(line):
+            continue
+        clause = {"article": head["article"], "text": line}
+        # Artigo 61.º is in the annex. Artigo 3.º of the approving act is the repeal.
+        annexes = re.findall(r"^ANEXO(?: [IVX]+)?$", text[:head.start()], re.MULTILINE)
+        if annexes:
+            clause["annex"] = annexes[-1]
+        clauses.append(clause)
+    return clauses
 
 
 def article_blocks(act_text: str, designation: str, within_article: str | None = None) -> list[str]:
@@ -210,10 +276,16 @@ def crosscheck(*, interval: float = 1.0, log=print) -> dict:
             target_inst = instruments[target_article["instrument_id"]]
             record["target_article"] = target_article["id"]
             record["target_consolidated"] = target_article["text"][:3000]
-            record["target_notes"] = [row["raw"] and re.sub(r"<[^>]+>", "", row["raw"])[:240] for row in amendments(target_article["id"])][:6]
-            acts = [(row["amending_title"], row["amending_url"], row["amending_article"]) for row in amendments(target_article["id"])][:MAX_TARGET_ACTS]
-            acts.append((f"{target_inst['name']} as published", target_inst["original_url"], None))
-            for title, url, within in acts:
+            # The approving decree and its annex may share the same repeal note, even
+            # though the redirect names only the regime in the annex (DL 317/2009).
+            note = None
+            if finding["status"] == M.RESOLVED_REVOKED and target_article["body"] == target_inst["principal_body"]:
+                note = repeal_note(conn, target_article["id"])
+            changes = amendments(target_article["id"])
+            record["target_notes"] = [row["raw"] and re.sub(r"<[^>]+>", "", row["raw"])[:240] for row in changes[:6]]
+            acts = [(row["amending_title"], row["amending_url"], row["amending_article"], row["action"]) for row in changes[:MAX_TARGET_ACTS]]
+            acts.append((f"{target_inst['name']} as published", target_inst["original_url"], None, None))
+            for title, url, within, action in acts:
                 record_act = act(url)
                 if record_act is None:
                     continue
@@ -224,6 +296,11 @@ def crosscheck(*, interval: float = 1.0, log=print) -> dict:
                     "printed_as_repealed": _repealed_lines(blocks, target), "repeal_clauses": _repeal_clauses(text, target_article["designation"]),
                     "savings_clauses": _savings_clauses(text, target_article["designation"]) if finding["rule"] != "nonexistent_target" else [],
                 })  # fmt: skip
+                if (note and action == "revogado" and url == note["url"] == record_act.get("url")
+                        and str(record_act.get("Id")) == url.rsplit("-", 1)[-1]):
+                    redirects = _regime_redirects(text, target_inst)
+                    if redirects:
+                        record["target_text"][-1]["possible_redirects"] = redirects
         out[uid] = record
         found = next((entry["act"] for entry in record["citing_text"] if entry["found"]), None)
         log(f"crosscheck: #{finding['rank']:<3} {finding['id']} citing words {'found in ' + found if found else 'NOT found in any act fetched'}")

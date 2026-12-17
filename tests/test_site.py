@@ -110,6 +110,26 @@ class Progress(unittest.TestCase):
 
 
 class Site(unittest.TestCase):
+    def test_repeal_note_and_redirect_on_the_board_are_optional(self):
+        full = json.loads((paths.REPORTS_DIR / "2026-12-10" / "report.json").read_text(encoding="utf-8"))
+        defect = next(d for d in full["defects"] if d["rule"] == "repealed_target")
+        full["defects"] = [defect]
+        defect.pop("repeal_note", None)
+        defect["as_published"] = None
+        old, = make_site.board_data(full, {}, {})["candidates"]
+        self.assertNotIn("repeal", old)
+        url = "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+        defect["repeal_note"] = {"url": url, "cited_article": "Artigo 28.º", "article": "Artigo 3.º", "act": None, "effective_date": None}
+        offline, = make_site.board_data(full, {}, {})["candidates"]
+        self.assertEqual(offline["repeal"]["redirects"], [])
+        clause = {"article": "Artigo 61.º", "annex": "ANEXO", "text": "Quaisquer remissões para o regime jurídico do SERAM…"}
+        defect["as_published"] = {"target": [{"url": "https://other.invalid", "possible_redirects": [clause]}, {"url": url, "possible_redirects": [clause]}]}
+        current, = make_site.board_data(full, {}, {})["candidates"]
+        note = current.pop("repeal")
+        self.assertEqual(note["redirects"], [clause])
+        self.assertEqual((note["cited_article"], note["article"]), ("Artigo 28.º", "Artigo 3.º"))
+        self.assertEqual(current, old)
+
     def test_pages_are_built_from_the_committed_reports(self):
         with tempfile.TemporaryDirectory() as out:
             subprocess.run([sys.executable, str(paths.ROOT / "scripts" / "make_site.py"), "--out", out], check=True, capture_output=True)

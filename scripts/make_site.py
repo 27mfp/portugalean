@@ -109,6 +109,13 @@ def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> d
             # The act as published in which the cross-check found the citing words, if it found them.
             "p": (((defect["as_published"] or {}).get("citing_words_found_in")) or {}).get("url") or "",
         })  # fmt: skip
+        if note := defect.get("repeal_note"):
+            # The note is available offline. The wording comes only from the published act.
+            entries = (defect.get("as_published") or {}).get("target", [])
+            candidates[-1]["repeal"] = {
+                **note, "act": (note["act"] or "").split(" - ")[0],
+                "redirects": [clause for entry in entries if entry["url"] == note["url"] for clause in entry.get("possible_redirects", [])],
+            }
         if defect["id"] in proofs:
             # The nine codes can have newer proofs than the full-corpus run.
             link, verified = proofs[defect["id"]]
@@ -392,8 +399,20 @@ const state = c => c.r.some(r => r[0] !== 'ai') ? 'people' : c.r.length ? 'ai' :
 const STATE = {open: both('Por ler', 'Unread'), ai: both('Lido por IA', 'Read by AI'), people: both('Lido por pessoas', 'Read by people')};
 ALL.forEach(c => {
   const source = ACTS[c.s], target = c.t >= 0 ? ACTS[c.t] : source;
-  c.text = [c.i, c.w, source[0], source[1], target[0], target[1], c.q].join(' ').toLowerCase();
+  const repeal = c.repeal ? [c.repeal.act, c.repeal.cited_article, c.repeal.article, ...c.repeal.redirects.map(r => r.article)] : [];
+  c.text = [c.i, c.w, source[0], source[1], target[0], target[1], c.q, ...repeal].join(' ').toLowerCase();
 });
+function repealEvidence(note) {
+  if (!note) return '';
+  const act = [note.act, note.article].filter(Boolean).map(esc).join(', ');
+  const cited = note.cited_article ? esc(note.cited_article) + ' · ' : '';
+  const date = note.effective_date ? ' · ' + both('com efeitos a', 'effective') + ' ' + esc(note.effective_date) : '';
+  const clauses = note.redirects.map(r => `<details>
+    <summary>${[r.annex, r.article].filter(Boolean).map(esc).join(', ')} · ${both('Remissões — verificar se há uma norma equivalente', 'References — check for an equivalent provision')}</summary>
+    <blockquote lang="pt">${esc(r.text)}</blockquote>
+  </details>`).join('');
+  return `<p class="act">${cited}${both('Revogação segundo o DRE', 'DRE repeal note')} · <a href="${esc(note.url)}">${act || both('Diploma', 'Act')}</a>${date}</p>${clauses}`;
+}
 function card(c) {
   const source = ACTS[c.s], target = c.t >= 0 ? ACTS[c.t] : null, s = state(c);
   const context = esc(c.c).replace('⟦', '<mark>').replace('⟧', '</mark>');
@@ -406,6 +425,7 @@ function card(c) {
   <p class="what">${WHAT[c.k](esc(c.q))}</p>
   <blockquote lang="pt">${context}</blockquote>
   ${cited}
+  ${repealEvidence(c.repeal)}
   <dl>
     <div><dt>${both('Confiança do programa', 'Program confidence')}</dt><dd>${c.f === 'high' ? both('alta', 'high') : both('média', 'medium')}</dd></div>
     <div><dt>Lean</dt><dd>${c.l ? both('provado sobre os dados', 'proved on the data') : both('sem teorema', 'no theorem')}</dd></div>

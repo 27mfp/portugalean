@@ -185,8 +185,9 @@ Rules that keep false positives out, each found by reading real cases:
   n.º 21/2008`) is not redirected, and neither is a clause on references to an article, to a
   term of the old act, to some cases only, or that reads them as references to what the act
   changes in another one (`as correspondentes disposições legais decorrentes das alterações
-  introduzidas pelo presente decreto-lei`). Clauses that name the act through a description
-  of it, and repealed articles for which DRE gives no repealing act, are not covered.
+  introduzidas pelo presente decreto-lei`). The resolver leaves clauses that describe
+  a regime through its approving act to the cross-check below. Without a repeal note
+  it cannot connect a cited article to a repealing act.
 - **A republication is the other act at that date.** `É republicado, em anexo ao presente
   decreto-lei, ..., o Decreto-Lei n.º 555/99, de 16 de dezembro, com a redação atual`
   (Decreto-Lei n.º 136/2014, art. 10.º). Where an act has one such clause and one annex, the
@@ -296,7 +297,23 @@ article and the target article (from DRE's amendment notes) and records in
   later act printing other words would contradict the consolidated text;
 - the target article as the amending acts print it, any line that shows the target as
   `(Revogado.)`, and any repeal clause that names the article;
-- lines of the repealing act that may keep the repealed rule alive (transitional clauses).
+- lines of the repealing act that may keep the repealed rule alive (transitional clauses),
+  and certain clauses on references to a regime named through its approving act.
+
+The report links the single DRE repeal note for a revoked article even without a
+cross-check. For example, article 3 of Decreto Legislativo Regional n.º 15/2021/M
+repealed Decreto Legislativo Regional n.º 13/2010/M. The consolidated snapshot lacks
+the 2021 act. Its published annex, article 61, directs references to the SERAM regime
+to equivalent provisions. The cross-check quotes that clause under `possible_redirects`
+when the approving act's type, number, year and regional or series suffix match.
+The amendment named after it is a different act.
+
+The search covers the first regime in the two forms seen there and in Decreto-Lei
+n.º 91/2018, article 2(1). It uses the cited instrument's principal numbering body.
+In Decreto-Lei n.º 317/2009 the regime is in the annex, and the approving decree
+has articles of its own with the same repeal note. The reader decides whether the
+clause applies and whether an equivalent provision exists. No verdict, resolution
+or Lean theorem depends on this evidence.
 
 A reviewer then reads that evidence and records a verdict in `datasets/reviews/<as-of>.json`:
 
@@ -429,3 +446,8 @@ make test
 
 Without network, given a dataset snapshot: `make offline`. Without either: `make test` and
 `make check` run on what is committed (the fixture and the generated Lean data).
+
+`make full-offline` can show DRE repeal notes from the snapshot alone. The published
+clauses need the full corpus's own cross-check. To refresh them, run
+`python -m ptlaw crosscheck` inside `build/full` after the full build, then
+`make full-pipeline` from the project root. The cross-check uses DRE for uncached acts.

@@ -17,6 +17,7 @@ from pathlib import Path
 from ptlaw import paths, schema
 from ptlaw.analysis import graph
 from ptlaw.analysis import model as M
+from ptlaw.analysis.crosscheck import repeal_note
 from ptlaw.analysis.findings import load_lean
 from ptlaw.db import connect
 
@@ -48,23 +49,33 @@ def _context(article_text: str, start: int, end: int) -> str:
     return ("…" if lo > 0 and article_text[lo - 1] != "\n" else "") + re.sub(r"\s+", " ", text).strip()
 
 
-def _as_published(record: dict | None) -> dict | None:
+def _as_published(record: dict | None, article_id: str | None = None, note: dict | None = None) -> dict | None:
     """The part of the cross-check that a reader needs to redo it."""
     if record is None:
         return None
     hit = next((entry for entry in record["citing_text"] if entry["found"]), None)
+    target = []
+    for entry in record.get("target_text", []):
+        # Older cross-checks have no redirects. A cached one must still belong to
+        # this article and to the repeal notice in the current snapshot.
+        redirects = None
+        if (note and record.get("target_article") == article_id and entry["url"] == note["url"]
+                and entry.get("amending_article") == note["article"]):
+            redirects = entry.get("possible_redirects")
+        if entry["printed_as_repealed"] or entry["repeal_clauses"] or entry["savings_clauses"] or redirects:
+            target.append({
+                "act": entry["act"], "url": entry["url"], "pdf": entry["pdf"], "printed_as_repealed": entry["printed_as_repealed"],
+                "repeal_clauses": entry["repeal_clauses"], "transitional_clauses": entry["savings_clauses"],
+            })
+            if redirects:
+                target[-1]["possible_redirects"] = redirects
     return {
         "citing_words_found_in": {"act": hit["act"], "url": hit["url"], "pdf": hit["pdf"]} if hit else None,
         "later_acts_print_the_citing_numero_as": [
             {"act": entry["act"], "url": entry["url"], "printed": entry["citing_numero_as_printed"]}
             for entry in record["citing_text"] if not entry["found"] and entry["citing_numero_as_printed"]
         ],
-        "target": [
-            {"act": entry["act"], "url": entry["url"], "pdf": entry["pdf"], "printed_as_repealed": entry["printed_as_repealed"],
-             "repeal_clauses": entry["repeal_clauses"], "transitional_clauses": entry["savings_clauses"]}
-            for entry in record.get("target_text", [])
-            if entry["printed_as_repealed"] or entry["repeal_clauses"] or entry["savings_clauses"]
-        ],
+        "target": target,
     }  # fmt: skip
 
 
@@ -119,7 +130,13 @@ def collect(*, db_path: Path | None = None) -> tuple[dict, list[dict]]:
     for row in rows:
         evidence = json.loads(row["evidence"])
         uid = evidence["reference_uid"]
-        target = conn.execute("SELECT label, path, status, text FROM provision WHERE id = ?", (row["target_id"],)).fetchone() if row["target_id"] else None
+        target = conn.execute(
+            "SELECT p.article_id, p.path, p.status, p.body = i.principal_body AS principal"
+            " FROM provision p JOIN instrument i ON i.id = p.instrument_id WHERE p.id = ?", (row["target_id"],),
+        ).fetchone() if row["target_id"] else None
+        article_id = target["article_id"] if target else None
+        note = repeal_note(conn, article_id) if article_id and evidence["resolution"]["status"] == M.RESOLVED_REVOKED else None
+        published = _as_published(cross.get(uid), article_id, note if target and target["principal"] else None)
         defects.append({
             "rank": row["rank"], "id": row["id"], "classification": row["classification"], "rule": row["rule"],
             "source": evidence["source"], "quote": evidence["quote"], "context": _context(row["article_text"], row["start"], row["end"]),
@@ -127,8 +144,10 @@ def collect(*, db_path: Path | None = None) -> tuple[dict, list[dict]]:
             "resolution": evidence["resolution"] | ({"nearest_existing_provision": {"path": target["path"], "status": target["status"]}} if target else {}),
             "temporal": evidence.get("temporal"), "explanation": row["explanation"],
             "formal": evidence.get("formal"), "review": json.loads(row["review"]) if row["review"] else None,
-            "as_published": _as_published(cross.get(uid)),
+            "as_published": published,
         })  # fmt: skip
+        if note:
+            defects[-1]["repeal_note"] = note
 
     amended_after = conn.execute(
         "SELECT count(*) FROM reference r JOIN provision a ON a.id = r.source_article_id JOIN provision t ON t.id = r.target_id"
@@ -351,15 +370,27 @@ def markdown(report: dict) -> str:
         ]
         if d["temporal"] and d["temporal"].get("order"):
             out.append(f"- **Dates**: citing article {d['temporal']['citing_article_version']}, target article {d['temporal']['target_article_version']}: {d['temporal']['order']}.")
+        if note := d.get("repeal_note"):
+            repeal = _link(_short(note["act"] or "Repealing act"), note["url"])
+            if note["article"]:
+                repeal += f", {note['article']}"
+            if note["effective_date"]:
+                repeal += f", effective {note['effective_date']}"
+            out.append(f"- **DRE repeal note for {note['cited_article'] or 'the cited article'}**: {repeal}.")
         if pub:
             hit = pub["citing_words_found_in"]
             out.append("- **As published**: " + (f"citing words found in {_link(_short(hit['act']), hit['url'])}" if hit else "citing words not found in the acts fetched")
                        + "".join(f"; {_link(_short(e['act']), e['url'])} prints the número as `{e['printed'][0][:60]}`" for e in pub["later_acts_print_the_citing_numero_as"][:3]) + ".")  # fmt: skip
-            for entry in pub["target"][:3]:
+            for index, entry in enumerate(pub["target"]):
+                if index >= 3 and not entry.get("possible_redirects"):
+                    continue
                 parts = [f"prints `{entry['printed_as_repealed'][0]}`"] if entry["printed_as_repealed"] else []
                 parts += [f"repeal clause: \"{entry['repeal_clauses'][0][:260]}\""] if entry["repeal_clauses"] else []
                 parts += [f"transitional clause: \"{entry['transitional_clauses'][0][:260]}\""] if entry["transitional_clauses"] else []
-                out.append(f"  - Target in {_link(_short(entry['act']), entry['url'])}: " + "; ".join(parts))
+                for clause in entry.get("possible_redirects", []):
+                    location = ", ".join(filter(None, (clause.get("annex"), clause["article"])))
+                    parts.append(f'possible redirect ({location}), check for an equivalent provision: "{clause["text"]}"')
+                out.append(f"  - Target in {_link(_short(entry['act'] or 'Repealing act'), entry['url'])}: " + "; ".join(parts))
         out.append(f"- **Formal evidence**: " + (f"`{formal['theorem']}` ({'kernel-checked' if formal.get('kernel_checked') else 'build not verified'})" if formal.get("theorem") else "none (not encodable)"))
         if rev:
             out.append(f"- **Review** ({rev['verdict']}, {rev['date']}): {rev['note']}")

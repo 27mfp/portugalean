@@ -313,8 +313,8 @@ marked 12 uncertain and rejected none. The cross-check found the citing words fo
 
 For the whole corpus the same evidence was gathered for every candidate (2,529 requests to
 DRE at one per second). The report names, for each candidate, the act in which its words
-were found: 2,220 of the 2,615 on the board. Nobody has read that evidence, except for nine
-samples, 752 candidates in all, whose readings are in `datasets/reviews/contributed/`
+were found: 2,129 of the 2,504 on the board. Nobody has read that evidence, except for ten
+samples, 802 candidates in all, whose readings are in `datasets/reviews/contributed/`
 (PROGRESS.md has the result). Those readings are shown on the board and are not an input to `analyze`.
 
 Two patterns were removed during the review because reading them showed they were not
@@ -413,7 +413,7 @@ Not checked by Lean, and therefore trusted:
 1. a source guard: no `sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `opaque`,
    `implemented_by`, `extern`, `partial` or `csimp` anywhere under `verification/`;
 2. `lake build` with the pinned toolchain (`leanprover/lean4:v4.36.0`, no dependencies);
-3. `#print axioms` for all 121 theorems: only `propext`, `Classical.choice` and `Quot.sound`
+3. `#print axioms` for all 123 theorems: only `propext`, `Classical.choice` and `Quot.sound`
    may appear, which are the axioms `decide` and `omega` rely on.
 
 Data theorems are closed by `decide +kernel`, which evaluates in the kernel itself and

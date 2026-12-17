@@ -1,0 +1,19 @@
+{
+ "finding": "F-4b92d6821f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 6/2006 (NRAU), artigo 54.º, n.º 6, alínea c), na redação da Lei n.º 43/2017, artigo 1.º, manda atualizar a renda «de acordo com os critérios previstos nas alíneas a) e b) do n.º 2 do artigo 35.º» (limite de 1/15 do valor do locado e avaliação nos termos do CIMI, texto da Lei n.º 31/2012). A Lei n.º 56/2023, artigo 36.º, deu nova redação ao artigo 35.º: o n.º 2 passou a dizer apenas «A renda pode ser atualizada nos termos do artigo 24.º», sem alíneas. A mudança está impressa no ato publicado, não é lapso da consolidação. O artigo 54.º do NRAU não foi alterado e a Lei n.º 56/2023 não contém norma transitória que conserve os antigos critérios para os contratos do artigo 54.º: o artigo 35.º dessa lei trata só dos contratos abrangidos pelos artigos 35.º e 36.º do NRAU, e o artigo 54.º, n.º 1, alínea a), da mesma lei exclui os artigos 35.º a 37.º do NRAU do adiamento de 120 dias.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305",
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-2014-65949851",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

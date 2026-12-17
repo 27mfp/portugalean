@@ -1,0 +1,19 @@
+{
+  "finding": "F-fead7ab5b3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 1, do Decreto-Lei n.º 109/2013 (extinção da Fundação Alter Real), que manda aplicar à transição de pessoal para a DGAV a Lei n.º 53/2006, com o procedimento do «artigo 13.º da mesma lei» (fusão de serviços). A Lei n.º 53/2006 foi revogada pela Lei n.º 80/2013 (artigo 45.º, alínea a)), mas o artigo 48.º desta lei (aberto) manda considerar feitas à nova lei todas as referências à Lei n.º 53/2006. A norma citante é ainda uma transição de pessoal de uma só vez, de agosto de 2013, prévia à nova lei. A Lei n.º 53/2006 (aberta) tem no artigo 13.º o procedimento em caso de fusão, de modo que a remissão está cumprida e redirecionada. O artigo 13.º foi alterado pelo artigo 32.º, n.º 1, da Lei n.º 64-A/2008 e pelo artigo 38.º da Lei n.º 64-B/2011 (ambas abertas), que revogam os seus n.os 13 e 14 e acrescentam um n.º 15, sem o revogar. Não verifiquei alterações posteriores ao Decreto-Lei n.º 109/2013.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2013-498565",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747"
+  ]
+}

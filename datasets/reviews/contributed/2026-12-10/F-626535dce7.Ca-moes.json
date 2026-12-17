@@ -1,0 +1,19 @@
+{
+  "finding": "F-626535dce7",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 2.º, n.º 1, da Portaria n.º 294-A/2020, que suspende a aplicação dos «n.os 3 a 6 do artigo 7.º da Portaria n.º 128/2009, de 30 de janeiro, na sua redação atual» às medidas Contrato Emprego-Inserção. A Portaria n.º 294-A/2020 produz efeitos apenas de 9 de dezembro de 2020 a 30 de junho de 2021 (artigo 3.º), é uma medida temporária e excecional do seu tempo, e o prazo está esgotado. A Portaria n.º 164/2011 (aberta) alterou e republicou a Portaria n.º 128/2009, revogando só o n.º 5 do artigo 7.º; por isso a Portaria n.º 128/2009 não foi revogada por ela e o artigo 7.º subsiste com os restantes números. O artigo 7.º da Portaria n.º 128/2009 (aberta, texto original) tem nos n.os 3 a 6 as restrições e impedimentos de afetação, o que corresponde à remissão. Os artigos 43.º e 44.º do Decreto-Lei n.º 290/2009 (aberto) regem o contrato emprego-inserção para pessoas com deficiências e incapacidades por remissão para o regime geral, e o artigo 20.º, n.º 2, da Portaria n.º 118/2025/1 reencaminha essas remissões para o novo regime. A Portaria n.º 128/2009 foi depois revogada pelo artigo 19.º da Portaria n.º 118/2025/1 (aberta), de março de 2025, cujo artigo 20.º mantém as candidaturas em curso e só reencaminha as remissões do Decreto-Lei n.º 290/2009; isso não altera a leitura, porque a norma citante é a suspensão temporária de 2020-2021.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/294-a-2020-151658532",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/164-2011-276811",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/128-2009-601747",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685"
+  ]
+}

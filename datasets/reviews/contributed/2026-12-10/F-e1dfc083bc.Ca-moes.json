@@ -1,0 +1,20 @@
+{
+  "finding": "F-e1dfc083bc",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 18.º-A, n.º 7, da Lei n.º 4/84 (proteção da maternidade e da paternidade), na redação da Lei n.º 142/99, que manda aplicar o «artigo 10.º do Decreto-Lei n.º 69-A/87» (retribuição devida na suspensão judicial do despedimento). A frase está impressa no texto aberto da Lei n.º 142/99. A norma citante já não está em vigor: o artigo 21.º, n.º 1, alínea d), da Lei n.º 99/2003 (aberta) revoga a Lei n.º 4/84, e o artigo 10.º, n.º 2, da Lei n.º 35/2004 (aberta) mantém só os artigos 3.º a 8.º e 31.º dessa lei, e o artigo 18.º-A não está entre eles. A consolidação do DRE (consultada sem a incluir nas fontes) ainda mostra o artigo 18.º-A em vigor, o que não corresponde ao texto aberto. O Decreto-Lei n.º 69-A/87 (aberto, texto original sobre a remuneração mínima) teve o artigo 10.º, sobre contraordenações, reescrito pelo artigo 15.º da Lei n.º 118/99 (aberta), pelo que a remissão da Lei n.º 142/99 apontava ao artigo 10.º nessa redação. O texto aberto da Lei n.º 4/84 é o original de 1984 e não tem o artigo 18.º-A. Não verifiquei as normas posteriores sobre proteção da parentalidade.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/142-1999-581976",
+    "https://diariodarepublica.pt/dr/detalhe/lei/99-2003-632906",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399",
+    "https://diariodarepublica.pt/dr/detalhe/lei/118-1999-423061",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-a-1987-257422",
+    "https://diariodarepublica.pt/dr/detalhe/lei/4-1984-654496"
+  ]
+}

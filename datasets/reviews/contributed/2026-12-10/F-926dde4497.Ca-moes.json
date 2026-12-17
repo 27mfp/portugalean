@@ -1,0 +1,19 @@
+{
+  "finding": "F-926dde4497",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 19.º, n.º 2, do Decreto-Lei n.º 39/2000 (polícias municipais), que manda aplicar o destacamento dos graduados das forças de segurança «em termos idênticos ao disposto nos n.os 1, 2, 3 e 4 do artigo 27.º do Decreto-Lei n.º 427/89». O artigo 49.º, alínea b), da Lei n.º 53/2006 (aberta) revogou os artigos 25.º a 27.º-A do Decreto-Lei n.º 427/89, e o artigo 116.º, alínea x), da Lei n.º 12-A/2008 (aberta) revogou o diploma todo; no texto aberto de ambas não encontrei cláusula que reencaminhe as remissões para esse artigo (a Lei n.º 12-A/2008 só equipara os quadros a mapas de pessoal). O artigo 19.º, n.º 2, mantém a redação original de 2000 segundo a consolidação do DRE (consultada sem a incluir nas fontes). O artigo 27.º do Decreto-Lei n.º 427/89 (aberto) é o da requisição e destacamento, com os n.os 1 a 4 citados, e o texto aberto da Lei n.º 35/2014 não contém regime de destacamento nem remissão para esse decreto-lei. Não verifiquei alterações ou retificações posteriores à Lei n.º 12-A/2008.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2000-514657",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932"
+  ]
+}

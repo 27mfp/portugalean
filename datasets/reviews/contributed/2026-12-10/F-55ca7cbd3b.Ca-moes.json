@@ -1,0 +1,16 @@
+{
+ "finding": "F-55ca7cbd3b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 1, alínea c), da Lei n.º 36/2003 (redação da Lei n.º 20/2014) manda aplicar a «alínea b) do n.º 5 do artigo 8.º». O n.º 5 do artigo 8.º existe, mas é um texto corrido sobre a comunicação em 48 horas, sem alíneas. A alínea que corresponde à frase («emitir pedidos complementares de cooperação judiciária») é a b) do n.º 4; e na alínea d) a «alínea c) do n.º 5» é a c) do n.º 4 («executar, em território nacional, pedidos de cooperação»). A Lei n.º 20/2014 imprime assim o artigo 10.º, e a versão consolidada não regista alteração posterior. A Lei n.º 36/2003 continua em vigor na consolidação do Diário da República (todos os artigos ativos); o Regulamento (UE) 2018/1727 revogou a Decisão Eurojust que ela executa, mas não revogou a lei nacional.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2003-656116",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018"
+ ]
+}

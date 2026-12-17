@@ -1,0 +1,18 @@
+{
+  "finding": "F-23e086a463",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 1, da Lei n.º 19/2016 (património da Casa do Douro), que aprova o regime «nos termos do n.º 1 do artigo 17.º do Decreto-Lei n.º 152/2014». O artigo 8.º, alínea a), da Lei n.º 73/2019 (em vigor desde 2020-01-01) revoga o Decreto-Lei n.º 152/2014, sem cláusula de remissões. Duas leituras plausíveis: a menção é o fundamento histórico da lei de 2016, e o artigo 4.º, n.º 1, da Lei n.º 73/2019 mantém autónomo o processo de saneamento previsto na Lei n.º 19/2016 (rejeitada); ou a remissão ficou sem destino (confirmada). A Lei n.º 19/2016 (aberta) revogou ela própria só o n.º 4 do artigo 17.º do decreto-lei. O artigo 17.º do Decreto-Lei n.º 152/2014 (aberto) extingue a Casa do Douro pública em 2014-12-31 e limita depois os poderes dos seus órgãos à regularização das dívidas, o que sustenta a leitura de fundamento histórico. O Decreto-Lei n.º 18/2019 (aberto), de janeiro de 2019, prorroga o processo de regularização extraordinário e altera só os artigos 3.º, 8.º e 9.º da Lei n.º 19/2016, pelo que o artigo 1.º, n.º 1, mantém a redação original. Não verifiquei alterações posteriores à Lei n.º 19/2016.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2016-74788779",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2014-58325220",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2019-118484590"
+  ]
+}

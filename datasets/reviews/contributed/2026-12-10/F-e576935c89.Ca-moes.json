@@ -1,0 +1,15 @@
+{
+ "finding": "F-e576935c89",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do artigo 10.º do capítulo II do anexo VIII do Decreto-Lei n.º 79/2011 exige que as aves tenham permanecido em «estabelecimento referido na alínea a) do n.º 2 do artigo 4.º». O artigo 4.º desse capítulo tem quatro números e nenhum tem alíneas: o n.º 1 trata do estabelecimento de criação de aves de reprodução, o n.º 2 do de aves de rendimento. A alínea a) do n.º 2 não existe e, seja qual for o número pretendido (n.º 1 ou n.º 2), a remissão para uma alínea é defeituosa. O texto é o da publicação original e a consolidação não regista alteração do artigo 4.º nem do 10.º. Não abri os atos que alteraram outras partes do decreto-lei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-58489512fe",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Estatutos da Fundação de Serralves, artigo 22.º, n.º 1: 'n.os 5 e 6 do artigo 20.º'. O Decreto-Lei n.º 163/2001 deu ao artigo 20.º sete números (os n.os 2 a 4 são novos; os anteriores 2, 3 e 4 passam a 5, 6 e 7) e a republicação anexa ao Decreto-Lei n.º 129/2003 confirma-os: o n.º 5 existe. O texto consolidado do DRE mostra só quatro números, sem os n.os 2 a 4 aditados em 2001: erro de consolidação, não do diploma. O Decreto-Lei n.º 110/2021 só altera o artigo 14.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2001-342617",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2003-693461",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2021-175865935"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-0946a5a4b4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Imposto sobre Veículos, artigo 27.º, n.º 6: «serviços competentes referidos no número anterior». O Decreto-Lei n.º 53/2017, artigo 4.º, revoga o n.º 5 do artigo 27.º e reimprime o artigo com o n.º 6 como «[...]»; a disposição transitória (artigo 3.º) só difere a entrada em vigor. Não há redirecionamento; o consolidado não regista nova redação posterior do artigo 27.º nem retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2017-107106260",
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204"
+ ]
+}

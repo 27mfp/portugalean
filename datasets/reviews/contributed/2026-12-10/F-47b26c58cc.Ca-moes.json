@@ -1,0 +1,16 @@
+{
+ "finding": "F-47b26c58cc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 184/2004, artigo 30.º, n.º 2: a formação para chefe de serviços de administração escolar «prevista no n.º 2 do artigo 11.º». O mapa VIII do Decreto-Lei n.º 121/2008 revoga os artigos 8.º a 20.º do Decreto-Lei n.º 184/2004, mas excetua «as disposições relativas às categorias de capataz agrícola de chefe de serviço de administração escolar». O n.º 2 do artigo 11.º é o recrutamento dessa categoria, pelo que se mantém. Falso alarme (o consolidado mostra o artigo como revogado por inteiro). Não foram procuradas retificações do Decreto-Lei n.º 121/2008.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2004-502396"
+ ]
+}

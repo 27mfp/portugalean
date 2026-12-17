@@ -1,0 +1,20 @@
+{
+ "finding": "F-6916f7b505",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 110/2009, Código anexo, artigo 46.º, n.º 4. O texto consolidado do DRE diz 'alíneas p), q), v) e z) do número anterior', mas a Declaração de Retificação n.º 11/2014 substitui, na Lei n.º 83-C/2013, artigo 171.º, o '...' do n.º 4 por texto que diz 'alíneas p), q), v) e z) do n.º 2'. A alínea z) existe no n.º 2. A Lei n.º 82-B/2014 alterou o artigo depois e reproduz o n.º 4 como '4 - ...', mantendo o texto retificado; o consolidado não regista alterações posteriores ao artigo. É um erro de consolidação do DRE (a retificação não foi aplicada), não do diploma. Limitação: não procurei outras retificações posteriores fora das que o consolidado regista.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2014-572633",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+  "https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249",
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2018-114834168"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-62cdba6348",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 301/2016, Regulamento anexo, artigo 43.º, alínea d): 'parte final do número anterior'. O artigo 43.º não tem números, pelo que a remissão não tem alvo no artigo. Mas a Portaria n.º 275/2022 contradiz-se: o artigo 2.º e a republicação imprimem a alínea d), e o artigo 5.º, alínea e), revoga 'a alínea d) do artigo 43.º'. Pode estar revogada a própria norma que contém a citação, por isso incerto. O texto consolidado não regista retificações (não procurei fora dele).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167"
+ ]
+}

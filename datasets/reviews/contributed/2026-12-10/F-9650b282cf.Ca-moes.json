@@ -1,0 +1,17 @@
+{
+ "finding": "F-9650b282cf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 270/2003, artigo 66.º-S, n.º 5, alínea b): a emissão de certificados e autorizações «nos termos dos artigos 66.º-D e 66.º-G» (remissão ao artigo 66.º-D). O Decreto-Lei n.º 85/2020, artigo 26.º, revoga os artigos 63.º-A a 66.º-R, deixando o artigo 66.º-S, e não redireciona remissões; a norma transitória (artigo 25.º) só mantém regras nacionais e reconhecimentos já emitidos, não os artigos citados. O consolidado não regista retificação ao Decreto-Lei n.º 85/2020; não foi procurada em separado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-d86172b9fd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código do Registo Civil, artigo 135.º, n.º 5: os nubentes podem pedir no processo preliminar de casamento os processos dos «artigos 253.º e 255.º». A Lei n.º 39/2025, artigo 7.º, revoga o artigo 255.º (suprimento de autorização para casamento de menor) sem alterar esta remissão nem a redirecionar. O artigo 6.º mantém as normas revogadas só para os casamentos de menores «legalmente realizados até à entrada em vigor» da lei, ou seja, já celebrados; o processo preliminar e o suprimento de autorização dizem respeito a casamentos por celebrar, e não há regra para pedidos pendentes. A remissão ao artigo 253.º mantém-se válida. A Declaração de Retificação n.º 21/2025/1, a que o consolidado da Lei n.º 39/2025 liga, só corrige o artigo 1.º, alínea c); outras retificações não foram encontradas por essa via, o que não prova que não existam.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2025-915631949"
+ ]
+}

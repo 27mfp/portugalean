@@ -1,0 +1,15 @@
+{
+ "finding": "F-1cdf838a71",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 301/2016, Regulamento anexo, artigo 15.º, n.º 4, alínea e), na redação publicada pela Portaria n.º 275/2022 (alteração e republicação): 'com exceção das situações previstas na alínea a) do número seguinte'. O n.º 4 é o último número do artigo: não há número seguinte. O DRE consolidado não regista alterações posteriores ao artigo. O texto consolidado não regista retificações (não procurei fora dele).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-2022-203338167"
+ ]
+}

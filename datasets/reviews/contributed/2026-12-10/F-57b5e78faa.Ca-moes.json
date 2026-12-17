@@ -1,0 +1,17 @@
+{
+ "finding": "F-57b5e78faa",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código Fiscal do Investimento da Madeira, artigo 46.º, n.º 1, alínea b), aditado pelo Decreto Legislativo Regional n.º 2/2018/M: 'alínea e) do n.º 2 do artigo 22.º'. O n.º 2 do artigo 22.º, no texto original de 2016, só tem as alíneas a) e b); o Decreto Legislativo Regional n.º 6/2024/M acrescentou a c). A alínea e) não existe nem consta que tenha existido. O texto consolidado não regista retificações (não procurei fora dele); o alvo pretendido não é seguro.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2016-74811912",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2018-114484244",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644"
+ ]
+}

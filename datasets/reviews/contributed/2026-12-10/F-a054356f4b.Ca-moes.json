@@ -1,0 +1,17 @@
+{
+ "finding": "F-a054356f4b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 74-A/2017, artigo 2.º, n.º 2, como publicado: 'nos n.os 6 e 7 do artigo 25.º'. O artigo 25.º publicado no mesmo diploma só tem os n.os 1 a 5, por isso o n.º 7 nunca existiu. A Lei n.º 13/2019 alterou o artigo 25.º sem acrescentar números; a Lei n.º 32/2018 altera o artigo 29.º e adita o 21.º-A, sem tocar no 25.º. O texto consolidado não regista retificações (não procurei fora dele). O alvo pretendido não é claro.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2018-115712241"
+ ]
+}

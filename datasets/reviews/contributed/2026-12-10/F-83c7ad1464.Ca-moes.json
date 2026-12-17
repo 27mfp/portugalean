@@ -1,0 +1,18 @@
+{
+ "finding": "F-83c7ad1464",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 985/2009, artigo 15.º, n.º 2: o acompanhamento cabe, entre outras, às entidades credenciadas «referidas no artigo 11.º». A Portaria n.º 157/2015, artigo 14.º, n.º 1, revoga o artigo 11.º da Portaria n.º 985/2009, mas o n.º 2 diz que todas as remissões para as normas revogadas se consideram efetuadas, com as devidas adaptações, para a Portaria n.º 157/2015. Falso alarme: há redirecionamento expresso.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/157-2015-67332418",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/95-2012-554385",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/985-2009-489507"
+ ]
+}

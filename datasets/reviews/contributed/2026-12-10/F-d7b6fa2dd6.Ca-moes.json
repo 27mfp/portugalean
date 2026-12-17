@@ -1,0 +1,20 @@
+{
+ "finding": "F-d7b6fa2dd6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 39.º, n.º 2, da Lei n.º 7/2007 remete os direitos de correção e supressão para o artigo 11.º da Lei n.º 67/98 (direito de acesso), que existia. A consolidação não regista alterações a este artigo. A Lei n.º 58/2019, artigo 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o artigo 62.º, n.º 1, só mantém as normas de legislação especial, não os artigos da lei revogada. O artigo 67.º, n.º 3, da Lei n.º 59/2019 só redireciona remissões sobre tratamentos por autoridades competentes em matéria penal e o artigo 68.º, n.º 2, respeita aos dados do sistema judicial; nenhum abrange o cartão de cidadão. A Lei n.º 19-A/2024 reescreveu o artigo 38.º da Lei n.º 7/2007 para citar a Lei n.º 58/2019 e o Regulamento Geral de Proteção de Dados em vez da Lei n.º 67/98 (a Lei n.º 61/2021 ainda o tinha reproduzido com a Lei n.º 67/98), mas deixou a citar a Lei n.º 67/98 os artigos 39.º, n.º 2, 40.º, n.º 2, e 43.º, n.º 5: a atualização foi seletiva e não abrange esta remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2007-518073",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-a-2024-840716420",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468"
+ ]
+}

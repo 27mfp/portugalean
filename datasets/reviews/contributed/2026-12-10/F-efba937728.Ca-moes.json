@@ -1,0 +1,19 @@
+{
+  "finding": "F-efba937728",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 2, do Decreto-Lei n.º 225/2009, que cria o Fundo de Emergência Municipal «ao abrigo do n.º 4 do artigo 8.º» da Lei das Finanças Locais (Lei n.º 2/2007). Esse n.º 4 remetia para diploma próprio, designadamente o Fundo de Emergência Municipal, a concessão de auxílios por calamidade pública. A Lei n.º 2/2007 foi revogada pelo artigo 91.º da Lei n.º 73/2013 (em vigor desde 2014-01-01), sem cláusula de remissões; o artigo 22.º, n.º 4, da Lei n.º 73/2013 mantém a mesma previsão. Duas leituras plausíveis: a menção é o fundamento histórico da criação do Fundo e o regime continua coberto pelo equivalente atual (rejeitada), ou a remissão ficou sem objeto (confirmada). O Decreto-Lei n.º 38/2008 (aberto), revogado juntamente com a Lei n.º 2/2007, trata do desequilíbrio financeiro municipal e do Fundo de Regularização Municipal, não do Fundo de Emergência Municipal, e não altera a leitura. A Lei n.º 114/2017 (aberta) altera os artigos 3.º e 10.º do Decreto-Lei n.º 225/2009 (artigo 311.º) e adita o artigo 9.º-A (artigo 312.º), sem tocar no artigo 1.º, n.º 2, que mantém a redação original de 2009.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2009-489770",
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2008-247247",
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-ebbc2ff30d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 23.º do Regulamento Específico da Inclusão Social e Emprego (Portaria 97-A/2015) define os objetivos das tipologias das «alíneas c) e d) do n.º 1 do artigo seguinte». A Portaria 66/2019 revogou a alínea c) do n.º 1 do artigo 24.º (artigo 5.º, n.º 3, alínea e)) e a republicação em anexo imprime essa alínea como «(Revogada.)», mas imprime o n.º 3 do artigo 23.º com a mesma remissão «alíneas c) e d)». O mesmo ato revogou o alvo e manteve a remissão; a alínea d) continua em vigor, pelo que só o elemento c) está revogado. A Portaria 66/2019 não tem norma transitória nem de remissão para a alínea c) (o artigo 6.º trata apenas de remissões para diplomas europeus e nacionais). Não procurei alterações posteriores ao n.º 3 do artigo 23.º nem declaração de retificação da Portaria 66/2019.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/97-a-2015-66888645",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751"
+ ]
+}

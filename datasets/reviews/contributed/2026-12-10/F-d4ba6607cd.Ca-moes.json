@@ -1,0 +1,16 @@
+{
+ "finding": "F-d4ba6607cd",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 19.º, n.º 9, do regulamento do Plano de Ordenamento da Albufeira de Vale de Gaio remete para as «alíneas a) a d) do n.os 6 e 7 deste artigo». O n.º 6 tem as alíneas a) a g), mas o n.º 7 (zona de modelismo náutico e jangada) não tem alíneas. Há duas leituras plausíveis: apenas as alíneas a) a d) do n.º 6, ou essas alíneas e o n.º 7 inteiro. A Declaração de Retificação n.º 2-A/2009 corrige só o artigo 3.º; não encontrei outras alterações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/173-2008-439810",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-a-2009-592897"
+ ]
+}

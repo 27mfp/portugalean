@@ -1,0 +1,20 @@
+{
+  "finding": "F-eb3bb3e8df",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 7.º da Portaria n.º 214/2019 (Medida de Apoio ao Regresso de Emigrantes), na redação da Portaria n.º 23/2021: aos emigrantes inscritos no IEFP prevê-se a elegibilidade nas medidas Incentivo ATIVAR.PT e Estágios ATIVAR.PT, «nos termos dispostos, respetivamente, no n.º 5 do artigo 6.º da Portaria n.º 207/2020, de 27 de agosto, e na alínea n) do n.º 1 do artigo 3.º da Portaria n.º 206/2020». A frase está impressa no texto aberto da Portaria n.º 23/2021, de janeiro de 2021, e o artigo 7.º não foi alterado depois, segundo a consolidação do DRE (consultada sem a incluir nas fontes). O n.º 5 do artigo 6.º da Portaria n.º 207/2020 (aberta) torna elegíveis os contratos com pessoa de outro público específico a definir em regulamentação ou despacho. O artigo 3.º, alínea d), da Portaria n.º 39-A/2024 (aberta) revoga a Portaria n.º 207/2020, e no texto aberto não encontrei cláusula que reencaminhe as remissões para a medida sucessora (Compromisso Emprego Sustentável, Portaria n.º 38/2022); a reimpressão de 2021 é anterior à revogação. A Portaria n.º 206/2020 (aberta) mantém a alínea n) do n.º 1 do artigo 3.º (outro público específico) e não consta da lista de revogações da Portaria n.º 39-A/2024, pelo que esta leitura incide só sobre a remissão para a Portaria n.º 207/2020. O texto aberto da Portaria n.º 38/2022 (original de janeiro de 2022, medida Compromisso Emprego Sustentável) só menciona a Portaria n.º 207/2020 numa disposição transitória sobre o artigo 11.º, não tem cláusula que reencaminhe as remissões nem trata de emigrantes; as alterações posteriores constam da Portaria n.º 39-A/2024 (aberta). Não verifiquei se a medida ATIVAR.PT deixou antes de operar por outra via.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/214-2019-122960401",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/23-2021-155601285",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/39-a-2024-839926119",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/38-2022-177634370"
+  ]
+}

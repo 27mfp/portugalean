@@ -1,0 +1,16 @@
+{
+ "finding": "F-e75d0c84f2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A remissão a «alíneas b), c), d) e e) do artigo 145.º» pertence à redação original do n.º 6 do artigo 155.º da Lei Tutelar Educativa (Lei 166/99). A Lei 4/2015 revogou a alínea e) do artigo 145.º (internamento em fins de semana) e o artigo 148.º (artigo 3.º) e, no mesmo ato, deu nova redação ao n.º 6 do artigo 155.º: «aos internamentos referidos nas alíneas b), c) e d) do artigo 145.º». A republicação em anexo imprime o mesmo texto. As palavras citantes foram portanto corrigidas pelo mesmo ato que revogou a alínea e), e o texto em vigor já não remete para ela.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-2015-66195397"
+ ]
+}

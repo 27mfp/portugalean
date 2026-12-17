@@ -1,0 +1,17 @@
+{
+  "finding": "F-eb453300a0",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 6 do artigo 10.º da Lei n.º 12-A/2010: as autarquias remetem mensalmente à DGAL, pelo SIIAL, «a informação prevista no n.º 5 do artigo 50.º da Lei n.º 2/2007, de 15 de Janeiro». A frase está impressa no texto aberto da lei. O n.º 5 do artigo 50.º da Lei n.º 2/2007 (aberta) trata da informação trimestral sobre despesas com pessoal (a lei de 2010 passa-a a mensal). O artigo 91.º da Lei n.º 73/2013 (aberta) revoga a Lei n.º 2/2007 (entrada em vigor a 1 de janeiro de 2014, artigo 92.º), e procurei no texto aberto uma cláusula que reencaminhe as remissões para a lei antiga sem a encontrar. A Lei n.º 12-A/2010 aprova medidas adicionais de consolidação orçamental do PEC de 2010; não consta do texto aberto prazo de vigência nem a Lei n.º 73/2013 a menciona. Duas leituras plausíveis: a remissão ficou sem destino com a revogação (confirmed); ou é uma regra de consolidação orçamental do seu tempo (rejected). Não verifiquei se o artigo foi alterado ou revogado por lei posterior, nem a correspondência na Lei n.º 73/2013.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2010-292110",
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528"
+  ]
+}

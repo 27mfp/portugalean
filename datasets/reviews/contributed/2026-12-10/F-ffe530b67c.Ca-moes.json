@@ -1,0 +1,16 @@
+{
+ "finding": "F-ffe530b67c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 3 do artigo 11.º da Lei 17/2014 (bases do ordenamento do espaço marítimo) atribui «às entidades referidas nos n.os 1 e 2 do artigo 8.º» a apreciação e valorização dos critérios de preferência em conflitos de usos. Na versão original o n.º 1 do artigo 8.º cabia ao Governo e o n.º 2 aos órgãos de governo próprio das regiões autónomas. A Lei 1/2021 reescreveu o n.º 1 (instrumentos «elaborados e aprovados pelo Governo, sem prejuízo das competências dos órgãos de governo próprio das regiões autónomas»), revogou o n.º 2 (artigo 4.º) e não alterou o artigo 11.º. A remissão mistura assim um número em vigor com outro revogado por outro ato, cujo conteúdo foi absorvido no novo n.º 1. Duas leituras plausíveis: remissão parcialmente sem objeto por esquecimento; ou remissão que passa a valer para as entidades do novo n.º 1, que já inclui as regiões autónomas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/17-2014-25343987",
+  "https://diariodarepublica.pt/dr/detalhe/lei/1-2021-153519404"
+ ]
+}

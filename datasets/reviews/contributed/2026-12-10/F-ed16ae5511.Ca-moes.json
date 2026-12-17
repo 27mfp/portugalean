@@ -1,0 +1,17 @@
+{
+ "finding": "F-ed16ae5511",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A alínea c) do n.º 1 do artigo 58.º do Orçamento da Madeira para 2024 (DLR 6/2024/M) mantém em vigor o suplemento de residência «atribuído nos termos previstos na alínea a) do artigo 18.º do Decreto-Lei n.º 48.405, de 29 de maio de 1968», aos trabalhadores da AT em mobilidade na AT-RAM, ao abrigo do artigo 56.º do DLR 28/2006/M. O artigo 18.º, alínea a), do DL 48405/68 dava aos funcionários da então Direção-Geral das Contribuições e Impostos (DGCI) em serviço nas ilhas adjacentes um subsídio de residência. O DL 132/2019 revogou o artigo 18.º (artigo 50.º, alínea a)) com efeitos desde 1 de janeiro de 2020 e extinguiu os «subsídios de residência e de deslocação» (artigo 44.º, n.º 1, alínea a)), mas o n.º 2 do mesmo artigo manda os trabalhadores da extinta DGCI que, nessa data, os estivessem a auferir manter a perceção «nos exatos termos em que os vêm auferindo até que cessem os pressupostos que determinaram a sua atribuição». O artigo 45.º trata de outros suplementos (carreiras dos DL 557/99 e 252-A/82), não deste. Duas leituras plausíveis: remissão a artigo revogado mantida por lapso em orçamentos sucessivos; ou remissão que identifica a origem de um suplemento que o artigo 44.º, n.º 2, do DL 132/2019 preserva para os antigos trabalhadores da DGCI e que o legislador regional quis manter expressamente em 2024, numa norma de vigência anual. Os textos lidos não permitem decidir, porque não se sabe se os trabalhadores abrangidos pela alínea c) são os beneficiários preservados pelo n.º 2 do artigo 44.º (em fruição em 1 de janeiro de 2020) ou também outros colocados depois, nem se o suplemento regional do DLR 28/2006/M é o mesmo abono do artigo 18.º ou apenas o tem por referência.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226"
+ ]
+}

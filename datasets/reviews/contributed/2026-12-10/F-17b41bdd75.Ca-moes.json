@@ -1,0 +1,17 @@
+{
+ "finding": "F-17b41bdd75",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, n.º 3, do Decreto-Lei n.º 111/91 manda aplicar a «alínea b) do n.º 1 do artigo 10.º do presente diploma». O artigo 10.º nunca teve n.º 1: na publicação original era um corpo único com as alíneas a) e b), e o Decreto-Lei n.º 208/2004 (artigo 6.º) reescreveu-o como corpo único com as alíneas a) a e), sem atualizar o artigo 5.º. A Declaração de Retificação n.º 64/91 corrige apenas o n.º 2 do artigo 12.º. A unidade «n.º 1» não existe e a letra b) mudou de conteúdo entre as duas redações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1991-475948",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-1991-185160",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2004-480517"
+ ]
+}

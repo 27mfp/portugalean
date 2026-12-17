@@ -1,0 +1,16 @@
+{
+ "finding": "F-bdbbc6fb4f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 5, do Decreto-Lei n.º 154/2013 refere as «alíneas c) a j) do número anterior». O n.º 4 não tem alíneas: as matérias em alíneas estão no n.º 3 (alíneas a) a j)), para que o n.º 4 remete. O destino é único (n.º 3, alíneas c) a j)), mas a unidade nomeada, o n.º 4, não tem alíneas. O Decreto-Lei n.º 152-B/2017 só revogou o n.º 2 do artigo 24.º do diploma; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013"
+ ]
+}

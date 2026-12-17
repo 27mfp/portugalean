@@ -1,0 +1,18 @@
+{
+ "finding": "F-3bf737b56a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 4.º, n.º 2, da Portaria n.º 83/2021 exige, no fabrico de medicamentos médico-veterinários, os elementos das «alíneas a) e e) a k) do número anterior». O n.º 1 só tem as alíneas a) a i), pelo que as alíneas j) e k) não existem. O texto é o da publicação original; a Portaria n.º 14/2022 alterou a alínea e) do n.º 1 e manteve o n.º 2 («[...]»), a Portaria n.º 64/2023 não toca no artigo 4.º e a Declaração de Retificação n.º 15/2021 só corrige o artigo 3.º, n.º 2.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2021-161433504",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/14-2022-177160275",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/64-2023-208124554",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-2021-163012627"
+ ]
+}

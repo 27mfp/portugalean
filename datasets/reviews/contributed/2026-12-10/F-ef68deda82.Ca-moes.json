@@ -1,0 +1,16 @@
+{
+ "finding": "F-ef68deda82",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 8 do artigo 33.º do DLR 47/2008/A (Parque Natural de Santa Maria) prevê competências de gestão unificadas para «a Reserva Natural do Ilhéu das Formigas a que se refere o artigo 8.º». O DLR 14/2024/A (artigo 10.º) revogou a alínea a) do artigo 7.º e o artigo 8.º, e não alterou o artigo 33.º. No mesmo ato, porém, a reserva passou a ser a Reserva Natural Marinha dos Ilhéus das Formigas (PMA31) do Parque Marinho dos Açores, que «é englobada e segue o regime previsto na alínea j) do artigo 41.º e no artigo 51.º». Duas leituras plausíveis: remissão para um artigo revogado e por corrigir; ou remissão que designa a mesma reserva, cujo regime foi transferido pelo ato revogatório para o novo diploma.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128"
+ ]
+}

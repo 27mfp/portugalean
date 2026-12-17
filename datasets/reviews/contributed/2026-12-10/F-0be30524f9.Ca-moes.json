@@ -1,0 +1,16 @@
+{
+ "finding": "F-0be30524f9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 4.º, n.º 3, da Lei 49/2013 remete para os «n.os 1 e 4 do artigo 3.º», que fixavam o crédito fiscal extraordinário ao investimento (dedução de 20 % às despesas efetuadas entre 1 de junho e 31 de dezembro de 2013). O art. 386.º, al. c), da Lei 2/2020 revogou o art. 3.º (em vigor desde 2020-04-01) numa norma revogatória de disposições fiscais, sem norma de remissão. O regime era transitório: as despesas elegíveis são as de 2013 (ou do período iniciado após 1 de junho de 2013), a dedução faz-se no período de tributação de 2013 e o excedente podia ser deduzido nos cinco períodos seguintes (art. 3.º, n.º 6), pelo que o último aproveitamento possível terminou em 2018, antes da revogação. Trata-se de regime esgotado e a remissão do art. 4.º, ao descrever despesas já realizadas, não deixa de ser inteligível; a revogação do art. 3.º em 2020 foi limpeza de um regime caducado, não a retirada de uma regra em vigor. Li a Lei 49/2013 (arts. 3.º e 4.º) e a Lei 2/2020 (art. 386.º); a consolidação da Lei 49/2013 só liga a Lei 2/2020 como alteração posterior.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

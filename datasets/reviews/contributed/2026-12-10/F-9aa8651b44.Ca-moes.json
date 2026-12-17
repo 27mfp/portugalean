@@ -1,0 +1,17 @@
+{
+  "finding": "F-9aa8651b44",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 6.º da Portaria n.º 3-A/2014: o montante «da subalínea v) da alínea b) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013» é transferido para a APA, I. P. até ao décimo dia útil de fevereiro. A frase está impressa no texto aberto da portaria. O artigo 17.º do Decreto-Lei n.º 38/2013 foi revogado pelo artigo 47.º, alínea a), do Decreto-Lei n.º 12/2020, «sem prejuízo do disposto no artigo anterior»; o artigo 46.º, n.º 1, só mantém em vigor as alíneas b), c), f), i), k), l), q) e t) do artigo 2.º, a alínea n) do n.º 1 do artigo 4.º, os n.os 7, 8, 9 e 11 do artigo 9.º e os artigos 10.º a 14.º e 18.º, não o artigo 17.º. Mas o n.º 5 do artigo 46.º diz que, «até à entrada em vigor das portarias previstas no presente decreto-lei, são aplicáveis as portarias emitidas ao abrigo do Decreto-Lei n.º 38/2013», o que inclui esta portaria. O artigo 23.º, n.º 3, alínea c), do Decreto-Lei n.º 12/2020 mantém o prazo do décimo dia útil de fevereiro, mas com 6 % das receitas não usadas na alínea a) e «nos termos fixados por portaria». Duas leituras plausíveis: a portaria continua a regular a transferência, ou a remissão para a subalínea v) ficou sem objeto; nenhum texto aberto escolhe. Não encontrei retificação do Decreto-Lei n.º 12/2020 entre as declarações que consultei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444"
+  ]
+}

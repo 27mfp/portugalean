@@ -1,0 +1,21 @@
+{
+ "finding": "F-1e8d5a5fe0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 12 do art. 22.º do Regulamento Emolumentar dos Registos e do Notariado (DL 322-A/2001) fixa 50 euros «pela recusa, exceto no caso abrangido pelo n.º 6 do artigo 52.º do Código do Registo Comercial». Esta redação foi dada pelo DL 99/2010 (art. 3.º), que a imprime no n.º 12 do art. 22.º, quando o n.º 6 do art. 52.º do CRC (recusa por facto posterior à apresentação, com nova apresentação e transferência dos emolumentos) existia por força do DL 122/2009. O n.º 6 foi revogado pelo art. 29.º, al. d), do DL 201/2015, que alterou no mesmo ato o art. 22.º do Regulamento (art. 24.º) e deixou o n.º 12 como [...]. Os DL 24/2019 e 109-D/2021 e o DL 114-D/2023 reimprimem o art. 22.º com o n.º 12 igualmente como [...] e mantiveram assim a remissão. Não há norma de remissão nem transitória que trate do n.º 6 revogado (o art. 30.º do DL 201/2015 só dispõe sobre verbas em regra de custas). Confirmo. Li o DL 322-A/2001, o DL 99/2010 (art. 3.º), o DL 122/2009 (art. 3.º), o DL 201/2015 (arts. 24.º, 29.º e 30.º), o DL 24/2019 (art. 14.º), o DL 109-D/2021 (art. 10.º) e o DL 114-D/2023 (art. 5.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-a-2001-330632",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2010-344272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2019-118950630",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-d-2021-175659839"
+ ]
+}

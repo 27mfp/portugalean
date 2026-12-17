@@ -1,0 +1,19 @@
+{
+ "finding": "F-0fa15a6171",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 62.º, n.º 1, da Lei 66-B/2012 (Orçamento do Estado para 2013, art. 1.º; em vigor desde 2013-01-01) proíbe, no controlo da contratação de pessoal, que as pessoas coletivas de direito público dotadas de independência e com atribuições de regulação, supervisão ou controlo recrutem trabalhadores, «designadamente aquelas a que se refere a alínea f) do n.º 1 e o n.º 3 do artigo 48.º da Lei n.º 3/2004». A alínea f) do n.º 1 do art. 48.º da Lei 3/2004 («as entidades administrativas independentes») foi revogada pelo DL 40/2015, art. 8.º, al. a) (em vigor no 1.º dia do mês seguinte a 2015-03-16). Por duas razões a remissão não é um defeito de citação: (1) a norma consta do Orçamento do Estado para o ano de 2013 (art. 1.º) e o art. 62.º não prevê vigência para além do ano orçamental; (2) a remissão à alínea f) é só descritiva («designadamente aquelas a que se refere»), pois a regra abrange as entidades reguladoras independentes em geral e continua a poder aplicar-se por referência ao n.º 3 do art. 48.º, que a alteração de 2015 manteve. O DL 96/2015 e o DL 61/2022 alteraram só a lista do n.º 3. Regime esgotado e citação descritiva. Li a Lei 3/2004 (art. 48.º), a Lei 66-B/2012 (arts. 1.º, 62.º e entrada em vigor), o DL 40/2015 (art. 8.º) e os DL 96/2015 e 61/2022 (alterações ao art. 48.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2015-67348949",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019",
+  "https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478"
+ ]
+}

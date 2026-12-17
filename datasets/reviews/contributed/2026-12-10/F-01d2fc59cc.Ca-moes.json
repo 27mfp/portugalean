@@ -1,0 +1,17 @@
+{
+ "finding": "F-01d2fc59cc",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 6.º, n.º 4, do DL 8/2007 (IES), na redação do DL 87/2018, aplica o n.º anterior às declarações das «alíneas a) a c) do n.º 2 do artigo 2.º». O DL 49/2025, art. 12.º, deu à alínea c) do n.º 2 do art. 2.º a redação «(Revogada.)» e o art. 17.º, al. e), revogou-a (em vigor desde 2025-07-01); o preâmbulo explica que a declaração anual do Imposto do Selo (anexo Q) deixa de existir. O DL 49/2025 não alterou o art. 6.º, n.º 4, nem prevê remissão ou norma transitória para essa alínea. Duas leituras: (1) a remissão aponta em parte para uma alínea revogada; (2) é uma remissão em intervalo que continua a ter objeto nas alíneas a) e b), vivas, e a referência à c) fica sem efeito. Por isso uncertain. Li o DL 8/2007 (arts. 2.º e 6.º), o DL 87/2018 (art. 2.º) e o DL 49/2025 (arts. 12.º, 16.º, 17.º e 18.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2018-116826872",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926"
+ ]
+}

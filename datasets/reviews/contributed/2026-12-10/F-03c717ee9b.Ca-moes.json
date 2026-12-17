@@ -1,0 +1,18 @@
+{
+ "finding": "F-03c717ee9b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 57.º, n.º 1, do DL 309/2009 atribui à câmara municipal a classificação de bens imóveis de interesse municipal «nos termos da alínea m) do n.º 2 do artigo 64.º da Lei n.º 169/99». Essa alínea m) dizia: «Assegurar, em parceria ou não com outras entidades públicas ou privadas, nos termos da lei, o levantamento, classificação, administração, manutenção, recuperação e divulgação do património natural, cultural, paisagístico e urbanístico do município». A Lei 75/2013, art. 3.º, revogou os arts. 62.º a 74.º da Lei 169/99 (em vigor desde 2013-09-30) sem norma de remissão, mas o art. 33.º, n.º 1, al. t), da própria Lei 75/2013 repete quase literalmente essa competência da câmara, isto é, o regime sucessor está no ato revogatório. O DL 309/2009 foi alterado pelos DL 115/2011, 265/2012 e 10/2024 (este só no art. 51.º) e o art. 57.º manteve a remissão. Duas leituras: (1) a remissão aponta para uma alínea revogada; (2) a competência da câmara continua a assentar na al. t) do art. 33.º da Lei 75/2013, e a remissão é uma indicação desatualizada da fonte da competência. Por isso uncertain. Li o DL 309/2009 (art. 57.º), a Lei 169/99 (art. 64.º), a Lei 75/2013 (arts. 3.º e 33.º) e o DL 10/2024 (art. 8.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2009-483153",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484",
+  "https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-99d3c9c769",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 9.º do regulamento aprovado pelo Despacho 7702-C/2012 (transporte não urgente de doentes) manda observar, para requisições e encargos no âmbito do SIGIC, o «n.º 4 do artigo 8.º da Portaria n.º 142-B/2012». A Portaria 194/2017, art. 3.º, revogou esse n.º 4 (em vigor no primeiro dia útil do mês seguinte a 2017-06-21) e, no mesmo ato, alterou o art. 11.º da Portaria 142-B/2012, aditando como situação de transporte não urgente a produção adicional transferida no âmbito do SIGIC (al. e)); o preâmbulo diz pretender «clarificar a articulação do regime previsto nesta portaria com o regime dos encargos com transferências de doentes no âmbito do SIGIC». O art. 9.º do regulamento contém ainda a remissão «e demais legislação em vigor para o SIGIC». Duas leituras: (1) a remissão ao n.º 4 do art. 8.º aponta para norma revogada; (2) a portaria que o revogou fixou o novo regime no art. 11.º e na legislação do SIGIC, e o art. 9.º continua a funcionar pela parte «demais legislação». Não encontrei despacho posterior que altere o regulamento; esse resultado negativo não prova que não exista. Li o Despacho 7702-C/2012 (art. 9.º) e as Portarias 142-B/2012, 194/2017 (arts. 2.º e 3.º), 83/2016 e 165/2022.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/142-b-2012-572591",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/194-2017-107541410",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2016-74115577",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/165-2022-185390585",
+  "https://diariodarepublica.pt/dr/detalhe/despacho/7702-c-2012-3560104"
+ ]
+}

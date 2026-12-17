@@ -1,0 +1,17 @@
+{
+  "finding": "F-ccfe069ffe",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 6.º da Portaria n.º 3-A/2014: o plano anual de utilização das receitas é definido «em conformidade com o disposto no n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013». A frase está impressa no texto aberto da portaria. O artigo 17.º do Decreto-Lei n.º 38/2013 foi revogado pelo artigo 47.º, alínea a), do Decreto-Lei n.º 12/2020, «sem prejuízo do disposto no artigo anterior»; o artigo 46.º, n.º 1, só mantém em vigor as alíneas b), c), f), i), k), l), q) e t) do artigo 2.º, a alínea n) do n.º 1 do artigo 4.º, os n.os 7, 8, 9 e 11 do artigo 9.º e os artigos 10.º a 14.º e 18.º, não o artigo 17.º. Mas o n.º 5 do artigo 46.º diz que, «até à entrada em vigor das portarias previstas no presente decreto-lei, são aplicáveis as portarias emitidas ao abrigo do Decreto-Lei n.º 38/2013», o que inclui esta portaria. O artigo 23.º, n.º 3, do Decreto-Lei n.º 12/2020 contém agora a repartição das receitas dos leilões (60 % para as renováveis na alínea a), com receita do Fundo Ambiental em vez do FPC), sem dizer que as remissões para o artigo 17.º valem para ele. Duas leituras plausíveis: a portaria continua aplicável por força do n.º 5 do artigo 46.º, ou a remissão está quebrada; nenhum texto aberto escolhe. Não encontrei retificação do Decreto-Lei n.º 12/2020 entre as declarações que consultei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444"
+  ]
+}

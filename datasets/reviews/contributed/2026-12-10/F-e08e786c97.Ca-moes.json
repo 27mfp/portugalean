@@ -1,0 +1,19 @@
+{
+ "finding": "F-e08e786c97",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 5.º, n.º 1, do DLR 19/2011/M (adaptação à Madeira da Lei 11/2011) manda a Direção Regional de Transportes Terrestres assegurar, «no prazo de dois anos previstos no artigo 34.º da Lei n.º 11/2011», a celebração dos contratos de gestão com os centros de inspeção existentes. É regra transitória: o prazo do n.º 2 do art. 34.º (dois anos desde a entrada em vigor da Lei 11/2011) terminou em 2013, e o DLR 19/2013/M manteve o texto sem o prorrogar. O DL 132/2026, art. 47.º, revogou os arts. 30.º a 36.º da Lei 11/2011 (em vigor 90 dias após 2026-07-03) e estabeleceu a sua própria norma transitória (art. 45.º), sem reavivar o prazo de 2011. Duas leituras: (1) regra transitória esgotada há muito, e a remissão ao art. 34.º serve só para fixar um prazo já decorrido; (2) o n.º 7 do art. 34.º, aditado pelo DL 26/2013, previa que, enquanto os contratos não fossem celebrados, as entidades autorizadas se equiparavam a entidades gestoras, o que impede afirmar sem outros elementos que todos os contratos da Madeira foram celebrados no prazo, e a remissão fica agora a apontar para artigo revogado. Não encontrei prova de que os contratos tenham ou não sido celebrados. Por isso uncertain. Li o DLR 19/2011/M (art. 5.º), o DLR 19/2013/M, a Lei 11/2011 (art. 34.º), o DL 26/2013 (art. 2.º) e o DL 132/2026 (arts. 44.º, 45.º, 47.º e 48.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2011-671454",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2013-496765",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531"
+ ]
+}

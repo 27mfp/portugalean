@@ -1,0 +1,20 @@
+{
+ "finding": "F-0d705ab81d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 22.º, n.º 3, do DL 466/99 (pensões de preço de sangue e por serviços excecionais e relevantes) manda, em caso de divergência entre os serviços de saúde militares e a junta médica da CGA, constituir «uma nova junta médica de revisão, nos termos dos n.os 4 e 5 do artigo 119.º do Estatuto da Aposentação» (militares) ou uma junta de revisão nos termos do art. 95.º do mesmo diploma (civis). O DL 503/99, art. 57.º, n.º 2, revogou o art. 119.º do Estatuto (em vigor desde 2000-05-01, art. 58.º), isto é, 14 dias depois de o DL 466/99 ter sido publicado. O DL 503/99 prevê juntas médicas e juntas de recurso próprias do regime de acidentes em serviço (arts. 38.º e 39.º) sem as designar como sucessoras do art. 119.º, e a única norma de remissão do art. 57.º (n.º 3) respeita ao DL 38523. O art. 22.º do DL 466/99 não foi alterado pelos atos posteriores: o DL 161/2001 (art. 19.º) revogou só a alínea c) do n.º 1 e o n.º 3 do art. 4.º, a Lei 61/2019 alterou o art. 11.º e o DL 105/2026 (art. 152.º) o art. 25.º. Confirmo. Li o DL 466/99 (art. 22.º), o DL 503/99 (arts. 38.º, 39.º, 57.º e 58.º), o Estatuto da Aposentação (texto base do art. 119.º) e os atos que alteraram o DL 466/99; o texto atual do art. 119.º (n.os 4 e 5) foi lido na consolidação da DRE.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/466-1999-693590",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2001-342618",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-2019-123962145",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2026-1126594009"
+ ]
+}

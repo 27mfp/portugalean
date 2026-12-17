@@ -1,0 +1,18 @@
+{
+ "finding": "F-efdcd028e7",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 18.º, n.º 4, da Portaria 278/2013 remete para o «n.º 1 do artigo 66.º da Lei n.º 23/2013» (homologação da partilha no processo de inventário; o art. 66.º, n.º 1, é o da Lei 23/2013 aberta em DRE). A Lei 117/2019, art. 10.º, revogou o regime jurídico do processo de inventário aprovado pela Lei 23/2013, «sem prejuízo do disposto no artigo seguinte»; a lei entrou em vigor em 2020-01-01 (art. 15.º). O art. 11.º, n.º 2, mantém o regime da Lei 23/2013 para os inventários pendentes nos cartórios notariais, que aí prosseguem, e o n.º 3 adapta-lhe os arts. 3.º, 26.º-A, 27.º, 35.º e 48.º. Os honorários notariais da Portaria 278/2013 incidem exatamente nesses processos, e o art. 2.º, n.º 2, do anexo da Lei 117/2019 (inventário notarial) continua a mandar praticar os atos eletrónicos nos termos da Portaria 278/2013, «na sua redação atual». O n.º 4 do art. 18.º foi mantido como [...] pela Portaria 46/2015 e não encontrei ato posterior que o altere. A remissão não é apenas órfã, porque o regime citado continua aplicável precisamente aos processos que a Portaria taxa; mas, para os inventários iniciados depois de 2020-01-01 (judiciais, ou notariais pelo regime anexo à Lei 117/2019), o art. 66.º da Lei 23/2013 já não existe. Duas leituras plausíveis, por isso uncertain. Li a Portaria 278/2013 (art. 18.º), a Portaria 46/2015 (art. 18.º), a Lei 23/2013 e a Lei 117/2019 (arts. 8.º, 10.º, 11.º e 15.º e anexo, art. 2.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2013-499512",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/46-2015-66567261",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267"
+ ]
+}

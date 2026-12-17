@@ -1,0 +1,17 @@
+{
+ "finding": "F-c67cec4a88",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 98.º, n.º 5, do CSC (projeto de fusão), introduzido pelo DL 53/2011 (art. 2.º), remete para a «alínea a) do n.º 2 do artigo 134.º do Código dos Valores Mobiliários» (documento equivalente a prospeto em fusões e cisões). A Lei 99-A/2021, art. 21.º, revogou os arts. 134.º a 143.º do CVM (em vigor desde 2022-01-30, art. 22.º). O DL 114-D/2023, art. 2.º, alterou o art. 98.º do CSC já depois dessa revogação e manteve o n.º 5 como [...], sem o adaptar. A Lei 99-A/2021 não tem remissão para o antigo art. 134.º nem norma transitória sobre prospetos (as disposições transitórias tratam de sociedades abertas e de procedimentos administrativos). O n.º 5 cita ainda o Regulamento (CE) n.º 809/2004; não verifiquei o regime europeu que hoje trata a matéria nem se o texto do CSC é lido por remissão a esse regime, mas a remissão escrita aponta para uma alínea revogada. Confirmo. Li o DL 53/2011 (art. 2.º), o DL 114-D/2023 (art. 2.º) e a Lei 99-A/2021 (arts. 21.º e 22.º e disposições transitórias); o texto do art. 134.º do CVM e as suas alterações foram lidos na consolidação da DRE.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2011-276804"
+ ]
+}

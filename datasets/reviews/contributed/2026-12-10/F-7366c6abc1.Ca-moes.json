@@ -1,0 +1,17 @@
+{
+  "finding": "F-7366c6abc1",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 10.º do anexo à Portaria n.º 318/2011 (seguro de colheitas) fala do ramo do «n.º 9 do artigo 123.º do Decreto-Lei n.º 94-B/98, de 17 de Abril». O artigo 34.º da Lei n.º 147/2015 revoga esse decreto-lei (com ressalvas que não incluem o artigo 123.º), mas o artigo 33.º, n.º 1 diz que as remissões para o Decreto-Lei n.º 94-B/98 «consideram-se feitas para as correspondentes normas do RJASR». A remissão da portaria não está quebrada: lê-se como remissão para a norma correspondente do regime novo. O artigo 10.º não foi alterado depois (consolidação de 2011-12-30); não vi retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/318-2011-145008",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478",
+    "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-0842da3d25",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 74.º-D, n.º 2, alínea b), do Código do Direito de Autor, escrito pelo Decreto-Lei n.º 47/2023, cita o «n.º 4 do artigo 36.º-B da Lei n.º 26/2015». O artigo 36.º-B, escrito no mesmo decreto-lei, é um parágrafo com as alíneas a) e b) e não tem n.º 4 nem n.º 1. Seja qual for a disposição pretendida (alínea b) do artigo 36.º-B ou n.os 1 e 4 do artigo 36.º-A), o n.º 4 do artigo 36.º-B nunca existiu. Procurei uma retificação do Decreto-Lei n.º 47/2023 na web e não encontrei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-1985-326921",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782",
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2015-66970759"
+ ]
+}

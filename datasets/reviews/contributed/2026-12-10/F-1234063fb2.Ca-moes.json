@@ -1,0 +1,15 @@
+{
+ "finding": "F-1234063fb2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º da Lei n.º 33/96, como foi publicado, tem dois parágrafos sem numeração, e o segundo fala nos «recursos referidos no número anterior». O artigo 12.º, logo a seguir, numera os seus parágrafos («1 - O organismo…»), pelo que a falta de números é a forma publicada. O destino é claro (o primeiro parágrafo, sobre os recursos silvestres), mas o artigo não tem números, tal como no caso confirmado F-c4a72e3194. As duas alterações posteriores que a DRE lista não foram abertas; a consolidação da DRE não lhes atribui alteração do artigo 11.º. Não procurei retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/33-1996-406293"
+ ]
+}

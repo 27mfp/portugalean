@@ -1,0 +1,20 @@
+{
+ "finding": "F-9924361295",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 4, começa «Sem prejuízo do previsto na alínea anterior», mas o n.º 3 não tem alíneas: é ele que fixa os meios de pagamento aceites. As Portarias n.º 303/2018, 265/2021 e 261/2025 alteram só os n.os 6, 9 e 10 e deixam os n.os 3 e 4; a Portaria n.º 124/2016 só concretiza o n.º 5. A Declaração de Retificação n.º 40/2018 corrige o artigo 18.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/418-2015-72854782",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/265-2021-174824637",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-2025-921693793",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/124-2016-74334115",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2018-117343947"
+ ]
+}

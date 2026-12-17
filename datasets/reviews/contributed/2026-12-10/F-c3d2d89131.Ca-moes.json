@@ -1,0 +1,16 @@
+{
+ "finding": "F-c3d2d89131",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Na redação original da Lei n.º 146/2015, o artigo 36.º tinha no n.º 3 a caducidade (alíneas a) a e)) e no n.º 4 a nova inspeção, que é o que o artigo 37.º, n.º 4, manda aplicar («alíneas c), d) e e) do n.º 3 e n.º 4 do artigo anterior»). O Decreto-Lei n.º 101-F/2020 reescreveu o artigo 36.º e intercalou dois números (prorrogação), passando a caducidade para o n.º 5 e a nova inspeção para o n.º 6, sem tocar no artigo 37.º. O n.º 3 atual não tem alíneas. Não encontrei retificação do Decreto-Lei n.º 101-F/2020.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/146-2015-70236274",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-5a2d3e10dc",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º do regulamento anexo à Portaria n.º 85/98 fala nos objetivos «enunciados no número anterior», mas é um artigo de parágrafo único. Os objetivos estão no artigo 6.º (alíneas a) a c)). A Declaração de Rectificação n.º 9-M/98 não toca nos artigos 6.º e 7.º. As Portarias n.º 344/98 (anexos), 179/99 (artigo 39.º, anexo III e outra portaria) e 108/2000 (artigos 39.º, 41.º e 43.º) não alteram os artigos 6.º e 7.º. A Portaria n.º 108/2000 fecha novas candidaturas, mas não revoga o regulamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/85-1998-209843",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-m-1998-668501",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/344-1998-476075",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/179-1999-144852",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/108-2000-413396"
+ ]
+}

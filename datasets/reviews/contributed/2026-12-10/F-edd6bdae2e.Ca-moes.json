@@ -1,0 +1,18 @@
+{
+ "finding": "F-edd6bdae2e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 34.º, n.º 2, do DL 133/2009 é norma transitória de 2009: os «artigos 14.º, 15.º, 16.º, 19.º e 21.º» aplicam-se aos contratos de crédito por período indeterminado vigentes à data da entrada em vigor do decreto-lei. O art. 21.º do DL 133/2009 (cessão de crédito, que remetia para o Código Civil) foi revogado pelo art. 13.º, al. b), do DL 103/2025, que aprova o regime da cessão e gestão de créditos bancários (RCGCB); o DL entra em vigor 90 dias após 2025-09-11 (art. 15.º), isto é, antes do snapshot. Esse decreto-lei não tem cláusula de remissão para o RCGCB e o seu art. 14.º só regula a aplicação no tempo. A DR 55/2009 retifica outros artigos e o DL 74-A/2017 reimprimiu o art. 2.º, n.º 2 como «[...]». Duas leituras plausíveis: a norma transitória, destinada a contratos de 2009, está esgotada e a remissão ao art. 21.º é inócua; ou ainda se aplica a contratos de duração indeterminada que se mantenham, e então o art. 21.º revogado deixou de ser aplicável a esses contratos sem que o texto o diga. O art. 21.º é apreciado à parte dos outros artigos listados, que vivem.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/55-2009-493054",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-4f6347fe00",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 65.º, n.º 1 do regulamento anexo à Resolução do Conselho de Ministros n.º 117/2007 (Reserva Natural das Lagoas de Santo André e da Sancha) pune a violação do regulamento «nos termos do n.º 1 do artigo 104.º do Decreto-Lei n.º 380/99, de 22 de Setembro». O Decreto-Lei n.º 80/2015 revoga o Decreto-Lei n.º 380/99 (artigo 205.º), mas o artigo 202.º, n.º 4 mantém em vigor as contraordenações dos artigos 104.º e 113.º «até à publicação do diploma previsto no n.º 5 do artigo 131.º» (o n.º 5 do artigo 131.º trata das contraordenações por violação de planos municipais e intermunicipais, a regular em diploma próprio, e não menciona planos especiais como o desta reserva). Não encontrei esse diploma nos textos abertos e não verifiquei fora deles que não exista; por isso o artigo 104.º pode ainda estar em vigor, ou já ter cessado. Duas leituras plausíveis.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/117-2007-640890",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743"
+  ]
+}

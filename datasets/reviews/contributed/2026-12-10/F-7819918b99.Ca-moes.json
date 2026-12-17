@@ -1,0 +1,18 @@
+{
+  "finding": "F-7819918b99",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 35.º, n.º 3, alínea a) do Decreto Legislativo Regional n.º 19/2010/A, como republicado em anexo ao Decreto Legislativo Regional n.º 12/2019/A (publicado em 2019-05-30), manda emitir parecer sobre os documentos do estado do ambiente «previstos no artigo 49.º da Lei n.º 11/87, de 7 de abril». O artigo 24.º da Lei n.º 19/2014 revoga a Lei n.º 11/87 sem cláusula de remissão nem norma transitória; a Lei n.º 19/2014 tem o seu artigo 23.º sobre o relatório do estado do ambiente, mas nada diz que as remissões lhe passem. O texto da alínea foi reimpresso em 2019 sem mudar a citação. Não vi retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2010-332688",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2019-122446608",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-1987-666148",
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037"
+  ]
+}

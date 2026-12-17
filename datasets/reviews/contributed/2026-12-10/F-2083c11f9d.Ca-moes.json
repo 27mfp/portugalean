@@ -1,0 +1,17 @@
+{
+  "finding": "F-2083c11f9d",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 18.º, n.º 2 do Decreto-Lei n.º 121/2015 (artesanato) manda aplicar aos titulares dos dados o direito de acesso «em conformidade com o disposto no artigo 11.º da Lei n.º 67/98, de 26 de outubro». O artigo 66.º, n.º 1 da Lei n.º 58/2019 revoga a Lei n.º 67/98 sem cláusula de remissão para o novo regime (não encontrei nenhuma no texto aberto), e o artigo 62.º, n.º 1 só mantém normas de legislação especial, não artigos da Lei n.º 67/98. O contexto não é de tratamento de dados para fins penais ou de segurança pública. O artigo 18.º não foi alterado depois (consolidação de 2015-06-30); não vi retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2015-67641480",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
+  ]
+}

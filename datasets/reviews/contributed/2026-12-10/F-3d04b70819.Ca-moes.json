@@ -1,0 +1,19 @@
+{
+  "finding": "F-3d04b70819",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 6.º, n.º 9, do diploma da Bolsa de Emprego Público (redação do DL n.º 40/2008) faz depender certas ofertas do art. 41.º da Lei n.º 53/2006. Esse artigo foi revogado logo pelo art. 32.º, n.º 4, da Lei n.º 64-A/2008. Depois, o art. 48.º da Lei n.º 80/2013 transferiu as remissões para a própria lei, revogada pela Lei n.º 25/2017, que só converte o termo «requalificação». Pode ler-se como apontando ao procedimento prévio da valorização profissional, ou como quebrada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575"
+  ]
+}

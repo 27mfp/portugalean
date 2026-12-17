@@ -1,0 +1,15 @@
+{
+ "finding": "F-0d2c609e86",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 6, do Despacho Normativo n.º 61-A/95, como publicado, cita \"o n.º 4 do artigo 8.º\", mas o artigo 8.º só tem os n.os 1 a 3. Os projetos com dossier apresentado numa instituição bancária são os do n.º 4 do artigo 7.º, como o próprio artigo 8.º, n.º 3, alínea b), confirma. Pesquisa dirigida não encontrou retificação ao despacho.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-a-1995-392853"
+ ]
+}

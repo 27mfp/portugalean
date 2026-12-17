@@ -1,0 +1,17 @@
+{
+ "finding": "F-01a35674ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 158.º, n.º 5: nas vistorias de construção verificam-se as instalações «para fins de defesa de que trata o artigo 53.º». O Decreto-Lei n.º 150/88, artigo 11.º, revogou o artigo 53.º sem alterar o artigo 158.º e sem substituir as exigências de defesa nem redirecionar a remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-1988-285373",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2026-1051282281"
+ ]
+}

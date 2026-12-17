@@ -1,0 +1,17 @@
+{
+ "finding": "F-17f96bde47",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 52.º, n.º 1, da Portaria n.º 54-G/2023, tal como publicado, remete para os beneficiários \"previstos no número anterior\", mas é o primeiro número do artigo; os beneficiários estão no artigo 51.º (\"artigo anterior\"). A Portaria n.º 349/2024/1 mantém o n.º 1 inalterado e a Declaração de Retificação n.º 10/2023 não o corrige.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/54-g-2023-207942901",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2023-211241818",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/349-2024-900840744"
+ ]
+}

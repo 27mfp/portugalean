@@ -1,0 +1,18 @@
+{
+ "finding": "F-27de2bb5d0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei n.º 22/2012, artigo 19.º: remete para o n.º 1 do artigo 6.º, revogado pela Lei n.º 39/2021, artigo 29.º, alínea a). A norma citante serviu a reorganização de freguesias de 2012-2013, já concretizada (a própria Lei n.º 39/2021, artigo 25.º, fala da agregação de freguesias decorrente desta lei e da Lei n.º 11-A/2013): esgotou os seus efeitos, e a remissão não deixa um dever atual sem objeto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2012-177812",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2021-166153635",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-a-2013-373798"
+ ]
+}

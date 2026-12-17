@@ -1,0 +1,20 @@
+{
+ "finding": "F-6f1359b607",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 13.º, alínea g): remete para o n.º 3 do artigo 10.º. O Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1, revogou o artigo 10.º, mas o n.º 2 mantém em vigor, até à regulamentação prevista, as disposições legais correspondentes que não contrariem o novo diploma. As competências do capitão do porto constam do artigo 13.º, sem depender de regulamento, e o artigo 13.º não reproduz a restrição do n.º 3. A única regulamentação prevista sobre capitanias é o decreto regulamentar do artigo 8.º, n.º 5 (serviços centrais e áreas de jurisdição), que não se encontrou publicado. Admite-se tanto que o artigo 10.º caiu de imediato como que o artigo 23.º, n.º 2, o conserva no que não contrarie o diploma.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2026-1051282281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2012-191569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2014-55235835"
+ ]
+}

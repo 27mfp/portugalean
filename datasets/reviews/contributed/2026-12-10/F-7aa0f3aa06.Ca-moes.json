@@ -1,0 +1,17 @@
+{
+  "finding": "F-7aa0f3aa06",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 21.º, n.º 4, do Estatuto refere a dissolução por mera conveniência do art. 28.º, n.º 4, do DLR n.º 13/2010/M (livre dissolução ou demissão), revogado pelo art. 3.º do DLR n.º 15/2021/M. O art. 61.º do regime anexo redireciona remissões para as disposições equivalentes. O art. 36.º, n.º 1, al. c), dá ao titular da função acionista o poder de destituir os titulares dos órgãos sociais, o que pode valer como equivalente; mas nenhum preceito fala em dissolução nem dispensa fundamentos. Duas leituras. Não localizei retificação do DLR n.º 15/2021/M.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2010-333368"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-2bf887ebbd",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 309/2002, artigo 22.º, n.º 2: o texto original remete para «os artigos 18.º e 19.º», que o Decreto-Lei n.º 268/2009, artigo 28.º, n.º 1, revogou. O artigo de alteração desse diploma (artigo 24.º) não toca o artigo 22.º, mas a republicação em anexo imprime o n.º 2 sem a parte «ou da licença de instalação e funcionamento, nos termos dos artigos 18.º e 19.º». Ou a republicação suprimiu validamente a remissão (erro do consolidado), ou a supressão sem norma de alteração não vale e a remissão é para artigos revogados.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-2002-405759",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-2009-490708",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799"
+ ]
+}

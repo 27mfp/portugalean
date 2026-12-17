@@ -1,0 +1,15 @@
+{
+ "finding": "F-ed0b184612",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 48.º-I, n.º 6, do Decreto Legislativo Regional n.º 18/2003/A, aditado pelo n.º 39/2008/A, cita \"as alíneas a) e b) do n.º 1 do artigo 48.º-F\", mas o artigo 48.º-F, no aditamento e na republicação, não tem números: o n.º 1 citado não existe. As alíneas a) e b) (construção de edifícios e instalações industriais) existem no corpo único do artigo, pelo que o lapso é de forma e o alvo é claro. Pesquisa dirigida não encontrou retificação ao Decreto Legislativo Regional n.º 39/2008/A.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655"
+ ]
+}

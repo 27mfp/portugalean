@@ -1,0 +1,19 @@
+{
+  "finding": "F-9d26a2121c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 4.º, n.º 2, al. b), do DL n.º 78/2003 entrega o registo na BEP aos serviços do art. 41.º, n.º 1, da Lei n.º 53/2006, artigo revogado em 2009 pela Lei n.º 64-A/2008 (art. 32.º, n.º 4). A remissão geral do art. 48.º da Lei n.º 80/2013, que também revogou o resto da lei, levava a um regime já extinto pela Lei n.º 25/2017 (art. 12.º). Esta só equipara «requalificação» a valorização profissional. A cadeia não indica que serviços correspondem hoje; duas leituras possíveis.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575"
+  ]
+}

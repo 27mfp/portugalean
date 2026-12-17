@@ -1,0 +1,16 @@
+{
+ "finding": "F-a5c744ad1c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Artigo 142.º, n.º 2, do Estatuto da Aposentação prevê a revisão por portaria da taxa do n.º 1 do artigo 93.º. O Decreto-Lei n.º 377/2007, artigo 5.º, revoga o artigo 93.º, mas o artigo 6.º aplica o diploma só aos requerimentos apresentados após a sua entrada em vigor, pelo que a regra antiga se mantém para os anteriores. A referência está quebrada para o futuro, mas há uma aplicação transitória.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-2007-629383"
+ ]
+}

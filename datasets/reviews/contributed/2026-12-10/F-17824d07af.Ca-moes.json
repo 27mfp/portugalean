@@ -1,0 +1,19 @@
+{
+ "finding": "F-17824d07af",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 17.º, n.º 3, alínea b), da Portaria n.º 102-A/2021 remete para o artigo 14.º-A, n.º 4, alínea b), do Decreto-Lei n.º 46-A/2020 (aditado pelo Decreto-Lei n.º 6-C/2021 e alterado, quanto ao prazo de 90 dias, pelo Decreto-Lei n.º 32/2021), sobre proibição de despedimentos. O Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ll), revogou o Decreto-Lei n.º 46-A/2020. O artigo 5.º, n.º 2, do Decreto-Lei n.º 66-A/2022 ressalva os efeitos futuros de factos ocorridos durante a vigência, e o artigo 20.º, n.º 2, da portaria mantém-na aplicável aos pedidos até ao fim da execução dos processos; a remissão pode continuar a reger apoios concedidos em 2021.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/22-2022-177160323",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-c-2021-154202310",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2021-163158834",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

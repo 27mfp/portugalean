@@ -1,0 +1,17 @@
+{
+ "finding": "F-e37331dcf0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 55/2012, artigo 16.º, n.º 6, refere os montantes não investidos «nos termos do n.º 1». A própria Lei n.º 74/2020 que redigiu o n.º 6 (artigo 5.º) imprime o n.º 1 como «(Revogado.)» e revoga-o no artigo 10.º, alínea b). Não há norma transitória ou de remissão que o mantenha, e o texto consolidado não regista alteração ou retificação posterior deste artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708",
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-d4f134c04a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 27.º, n.º 4, do Decreto-Lei n.º 55/2009 atribui a gestão das residências às direções regionais «até à transferência» para os municípios nos termos do artigo 14.º do Decreto-Lei n.º 144/2008, que existia. O Decreto-Lei n.º 21/2019 revogou o diploma (artigo 70.º, alínea d)) e regula as residências no artigo 37.º; o artigo 71.º só ressalva os contratos de execução. A norma é transitória e a transferência pode estar consumada, pelo que o defeito é duvidoso.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2009-604644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-b6c504177e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Artigo 43.º, n.º 1, do Estatuto da Aposentação (redação do Decreto-Lei n.º 84/2019, artigo 162.º) ressalva o n.º 7 do artigo 39.º (opção por regime mais favorável surgido até ao despacho, aditado pelo Decreto-Lei n.º 238/2009). O Decreto-Lei n.º 108/2019, artigo 10.º, alínea b), revoga esse n.º 7 e não altera o artigo 43.º. Nada o mantém: o artigo 7.º, n.º 1, conserva o acesso à aposentação antecipada e o cálculo da pensão pelo regime anterior, e o n.º 2 só indica como norma antiga aplicável o n.º 2 do artigo 37.º; o artigo 9.º, n.º 1, aplica as novas regras dos artigos 37.º, 37.º-A e 38.º-A aos pedidos pendentes.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2019-123930786",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2009-490254"
+ ]
+}

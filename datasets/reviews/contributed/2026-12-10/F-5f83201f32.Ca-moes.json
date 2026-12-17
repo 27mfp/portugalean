@@ -1,0 +1,16 @@
+{
+ "finding": "F-5f83201f32",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 252-A/82, artigo 103.º, n.º 3, acrescenta abonos aos «referidos no número anterior». O Decreto-Lei n.º 132/2019, artigo 50.º, alínea c), revoga o n.º 2 do artigo 103.º (e o artigo 55.º, também citado no n.º 3) e deixa o n.º 3 intacto; não há norma transitória nem de remissão para estes abonos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-a-1982-306028",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704"
+ ]
+}

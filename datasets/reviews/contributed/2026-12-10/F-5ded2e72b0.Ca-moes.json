@@ -1,0 +1,18 @@
+{
+ "finding": "F-5ded2e72b0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro de consolidação do DRE. A Declaração de Retificação n.º 2-A/2021 retifica a Lei n.º 74/2020 no artigo 16.º-A, n.º 1, da Lei n.º 55/2012: onde se lê «n.º 4 do artigo 10.º» deve ler-se «n.º 5 do artigo 10.º». O n.º 5 é a taxa dos serviços a pedido por subscrição. O n.º 4, revogado pela Lei n.º 28/2014, artigo 5.º, alínea a), já não é citado na lei retificada; o consolidado da Lei n.º 55/2012 não aplicou a retificação (erro a comunicar ao DRE).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2014-25343708",
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243"
+ ]
+}

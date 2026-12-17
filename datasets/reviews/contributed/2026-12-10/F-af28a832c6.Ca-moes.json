@@ -1,0 +1,18 @@
+{
+ "finding": "F-af28a832c6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 145/2009, artigo 66.º, n.º 1, alínea f), publicado: 'As alíneas dd) a nn), pp) e qq) do n.º 2 do artigo 61.º'. No artigo 61.º, também como publicado, essas alíneas pertencem ao n.º 1; o n.º 2 é uma só frase sobre negligência e tentativa, sem alíneas. A Declaração de Retificação n.º 60-A/2009 não corrige esta alínea. O Decreto-Lei n.º 29/2024, artigo 52.º, n.º 6, mantém o artigo 66.º em vigor apesar da revogação operada pelo artigo 53.º. O Decreto-Lei n.º 9/2021, artigo 100.º, não altera o artigo 66.º; reimprime as alíneas do n.º 1 do artigo 61.º como '[...]' e dá ao n.º 2 nova redação ('A tentativa e a negligência são puníveis nos termos do RJCE.'), ainda sem alíneas. A alínea pp) citada não existe no n.º 2 (lapso de origem; visava o n.º 1).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

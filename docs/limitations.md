@@ -39,7 +39,7 @@ What the results do not show, and what a reader should check before relying on t
 ## Coverage
 
 - **Nine instruments** out of the 6,120 consolidated diplomas DRE lists. 341 references name
-  something outside them (235 named instruments, 88 numbered acts, 18 EU acts); they are
+  something outside them (234 named instruments, 88 numbered acts, 19 EU acts); they are
   reported as external or missing source data. Whether those targets exist is unknown.
 - **The catalog has 6,065 headers** for the 6,120 diplomas DRE lists; the others have no
   consolidated text there. A numbered act outside the nine codes is matched to a consolidated
@@ -60,14 +60,20 @@ What the results do not show, and what a reader should check before relying on t
 
 ## The reference parser and resolver
 
-- **Recall is unmeasured.** A citation the grammar does not recognise at all is not counted
-  anywhere. The 40-reference sample measures whether resolved references are right, not how
-  many references were missed. A bare label in a later group requires an explicit plural
-  head and its own parent. References to chapters, sections and annexes remain unresolved.
+- **Overall recall is unmeasured.** The source checks cover the citations in CIRC 75.º-A
+  and look for printed article numbers and range ends in the nine codes. They can catch
+  an omitted number even when the remaining references all pass the Lean check. They
+  cannot count every citation that the grammar missed. A bare label in a later group
+  requires an explicit plural head and its own parent. References to chapters, sections
+  and annexes remain unresolved.
 - **2,138 references are `unsupported`**: 1,566 sit inside quoted amending text and 572 are
   open sets or plural relative forms. They are not analysed.
-- **811 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
+- **809 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
   defects.
+- **Long article labels can be ambiguous.** The snapshot indexes article suffixes of up
+  to three letters. A failed lookup for a longer label cannot establish a missing article.
+  An isolated word after a dash can resemble a suffix. In that case the resolver can leave
+  a genuine reference to the shorter number unresolved.
 - **A reference that resolves is not thereby correct.** A citation of artigo 12.º where
   artigo 13.º was meant passes. Structural analysis cannot see that.
 - **Lists are judged item by item.** In `n.os 3, 4, 6 e 10 do artigo 72.º` only n.º 10 is

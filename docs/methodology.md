@@ -34,6 +34,14 @@ The grammar reads:
 It records the exact words and their offsets in the article, and what the text leaves
 unsaid. It never looks at the corpus.
 
+The tests in `tests/test_numbered_articles.py` start with the source. For CIRC 75.º-A
+they compare the full ordered list of citations with the saved references, including
+the citing paragraph, repeated text, targets and the open set `números anteriores`.
+A separate scan of the nine codes looks for `artigo` or `artigos` followed by a printed
+ordinal such as `67.º`, an optional suffix and a possible range. It checks each number's
+value and character positions inside the parsed citation. This check can find a missing
+number even when every reference that reached Lean is valid.
+
 ## 2. Resolution
 
 `ptlaw/analysis/pipeline.py` decides what each citation points at. Its rule is that a
@@ -69,6 +77,13 @@ Rules that keep false positives out, each found by reading real cases:
   estabelecidos na alínea a), na subalínea i) da alínea b) e na alínea c) do n.º 4 do artigo
   anterior`, Portaria n.º 64/2009, art. 5.º: the first alínea is of that n.º 4 too).
 - **A shared head lowers confidence**, unless the target is missing under both readings.
+- **A repeated number identifies the article, but can leave the act unclear.**
+  CIRC 75.º-A, n.º 2, cites artigo 67.º, then artigo 74.º, then
+  `n.os 2 e 3 do referido artigo 67.º`. The two números belong to artigo 67.º.
+  When the act is implicit, the resolver looks for one independently resolved citation
+  with that number in the sentence or an enclosing introduction. Competing acts or
+  uncertain ownership leave the citation ambiguous. A number after `deste artigo` must
+  agree with the citing article.
 - **A local article cannot anchor a citation in a different instrument or numbering body.**
   In Decreto-Lei n.º 157/2019, art. 10.º, “n.º 3 da Resolução do Conselho de Ministros
   n.º 13-A/2013” stays ambiguous even though art. 10.º has a n.º 3. An article explicitly
@@ -165,9 +180,17 @@ Rules that keep false positives out, each found by reading real cases:
   matched to, a repealed or missing target is `ambiguous`. A citation that resolves is left
   as it is: texts name the first approving act of a code that DRE keeps under a later one
   (`Código Penal, aprovado pelo Decreto-Lei n.º 400/82`), and some name the wrong act.
-- **An article number may carry three letters, or a Latin ordinal.** `artigo 230.º-VVV`
-  (Portaria n.º 268/2025/1) is one article; `artigo 6.º-ter da Convenção da União de Paris`
-  is an article of the treaty, not artigo 6.º of the code that cites it.
+- **Keep the whole suffix.** In `artigos 118.º-CC a 118.º-HH` (Portaria n.º 268/2025/1),
+  `CC` is part of the article label. The parser also keeps `6.º-ter` in the Paris
+  Convention and both ends of `230.º-EEEE a 230.º-IIII` (Portaria n.º 86/2026/1).
+  Some four-letter labels have only a fragment id in the snapshot. Their presence
+  prevents a missing-target claim even where no indexed target can be assigned.
+- **Keep EU links within their own tags.** A damaged opening tag in Decreto-Lei
+  n.º 152/2009, art. 4.º, used to swallow citations up to a later link. The parser
+  recognises the damaged EUR-Lex format only with a delimited number. The quotation
+  retains the exact source characters. `90/435/CEE` in CIRC 53.º keeps all three letters.
+  The portal uses the same number and tag patterns to preserve the printed label in
+  the article, search text and previews, including `2011/96/CE` in CIRC 95.º.
 - **The repealing act may say what becomes of references.** `Todas as referências aos
   diplomas ora revogados entendem-se feitas para as correspondentes normas da presente lei`
   (Lei n.º 35/2014, art. 42.º, n.º 3); `As remissões legais e regulamentares para os diplomas
@@ -280,7 +303,7 @@ Other analyses in the report:
 - **Circular references**: strongly connected components of the article graph. Reported as
   measurements; mutual citation is ordinary drafting.
 - **References affected by amendments**: resolved references whose target article has a
-  newer wording than the citing article (1,558 in the current run). A review queue, not a
+  newer wording than the citing article (1,560 in the current run). A review queue, not a
   list of defects.
 
 ## 4. Cross-check against the acts as published
@@ -427,5 +450,6 @@ make reviews      # cross-check against the acts as published, record verdicts, 
 make test
 ```
 
-Without network, given a dataset snapshot: `make offline`. Without either: `make test` and
-`make check` run on what is committed (the fixture and the generated Lean data).
+The repository includes everything needed for an offline run. `make test` uses the
+fixture and the nine-code snapshot. `make check` checks the committed Lean data.
+`make offline` rebuilds the database, proofs and reports from the snapshot.

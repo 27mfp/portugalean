@@ -1,6 +1,6 @@
 # Progress
 
-Last updated 2026-12-15. The repository was made public on 2026-12-10.
+Last updated 2026-12-17. The repository was made public on 2026-12-10.
 
 ## Milestones
 
@@ -14,7 +14,7 @@ Last updated 2026-12-15. The repository was made public on 2026-12-10.
 | 6 | Lean 4 verification | done: 27,205 provisions, 123 theorems, axiom audit clean |
 | 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 902 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first steps exist: a second snapshot (2026-12-11) and `ptlaw diff`, and a check of the citations an amending act left behind (`ptlaw left-behind`), run on two acts |
-| 9 | Tests, CI, documented commands | 302 tests; CI runs them, on Windows too, and the Lean check and the schema checks on every push |
+| 9 | Tests, CI, documented commands | 321 tests; CI runs them, on Windows too, and the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
 
 ## Measured results (snapshot 2026-12-10)
@@ -25,10 +25,10 @@ From `reports/2026-12-10/report.json`.
 |---|---:|
 | Instruments / provisions / articles | 9 / 28,467 / 6,065 |
 | References | 12,813 |
-| resolved | 9,402 |
+| resolved | 9,404 |
 | unsupported | 2,138 |
-| ambiguous | 811 |
-| external_named / not_ingested / eu | 235 / 88 / 18 |
+| ambiguous | 809 |
+| external_named / not_ingested / eu | 234 / 88 / 19 |
 | historical | 86 |
 | resolved_revoked | 26 |
 | target_missing | 8 |
@@ -50,12 +50,12 @@ candidates are those of the nine codes.
 | | |
 |---|---:|
 | Instruments / provisions / articles | 6,068 / 1,094,953 / 187,457 |
-| References | 405,744 |
-| resolved | 225,726 |
-| unsupported | 70,184 |
+| References | 405,756 |
+| resolved | 225,773 |
+| unsupported | 70,186 |
 | historical | 48,538 |
-| ambiguous | 32,813 |
-| external_named / not_ingested / eu | 13,241 / 6,878 / 5,141 |
+| ambiguous | 32,769 |
+| external_named / not_ingested / eu | 13,240 / 6,880 / 5,147 |
 | resolved_revoked | 1,743 |
 | target_missing | 753 |
 | unverifiable_structure | 727 |

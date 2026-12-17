@@ -37,6 +37,7 @@ from ptlaw.analysis.pipeline import (
     _REFERENCES_TO,
     _REPUBLISHED,
     _REPUBLISHES,
+    _quoted_spans,
     _redirected_by_number,
     _TEMPORAL_HEADING,
     _THEN_ARTICLE,
@@ -660,6 +661,7 @@ class NotTodaysText(unittest.TestCase):
 
         # Lei n.º 2/2020, artigo 213.º: "artigo 18.º-A da Lei n.º 45/2011, de 24 de junho", which DRE labels " 18.º-A".
         self.assertEqual(_BARE_ARTICLE_LABEL.match(" 18.º-A").groups(), ("18", "A"))
+        self.assertEqual(_BARE_ARTICLE_LABEL.match("Artigo 230.º-EEEE").groups(), ("230", "EEEE"))
         self.assertEqual(_kept_apart(Acts, {"id": "lei"}, 0, "18-A", found=False)[0], M.UNVERIFIABLE)
         self.assertIsNone(_kept_apart(Acts, {"id": "lei"}, 0, "19", found=False))
         # "Cláusula 3.º" of a licence annexed to Portaria n.º 1213/2010 is not its artigo 3.º.
@@ -951,6 +953,9 @@ class NotTodaysText(unittest.TestCase):
         text = "fixadas para o cargo de direção intermédia de 2.º grau.<br/>Artigo 21.º-C<br/>Remuneração do cargo de diretor adjunto de estabelecimento prisional<br/>O diretor adjunto"
         self.assertEqual(text[_EMBEDDED_HEADING.search(text).start() :][:13], "Artigo 21.º-C")
         self.assertIsNone(_EMBEDDED_HEADING.search("nos termos do<br/>Artigo 21.º-C do presente diploma"))
+        # Portaria 86/2026/1, art. 2.º, has a stray heading after the closing quote.
+        text = "«\nArtigo 230.º-EEEE\n\n[…] candidaturas.»\n\nArtigo 3.\r\n"
+        self.assertEqual(_quoted_spans(text), [(0, text.index("»") + 1)])
 
 
 class Snapshots(unittest.TestCase):

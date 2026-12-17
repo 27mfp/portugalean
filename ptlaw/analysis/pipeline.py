@@ -28,7 +28,10 @@ from ptlaw import paths
 from ptlaw.analysis import model as M
 from ptlaw.corpus import BY_SLUG, CORPUS, NUMBERING_SINCE
 from ptlaw.db import connect
-from ptlaw.parsers.references import _ACT, _ACT_SUFFIX, LEVELS, Citation, Token, _act_info, build_citations, fold, known_names_pattern, name_at, tokenize
+from ptlaw.parsers.references import (
+    _ACT, _ACT_SUFFIX, _UNREAD_SUFFIX, ACT_TYPES, LEVELS, Citation, Token, _act_info, build_citations,
+    complete_article_numbers, fold, known_names_pattern, name_at, tokenize,
+)
 
 _SENTENCE_END = re.compile(r"(?<=[\wÀ-ÿ\)»º])[.;]\s+(?=[A-ZÀ-Ý«])")
 _UNIT_KEY = {"numero": "n", "alinea": "al", "subalinea": "sub", "item": "item"}
@@ -1012,6 +1015,61 @@ def _combinations(citation: Citation):
         yield dict(zip(levels, combo))
 
 
+def _recalled_owner(ctx: ArticleContext, index: int, number: str) -> tuple[dict, int]:
+    """The number is explicit in 'mesmo artigo 5.º', the instrument need not be.
+
+    CIRC 75.º-A cites 67.º, then 74.º, then 67.º again. Match the number, not
+    the nearest article. Never assume a local hit is evidence: in Lei 12/2022,
+    art. 13.º, 'mesmo artigo 27.º' belongs to the LEO.
+    """
+    citation = ctx.citations[index]
+    unit = ctx.unit_at(citation.start)
+    spans = ctx.context_spans(citation.start, unit)
+    if unit is None:
+        spans = spans[:1]  # No enclosing introduction to inherit from.
+    earlier = [
+        (i, c) for i, c in enumerate(ctx.citations)
+        if c.end <= citation.start and c.artigo and any(item.value == number for item in c.artigo.items)
+        and any(lo <= c.start < hi for lo, hi in spans)
+    ]
+    unclear = _Stop(M.AMBIGUOUS, f"no single independent owner for the earlier artigo {number}", ref_type="unknown")
+    if len(earlier) != 1 or ctx.coordinated_instrument(index):
+        raise unclear
+    later = ctx.instrument_later_in_sentence(citation, unit)
+    if later and not any(c.artigo and citation.end <= c.start < later.start for c in ctx.citations):
+        raise unclear
+    i, prior = earlier[0]
+    art = prior.artigo
+    if art.which or prior.tail or (prior.inst and prior.inst.inst["class"] == "anaphor"):
+        raise unclear
+    # A partial reading of a suffix or a quotation is not independent evidence.
+    if not complete_article_numbers(ctx.text, art):
+        raise unclear
+    if any(lo <= prior.start < hi for lo, hi in _quoted_spans(ctx.text)) or any(
+        re.search('[“”"]', ctx.text[lo:hi]) for lo, hi in spans
+    ):
+        raise unclear
+    if citation.inst:
+        # DL 20/2019, art. 2.º, repeats "do referido decreto-lei" after
+        # artigo 68.º. The named act must also match the repeated type.
+        info = prior.inst.inst if prior.inst else {}
+        if info.get("class") != "act" or not any(
+            fold(name) == citation.inst.inst["kind"] and kind == info["type"] for name, kind in ACT_TYPES
+        ):
+            raise unclear
+    # A title can be reused by a different enactment (Lei 114/2017,
+    # art. 15.º). Do not carry it past a competing law or approval clause.
+    if any(t is not prior.inst and t.inst["class"] != "self" and any(lo <= t.start < hi for lo, hi in spans)
+           for t in ctx.inst_tokens):
+        raise unclear
+    # Only ordinary explicit articles reach this call, never another anaphor.
+    targets = [t for t, _ in resolve_citation(ctx, i) if t.article == number]
+    if not targets or any(t.status != M.RESOLVED or t.approved_by or t.from_decree for t in targets):
+        raise unclear
+    first = targets[0]
+    return ctx.corpus.instruments[first.instrument], first.body
+
+
 def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | None, combo: dict, target: Target) -> None:
     corpus, source_inst, article = ctx.corpus, ctx.inst, ctx.article
     rel = {level: getattr(citation, level) for level in ("artigo", "numero", "alinea") if getattr(citation, level) is not None and getattr(citation, level).kind == "rel"}
@@ -1031,7 +1089,20 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
         # "regra n.º 10 do Regulamento Internacional para Evitar Abalroamentos no Mar"
         # (Decreto-Lei n.º 198/2006, art. 4.º): a número of something else.
         raise _Stop(M.EXTERNAL_NAMED, f"belongs to '{citation.tail}', which is not a recognised instrument", ref_type="external", confidence="medium")
-    if inst_token is not None:
+    owner = inherited or citation
+    art_token = owner.artigo
+    recalled = art_token and art_token.kind == "artigo" and art_token.which == "anafora"
+    if art_token and art_token.which and art_token.items:
+        target.article = art_token.items[0].value
+        if not complete_article_numbers(ctx.text, art_token):
+            raise _Stop(M.AMBIGUOUS, "the printed number may be part of a longer label or list", ref_type="unknown")
+    if recalled and not owner.tail and (inst_token is None or inst_token.inst["class"] == "anaphor"):
+        if inherited is None:
+            target.method, target.confidence = "anaphora", "medium"
+        if inst_token:
+            target.instrument_text = inst_token.inst["text"]
+        target_inst, body = _recalled_owner(ctx, index + 1 if inherited else index, target.article)
+    elif inst_token is not None:
         info = inst_token.inst
         target.instrument_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", info["text"]))
         if info["class"] == "anaphor":
@@ -1086,10 +1157,9 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
             approver = approving_act(ctx.text, inst_token.end)
             if approver is not None and target_inst["id"] not in {inst["id"] for inst in _acts_numbered(corpus, approver)}:
                 target.approved_by = re.sub(r"\s+", " ", approver["text"])
-    elif rel and any(token.which in ("presente", "anterior", "seguinte") for token in rel.values()):
+    elif not recalled and any(token.which in ("presente", "anterior", "seguinte") for token in rel.values()):
         target.method = "relative"
     elif citation.artigo is not None or (inherited is not None and inherited.artigo is not None and inherited.artigo.kind != "rel"):
-        owner = citation if citation.artigo is not None else inherited
         if owner.tail:
             raise _Stop(M.EXTERNAL_NAMED, f"the article belongs to '{owner.tail}', which is not a recognised instrument", ref_type="external", confidence="medium")
         if owner.artigo.kind == "artigo" and _POSSESSIVE.search(ctx.text, max(0, owner.artigo.start - 40), owner.artigo.start):
@@ -1120,7 +1190,6 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
         target.from_decree = True
 
     # ---- which article ----------------------------------------------------------
-    art_token = citation.artigo if citation.artigo is not None else (inherited.artigo if inherited else None)
     art_item = combo["artigo"]
     if art_token is None:
         # "número anterior" is anchored here; a plain "n.º 2" after another article
@@ -1158,6 +1227,10 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
                 raise _Stop(M.AMBIGUOUS, "shared head names several articles", ref_type="unknown")
             art_item = art_token.items[0]
         target.article = art_item.value
+        # If a longer suffix was left unread, a hit on the shorter number
+        # (e.g. artigo 230.º in 230.º-EEEEE) would identify the wrong article.
+        if _UNREAD_SUFFIX.match(ctx.text, art_item.end):
+            raise _Stop(M.AMBIGUOUS, "the article number is followed by an unread suffix")
         if not same_instrument and target_inst["id"] not in corpus.checked:
             bodies = corpus.bodies[target_inst["id"]]
             if approved_name and len(bodies) > 1:
@@ -1187,6 +1260,10 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
 
     row = corpus.prov.get(article_id)
     if row is None:
+        # Portaria 268/2025/1 has an actual 118.º-CC. Where the suffixed
+        # article is absent, "CC" could be naming the Código Civil instead.
+        if target.article and target.article.partition("-")[2] in corpus.names:
+            raise _Stop(M.AMBIGUOUS, "the article suffix could also be the name of a code")
         if target.article and any(f"{target_inst['id']}#b{b}/art-{target.article}" in corpus.prov for b in corpus.bodies[target_inst["id"]] if b != body):
             raise _Stop(M.AMBIGUOUS, f"no artigo {target.article} in this numbering body of {target_inst['name']}, but another body of the instrument has one", article=target.article)
         doubt = _doubt(ctx, index, citation, unit, art_token, from_decree)
@@ -1382,8 +1459,9 @@ def _doubt(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | Non
     return ""
 
 
-# An article label without the word: " 18.º-A" (Lei n.º 45/2011, capítulo IV).
-_BARE_ARTICLE_LABEL = re.compile(r"\s*(\d{1,4})\s?\.?\s?[ºo°](?:\s?-\s?([A-Z]{1,3}))?\s*$")
+# " 18.º-A" (Lei 45/2011, capítulo IV) and "Artigo 230.º-EEEE" (Portaria
+# 325/2023) have fragment ids but no indexed designation in this snapshot.
+_BARE_ARTICLE_LABEL = re.compile(r"\s*(?:(?i:artigo)\s+)?(\d{1,4})\s?\.?\s?[ºo°](?:\s?-\s?([A-Z]{1,4}))?\s*$")
 
 
 def _kept_apart(corpus: Corpus, inst: dict, body: int, designation: str | None, *, found: bool) -> tuple[str, str] | None:
@@ -1406,7 +1484,13 @@ def _kept_apart(corpus: Corpus, inst: dict, body: int, designation: str | None, 
     """
     if not found:
         label = corpus.unread.get((inst["id"], designation or ""))
-        return (M.UNVERIFIABLE, f"DRE's data has a provision labelled '{label}' there, which was not read as an article") if label else None
+        if label:
+            return M.UNVERIFIABLE, f"DRE's data has a provision labelled '{label}' there, which was not read as an article"
+        # The snapshot normalizer indexes at most three letters. A failed
+        # lookup for a longer label cannot establish that it is absent.
+        if designation and len(designation.partition("-")[2]) > 3:
+            return M.UNVERIFIABLE, "the article suffix is longer than the index supports"
+        return None
     others = corpus.twins.get((inst["id"], body, designation or ""))
     if others:
         return M.AMBIGUOUS, f"this numbering body has {others + 1} articles with that number in DRE's data, and which of them is cited was not determined"
@@ -1497,6 +1581,8 @@ def _instrument_by_number(corpus: Corpus, info: dict) -> dict:
 def _relative_article(ctx: ArticleContext, token: Token, citation: Citation) -> str:
     article = ctx.article
     if token.which == "presente":
+        if token.items and token.items[0].value != article["designation"]:
+            raise _Stop(M.AMBIGUOUS, "the printed article conflicts with the citing article", ref_type="relative", article=token.items[0].value)
         return article["id"]
     if token.which == "anafora":
         raise _Stop(M.AMBIGUOUS, "refers back to an article named elsewhere ('mesmo/referido artigo')", ref_type="relative")

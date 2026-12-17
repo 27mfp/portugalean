@@ -1,0 +1,17 @@
+{
+ "finding": "F-1d3ea3b427",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento n.º 47/2025 (Município da Moita), artigo 64.º, alínea o), prints 'sem prejuízo do disposto no n.º 10 do artigo 28.º do presente Regulamento'. In the act as published, artigo 28.º ('Vencimento e Local de Pagamento') has only n.os 1 to 7; the rule on tenants who do not present updated income declarations is artigo 27.º, n.º 10, whose n.º 11 refers back to 'alínea o) do n.º 1 do artigo 64.º'. The only rectification, Declaração de Retificação n.º 162/2025/2, republishes anexo IV (Matriz de Classificação) and does not touch artigos 28.º or 64.º, and DRE's consolidated text prints the same words. The cited n.º 10 of artigo 28.º does not exist; a misnumbering in the official text.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/47-2025-902793537",
+  "https://files.diariodarepublica.pt/2s/2025/01/006000000/0102001071.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/162-2025-907095711"
+ ]
+}

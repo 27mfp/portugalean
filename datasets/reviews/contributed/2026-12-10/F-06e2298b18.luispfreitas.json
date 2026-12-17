@@ -1,0 +1,16 @@
+{
+ "finding": "F-06e2298b18",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 7/2019, Anexo, artigo 101.º, n.º 2, alíneas a), b) and c), prints 'alíneas b), s) e u) do artigo 114.º'; the PDF of the published act confirms the same text. In the same Anexo, artigo 114.º, n.º 1, the alíneas run only from a) to t), ending with 'O fornecimento à ASF de informações falsas...'; there is no alínea u). Its n.º 2 mentions 'u)' only as an alínea of artigo 113.º (o artigo anterior), not of artigo 114.º. No later act changed artigo 101.º or artigo 114.º (the consolidated text of 2026-12-10 keeps the 2019 wording for both) and no transitional clause keeps the reference alive. The citation of a nonexistent alínea of artigo 114.º is a defect of the law.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873",
+  "https://files.diariodarepublica.pt/1s/2019/01/01100/0020400243.pdf"
+ ]
+}

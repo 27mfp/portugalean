@@ -1,0 +1,17 @@
+{
+ "finding": "F-c12bd7b8ed",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "The citation is printed in Decreto-Lei n.º 137/2019, artigo 15.º, alínea a), as published. Lei n.º 1/2005 was repealed by Lei n.º 95/2021, artigo 28.º, but Lei n.º 95/2021, artigo 27.º (Referências legais) provides that references to Lei n.º 1/2005 'devem considerar-se feitas à presente lei, com as necessárias adaptações', and its artigo 3.º, n.º 1 sets out the fins of the systems. The citation is redirected to the corresponding provisions of the repealing law, not a defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594",
+  "https://diariodarepublica.pt/dr/detalhe/lei/1-2005-457049",
+  "https://diariodarepublica.pt/dr/detalhe/lei/95-2021-176714548"
+ ]
+}

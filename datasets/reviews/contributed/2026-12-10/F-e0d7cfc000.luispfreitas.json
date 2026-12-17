@@ -1,0 +1,16 @@
+{
+ "finding": "F-e0d7cfc000",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 108/2008 (Anexo II, Estatuto dos Benefícios Fiscais), artigo 27.º, n.º 2, alínea c) prints the citation to 'artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92'. Decreto-Lei n.º 157/2014, artigo 24.º, alínea a), does repeal artigo 13.º of the RGICSF, but its artigo 22.º ('Remissões') provides that references in other diplomas to specific RGICSF articles are deemed made, with the necessary adaptations, to the corresponding provisions or to the new applicable provisions with the wording given by that diploma. Its artigo 4.º inserted the definition of 'Relação de controlo ou relação de domínio' as artigo 2.º-A, alínea v) of the RGICSF, so the citation still supplies the definition it invokes; not a defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556"
+ ]
+}

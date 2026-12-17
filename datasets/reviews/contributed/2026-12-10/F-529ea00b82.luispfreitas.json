@@ -1,0 +1,17 @@
+{
+ "finding": "F-529ea00b82",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 1059/2014, Regulamento de Gestão do FSSSE, artigo 2.º, n.º 1, alínea b), as published, requires the DGEG to ensure the account 'prevista na alínea e) do n.º 1 do artigo 7.º do Decreto-Lei n.º 55/2014, de 9 de abril'. Decreto-Lei n.º 55/2014 as published had that alínea, but Decreto-Lei n.º 114/2021, artigo 8.º, n.º 1, alínea c), repealed Decreto-Lei n.º 55/2014 as a whole (artigo 10.º: effects from 1 January 2022). Decreto-Lei n.º 114/2021, artigo 7.º, n.º 4, redirects references to the FSSSE to the Fundo Ambiental, but says nothing about references to the revoked decree's provisions and does not expressly repeal Portaria n.º 1059/2014. DRE still shows the Portaria in force, although the fund it regulates was extinguished and succeeded by the Fundo Ambiental: if the Regulamento survived adapted to the Fundo Ambiental, the citation to artigo 7.º, n.º 1, alínea e) of Decreto-Lei n.º 55/2014 has no target; if it lapsed with the FSSSE, the provision is spent. Two readings, so uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1059-2014-65921553",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2014-25343981",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-66ffd9b0a2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 261/2009, artigo 3.º, n.º 4 (unchanged by Portaria n.º 47/2012, artigo 1.º), conditions tacit approval of a turismo de natureza recognition request on payment of the fee 'nos termos do artigo 4.º'. Decreto-Lei n.º 186/2015, artigo 9.º, alínea d), repealed articles 4.º and 11.º of Portaria n.º 261/2009, and its article 8.º, n.º 1, preserves the rest of that portaria only with the express exception of articles 4.º and 11.º; its amendment to DL n.º 39/2008, artigo 20.º, n.º 7 also makes recognition free of any fee. Thus the cited artigo 4.º (taxas) is repealed and no transitional rule keeps it alive; the reference to it in artigo 3.º, n.º 4 remains printed and points at a repealed provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-2009-605312",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/47-2012-542983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162"
+ ]
+}

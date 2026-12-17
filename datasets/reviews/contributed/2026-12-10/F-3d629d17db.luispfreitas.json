@@ -1,0 +1,17 @@
+{
+ "finding": "F-3d629d17db",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 102-A/2021, artigo 9.º, n.º 1, as published on 14 May 2021, makes the termo de aceitação define the employer's duties 'nos termos estabelecidos no n.º 5 do artigo 5.º do Decreto-Lei n.º 23-A/2021, de 24 de março'. That provision existed then (Decreto-Lei n.º 23-A/2021, artigo 5.º, n.º 5). Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea www), repealed Decreto-Lei n.º 23-A/2021 as a whole from 1 October 2022, and its artigo 5.º, n.º 2, preserves the production of effects in the future of facts occurred during its period of force. The portaria is a one-off temporary COVID-19 scheme (requests under article 5.º, n.º 2, of Decreto-Lei n.º 23-A/2021 ended in 2021) and its artigo 20.º, n.º 2, says requests are governed by it until the final execution of their processes. The citing provision is itself spent and the reference was valid and did its work while the target was in force; the target's later repeal is not a defect of the portaria.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+ ]
+}

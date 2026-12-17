@@ -1,0 +1,18 @@
+{
+ "finding": "F-a0399e0294",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 20-B/2023, artigo 15.º, n.º 2, alínea a), as published, cites 'alínea c) do n.º 1 do artigo anterior'; the preceding artigo 14.º, n.º 1, alínea c), existed and was the income-limit rule at publication. Decreto-Lei n.º 91/2023, artigo 13.º, later inserted artigo 14.º-A ('Dever de diligência reforçado', with alíneas and no números) between articles 14.º and 15.º without amending artigo 15.º. The program's relative resolver now reads 'artigo anterior' as 14.º-A, but the cited n.º 1 alínea c) is still in artigo 14.º, the referent meant by the unchanged wording. In any event, Decreto-Lei n.º 91/2023, artigo 12.º, gave artigo 25.º, n.º 3, the wording 'O disposto nos artigos 13.º a 21.º-A vigora até 31 de dezembro de 2024' (originally 31 December 2023 for artigos 13.º a 21.º); the later amendments read (Decreto-Lei n.º 103-B/2023, which says it changes nothing in the credit support, and Decreto-Lei n.º 43/2024, artigos 3.º and 11.º only) leave it so. The bonificação regime was spent before the 2026-12-10 snapshot.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2023-222645051",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-b-2023-224081985",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2024-870515825"
+ ]
+}

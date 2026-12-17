@@ -1,0 +1,16 @@
+{
+ "finding": "F-72dcb9f190",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "DRE consolidation error and the citing provision is itself repealed. Decreto-Lei n.º 68-A/2015, artigo 18.º, n.º 3 as printed in 2015 cites 'o número anterior' (n.º 2), which was then in force. Decreto-Lei n.º 64/2020, artigo 6.º, repeals 'os n.os 2 e 3 do artigo 18.º' of Decreto-Lei n.º 68-A/2015, and its artigo 2.º reprints artigo 18.º with both '2 - (Revogado.)' and '3 - (Revogado.)'; under artigo 7.º it entered into force the day after publication. DRE's consolidated text still shows the old wording of n.º 3, but the act as published decides: the citing n.º 3 was revoked together with the target n.º 2. Moreover, Decreto-Lei n.º 64/2020 added artigo 18.º-A, whose n.º 3 refers to its own n.º 2, a provision in force.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-152bdaa467",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 3.º da Portaria n.º 15/2020, que fixa a taxa do registo de comercialização de eletricidade «prevista no n.º 11 do artigo 47.º do Decreto-Lei n.º 172/2006». O n.º 11 do artigo 47.º (na republicação de 2019, aberta) manda fixar por portaria a taxa pela apreciação e efetivação do registo, e o artigo 47.º não foi revogado em 2019. O Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 172/2006 por inteiro (artigo 305.º, alínea d)), não tem cláusula que equipare as remissões ao decreto revogado, e o artigo 306.º mantém em vigor a regulamentação vigente «em tudo o que não contrarie» o novo decreto-lei, «até à respetiva atualização». Não encontrei portaria posterior que substitua esta, nem nova portaria de taxas do regime de 2022 (pesquisa dirigida); o artigo 275.º do novo decreto-lei prevê taxas por portaria, incluindo pelo registo de comercializadores. A portaria manda aplicar o n.º 11 do artigo 47.º, que desapareceu, mas o seu objeto tem correspondência no artigo 275.º; ou a remissão ficou sem destino, ou a portaria continua em vigor pelo artigo 306.º e a remissão identifica a base da taxa. A declaração de retificação de 2020 (aberta) só corrige o artigo 4.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2020-129090034",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

@@ -343,6 +343,8 @@ class Citations(unittest.TestCase):
         self.assertEqual(cite("nos termos do segundo parágrafo do n.º 2 do seu artigo 58.º"), [{"artigo": ["58"], "numero": ["2"]}])
 
     def test_entries_of_a_register_are_not_citations(self):
+        # Decreto-Lei n.º 20/2012, artigo 12.º
+        self.assertEqual(cite("inscrito na matriz predial urbana da freguesia de Alcântara sob o artigo n.º 452 e descrito na 6.ª Conservatória do Registo Predial de Lisboa sob os n.os 6999, 7000 e 7001"), [])
         # Decreto-Lei n.º 62/93, artigo 1.º; Decreto-Lei n.º 151/94, artigo 1.º
         self.assertEqual(cite("inscrito na matriz predial urbana sob o artigo 6475 da freguesia da Sé, confrontando a norte com asilo de Santa Isabel"), [])
         self.assertEqual(cite("inscrito no livro modelo n.º 26 da 1.ª Repartição de Finanças de Castelo Branco sob o n.º 85, confrontando a sul com a estrada nacional n.º 119"), [])

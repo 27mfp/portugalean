@@ -43,6 +43,9 @@ _AMENDING = re.compile(
     re.IGNORECASE,
 )
 _TABLE = re.compile(r"\b(?:tabelas?|anexos?|quadros?|listas?|mapas?|colunas?)\b", re.IGNORECASE)
+# "n.º 1 da base xiii da concessão" (DL 394-A/98, annex III, art. 10.º)
+# and "n.º 4 das bases XI" (DL 94/2015, art. 25.º) use the bases' own numbering.
+_OF_BASE = re.compile(r"\s+(?:da\s+base|das\s+bases)\s+[ivxlcdm]+\b", re.IGNORECASE)
 # "nos termos fixados no despacho a que se refere o n.º 2 da presente portaria" (Portaria
 # n.º 4/2019, art. 5.º-A); "na alínea d) do n.º 2.º desta portaria": older portarias number their
 # provisions 1.º, 2.º with no "artigo", and the wording survives in acts that have articles.
@@ -893,6 +896,8 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
         target.method, target.confidence = "shared_head", "medium"
 
     approved_name = False
+    if inst_token is None and citation.artigo is None and citation.numero and _OF_BASE.match(ctx.text, citation.end):
+        raise _Stop(M.AMBIGUOUS, "the número belongs to a numbered base, whose provisions are not indexed")
     if inst_token is None and citation.artigo is None and citation.tail and not rel:
         # "regra n.º 10 do Regulamento Internacional para Evitar Abalroamentos no Mar"
         # (Decreto-Lei n.º 198/2006, art. 4.º): a número of something else.

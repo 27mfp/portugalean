@@ -86,6 +86,11 @@ class Pipeline(unittest.TestCase):
             ctx = ArticleContext(corpus, article)
             return [r for i in range(len(ctx.citations)) for r, _ in resolve_citation(ctx, i)]
 
+        for text in ("sem prejuízo do disposto na parte final do n.º 1 da base xiii da concessão.",
+                     "Sem prejuízo do disposto no n.º 4 das bases XI aprovadas pelos Decretos-Leis"):
+            ref, = targets(text)
+            self.assertEqual((ref.status, ref.target_id), (M.AMBIGUOUS, None), text)
+
         # DL 157/2019, art. 10.º n.º 1. Register the cited resolution in the fixture.
         act = "pt/resolconsmin/13-a/2013"
         corpus.by_number[("resolconsmin", "13-a")].append({

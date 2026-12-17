@@ -135,7 +135,11 @@ class Board(unittest.TestCase):
         candidates[1].k = 1;
         const window = {CANDIDATES: {instruments, candidates}};
         const input = (id, value) => { get(id).value = value; get(id).oninput(); };
-        const choose = value => get('acts').onchange({target: {value, matches: () => false}});
+        const optionIds = () => [...get('options').innerHTML.matchAll(/value="([0-9]+)"/g)].map(m => m[1]);
+        const choose = value => {
+          assert.ok(!value || optionIds().includes(value), 'unavailable act ' + value);
+          get('acts').onchange({target: {value, matches: () => false}});
+        };
         const cards = () => [...get('list').innerHTML.matchAll(/<code>([^<]+)<\/code>/g)].map(m => m[1]);
         """
         script += setup + f"const location = {{hash: {json.dumps(fragment)}}};\n" + make_site.BOARD_JS + checks
@@ -209,18 +213,65 @@ class Board(unittest.TestCase):
         assert.deepEqual(cards(), ['F-local']);
         """)
 
+    def test_act_search_keeps_partial_words_and_the_preposition_no(self):
+        self.run_board("""
+        for (const term of ['Protec', 'Protecç', 'Protecçã', 'Protecção', 'Lei n.', 'Lei n.º', 'Lei n.º 6']) {
+          input('act-search', term);
+          assert.ok(optionIds().includes('1'), term);
+        }
+        input('act-search', 'Lei no 2009');
+        assert.deepEqual(optionIds(), []);
+        input('act-search', 'Lei n.o 7/2009');
+        assert.deepEqual(optionIds(), ['0']);
+        """)
+
+    def test_base_number_precedes_substrings_but_not_the_full_number(self):
+        self.run_board("""
+        input('act-search', '6/2015');
+        assert.deepEqual(optionIds(), ['2', '0', '1']);
+        input('act-search', '6/2015/A');
+        assert.deepEqual(optionIds(), ['0']);
+        """, setup="""
+        instruments[0][0] = 'Decreto Legislativo Regional n.º 6/2015/A';
+        instruments[1][0] = 'Lei n.º 26/2015';
+        instruments.push(['Lei n.º 6/2015', '', '', 0]);
+        candidates.push(candidate('F-exact', 0, 2));
+        """)
+
+    def test_only_act_search_resets_the_open_list_and_close_discards_options(self):
+        self.run_board("""
+        get('options').scrollTop = 100;
+        input('state', '');
+        assert.equal(get('options').scrollTop, 100);
+        input('act-search', '7/2009');
+        assert.equal(get('options').scrollTop, 0);
+        choose('0');
+        input('act-search', '67/98');
+        get('cited').open = false;
+        get('cited').ontoggle();
+        assert.equal(get('options').innerHTML, '');
+        assert.equal(get('retained').innerHTML, '');
+        assert.equal(get('no-acts').hidden, true);
+        get('cited').open = true;
+        get('cited').ontoggle();
+        assert.deepEqual(optionIds(), ['1', '0']);
+        assert.deepEqual(cards(), ['F-local', 'F-other']);
+        """)
+
     def test_exact_act_number_precedes_more_frequent_partial_matches(self):
         self.run_board("""
         input('act-search', '7/2009');
-        const html = get('options').innerHTML;
-        assert.ok(html.includes('value="0"') && html.indexOf('value="0"') < html.indexOf('value="1"'));
+        assert.deepEqual(optionIds(), ['0', '1']);
+        input('act-search', '2009 7/2009');
+        assert.deepEqual(optionIds(), ['0', '1']);
         """, setup="instruments[1][0] = 'Decreto-Lei n.º 317/2009';")
 
     def test_clear_act_keeps_the_other_filters(self):
         self.run_board("""
-        input('scope', 'other');
         input('act-search', '7/2009');
         choose('0');
+        input('scope', 'other');
+        assert.deepEqual(cards(), []);
         assert.equal(get('clear-act').hidden, false);
         get('clear-act').onclick();
         assert.equal(get('clear-act').hidden, true);
@@ -235,8 +286,7 @@ class Board(unittest.TestCase):
         candidates.splice(3);
         candidates.reverse();
         input('state', 'open');
-        const html = get('options').innerHTML;
-        assert.ok(html.includes('7/2009') && html.indexOf('7/2009') < html.indexOf('67/98'));
+        assert.deepEqual(optionIds(), ['0', '1']);
         """)
 
     def test_escape_preserves_selection(self):

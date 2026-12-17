@@ -300,7 +300,7 @@ def board(full: dict, data: dict) -> str:
     <div id="act-filter">
       <details id="cited">
         <summary><span><span id="act-title">{both('Diploma citado', 'Cited act')}</span><span id="chosen" lang="pt-PT"></span></span></summary>
-        <label class="act-caption" for="act-search">{both('Pesquisar por nome ou número do diploma', 'Search by act name or number')}</label>
+        <label class="visually-hidden" for="act-search">{both('Pesquisar por nome ou número do diploma', 'Search by act name or number')}</label>
         <input id="act-search" type="search" name="act-search" autocomplete="off" placeholder="Código Civil, 67/98…">
         <div id="acts" role="radiogroup" aria-labelledby="act-title">
           <label><input id="all-acts" type="radio" name="act" value="" checked> {both('Todos os diplomas', 'All acts')}</label>
@@ -309,7 +309,7 @@ def board(full: dict, data: dict) -> str:
           <p id="no-acts" role="status" hidden>{both('Não há diplomas que correspondam aos filtros.', 'No acts match these filters.')}</p>
         </div>
       </details>
-      <button id="clear-act" type="button" hidden><span aria-hidden="true">×</span><span class="act-caption">{both('Limpar diploma citado', 'Clear cited act')}</span></button>
+      <button id="clear-act" type="button" hidden><span aria-hidden="true">×</span><span class="visually-hidden">{both('Limpar diploma citado', 'Clear cited act')}</span></button>
     </div>
     <label><input id="dead" type="checkbox"> {both('Esconder remissões para diplomas sem nenhum artigo em vigor', 'Hide references into acts with no article in force')}</label>
   </div>
@@ -353,14 +353,12 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 .controls input[type=search],.controls select{font:inherit;font-size:.95rem;padding:.45rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);max-width:100%}
 .controls input[type=search]{flex:1 1 16rem}.controls label{font-size:.9rem;color:var(--soft)}.count{color:var(--soft);font-size:.9rem}
 #act-filter{position:relative;width:100%;min-width:0}
-.act-caption{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #clear-act{position:absolute;top:1px;right:2rem;width:2.75rem;height:2.75rem;padding:0;cursor:pointer;
   background:transparent;border:0;color:var(--green);font-size:1.35rem}
 #clear-act:focus-visible,#act-search:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
 #cited{--focus-gap:2px;--control-radius:6px;--control-border:1px;overflow:clip;color-scheme:light dark;
   border:var(--control-border) solid var(--line);border-radius:var(--control-radius);background:var(--panel)}
-#acts label{display:flex;align-items:center;gap:.65rem;min-height:2.75rem;cursor:pointer;color:var(--ink)}
-#acts input{flex:none;margin:0;width:1rem;height:1rem;accent-color:var(--green)}
 #act-search::placeholder,#no-acts{color:var(--soft)}
 #cited summary{cursor:pointer;min-height:2.75rem;padding:.5rem .75rem;scroll-margin-top:8rem;display:flex;align-items:center;gap:.65rem;list-style:none}
 #cited summary::-webkit-details-marker{display:none}
@@ -375,8 +373,9 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 #cited #act-search{font-size:1rem;min-height:2.75rem;width:calc(100% - 1.5rem);margin:.75rem}
 #options{position:relative}
 #options:has(> label:nth-child(2)){max-height:min(20rem,45vh);overflow:auto;overscroll-behavior-y:contain}
-#acts input{scroll-margin-block:1rem}
-#acts label{padding:.55rem .75rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#acts input{flex:none;margin:0;width:1rem;height:1rem;accent-color:var(--green);scroll-margin-block:1rem}
+#acts label{display:flex;align-items:center;gap:.65rem;min-height:2.75rem;cursor:pointer;color:var(--ink);
+  padding:.55rem .75rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
 #options label{align-items:flex-start}#options input{margin-top:.2rem}
 #acts small{display:block;color:var(--soft);font-size:.85rem}
 #acts b{flex:none;margin-left:auto;font-variant-numeric:tabular-nums;color:var(--green)}
@@ -473,47 +472,58 @@ function card(c) {
 </article>`;
 }
 const get = id => document.getElementById(id);
-// Search both spellings ("protecção"/"proteção") without changing the official title.
+// Keep the preposition "no" distinct from the abbreviations "n.º", "nº" and "n.o".
 function fold(text) {
-  return text.toLowerCase().replace(/\\bn\\.?[º°o]\\.?(?=\\s*\\d)/gu, ' ')
-    .normalize('NFD').replace(/\\p{M}/gu, '').replace(/cc(?=ao|oes)/g, 'c');
+  return text.toLowerCase().replace(/\\bn(?:\\.?[º°]\\.?|\\.o?\\.?(?=\\s|\\d|$))/gu, ' ')
+    .normalize('NFD').replace(/\\p{M}/gu, '');
 }
-const actNames = ACTS.map(([act, name]) => fold(act + ' ' + name));
+const modern = text => text.replace(/cc(?=ao|oes)/g, 'c');
+// Index both spellings so typing "protecç" still finds "protecção" before the word is complete.
+const actNames = ACTS.map(([act, name]) => {
+  const title = fold(act + ' ' + name);
+  const variant = modern(title);
+  return title === variant ? title : title + ' ' + variant;
+});
 const actNumbers = ACTS.map(([act]) => fold(act).trim().split(/\\s+/).pop());
 const byAct = new Intl.Collator('pt', {numeric: true});
-let selected = null, rows = [];
+let selectedAct = null, baseMatches = [];
 function actOption(id, n, retained = false) {
   const [act, name] = ACTS[id];
   const detail = retained ? both('Seleção atual', 'Current selection') : esc(name);
-  return `<label><input type="radio" name="act" value="${id}"${selected === id ? ' checked' : ''}>
+  return `<label><input type="radio" name="act" value="${id}"${selectedAct === id ? ' checked' : ''}>
     <span><span lang="pt-PT">${esc(act)}</span><small>${detail}</small></span><b>${n}</b></label>`;
 }
-function showActs() {
+function showActs(resetScroll = false) {
   // Count before applying the selection so a reviewer can switch acts, even at zero matches.
   const counts = new Map();
-  for (const c of rows) {
+  for (const c of baseMatches) {
     const id = citedAct(c);
     counts.set(id, (counts.get(id) || 0) + 1);
   }
-  const words = fold(get('act-search').value).split(/\\s+/).filter(Boolean);
-  // "7/2009" should precede "317/2009" even when the latter has more candidates.
-  const exact = words.find(word => /^\\d/.test(word));
+  const words = modern(fold(get('act-search').value)).split(/\\s+/).filter(Boolean);
+  // For "6/2015", prefer the full number, then "6/2015/A", then substrings like "26/2015".
+  function rank(id) {
+    const number = actNumbers[id];
+    if (words.includes(number)) return 2;
+    return words.some(word => word.includes('/') && number.startsWith(word + '/')) ? 1 : 0;
+  }
   const options = [...counts].filter(([id]) => words.every(word => actNames[id].includes(word)))
-    .sort(([a, x], [b, y]) => (actNumbers[b] === exact) - (actNumbers[a] === exact)
-      || y - x || byAct.compare(ACTS[a][0], ACTS[b][0]));
+    .sort(([a, x], [b, y]) => rank(b) - rank(a) || y - x || byAct.compare(ACTS[a][0], ACTS[b][0]));
   // A new search narrows the choices, but does not change the active filter.
-  const retain = selected !== null && !options.some(([id]) => id === selected);
-  get('retained').innerHTML = retain ? actOption(selected, counts.get(selected) || 0, true) : '';
+  const retain = selectedAct !== null && !options.some(([id]) => id === selectedAct);
+  get('retained').innerHTML = retain ? actOption(selectedAct, counts.get(selectedAct) || 0, true) : '';
   get('options').innerHTML = options.map(([id, n]) => actOption(id, n)).join('');
   // Reveal the selection in the list without scrolling the surrounding page.
-  const current = !words.length && get('options').querySelector(':checked');
-  get('options').scrollTop = current ? current.closest('label').offsetTop : 0;
+  if (resetScroll) {
+    const current = !words.length && get('options').querySelector(':checked');
+    get('options').scrollTop = current ? current.closest('label').offsetTop : 0;
+  }
   get('no-acts').hidden = options.length > 0;
 }
 function updateFilters() {
   const words = get('search').value.toLowerCase().split(/\\s+/).filter(Boolean);
   const kind = get('kind').value, scope = get('scope').value, wanted = get('state').value, hideDead = get('dead').checked;
-  rows = ALL.filter(c =>
+  baseMatches = ALL.filter(c =>
     (kind === '' || String(c.k) === kind) &&
     (scope === '' || (scope === 'other') === (c.t >= 0)) &&
     (wanted === '' || state(c) === wanted) &&
@@ -529,20 +539,22 @@ get('cited').onkeydown = event => {
   }
 };
 get('cited').ontoggle = () => {
-  if (get('cited').open) showActs();
-  else get('act-search').value = '';
+  if (get('cited').open) return showActs(true);
+  get('act-search').value = '';
+  get('options').innerHTML = get('retained').innerHTML = '';
+  get('no-acts').hidden = true;
 };
-get('act-search').oninput = showActs;
+get('act-search').oninput = () => showActs(true);
 get('clear-act').onclick = () => {
-  selected = null;
+  selectedAct = null;
   get('act-search').value = '';
   get('all-acts').checked = true;
-  if (get('cited').open) showActs();
+  if (get('cited').open) showActs(true);
   render(true);
   get('cited').querySelector('summary').focus();
 };
 get('acts').onchange = event => {
-  selected = event.target.value === '' ? null : Number(event.target.value);
+  selectedAct = event.target.value === '' ? null : Number(event.target.value);
   // Leave the newly focused radio in place for arrow-key navigation.
   get('retained').innerHTML = '';
   render(true);
@@ -556,9 +568,9 @@ get('acts').onchange = event => {
 let shown = 0, matches = [];
 function render(reset) {
   if (reset) {
-    matches = selected === null ? rows : rows.filter(c => citedAct(c) === selected);
-    get('clear-act').hidden = selected === null;
-    get('chosen').textContent = selected === null ? '' : `${ACTS[selected][0]} (${matches.length})`;
+    matches = selectedAct === null ? baseMatches : baseMatches.filter(c => citedAct(c) === selectedAct);
+    get('clear-act').hidden = selectedAct === null;
+    get('chosen').textContent = selectedAct === null ? '' : `${ACTS[selectedAct][0]} (${matches.length})`;
     shown = 0; get('list').innerHTML = '';
   }
   const next = matches.slice(shown, shown + 30);

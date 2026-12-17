@@ -2,13 +2,13 @@
   "finding": "F-3dbb8f7c7a",
   "snapshot": "2026-12-10",
   "verdict": "uncertain",
-  "note": "Decreto-Lei n.º 81/2008 (PROMAR 2007-2013), artigo 14.º, n.º 2, applies 'o disposto no número anterior' to restitution after a contract is modified at the promoter's request. Decreto-Lei n.º 16/2013, artigo 5.º, n.º 1, alínea f), repeals 'o n.º 1 do artigo 14.º do Decreto-Lei n.º 81/2008'. Decreto-Lei n.º 168/2014, artigo 3.º, later reprints artigo 14.º with '1 - [...]' and '2 - [...]' and changes only n.os 4 and 6, so n.º 2 still points at the repealed n.º 1. Decreto-Lei n.º 16/2013 also repeals in its n.º 2 all rules contrary to its own regime, which takes over the matter, and PROMAR has closed. The structural fact holds, but whether the reference still operates is unclear.",
+  "note": "Decreto-Lei n.º 81/2008 (PROMAR 2007-2013), artigo 14.º, n.º 2, applies 'o disposto no número anterior' to restitution after a contract is modified at the promoter's request. Decreto-Lei n.º 16/2013, artigo 5.º, n.º 1, alínea f), repeals, 'na parte em que contrariem o disposto no presente decreto-lei', 'o n.º 1 do artigo 14.º do Decreto-Lei n.º 81/2008'. Decreto-Lei n.º 168/2014, artigo 3.º, later reprints artigo 14.º with '1 - [...]' and '2 - [...]' and changes only n.os 4 and 6, so n.º 2 still points at the repealed n.º 1. Decreto-Lei n.º 16/2013 also repeals in its n.º 2 all rules contrary to its own regime, which takes over the matter, and PROMAR has closed. Since that repeal is limited, n.º 1 may survive in part; the structural fact holds, but whether the reference still operates is unclear.",
   "reviewer": {
     "github": "miguelroddev",
     "kind": "ai_agent",
     "model": "Claude Opus 5.5 (claude-opus-5-5)"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2013-257010",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442"

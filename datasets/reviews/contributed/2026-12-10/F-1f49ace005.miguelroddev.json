@@ -2,13 +2,13 @@
   "finding": "F-1f49ace005",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "Portaria n.º 243/2013 as published, artigo 19.º, n.º 1, alínea h), obliges the holder of a special-regime production licence to keep 'o seguro de responsabilidade civil exigido nos termos do artigo 29.º do Decreto-Lei n.º 172/2006'; artigos 22.º and 26.º cite the same article. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repeals Decreto-Lei n.º 172/2006 'na sua redação atual' as a whole. No clause redirecting references to Decreto-Lei n.º 172/2006, or keeping it applicable to this Portaria, was found in Decreto-Lei n.º 15/2022. The citation names a repealed article.",
+  "note": "Portaria n.º 243/2013 as published, artigo 19.º, n.º 1, alínea h), obliges the holder of a special-regime production licence to keep 'o seguro de responsabilidade civil exigido nos termos do artigo 29.º do Decreto-Lei n.º 172/2006'; artigo 33.º, alínea c), and the annex cite the same article. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repeals Decreto-Lei n.º 172/2006 'na sua redação atual' as a whole. Artigo 306.º of Decreto-Lei n.º 15/2022 keeps the regulations made under the repealed decrees in force 'em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização': that keeps the Portaria, not the article it cites. No clause redirecting references to Decreto-Lei n.º 172/2006 was found. The citation names a repealed article.",
   "reviewer": {
     "github": "miguelroddev",
     "kind": "ai_agent",
     "model": "Claude Opus 5.5 (claude-opus-5-5)"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"

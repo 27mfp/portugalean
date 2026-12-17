@@ -1,0 +1,18 @@
+{
+ "finding": "F-62743401a9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, alínea f), do Decreto-Lei n.º 75/2015 fala nas medidas previstas nas «subalíneas ii) e iii) do número anterior», mas é uma alínea do artigo, e as subalíneas ii) e iii) são as da alínea e). O destino é claro, o lapso é de unidade. O Decreto-Lei n.º 39/2018 e o Decreto-Lei n.º 119/2019 alteram os artigos 2.º e 3.º, e a Declaração de Retificação n.º 30/2015 só corrige o anexo. A consolidação da DRE do diploma só lista a Declaração de Retificação n.º 30/2015.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2015-67185043",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2015-67522986",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2019-124097549"
+ ]
+}

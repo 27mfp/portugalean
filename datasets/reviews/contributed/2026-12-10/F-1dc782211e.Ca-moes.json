@@ -1,0 +1,17 @@
+{
+ "finding": "F-1dc782211e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 23.º, n.º 2, do Estatuto da Aposentação (Decreto-Lei n.º 498/72, lido como publicado) manda aplicar «a alínea a) do n.º 1 e o n.º 2 do artigo 101.º». O Decreto-Lei n.º 503/99, artigo 54.º, deu ao artigo 101.º um n.º 1 de uma só frase, sem alíneas, e manteve o n.º 2 («2 - ...»). O Decreto-Lei n.º 84/2019, artigo 162.º, voltou a escrever o artigo 23.º, n.º 2, com a mesma remissão em 2019, sem tocar no artigo 101.º. O caso visado reconhece-se (é todo o n.º 1), mas a alínea a) já não existe; segue-se o precedente F-84a219ac7a (artigo 101.º, n.º 2). A consolidação da DRE do Estatuto não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188"
+ ]
+}

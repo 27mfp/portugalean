@@ -1,0 +1,18 @@
+{
+  "finding": "F-9dace452af",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 24.º, n.º 3 do regime das apostas hípicas mútuas (anexo ao Decreto-Lei n.º 68/2015), que cita o «artigo 17.º da Lei n.º 67/98, de 26 de outubro» (dever de sigilo). O artigo 66.º, n.º 1 da Lei n.º 58/2019 revoga a Lei n.º 67/98 sem cláusula de remissão, e o artigo 62.º, n.º 1 só mantém normas de legislação especial. O artigo 67.º, n.º 3 da Lei n.º 59/2019 redireciona as referências à Lei n.º 67/98 só para tratamento de dados por autoridades competentes em matéria penal; o contexto é administrativo (apostas hípicas), pelo que não se aplica. O artigo 24.º não foi alterado depois (versão de 2015-04-29). Retificações: a consolidação do DRE do ato citante e do ato visado não liga nenhuma declaração de retificação que os toque; não consultei a consolidação do ato revogatório nem procurei retificações dele.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2015-67098361",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

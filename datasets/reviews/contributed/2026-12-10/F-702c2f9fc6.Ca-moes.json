@@ -1,0 +1,18 @@
+{
+  "finding": "F-702c2f9fc6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 1, alínea a) da Portaria n.º 165/2015 (apoio «Ações de informação» do PDR 2020), que admite como beneficiárias as «Confederações de cooperativas, constituídas ao abrigo do artigo 86.º da Lei n.º 51/96, de 7 de setembro». O artigo 122.º, n.º 1 da Lei n.º 119/2015 revoga o Código Cooperativo «bem como toda a legislação vigente que contrarie» a nova lei; li o texto todo e não encontrei cláusula de remissão nem norma transitória para o artigo 86.º. A Lei n.º 66/2017 só altera a Lei n.º 119/2015 e revoga o n.º 4 do seu artigo 89.º. Duas leituras plausíveis. (1) A referência ficou sem destino, porque o artigo 86.º já não existe. (2) «Constituídas ao abrigo do artigo 86.º» descreve a base legal em que as confederações existentes foram criadas, o que continua verdadeiro depois de 2015, e a citação só identifica as entidades elegíveis (formação histórica); nesta leitura não há remissão viva a quebrar. Não encontrei no texto aberto nada que decida entre as duas. Quanto ao estado do PDR 2020: a consolidação do DRE não marca a Portaria n.º 165/2015 como revogada, mas nenhum ato aberto diz se o apoio já terminou, e não afirmo que esteja esgotado nem em vigor. Retificações: a consolidação do DRE da Portaria n.º 165/2015 só refere a Declaração de Retificação n.º 15/96 (do Código Cooperativo, não aberta); sobre a Lei n.º 119/2015 não encontrei retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/165-2015-67377972",
+    "https://diariodarepublica.pt/dr/detalhe/lei/51-1996-241472",
+    "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-2017-107981649"
+  ]
+}

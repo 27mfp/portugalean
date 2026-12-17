@@ -1,0 +1,16 @@
+{
+ "finding": "F-e00866ddf7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, alínea g), do Decreto-Lei n.º 357/2007 fala nos períodos «estabelecidos no número anterior», mas o artigo é de corpo único com alíneas; os períodos (novembro, fevereiro e maio) estão na alínea f). A Declaração de Rectificação n.º 117/2007 só republica a tabela I do anexo A. A DRE não lista outras alterações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-2007-628859",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-2007-628024"
+ ]
+}

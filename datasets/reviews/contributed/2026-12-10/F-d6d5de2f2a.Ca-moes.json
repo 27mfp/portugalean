@@ -1,0 +1,18 @@
+{
+  "finding": "F-d6d5de2f2a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 14.º, n.º 2 do Decreto-Lei n.º 373/87 (Parque Natural), que dá ao direito de preferência o conteúdo do «artigo 28.º do Decreto-Lei n.º 794/76, de 5 de Novembro». O Decreto-Lei n.º 99-A/2009 reescreveu o artigo 14.º e manteve o n.º 2 como «...». O artigo 83.º, alínea b) da Lei n.º 31/2014 revoga o Decreto-Lei n.º 794/76; o artigo 29.º da Lei n.º 31/2014 prevê o direito de preferência só em termos gerais («nos termos legalmente previstos»), e o artigo 82.º é transitório apenas para planos pendentes; não há remissão que mantenha o artigo 28.º. Retificações: a consolidação do DRE do ato citante e do ato visado não liga nenhuma declaração de retificação que os toque; não consultei a consolidação do ato revogatório nem procurei retificações dele.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/373-1987-498153",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-a-2009-409884",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-ab04af739f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 34.º, n.º 3, do Estatuto da Aposentação (Decreto-Lei n.º 498/72, lido como publicado) fala em resoluções «revistas nos termos da alínea a) do n.º 1 do artigo 101.º». O Decreto-Lei n.º 503/99, artigo 54.º, deu ao artigo 101.º um n.º 1 de uma só frase, sem alíneas, e o Decreto-Lei n.º 84/2019, artigo 162.º, apenas renumerou o texto («3 - (Anterior n.º 2.)») sem corrigir a remissão nem tocar no artigo 101.º. O caso visado reconhece-se (a revisão do n.º 1), mas a alínea a) já não existe, como em F-84a219ac7a. O Decreto-Lei n.º 214/83 escreveu estas palavras em 1983, quando a alínea a) ainda existia. A consolidação da DRE do Estatuto não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

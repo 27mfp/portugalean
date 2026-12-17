@@ -1,0 +1,17 @@
+{
+  "finding": "F-b91402b371",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 4 do Decreto-Lei n.º 109/2013 (extinção da FAR), que manda aplicar aos trabalhadores o «artigos 35.º da Lei n.º 53/2006» (reinício de funções em outras pessoas coletivas de direito público, em mobilidade especial). O artigo 45.º, alínea a) da Lei n.º 80/2013 revoga a Lei n.º 53/2006 e o artigo 48.º diz que as referências à Lei n.º 53/2006 e à «mobilidade especial» «consideram-se feitas, respetivamente, para a presente lei e à \"requalificação\"», sem indicar artigo. Duas leituras plausíveis: a cláusula geral cobre a referência, ou não há norma equivalente ao artigo 35.º. Decreto-lei anterior à Lei n.º 80/2013 (2013-08-01). Retificações: a consolidação do DRE do ato citante e do ato visado não liga nenhuma declaração de retificação que os toque; não consultei a consolidação do ato revogatório nem procurei retificações dele.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2013-498565",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+  ]
+}

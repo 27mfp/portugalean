@@ -1,0 +1,21 @@
+{
+  "finding": "F-960b402fd4",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 22.º, n.º 1 da Lei n.º 108/2017 (medidas posteriores aos incêndios de 2017), que atribui a verificação das faixas de gestão de combustível às entidades com competência de fiscalização «pelo n.º 1 do artigo 37.º do Decreto-Lei n.º 124/2006, de 28 de junho, alterado e republicado pela Lei n.º 76/2017». Na republicação em anexo à Lei n.º 76/2017, o artigo 37.º, n.º 1 («A fiscalização do estabelecido no presente decreto-lei compete à GNR, à PSP, … e aos vigilantes da natureza») ficou como estava e só o n.º 2 foi alterado; a citação era exata em 2017. O artigo 80.º, alínea c) do Decreto-Lei n.º 82/2021 revoga o Decreto-Lei n.º 124/2006 «sem prejuízo do disposto nos n.os 3 e 4 do artigo anterior»; o artigo 79.º, n.º 4 mantém apenas regras sobre gestão de combustível na rede secundária e contraordenações enquanto vigorarem os PMDFCI, e não encontrei remissão para o artigo equivalente. Duas leituras plausíveis: citação sem objeto, ou medida pontual de 2017 já esgotada, pois o n.º 2, alínea a) fixa como prioridade «as zonas identificadas como de perigosidade alta e muito alta na carta de perigosidade de incêndios florestais para 2017», embora o artigo 22.º não indique prazo nem data de termo, e o n.º 1 funciona também como atribuição de competência. As Declarações de Retificação n.º 39-A/2021 (pontos sobre o artigo 79.º) e n.º 27/2017 não tocam nos artigos 37.º ou 80.º. O artigo 79.º, n.º 4 do Decreto-Lei n.º 82/2021 só mantém essas regras enquanto vigorarem os planos municipais; o n.º 1 dizia 31 de dezembro de 2024 e, segundo a consolidação do DRE, foi alterado depois e fixa hoje 31 de dezembro de 2026 (diplomas alteradores não abertos). A Declaração de Retificação n.º 18/2025/1 (aberta) só corrige o n.º 2 do artigo 79.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/108-2017-114233329",
+    "https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2017-108238704",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2025-911693281"
+  ]
+}

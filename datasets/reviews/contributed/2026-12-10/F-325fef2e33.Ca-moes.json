@@ -1,0 +1,17 @@
+{
+ "finding": "F-325fef2e33",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 15.º, n.º 7, da Lei 35/2014 (faltas por doença, mantido desde a redação original) afasta os «n.os 2 a 6» para as faltas por doença de pessoas com deficiência decorrentes da própria deficiência. O n.º 6 (desconto na antiguidade das faltas por doença acima de 30 dias por ano) foi revogado pelo art. 12.º, al. c), da Lei 25/2017, em vigor desde 2017-06-01; não há remissão nem regra transitória. Mas a remissão é um intervalo cujos n.os 2 a 5 estão em vigor e produzem o efeito pretendido; só o extremo final está desatualizado, e o intervalo continua a aplicar-se aos números vivos. Duas leituras plausíveis (referência a norma revogada vs. intervalo ainda operante); por isso uncertain.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-a-2014-56303285"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-b30fcbab0f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Resolução n.º 17/2007/M tinha no artigo 22.º, alínea a), a remissão para a «alínea g) do artigo 7.º», que não existia. A Resolução n.º 2/2009/M reimprime o artigo 22.º com «alínea d) do artigo 7.º» (a justificação de faltas) e a Resolução n.º 5/2012/M mantém-no. A consolidação da DRE ainda mostra a versão de 2007: é erro da consolidação. A Resolução n.º 16-A/2008/M ainda imprime «alínea g)». A consolidação da DRE da resolução não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/17-2007-640644",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/16-a-2008-585064",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/5-2012-544397"
+ ]
+}

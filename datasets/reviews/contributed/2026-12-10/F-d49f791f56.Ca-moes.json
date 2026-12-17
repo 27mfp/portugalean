@@ -1,0 +1,17 @@
+{
+ "finding": "F-d49f791f56",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 55.º, n.º 1, c), do Decreto Legislativo Regional n.º 18/2020/M (Orçamento da Madeira para 2021) remete para o suplemento de residência «previsto na alínea a) do artigo 19.º do Decreto-Lei n.º 48 405, de 29 de maio de 1968». No Decreto-Lei n.º 48 405 como publicado, o artigo 19.º é um corpo único sobre a instalação dos serviços fiscais, sem alíneas; o «subsídio de residência» é a alínea a) do artigo 18.º. O Decreto-Lei n.º 132/2019, artigo 50.º, a), revogou o artigo 18.º, e o artigo 44.º extinguiu os subsídios de residência (n.º 1, a)) e só manteve a perceção, nos termos em que já era auferida, aos trabalhadores da extinta DGCI (n.º 2). Qualquer que seja a leitura (lapso de número ou norma antiga mantida), a «alínea a) do artigo 19.º» nunca existiu; a consolidação da DRE não mostra qualquer alteração ao artigo 19.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2020-152639812"
+ ]
+}

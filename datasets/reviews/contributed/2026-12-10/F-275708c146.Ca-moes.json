@@ -1,0 +1,18 @@
+{
+ "finding": "F-275708c146",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O Decreto-Lei n.º 18/2022 (artigo 2.º) deu ao artigo 36.º dos Estatutos da Academia das Ciências de Lisboa um n.º 1 com as alíneas a) a h), incluindo as alíneas c), d), e) e f) citadas no artigo 37.º, n.º 1, que ele mesmo reimprime. A consolidação da DRE mostra o artigo 36.º sem n.º 1: é erro da consolidação. O Decreto-Lei n.º 67/2023 não toca nestes artigos. A Declaração de 1978 só corrige o artigo 61.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2022-177847668",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2023-216771969",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao/1978-448536"
+ ]
+}

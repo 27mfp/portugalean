@@ -1,0 +1,17 @@
+{
+  "finding": "F-d34c78e595",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 68.º, n.º 1 do Decreto-Lei n.º 236/98, que prevê contratos de promoção ambiental «conforme o disposto no n.º 2 do artigo 35.º da Lei n.º 11/87» (contratos-programa para reduzir a carga poluente). O artigo 24.º da Lei n.º 19/2014 revoga a Lei n.º 11/87 sem cláusula de remissão nem norma transitória. O artigo 68.º não foi alterado depois (versão de 1998-08-01). Retificações: a consolidação do DRE do ato citante e do ato visado não liga nenhuma declaração de retificação que os toque; não consultei a consolidação do ato revogatório nem procurei retificações dele.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1998-430457",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-1987-666148",
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2014-25344037"
+  ]
+}

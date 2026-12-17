@@ -1,0 +1,18 @@
+{
+ "finding": "F-4abad13a0b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O DRR 1/2021/M, que regulamenta na Madeira o regime TVDE, remete para «os artigos 23.º a 27.º da Lei n.º 45/2018». O art. 27.º (processamento das contraordenações pelo IMT) foi revogado pelo art. 5.º da Lei 59/2026, em vigor desde 2026-09-01, antes do snapshot; a mesma lei manteve e alterou os arts. 23.º a 26.º e criou o art. 25.º-A, que reparte a competência de processamento entre o IMT e a AMT. Não há cláusula de remissão, nem o DRR 1/2021/M foi alterado depois. A remissão é um intervalo cujos arts. 23.º a 26.º vivem; o art. 27.º aprecia-se à parte. Duas leituras plausíveis: a menção ao art. 27.º ficou sem destino; ou o intervalo designa o capítulo do regime sancionatório e lê-se hoje com o art. 25.º-A que substituiu o art. 27.º. A DR 25-A/2018 retifica os arts. 23.º, 25.º e 27.º do texto de 2018 e foi lida; não se encontrou retificação da Lei 59/2026. Aqui o n.º 2 do art. 10.º (enquadramento das infrações com as normas do DLR 14/2020/M).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2021-155084437",
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-2018-115991688",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2026-1161801432",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-a-2018-116029380"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-b696efdb2a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, n.º 3, do Decreto-Lei n.º 80/2008 refere o «regulamento referido na alínea anterior», mas o n.º 2, que nomeia o Regulamento (CE) n.º 1198/2006, não tem alíneas. O destino é o n.º 2. Os Decretos-Leis n.os 128/2009 e 168/2014 alteram os artigos 1.º, 5.º, 9.º e 10.º, não o artigo 18.º. A consolidação da DRE do diploma não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2008-249261",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2009-494218",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442"
+ ]
+}

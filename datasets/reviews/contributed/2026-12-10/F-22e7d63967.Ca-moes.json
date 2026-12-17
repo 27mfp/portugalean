@@ -1,0 +1,16 @@
+{
+ "finding": "F-22e7d63967",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 5.º, n.º 3, da Portaria 164/2022 (instalação do MENAC) refere-se ao despacho previsto «no número anterior» (n.º 2), que o art. 4.º da Portaria 155-B/2023 revogou. Mas o art. 6.º da Portaria 164/2022 dizia que a sua vigência cessa na data da instalação definitiva do MENAC, e a Portaria 155-B/2023 declarou-a (art. 3.º, com efeitos a 2023-06-06, a data da versão assinalada). A revogação do n.º 2 foi feita no mesmo ato que encerrou o regime transitório de instalação; a portaria cessou a vigência, pelo que a remissão do n.º 3 faz parte de um regime esgotado e não é defeito de um texto em vigor. A consolidação da DRE liga só a Portaria 155-B/2023 e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/164-2022-185086767",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/155-b-2023-214119139"
+ ]
+}

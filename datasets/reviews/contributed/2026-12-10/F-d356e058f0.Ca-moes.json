@@ -1,0 +1,28 @@
+{
+ "finding": "F-d356e058f0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 158.º-E, n.º 2, da Portaria n.º 97-A/2015, aditado pela Portaria n.º 66/2019, começa «Para efeitos do disposto na alínea anterior», mas o n.º 1 não tem alíneas: é o n.º 1 (a DGES como beneficiário elegível). A Portaria n.º 66/2019 imprime o mesmo texto. A DRE só lhe atribui esta alteração para o artigo 158.º-E; abri as outras 12 portarias que a alteram (131/2021, 140/2020, 152/2022, 163/2020, 181-C/2015, 235/2018, 265/2016, 265/2022, 279/2020, 305/2021, 41/2018, 88/2022) e nenhuma toca no artigo 158.º-E (a 265/2022 e a 41/2018 só mencionam o 158.º-A). A consolidação da DRE do diploma não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/97-a-2015-66888645",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2021-165797129",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2020-135711318",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/152-2022-184054399",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/163-2020-136990470",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/181-c-2015-67552511",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/235-2018-116154044",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/265-2016-75521169",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/265-2022-202899920",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/279-2020-150509329",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/305-2021-176075691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/88-2022-178714899"
+ ]
+}

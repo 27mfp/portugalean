@@ -1,0 +1,17 @@
+{
+ "finding": "F-a5d062a34c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 193.º do Estatuto da Ordem dos Solicitadores e dos Agentes de Execução (Lei n.º 154/2015) é de parágrafo único e fala nas sanções acessórias «referidas no número anterior». As sanções acessórias estão no artigo 192.º, que tem seis números, por isso o destino é o artigo anterior. A Lei n.º 7/2024 só altera o n.º 4 do artigo 192.º e não toca no 193.º; a Lei n.º 79/2021 não os refere. A consolidação da DRE do diploma não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/154-2015-70280713",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2024-837135327",
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631"
+ ]
+}

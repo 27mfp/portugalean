@@ -1,0 +1,18 @@
+{
+  "finding": "F-cac1fa1838",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 3.º, n.º 3 da Portaria n.º 187/2015 (regime de acesso), que remete os «regimes especiais de acesso» para o «n.º 2 do artigo 6.º do Decreto-Lei n.º 393-A/99». O Decreto-Lei n.º 64-A/2023 revoga o Decreto-Lei n.º 393-A/99 no artigo 31.º, alínea b), e entra em vigor no dia seguinte (artigo 35.º). O artigo 34.º limita-se às provas de ingresso e fórmula de cálculo a partir de 2025/26 e o artigo 33.º é sobre o mandato da CNAES; não há cláusula de remissão nem norma que mantenha o artigo 6.º. Observação: o artigo 6.º, n.º 2 do Decreto-Lei n.º 393-A/99 trata de matrícula em cursos com concurso local e requisitos especiais, e os regimes especiais estão no capítulo II, pelo que a citação pode estar mal dirigida; isso não lhe dá destino atual. O Decreto-Lei n.º 272/2009 (aberto), citado na portaria como diploma que alterou o Decreto-Lei n.º 393-A/99, altera só os artigos 3.º, 18.º e 19.º (artigo 46.º: regime dos praticantes desportivos de alto rendimento, alínea f) do artigo 3.º) e não toca no artigo 6.º, n.º 2; esse número continua a tratar da matrícula em pares com concurso local e requisitos especiais, e não dos regimes especiais, que estão no capítulo II e nos artigos 3.º, 18.º e 19.º, também revogados pelo artigo 31.º, alínea b) do Decreto-Lei n.º 64-A/2023. Logo a citação já estaria mal dirigida em 2015/2018, e em qualquer leitura não tem hoje destino. A consolidação do DRE do Decreto-Lei n.º 393-A/99 não liga retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/187-2015-67579532",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-a-1999-159114",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-98c094664f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 5.º da Portaria n.º 1018/2009, na redação do artigo 2.º da Portaria n.º 172/2020 (em vigor desde 2020-07-17): o procedimento concursal é publicitado «nos termos do artigo 11.º da Portaria n.º 125-A/2019, de 30 de abril, com exceção da alínea b) do seu n.º 1». O artigo 44.º da Portaria n.º 233/2022 revoga a Portaria n.º 125-A/2019; o artigo 43.º, n.º 2 só a mantém para procedimentos de oferta de colocação em recrutamento centralizado abertos antes, o que não cobre a publicitação deste concurso, e não encontrei cláusula de remissão para o novo regime. A Portaria n.º 12-A/2021 (aberta pelo DRE; não usei o PDF), que alterou a Portaria n.º 125-A/2019, só mexe no artigo 11.º no n.º 4, alínea h) (nível habilitacional); o n.º 1, alínea b), a que a exceção do artigo 5.º se refere, fica como estava. Não encontrei retificação ligada à Portaria n.º 1018/2009 na consolidação do DRE.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1018-2009-490007",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/172-2020-138054854",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/12-a-2021-153519418"
+  ]
+}

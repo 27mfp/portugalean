@@ -1,0 +1,18 @@
+{
+ "finding": "F-ffb738e1c2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 62.º-A, n.º 5, alínea a), do Estatuto dos Benefícios Fiscais, aditado pelo artigo 145.º da Lei n.º 64-B/2011, manda aplicar aos donativos em espécie o valor fiscal «sem prejuízo do disposto na parte final da alínea a) do n.º 5 do artigo 29.º do Código do IRC». Na mesma lei, o artigo 113.º alterou o n.º 1 do artigo 29.º do Código do IRC, que ficou com os n.os 1, 2 e 3 (o n.º 1 sem alíneas); na republicação do Decreto-Lei n.º 159/2009 o artigo 29.º também só tinha três números (página 4410 do Diário da República n.º 133, de 13 de julho de 2009). Não há, assim, n.º 5 nem alínea a) no artigo 29.º do Código do IRC no momento da lei que fez a remissão. A cláusula de remissões do artigo 7.º, n.º 3, do Decreto-Lei n.º 159/2009 é anterior a este texto de 2011 e não o atinge. A Lei n.º 2/2014 reescreveu o artigo 29.º com um n.º 5 sem alíneas (componentes e grandes reparações), e o Decreto-Lei n.º 167/2026, que alterou o artigo 62.º-A, mantém o n.º 5 como «[...]». A remissão visa assim uma unidade que não existe. Li a Lei n.º 64-B/2011, o Decreto-Lei n.º 159/2009 (páginas 4409 a 4411 do PDF oficial publicado), a Lei n.º 2/2014 e o Decreto-Lei n.º 167/2026; não pesquisei declarações de retificação da Lei n.º 64-B/2011.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2009-492429",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2026-1159105698"
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "finding": "F-9b6854e7cd",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 21.º, n.º 3, da Portaria n.º 243/2013, que fixa em 20 dias, a contar da receção do relatório de vistoria «nos termos dos n.os 5 a 7 do artigo 21.º do Decreto-Lei n.º 172/2006», o prazo de decisão sobre a licença de exploração. Os n.os 5 a 7 do artigo 21.º (relatório de vistoria, na republicação de 2012, aberta) caem com a revogação total de 2022. O Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 172/2006 por inteiro (artigo 305.º, alínea d)), não tem cláusula que equipare as remissões ao decreto revogado, e o artigo 306.º mantém em vigor a regulamentação vigente «em tudo o que não contrarie» o novo decreto-lei, «até à respetiva atualização». O artigo 33.º, n.º 5, do novo decreto-lei fixa em 10 dias a decisão contada do relatório de vistoria, e o artigo 276.º, n.º 2, mantém os prazos em curso nos procedimentos pendentes. Ou os n.os 5 a 7 já não existem e a remissão ficou sem destino, ou o prazo de 20 dias da portaria, no que não contrarie o novo regime, continua a identificar o relatório de vistoria; o conflito de prazos agrava a dúvida. A Portaria n.º 243/2013 continua em vigor, sem revogação expressa, e a declaração de retificação de 2013 (aberta) só corrige o seu artigo 5.º, n.º 2, e o anexo I.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-a-2013-420814",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

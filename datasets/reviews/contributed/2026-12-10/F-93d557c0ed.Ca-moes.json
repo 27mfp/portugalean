@@ -1,0 +1,21 @@
+{
+  "finding": "F-93d557c0ed",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 2.º, n.º 1, da Portaria n.º 243/2013, que sujeita a licença de produção a instalação cuja energia se destine à remuneração garantida «nos termos do artigo 33.º-G do Decreto-Lei n.º 172/2006». O artigo 33.º-G (regimes remuneratórios, na republicação de 2012, aberta) é revogado pelo artigo 10.º, alínea b), do Decreto-Lei n.º 76/2019 (aberto), que no novo artigo 4.º-A, n.º 10, não prejudica a remuneração garantida «já estabelecida ou a estabelecer em regimes específicos»; O Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 172/2006 por inteiro (artigo 305.º, alínea d)), não tem cláusula que equipare as remissões ao decreto revogado, e o artigo 306.º mantém em vigor a regulamentação vigente «em tudo o que não contrarie» o novo decreto-lei, «até à respetiva atualização». O artigo 17.º, n.º 4, e o artigo 278.º, n.º 1, do novo decreto-lei mantêm os regimes de remuneração garantida já concedidos até ao fim do prazo. Para novos pedidos a remissão está sem destino; para centros com remuneração garantida em curso, a portaria pode continuar a identificar o regime salvaguardado. Duas leituras plausíveis. A Portaria n.º 243/2013 continua em vigor, sem revogação expressa, e a declaração de retificação de 2013 (aberta) só corrige o seu artigo 5.º, n.º 2, e o anexo I.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-a-2013-420814",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

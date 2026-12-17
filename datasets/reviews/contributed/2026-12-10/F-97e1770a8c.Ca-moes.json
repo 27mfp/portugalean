@@ -1,0 +1,21 @@
+{
+  "finding": "F-97e1770a8c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 10.º, n.º 4, da Portaria n.º 243/2013 (na redação da portaria de 2015, aberta), que exige fundamentação da informação técnica desfavorável do operador da rede «nos termos do n.º 2 do artigo 33.º-F do Decreto-Lei n.º 172/2006». O n.º 2 do artigo 33.º-F define a inadequação da capacidade de receção da rede. O Decreto-Lei n.º 172/2006, na republicação de 2012 (aberta), tinha o artigo 33.º-F; o artigo 10.º, alínea b), do Decreto-Lei n.º 76/2019 (aberto) revoga-o expressamente, em vigor no dia seguinte ao da publicação, e o artigo 9.º desse decreto-lei aplica o novo regime aos processos pendentes. O Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 172/2006 por inteiro (artigo 305.º, alínea d)), não tem cláusula que equipare as remissões ao decreto revogado, e o artigo 306.º mantém em vigor a regulamentação vigente «em tudo o que não contrarie» o novo decreto-lei, «até à respetiva atualização». Uma leitura é que a remissão ficou sem destino, porque o artigo foi revogado em 2019 e a regra de capacidade passou a estar no regime dos títulos de reserva (artigo 22.º do novo decreto-lei) sem equiparação; a outra é que o artigo 306.º preserva o procedimento da portaria e a remissão continua a identificar o conceito. Ambas são possíveis. A Portaria n.º 243/2013 continua em vigor, sem revogação expressa, e a declaração de retificação de 2013 (aberta) só corrige o seu artigo 5.º, n.º 2, e o anexo I.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-a-2013-420814",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

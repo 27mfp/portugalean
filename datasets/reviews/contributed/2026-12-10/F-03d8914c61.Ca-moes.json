@@ -2,11 +2,11 @@
  "finding": "F-03d8914c61",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "Decreto-Lei n.º 309/2002, artigo 8.º, n.º 1, alínea a): aplica normas técnicas aos recintos «previstos no n.º 2 do artigo 3.º» (redação republicada pelo Decreto-Lei n.º 268/2009). O Decreto-Lei n.º 48/2011, posterior, revogou esse n.º 2 e não alterou o artigo 8.º; o Decreto-Lei n.º 204/2012 também não. Não há regra que mantenha o número ou redirecione a remissão: a norma transitória do artigo do Balcão do empreendedor tinha prazo de um ano.",
+ "note": "Decreto-Lei n.º 309/2002, artigo 8.º, n.º 1, alínea a): aplica normas técnicas aos recintos «previstos no n.º 2 do artigo 3.º» (redação republicada pelo Decreto-Lei n.º 268/2009). O Decreto-Lei n.º 48/2011, posterior, revogou esse n.º 2 e não alterou o artigo 8.º; o Decreto-Lei n.º 204/2012 também não. Não há regra que mantenha o número ou redirecione a remissão: o prazo de um ano do artigo 42.º, n.º 2, do Decreto-Lei n.º 48/2011 passou a dois anos por força do artigo 2.º do Decreto-Lei n.º 141/2012 e terminou em 2013.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
@@ -14,6 +14,7 @@
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-2009-490708",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2012-179788"
  ]
 }

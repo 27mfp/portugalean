@@ -2,17 +2,18 @@
   "finding": "F-e2177a66ad",
   "snapshot": "2026-12-10",
   "verdict": "uncertain",
-  "note": "Esta leitura incide sobre o artigo 2.º do anexo II (regulamento das despesas elegíveis para prospeção e promoção), que manda aplicar os requisitos do «artigo 3.º do Regulamento do Incentivo à Produção Cinematográfica e Audiovisual». Esse é exatamente o título do anexo I da Portaria n.º 124-A/2024/1, de 28 de março, cujo artigo 3.º é «Entidades beneficiárias»; a Portaria n.º 124-B/2024/1, também de 28 de março, aprova um regulamento com outro título («Regulamento do Incentivo Financeiro à Grande Produção Cinematográfica e Audiovisual»). A Portaria n.º 265-A/2026/1 revoga ambas (artigo 12.º), sem cláusula de equiparação de remissões, e é essa mesma portaria que contém a frase citada no seu anexo II; a Portaria n.º 276-B/2026/1 republica-a com o mesmo texto. Lida à letra, é revogação e nova citação no mesmo ato, o que aponta para remissão quebrada. Na Portaria n.º 265-A/2026/1, de 17 de junho, o anexo I intitula-se «Regulamento do Regime de Incentivos à Produção Audiovisual e Cinematográfica (RIPAC)» (a Portaria n.º 276-B/2026/1, de 26 de junho, republica-o sob o mesmo título), o artigo 2.º, n.º 3, designa-o «Regulamento do Incentivo Financeiro à Produção Cinematográfica e Audiovisual», e RIPAC é sigla do regime, não nome abreviado do regulamento citado. O artigo 3.º do RIPAC tem a mesma epígrafe, o que permite ler a remissão como atualizada. Duas leituras plausíveis: a leitura literal (regulamento revogado no mesmo ato) ou uma leitura interna, em que o título citado designa o regulamento do anexo I da própria portaria e o artigo 3.º é o do RIPAC, sem substituir nenhuma disposição por outra. Não encontrei retificações.",
+  "note": "Esta leitura incide sobre o artigo 2.º do anexo II (regulamento das despesas elegíveis para prospeção e promoção), que manda aplicar os requisitos do «artigo 3.º do Regulamento do Incentivo à Produção Cinematográfica e Audiovisual». A designação coincide com o início do título, que termina com «no âmbito do Fundo de Apoio ao Turismo e ao Cinema», no anexo I da Portaria n.º 124-A/2024/1, de 28 de março, cujo artigo 3.º é «Entidades beneficiárias»; a Portaria n.º 124-B/2024/1, também de 28 de março, aprova um regulamento com outro título («Regulamento do Incentivo Financeiro à Grande Produção Cinematográfica e Audiovisual»). A Portaria n.º 265-A/2026/1 revoga ambas (artigo 12.º), sem cláusula de equiparação de remissões, e é essa mesma portaria que contém a frase citada no seu anexo II; a Portaria n.º 276-B/2026/1 republica-a com o mesmo texto. Lida à letra, é revogação e nova citação no mesmo ato, o que aponta para remissão quebrada. Na Portaria n.º 265-A/2026/1, de 17 de junho, o anexo I intitula-se «Regulamento do Regime de Incentivos à Produção Audiovisual e Cinematográfica (RIPAC)» (a Portaria n.º 276-B/2026/1, de 26 de junho, republica-o sob o mesmo título), o artigo 2.º, n.º 3, designa-o «Regulamento do Incentivo Financeiro à Produção Cinematográfica e Audiovisual», e RIPAC é sigla do regime, não nome abreviado do regulamento citado. O artigo 3.º do RIPAC tem a mesma epígrafe, o que permite ler a remissão como atualizada. Duas leituras plausíveis: a leitura literal (regulamento revogado no mesmo ato) ou uma leitura interna, em que o título citado designa o regulamento do anexo I da própria portaria e o artigo 3.º é o do RIPAC, sem substituir nenhuma disposição por outra. A Declaração de Retificação n.º 28/2026/1 corrige o artigo 3.º, n.º 1, da Portaria n.º 276-B/2026/1, sem tocar na frase citada.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/portaria/265-a-2026-1133905372",
     "https://diariodarepublica.pt/dr/detalhe/portaria/276-b-2026-1139971701",
     "https://diariodarepublica.pt/dr/detalhe/portaria/124-a-2024-858196732",
-    "https://diariodarepublica.pt/dr/detalhe/portaria/124-b-2024-858196733"
+    "https://diariodarepublica.pt/dr/detalhe/portaria/124-b-2024-858196733",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/28-2026-1147477300"
   ]
 }

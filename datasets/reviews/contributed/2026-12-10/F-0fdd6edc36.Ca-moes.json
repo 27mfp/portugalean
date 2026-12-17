@@ -2,11 +2,11 @@
  "finding": "F-0fdd6edc36",
  "snapshot": "2026-12-10",
  "verdict": "uncertain",
- "note": "O art. 11.º, n.º 1, do DL 389/99 (voluntariado) manda determinar as contribuições «nos termos do disposto nos artigos 39.º e 40.º do Decreto-Lei n.º 40/89» (seguro social voluntário). O art. 5.º, n.º 1, al. f), da Lei 110/2009, que aprova o Código dos Regimes Contributivos, revogou os arts. 35.º a 44.º do DL 40/89 desde 2010-01-01 (art. 6.º), sem cláusula de remissão; o DL 389/99 foi revogado pelo DL 48/2017 (art. 26.º) e repristinado pelo DL 33/2018 (art. 181.º) sem tocar neste artigo. O Código regula hoje o enquadramento dos voluntários sociais no seguro social voluntário, pelo que há duas leituras plausíveis: a remissão ficou sem destino, ou deve ler-se para o regime contributivo do seguro social voluntário do Código. O texto não permite escolher. Aqui o art. 39.º (taxa contributiva geral de 16 %).",
+ "note": "O art. 11.º, n.º 1, do DL 389/99 (voluntariado) manda determinar as contribuições «nos termos do disposto nos artigos 39.º e 40.º do Decreto-Lei n.º 40/89» (seguro social voluntário). O art. 5.º, n.º 1, al. f), da Lei 110/2009, que aprova o Código dos Regimes Contributivos, revogou os arts. 35.º a 44.º do DL 40/89 desde 2011-01-01 (art. 6.º, na redação do art. 1.º da Lei 119/2009), sem cláusula de remissão; o DL 389/99 foi revogado pelo DL 48/2017 (art. 26.º) e repristinado pelo DL 33/2018 (art. 181.º) sem tocar neste artigo. O Código regula hoje o enquadramento dos voluntários sociais no seguro social voluntário, pelo que há duas leituras plausíveis: a remissão ficou sem destino, ou deve ler-se para o regime contributivo do seguro social voluntário do Código. O texto não permite escolher. Aqui o art. 39.º (taxa contributiva geral de 16 %).",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
@@ -14,6 +14,7 @@
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-1989-610416",
   "https://diariodarepublica.pt/dr/detalhe/lei/110-2009-490249",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061",
+  "https://diariodarepublica.pt/dr/detalhe/lei/119-2009-482143"
  ]
 }

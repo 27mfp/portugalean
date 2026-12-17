@@ -2,11 +2,11 @@
  "finding": "F-8a9598d317",
  "snapshot": "2026-12-10",
  "verdict": "uncertain",
- "note": "O n.º 2 do artigo 5.º da Portaria 138-D/2021 diz que os descontos de modulação do n.º 1 têm como referência as taxas resultantes dos regimes «previstos nos artigos 2.º e 3.º, respetivamente». A Portaria 418/2023, artigo 4.º, revogou o artigo 3.º (e o artigo 4.º) e algumas subalíneas do n.º 1 do artigo 5.º, com efeitos a 2024-01-01; o artigo 2.º ficou formalmente em vigor, mas o artigo 2.º, n.º 3, e o artigo 3.º, n.º 7, da Portaria 418/2023 dizem que as novas reduções «revogam e substituem» as dos artigos 2.º e 3.º, e o novo regime de modulação (artigo 3.º) regula os mesmos lanços. A Portaria 418/2023 não reimprime o n.º 2 do artigo 5.º. Duas leituras plausíveis: remissão sem objeto quanto ao artigo 3.º, ou remissão que passa a valer para os regimes de redução que os substituíram.",
+ "note": "O n.º 2 do artigo 5.º da Portaria 138-D/2021 diz que os descontos de modulação do n.º 1 têm como referência as taxas resultantes dos regimes «previstos nos artigos 2.º e 3.º, respetivamente». A Portaria 418/2023, artigo 4.º, revogou o artigo 3.º (e o artigo 4.º) e algumas subalíneas do n.º 1 do artigo 5.º, com efeitos a 2024-01-01; o artigo 2.º ficou formalmente em vigor, mas o artigo 2.º, n.º 3, da Portaria 418/2023 substitui as reduções dos artigos 2.º e 3.º da Portaria 138-D/2021. O artigo 3.º, n.º 7, substitui as do n.º 1 do artigo 5.º para as mesmas autoestradas. A Portaria 418/2023 não reimprime o n.º 2 do artigo 5.º. Duas leituras plausíveis: remissão sem objeto quanto ao artigo 3.º, ou remissão que passa a valer para os regimes de redução que os substituíram.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [

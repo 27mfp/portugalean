@@ -1,0 +1,16 @@
+{
+ "finding": "F-a19ba5dd99",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º do Decreto-Lei n.º 349/93 (equipamentos dotados de visor) enumera em alíneas as obrigações do empregador, e a alínea b) manda tomar medidas «com base na avaliação referida no número anterior». O artigo 6.º não tem números, e a avaliação está na alínea a). A remissão aponta assim para uma unidade que não existe, embora o destinatário evidente seja a alínea a). A Lei n.º 113/99 só altera o artigo 12.º deste decreto-lei. Verifiquei o Decreto-Lei n.º 349/93 e a Lei n.º 113/99.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1993-646299",
+  "https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124"
+ ]
+}

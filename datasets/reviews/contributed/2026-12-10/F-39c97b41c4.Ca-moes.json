@@ -1,0 +1,15 @@
+{
+  "finding": "F-39c97b41c4",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 22.º, n.º 2, do decreto regulamentar de 2011 que regulamenta o Código dos Regimes Contributivos, tal como redigido pelo decreto regulamentar de 2025, que remete para os requisitos e procedimentos do artigo 13.º. O mesmo decreto regulamentar de 2025 revoga o artigo 13.º (artigo 5.º) e entra em vigor em 1 de janeiro de 2026 (artigo 7.º). O novo artigo 13.º-A, sobre a declaração à segurança social, não é mencionado no artigo 22.º, n.º 2, e nenhuma norma equipara as remissões ao artigo 13.º a esse artigo; lê-lo em vez do 13.º seria substituir a disposição citada, não lê-la. O artigo 6.º só regula a transição entre modelos de comunicação em 2026: o seu n.º 4 só rejeita as declarações de remunerações do modelo anterior quando a entidade empregadora adere ao novo modelo, o que dá a entender que o modelo anterior corre até essa adesão, mas nenhuma norma mantém o artigo 13.º em vigor e o artigo 7.º não adia a sua revogação. Considerei esse n.º 4 e não altera o resultado. O mesmo decreto regulamentar redigiu o artigo 22.º, n.º 2, e revogou o artigo 13.º. Não encontrei retificação publicada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2025-967317022"
+  ]
+}

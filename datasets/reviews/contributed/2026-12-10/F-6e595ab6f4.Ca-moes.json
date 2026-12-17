@@ -1,0 +1,19 @@
+{
+  "finding": "F-6e595ab6f4",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 16.º, n.º 2, do decreto-lei de 2000 que cria a base de dados de emissão de passaportes: quem, no exercício de funções, conheça os dados pessoais registados fica obrigado a sigilo profissional «nos termos do artigo 17.º da Lei n.º 67/98». O texto original fala em BADEP; a republicação anexa ao decreto-lei de 2006 (artigo 3.º) substitui apenas as referências a «BADEP» por «SIPEP», sem alterar a remissão, e o artigo 16.º não consta dos artigos alterados (1.º a 8.º e 13.º). A Lei n.º 58/2019, artigo 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o artigo 62.º, n.º 1, só mantém normas de legislação especial, não os artigos da lei revogada. O artigo 67.º, n.º 3, da Lei n.º 59/2019 é limitado ao tratamento por autoridades em matéria penal e o artigo 68.º, n.º 2, respeita aos dados do sistema judicial; nenhum dá destino à remissão no domínio dos passaportes. Não abri outras alterações nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2000-275242",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2006-539237",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

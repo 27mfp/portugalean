@@ -1,0 +1,16 @@
+{
+  "finding": "F-295926dcae",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 177.º, n.º 1, da Lei do Orçamento do Estado para 2023, que autoriza a consignação de receitas ao Fundo Ambiental «sem prejuízo das subalíneas i) e ii) da alínea k) do n.º 1 do artigo 8.º» do decreto-lei que criou o Fundo Azul. É uma autorização de uma lei orçamental de vigência anual, já esgotada, pelo que a remissão não cria defeito numa norma em vigor. Em todo o caso, o Decreto-Lei n.º 123/2021 reescreveu esse artigo 8.º em dezembro de 2021, antes do orçamento: manteve a subalínea i) e deu à subalínea ii) a redação «(Revogada.)». Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2021-176800372"
+  ]
+}

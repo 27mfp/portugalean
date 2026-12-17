@@ -1,0 +1,17 @@
+{
+ "finding": "F-08c330a8f1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 9, do DLR 22/2021/M, na redação do DLR 23/2023/M, atribui um suplemento aos enfermeiros «titulares das categorias subsistentes que se encontravam previstas no n.º 1 do artigo 6.º do Decreto-Lei n.º 122/2010» e que «transitaram automaticamente» para enfermeiro gestor nos termos do DL 71/2019. O DL 71/2019 revogou os artigos 4.º, 6.º e 7.º do DL 122/2010 (norma revogatória, alínea c)), mas o seu artigo 8.º, n.º 1, é precisamente a transição das categorias subsistentes do artigo 6.º, n.º 1. O DLR 23/2023/M foi escrito depois dessa revogação e usa o tempo passado («que se encontravam previstas», «que transitaram»): a remissão identifica uma categoria histórica para delimitar quem recebe o suplemento, não pressupõe que o artigo 6.º esteja em vigor. Não é, por isso, uma remissão com defeito. Li o DLR 23/2023/M (artigo 13.º, n.º 9), o DL 71/2019 (artigo 8.º e norma revogatória) e o artigo 6.º do DL 122/2010; não abri o DLR 22/2021/M nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214870723",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2010-309024"
+ ]
+}

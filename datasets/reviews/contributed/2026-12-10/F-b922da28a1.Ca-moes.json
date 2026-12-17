@@ -1,0 +1,16 @@
+{
+ "finding": "F-b922da28a1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 24.º, n.º 4, do Decreto Legislativo Regional n.º 19/2008/A (parque natural de São Miguel) sujeita a parecer prévio os atos referidos nas «alíneas c), e), g) e h) do n.º 3 do artigo 17.º». O n.º 3 do artigo 17.º só tem as alíneas a) a g); não existe alínea h). O Decreto Legislativo Regional n.º 7/2025/A (primeira alteração, que altera os artigos 15.º, 30.º e 46.º) não toca nos artigos 17.º e 24.º, e mantém a mesma redação. A remissão visa uma alínea inexistente e nada a corrige. Verifiquei os Decretos Legislativos Regionais n.º 19/2008/A e n.º 7/2025/A; não pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676"
+ ]
+}

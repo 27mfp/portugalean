@@ -1,0 +1,18 @@
+{
+ "finding": "F-b2dcb2b4f3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 2, do regime das sociedades anónimas europeias (DL 2/2005) exige à sociedade que transfira a sede uma garantia bancária dos créditos dos trabalhadores, «aplicando-se com as necessárias adaptações o disposto nos n.os 4 a 7 do artigo 296.º da Lei n.º 35/2004». O DL 76-A/2006 voltou a imprimir o artigo 14.º com o n.º 2 como «...», sem o alterar. A Lei 7/2009, que aprova o Código do Trabalho, revogou a Lei 35/2004 na íntegra (artigo 12.º, n.º 1, alínea b)); os adiamentos dos n.os 3 a 6 do artigo 12.º só dizem respeito a outros artigos (por exemplo, 306.º, 310.º a 315.º, 317.º a 326.º), não ao artigo 296.º. A Lei 7/2009 não tem cláusula de remissões e o texto do Código do Trabalho que li não contém uma garantia equivalente à do artigo 296.º, n.os 4 a 7 (encerramento temporário). Li o DL 2/2005 (texto publicado), o DL 76-A/2006, o artigo 296.º da Lei 35/2004 e a Lei 7/2009 (artigos 12.º e 14.º); não abri alterações posteriores ao artigo 14.º do DL 2/2005 nem retificações da Lei 7/2009. A procura de uma garantia equivalente no Código do Trabalho foi feita por pesquisa de texto e não é prova de que não exista.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073"
+ ]
+}

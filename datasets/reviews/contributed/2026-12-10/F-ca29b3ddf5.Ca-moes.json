@@ -1,0 +1,16 @@
+{
+ "finding": "F-ca29b3ddf5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 26.º, n.º 2, do Regime Jurídico da Arbitragem em Matéria Tributária (DL 10/2011) diz que o recurso do sujeito passivo faz cessar o efeito suspensivo da liquidação «a que se refere o artigo 14.º». O artigo 14.º («Efeito suspensivo do pedido de constituição do tribunal arbitral») foi revogado pelo artigo 161.º da Lei 64-B/2011, que entra em vigor em 1 de janeiro de 2012; a mesma lei (artigo 160.º) alterou os artigos 2.º, 4.º e 13.º do regime, mas não o artigo 26.º, que ficou com a remissão. Não há cláusula de remissões nem norma transitória nessa secção. Li o DL 10/2011 (texto publicado) e os artigos 160.º, 161.º e a entrada em vigor da Lei 64-B/2011; não abri retificações da Lei 64-B/2011 nem alterações posteriores ao artigo 26.º do DL 10/2011.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2011-280904",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-5463b5dc45",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 194.º, n.º 1, do Código do Direito de Autor e dos Direitos Conexos (DL 63/85) manda determinar a duração da proteção e a contagem do prazo «nos termos dos artigos 183.º, 186.º e 188.º», mesmo para factos anteriores à entrada em vigor do Código. O DL 334/97 reescreveu o artigo 183.º («Duração dos direitos conexos»), mas revogou os artigos 186.º e 188.º (artigo 4.º) e deu à contagem do prazo uma regra própria no seu artigo 3.º; o DL 334/97 não alterou o artigo 194.º. O DL 47/2023 (19 de junho de 2023) aditou os artigos 188.º-A e 188.º-B ao Código, mas não toca no artigo 194.º, e revogou o artigo 3.º do DL 334/97 (artigo 13.º, alínea b)). A remissão mistura um artigo em vigor (183.º) e dois revogados (186.º e 188.º), cuja matéria de contagem passou para um diploma de alteração e foi depois revogada, e não há cláusula de remissões. Duas leituras plausíveis: remissão defeituosa para dois artigos revogados, ou remissão que se lê como feita ao regime atual de duração e contagem do prazo. Abri a Lei 45/85: o seu artigo 75.º, n.º 2, renumerou os artigos 189.º, 192.º e 194.º como 183.º, 186.º e 188.º, e o artigo 194.º (Retroactividade) passou a dizer «nos termos dos artigos 183.º, 186.º e 188.º». O artigo 5.º do DL 334/97 aplica as novas regras desde 1 de julho de 1995, o que não repõe os artigos 186.º e 188.º. Li o DL 334/97 e o DL 47/2023 (artigos 13.º e 14.º e as novas disposições) e a Lei 45/85 (artigos 75.º e 194.º); o DL 47/2023 não altera o artigo 194.º. A data de 2013-12-06 atribuída ao artigo 188.º pelo pipeline não foi explicada nem verificada, e não abri retificações destes diplomas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1997-406483",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782",
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444"
+ ]
+}

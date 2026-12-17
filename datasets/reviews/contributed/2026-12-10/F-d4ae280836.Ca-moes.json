@@ -1,0 +1,21 @@
+{
+ "finding": "F-d4ae280836",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 195.º, n.º 1, do Código da Execução das Penas e Medidas Privativas da Liberdade (Lei n.º 115/2009) manda iniciar o incidente de incumprimento com a autuação da comunicação «referida no número anterior». O n.º 1 não tem número anterior, e a comunicação de incumprimento está prevista no artigo 194.º, que não tem números. A remissão cita assim uma unidade inexistente, embora o destinatário evidente seja o artigo 194.º. As Leis n.º 40/2010, n.º 33/2010, n.º 21/2013, n.º 94/2017, n.º 27/2019 e n.º 35/2023 não alteram os artigos 194.º e 195.º. Verifiquei o texto da Lei n.º 115/2009 e essas seis leis.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690",
+  "https://diariodarepublica.pt/dr/detalhe/lei/40-2010-344379",
+  "https://diariodarepublica.pt/dr/detalhe/lei/33-2010-344262",
+  "https://diariodarepublica.pt/dr/detalhe/lei/21-2013-258494",
+  "https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373",
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-2019-121665678",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2023-215980339"
+ ]
+}

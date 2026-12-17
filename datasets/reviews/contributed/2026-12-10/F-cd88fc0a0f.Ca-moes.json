@@ -1,0 +1,16 @@
+{
+  "finding": "F-cd88fc0a0f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 204.º, n.º 4, da Lei Orgânica n.º 1/2001 (eleição dos órgãos das autarquias locais) pune quem aceitar ser proposto como candidato em duas ou mais listas «com violação do disposto no n.º 7 do artigo 16.º». O artigo 16.º só tem os n.os 1 a 6, e a proibição de ser candidato em simultâneo em listas de diferentes entidades está no n.º 6. A remissão aponta para número inexistente, com um destinatário evidente (n.º 6), e a Declaração de Retificação n.º 20-A/2001 corrige só o artigo 7.º. Verifiquei o texto publicado da Lei Orgânica n.º 1/2001 e a Declaração de Retificação n.º 20-A/2001; não li as leis orgânicas que a alteraram uma a uma.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-a-2001-428672"
+  ]
+}

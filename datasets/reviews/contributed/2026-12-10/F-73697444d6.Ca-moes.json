@@ -1,0 +1,18 @@
+{
+ "finding": "F-73697444d6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 13.º, n.º 2, do Decreto-Lei n.º 336/89 (sociedades de agricultura de grupo) manda aplicar aos ACEA o regime das SAG, «com as exceções indicadas nas alíneas a) e b) do artigo anterior». Na redação original o artigo anterior era o artigo 12.º (agrupamentos de produção agrícola), que tem as alíneas de exceção a) e b). O Decreto-Lei n.º 339/90 (artigo único) aditou o artigo 12.º-A (empresas familiares agrícolas) entre o 12.º e o 13.º, sem alterar o artigo 13.º nem prever cláusula de remissões; o artigo anterior ao 13.º passou a ser o 12.º-A, que não tem alíneas a) e b). O Decreto-Lei n.º 382/93 e a Lei n.º 2/2020 não alteram o artigo 13.º (a Lei n.º 2/2020 só revoga o artigo 8.º). A remissão aponta para artigo sem alíneas e nada posterior a corrige. Verifiquei os Decretos-Leis n.º 336/89, n.º 339/90 e n.º 382/93 e a Lei n.º 2/2020.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1989-548383",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1990-565862",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1993-676432",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

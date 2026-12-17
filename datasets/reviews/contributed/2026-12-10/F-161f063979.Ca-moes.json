@@ -1,0 +1,16 @@
+{
+  "finding": "F-161f063979",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 195.º, n.º 5, do Estatuto dos Militares da GNR aprovado em 1993, que ordena os alferes de igual antiguidade «de harmonia com o disposto no artigo 28.º». A norma que cita é ela própria revogada: o Decreto-Lei n.º 297/2009 aprovou novo estatuto e revogou o de 1993 (artigo 303.º, em vigor em 1 de janeiro de 2010), ressalvando apenas as normas correspondentes aos n.os 2 e 3 do artigo 74.º, ao n.º 3 do artigo 143.º e aos artigos 196.º, 228.º e 262.º; o artigo 195.º não está entre elas. A leitura incide no texto do estatuto de 1993, superado. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "finding": "F-a35d704dcb",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 32.º, n.º 1, alínea d), dos Estatutos da AMT (anexo ao Decreto-Lei n.º 78/2014) inclui nas receitas 30 % da comparticipação das entidades gestoras dos centros de inspeção, «prevista no n.º 3 do artigo 9.º da Lei n.º 11/2011». Esse n.º 3 (contrapartida financeira do contrato de gestão, na redação do Decreto-Lei n.º 26/2013) estava em vigor quando a alínea foi redigida, mas o artigo 47.º do Decreto-Lei n.º 132/2026 revogou os artigos 2.º a 17.º da Lei n.º 11/2011, incluindo o artigo 9.º, com entrada em vigor 90 dias após a publicação. A contrapartida passou a constar do artigo 17.º, n.º 4, do novo decreto-lei, mas nem este nem o Decreto-Lei n.º 179/2026 (que só altera o artigo 5.º dos Estatutos) refazem a remissão do artigo 32.º. A alínea cita assim uma norma revogada, sem cláusula de remissões. Verifiquei os Decretos-Leis n.º 78/2014, n.º 84-C/2022, n.º 179/2026, n.º 26/2013, n.º 4-A/2023, n.º 139-E/2023 e n.º 132/2026 e a Lei n.º 11/2011. Procurei declarações de retificação ao Decreto-Lei n.º 132/2026 em diariodarepublica.pt e não encontrei nenhuma.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2014-25344768",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-c-2022-204552603",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-2026-1167595460",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2013-258531",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-a-2023-206198366",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618"
+  ]
+}

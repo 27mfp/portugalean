@@ -1,0 +1,16 @@
+{
+ "finding": "F-31329ef28c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 22.º, n.º 1, da Portaria 195-C/2015 (norma transitória) diz que o regime de preços notificados «apenas é aplicável com a entrada em vigor do despacho a que se refere o n.º 7 do artigo 14.º». A Portaria 154/2016 revogou os artigos 14.º e 15.º (artigo 8.º) e passou a regular o regime de preços notificados de forma autónoma (artigos 1.º a 7.º), com a variação fixada no seu artigo 4.º e sem despacho, em vigor 30 dias após a publicação de 27 de maio de 2016. A condição do n.º 1 dizia respeito ao arranque do regime do artigo 14.º, que foi substituído; é uma norma transitória esgotada, e não uma remissão ativa com defeito. Li a Portaria 195-C/2015 (artigos 14.º, 15.º e 22.º) e a Portaria 154/2016 completa; não abri alterações posteriores ao artigo 22.º da Portaria 195-C/2015 nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/195-c-2015-67644326",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/154-2016-74534746"
+ ]
+}

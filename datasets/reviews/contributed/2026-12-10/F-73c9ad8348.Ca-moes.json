@@ -1,0 +1,17 @@
+{
+ "finding": "F-73c9ad8348",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 31.º, n.º 2, alínea o), do DL 306/2007 (qualidade da água para consumo humano), tipifica como contraordenação grave «a inexistência de um registo atualizado, nos termos previstos no n.º 2 do artigo 15.º»; a alínea e a remissão vêm do DL 152/2017, e o DL 9/2021 (artigo 82.º) reimprimiu o artigo 31.º com as alíneas como «[...]». O DL 69/2023 revogou o DL 306/2007 na íntegra (artigo 54.º, alínea a)), com entrada em vigor no dia seguinte ao da publicação de 21 de agosto de 2023, mas o artigo 55.º, n.º 2, dispõe que essa revogação, quanto ao artigo 14.º-A e às alíneas m), n), o) e p) do n.º 2 do artigo 31.º, só produz efeitos a partir de 1 de janeiro de 2028. A alínea o) está, portanto, ainda em vigor no instantâneo, mas o artigo 15.º, que ela cita, não está entre as exceções e foi revogado em 2023. Duas leituras plausíveis: a alínea o) sobrevive como norma transitória que aponta a um artigo já revogado (defeito), ou a manutenção de efeitos da alínea o) pressupõe a manutenção da obrigação de registo a que se refere. Não encontrei no DL 69/2023 cláusula de remissões. Li o DL 152/2017, o DL 9/2021 (artigo 82.º) e o DL 69/2023 (artigos 54.º a 56.º); não abri o DL 306/2007 consolidado nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

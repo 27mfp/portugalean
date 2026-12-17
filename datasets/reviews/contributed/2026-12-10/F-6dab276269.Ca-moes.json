@@ -1,0 +1,17 @@
+{
+ "finding": "F-6dab276269",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º, n.º 3, do Decreto Regulamentar Regional n.º 8/2015/M (orgânica da Secretaria Regional do Ambiente e Recursos Naturais) fala em «alínea b) do número anterior», embora o n.º 2 não tenha alíneas, que estão no n.º 1. A questão perdeu objeto: o Decreto Regulamentar Regional n.º 5/2020/M (artigo 23.º) revogou o diploma, e o artigo 5.º trata só do Gabinete do Secretário Regional e da Direção Regional do Ordenamento do Território e Ambiente, sem relação com a exceção do setor do mar mantida em vigor. O Decreto Regulamentar Regional n.º 14/2017/M, que alterou os artigos 4.º, 7.º e 11.º, não toca no artigo 5.º. Não há remissão em vigor a avaliar. Verifiquei os Decretos Regulamentares Regionais n.º 8/2015/M, n.º 14/2017/M e n.º 5/2020/M.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2017-114344783",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537"
+ ]
+}

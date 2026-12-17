@@ -1,0 +1,19 @@
+{
+ "finding": "F-027199b78b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º, n.º 3, do Decreto Regulamentar 84/2007, aditado pelo Decreto Regulamentar 2/2013, fixa, «para efeitos do n.º 3 do artigo 51.º da Lei n.º 23/2007», que o visto de curta duração para múltiplas entradas tem validade entre seis meses e cinco anos. A Lei 102/2017 (quinta alteração à Lei 23/2007) revogou o n.º 3 do artigo 51.º (artigo 5.º) e republicou a lei com «3 - (Revogado.)»; entra em vigor 90 dias após a publicação de 28 de agosto de 2017. A mesma lei não tem cláusula de remissões e as suas normas transitórias respeitam a titulares de vistos ao abrigo do DL 244/98, não ao artigo 51.º; o n.º 2 do artigo 51.º continua em vigor mas é a referência do n.º 2 do artigo 17.º, não do n.º 3. Abri também o texto de 2007 da Lei 23/2007 (Diário da República, 4 de julho de 2007), cujo artigo 51.º, n.º 3, prevê o visto de múltiplas entradas com validade superior a um ano concedido por despacho conjunto dos Ministros da Administração Interna e dos Negócios Estrangeiros, a norma a que o artigo 17.º, n.º 3, do DReg 84/2007 se refere. Li o Decreto Regulamentar 2/2013 (artigo 17.º), a Lei 102/2017 (artigos 5.º, 6.º e a republicação) e o texto de 2007 do Decreto Regulamentar 84/2007 (artigo 17.º ainda sem números, antes do aditamento de 2013); abri também o DReg 9/2018, cujo artigo 2.º não altera o artigo 17.º mas cuja republicação (artigo 6.º) imprime o n.º 3 como «Para efeitos do n.º 3 do artigo 51.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, o visto de curta duração para múltiplas entradas é emitido com um prazo de validade compreendido entre seis meses e cinco anos», já depois da revogação do n.º 3 do artigo 51.º pela Lei 102/2017. A alteração de 2022 (DReg 4/2022) não foi aberta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899",
+  "https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/84-2007-629434",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281"
+ ]
+}

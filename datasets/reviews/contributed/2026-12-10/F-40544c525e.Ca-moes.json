@@ -1,0 +1,18 @@
+{
+  "finding": "F-40544c525e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 2, da Lei n.º 15/2014 (direitos e deveres do utente dos serviços de saúde), que aplica aos tratamentos de dados de saúde o «artigo 5.º da Lei n.º 67/98», garantindo dados adequados, pertinentes e não excessivos. A Lei n.º 58/2019, artigo 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o artigo 62.º, n.º 1, só mantém as normas de legislação especial, não os artigos da lei revogada. O artigo 67.º, n.º 3, da Lei n.º 59/2019 só redireciona remissões sobre tratamentos por autoridades competentes em matéria penal, que não são os da saúde. O princípio equivalente consta do regulamento europeu, que o artigo 5.º, n.º 2, não cita. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-2014-571943",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

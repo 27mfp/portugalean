@@ -1,0 +1,17 @@
+{
+ "finding": "F-90606af819",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 19.º, n.º 1, da Portaria 195-A/2015, na redação da Portaria 270/2017, manda realizar a avaliação oficiosa «nos termos previstos nos n.os 4 e 5 do artigo 5.º do Decreto-Lei n.º 97/2015». O DL 118/2026 revogou o DL 97/2015, com exceção do artigo 38.º (artigo 61.º), e o artigo 62.º determina que as referências feitas na legislação ao diploma revogado «consideram-se efetuadas para as correspondentes disposições do presente decreto-lei»; entra em vigor no primeiro dia do mês seguinte ao da publicação (artigo 63.º, publicação de junho de 2026). A disposição correspondente existe: o artigo 21.º do DL 118/2026 («Avaliação e reavaliação de tecnologias de saúde»), cujo n.º 4 prevê que o INFARMED promova oficiosamente a avaliação ou reavaliação. A remissão é, por isso, uma remissão abrangida por cláusula de referências, não um defeito. Li a Portaria 270/2017 (que reimprime o n.º 1 do artigo 19.º), o DL 97/2015 (artigo 5.º) e o DL 118/2026 (artigos 61.º a 63.º); não abri o texto original da Portaria 195-A/2015.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/270-2017-108132046",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-448ac3cb14",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o estatuto da carreira docente da Região Autónoma da Madeira, que exclui do seu regime os docentes abrangidos pelo regime transitório de aposentação dos n.os 7 a 9 do artigo 5.º do decreto-lei de 2005 sobre a aposentação de docentes. A lei do orçamento de 2013 revoga o artigo 5.º desse decreto-lei por inteiro, sem cláusula de equiparação de remissões. Como o regime citado é transitório e a exclusão visa docentes já abrangidos por ele, admitem-se duas leituras: remissão quebrada, ou remissão histórica que delimita um grupo fechado de destinatários.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2008-247713",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448"
+  ]
+}

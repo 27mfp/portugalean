@@ -1,0 +1,17 @@
+{
+  "finding": "F-f3fb2c02ca",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea a) do n.º 1 do artigo 10.º do Regime Jurídico da Arbitragem em Matéria Tributária (Decreto-Lei n.º 10/2011), que conta o prazo de 90 dias a partir dos factos previstos «nos n.os 1 e 2 do artigo 102.º» do Código de Procedimento e de Processo Tributário. A Lei n.º 82-E/2014 revogou o n.º 2 do artigo 102.º do Código (artigo 16.º, alínea d)), mas o n.º 1 continua em vigor, e a Lei n.º 7/2021, que alterou o artigo 10.º só no n.º 4, imprime o n.º 1 como «[...]», o que assinala texto inalterado. A remissão cobre assim um número em vigor e outro revogado, pelo que é parcialmente quebrada sem deixar de ser útil. Não li o texto do n.º 2 revogado nem o Código, só as normas que o revogam, e o texto não permite escolher entre as duas leituras.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2011-280904",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"
+  ]
+}

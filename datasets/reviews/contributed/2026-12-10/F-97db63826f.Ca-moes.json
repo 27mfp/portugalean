@@ -1,0 +1,16 @@
+{
+  "finding": "F-97db63826f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 264.º do Regulamento das Condições Técnicas e de Segurança dos Recintos de Espectáculos e Divertimentos Públicos (Decreto Regulamentar n.º 34/95), segundo o qual, nos casos previstos nos «artigos 261.º e 262.º», a negligência é punível. O Decreto-Lei n.º 220/2008 revogou o Regulamento (artigo 36.º, alínea f)) com exceção, entre outras, das alíneas e), p) e v) do artigo 261.º e do artigo 264.º. O artigo 262.º, que não consta da exceção, ficou assim revogado pelo mesmo ato que manteve expressamente o artigo 264.º, sem norma de remissão. O artigo 34.º do decreto-lei, «Norma transitória», não mantém o artigo 262.º: o n.º 1 manda apreciar segundo a legislação vigente à data da apresentação os projetos de edifícios e recintos cujo licenciamento ou comunicação prévia tenha sido requerido até à entrada em vigor, e o n.º 2 fixa prazos de envio à ANPC das medidas de autoprotecção. Nenhum dos dois fala das contra-ordenações do artigo 262.º, da sua punição por negligência ou do Regulamento. Quanto à remissão para o artigo 262.º, não há infrações a que o artigo 264.º possa ainda aplicar-se, pelo que é uma referência a norma revogada. A remissão para o artigo 261.º mantém aplicação parcial, às alíneas e), p) e v), e não é afetada por esta leitura. Não abri alterações posteriores do Decreto-Lei n.º 220/2008 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/34-1995-634904",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-fd5eccea3b",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 194.º do Código do Direito de Autor e dos Direitos Conexos, texto que, na redação da Lei n.º 45/85, manda determinar a duração da proteção e a contagem do prazo pelos «artigos 183.º, 186.º e 188.º», mesmo para factos anteriores ao Código. O Decreto-Lei n.º 334/97 revogou os artigos 186.º e 188.º (artigo 4.º) e deu nova redação ao artigo 183.º (artigo 2.º), que continua em vigor, e o seu artigo 5.º manda aplicar os novos prazos, desde 1 de julho de 1995, a todas as obras e prestações então protegidas. A citação cobre assim um artigo em vigor e dois revogados, e há norma de transição própria que regula a aplicação no tempo dos prazos. Pode ler-se como remissão parcialmente quebrada ou como remissão que o regime transitório torna inofensiva. O texto não permite escolher.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1997-406483"
+  ]
+}

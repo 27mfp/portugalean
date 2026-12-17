@@ -1,0 +1,17 @@
+{
+ "finding": "F-2239579836",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 4.º, n.º 1, alínea g), do DL 275/93 (na redação do DL 37/2011) manda ver «os requisitos previstos na alínea anterior». O artigo 6.º, alínea a), do DL 37/2011 revoga a alínea f) do n.º 1 do artigo 4.º, mas o texto republicado em anexo ao mesmo ato ainda imprime a alínea f) («O proprietário das unidades de alojamento… pode ser um estabelecimento individual de responsabilidade limitada, uma cooperativa ou uma sociedade comercial») seguida da alínea g). O próprio ato é incoerente: ou a alínea f) foi revogada e a g) fica com remissão partida, ou a republicação mostra que se manteve. Li os dois atos posteriores: o DL 245/2015 só altera os artigos 16.º, 54.º, 58.º e 59.º e adita o 53.º-B, e o DL 9/2021 (artigo 27.º) altera os artigos 54.º, 55.º e 59.º; nenhum toca no artigo 4.º nem revoga ou reescreve a alínea f) do n.º 1, pelo que a incoerência do DL 37/2011 não foi corrigida nesses atos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2011-279446",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2015-70748598",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

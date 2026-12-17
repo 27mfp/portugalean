@@ -1,0 +1,17 @@
+{
+ "finding": "F-285444e595",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 65.º, n.º 8, da Lei n.º 98/2015 manda o leiloeiro manter registo com os elementos «do n.º 1 do artigo 66.º». O Decreto-Lei n.º 120/2017 revogou os n.os 1 a 4 do artigo 66.º (artigo 2.º e norma revogatória) sem ajustar o n.º 8 do artigo 65.º, que imprime inalterado; a republicação anexa ao mesmo diploma imprime «n.os 1, 2, 4, 5 e 7 a 9 do artigo 66.º», incluindo números também revogados. O Decreto-Lei n.º 9/2021 não corrige. A remissão aponta para número revogado em qualquer das redações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

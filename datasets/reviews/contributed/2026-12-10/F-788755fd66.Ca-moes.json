@@ -1,0 +1,16 @@
+{
+  "finding": "F-788755fd66",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 20.º do regime da pensão unificada (Decreto-Lei n.º 361/98), que manda deduzir à pensão de sobrevivência a comparticipação «referida no n.º 3 do artigo 10.º». A Lei n.º 83-C/2013 (artigo 80.º, n.º 2) revogou os n.os 2 a 4 do artigo 10.º, depois de ter reescrito o artigo 9.º para passar a pensão a ser a simples soma das parcelas de cada regime, sem o excedente que o n.º 2 repartia e o n.º 3 deduzia. O artigo 20.º não foi alterado, a lei não tem norma de transição nem de remissão para este caso, e a consolidação do artigo 20.º continua em vigor com o texto de 1998. A citação aponta para um número revogado.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/361-1998-229304",
+    "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404"
+  ]
+}

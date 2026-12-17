@@ -1,0 +1,16 @@
+{
+  "finding": "F-bdc9b61f56",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 2.º do Estatuto da Aposentação (Decreto-Lei n.º 498/72), segundo o qual o disposto «no artigo 1.º» não prejudica o direito de inscrição atribuído por lei especial anterior ao exercício de funções. A Lei n.º 60/2005 revogou o artigo 1.º do Estatuto e todas as normas especiais que conferissem direito de inscrição na Caixa Geral de Aposentações (artigo 9.º), e a Caixa deixou de inscrever subscritores desde 1 de janeiro de 2006 (artigo 2.º). O artigo 2.º do Estatuto não foi alterado, a lei não tem norma de remissão para este caso e a consolidação do artigo 2.º continua em vigor com o texto de 1972. A citação aponta para um artigo revogado.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+    "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066"
+  ]
+}

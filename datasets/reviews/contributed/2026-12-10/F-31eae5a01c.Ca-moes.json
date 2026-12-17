@@ -1,0 +1,17 @@
+{
+ "finding": "F-31eae5a01c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 28.º do Decreto-Lei n.º 88/2006, que contém esta remissão, foi revogado pelo Decreto-Lei n.º 113/2014, artigo 27.º, alínea c) («os artigos 26.º a 28.º do Decreto-Lei n.º 88/2006»), em vigor desde o dia seguinte ao da publicação (artigo 28.º, n.º 1). A frase deixou de existir no snapshot, pelo que a revogação posterior do artigo 16.º, pelo Decreto-Lei n.º 39/2022, não cria defeito na norma em vigor. Verifiquei os dois diplomas e o Decreto-Lei n.º 39/2022, que revogou o artigo 16.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2006-633289",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2014-55021010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2022-184181415"
+ ]
+}

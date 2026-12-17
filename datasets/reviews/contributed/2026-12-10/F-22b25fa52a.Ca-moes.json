@@ -1,0 +1,16 @@
+{
+  "finding": "F-22b25fa52a",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 30.º do regime das Casas do Povo (Decreto-Lei n.º 4/82), que manda aplicar as regras das associações em tudo o que não seja regulado «pelos diplomas referidos no artigo seguinte». O artigo 31.º, que dizia que o Governo publicaria os regulamentos necessários à aplicação do decreto-lei, foi revogado pelo Decreto-Lei n.º 246/90 (artigo 9.º), sem norma de transição nem de remissão. Mas o artigo 31.º era apenas uma habilitação de regulamentação, e a remissão do artigo 30.º visa os regulamentos que se publicaram ao abrigo dele, que a revogação da habilitação não revoga. Pode ler-se como remissão quebrada ou como remissão ainda útil para esses regulamentos. O texto não permite escolher.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-1982-552992",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1990-573113"
+  ]
+}

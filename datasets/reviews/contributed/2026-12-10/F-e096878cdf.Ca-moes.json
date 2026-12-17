@@ -1,0 +1,17 @@
+{
+  "finding": "F-e096878cdf",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 62.º do Regime Jurídico das Infrações Fiscais Aduaneiras (Decreto-Lei n.º 376-A/89), que manda tratar a parte da Fazenda Nacional «em conformidade com o disposto no n.º 5 do artigo anterior». O artigo 62.º continua em vigor, por estar no capítulo IV que a Lei n.º 15/2001 manteve (artigo 2.º, alínea a)). A Lei n.º 7/2021 revogou os n.os 3, 4 e 5 do artigo 61.º (artigo 16.º, alínea e)); o n.º 8 do seu artigo 17.º só difere para 1 de janeiro de 2022 a revogação do n.º 3, não a do n.º 5, que ficou revogado a partir da entrada em vigor da lei. Não há norma de remissão para este caso, e a citação aponta para um número revogado. Não encontrei, nos atos abertos, alteração posterior, retificação ou norma transitória que mantenha a remissão; não pesquisei retificações fora desses atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-a-1989-302294",
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"
+  ]
+}

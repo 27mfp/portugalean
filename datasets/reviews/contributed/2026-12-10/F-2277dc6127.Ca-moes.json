@@ -1,0 +1,17 @@
+{
+ "finding": "F-2277dc6127",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 76.º do Código de Processo do Trabalho (DL 480/99), que manda advertir o condenado para juntar o documento «para os efeitos do artigo 89.º», foi revogado pelo DL 295/2009 na mesma disposição que revogou o artigo 89.º («São revogados os artigos 41.º a 43.º, 76.º, 84.º a 86.º, 89.º…»); a Lei 107/2019 imprime ambos como «(Revogado.)». A remissão fica num artigo que já não existe, pelo que não há norma em vigor a apontar para o vazio.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/480-1999-683065",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731",
+  "https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-5750358698",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º, n.º 9, do DL 25/2018 limita a acumulação de apoios (auxílios de Estado) «até aos limites previstos no artigo anterior», isto é, o artigo 7.º. O DL 74/2021 (artigo 42.º) revoga os artigos 7.º, 9.º, 10.º e 41.º a 47.º do DL 25/2018 e só altera o artigo 1.º; o artigo 8.º não foi tocado. Os limites de apoio público acumulado passaram para o artigo 5.º, n.º 2, do DL 74/2021, que não tem cláusula a mandar ler as remissões para ele; o seu artigo 41.º só trata da taxa de dezembro de 2021. O n.º 9 continua, portanto, a apontar para o artigo revogado. Ler a remissão como feita ao artigo 5.º do DL 74/2021 seria um argumento de regime sucessor que o texto não diz.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2018-115172414",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411"
+ ]
+}

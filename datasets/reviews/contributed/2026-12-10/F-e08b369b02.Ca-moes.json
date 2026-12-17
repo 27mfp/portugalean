@@ -1,0 +1,16 @@
+{
+  "finding": "F-e08b369b02",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 81.º do Decreto-Lei n.º 236/98, que manda as administrações regionais enviar a informação necessária às comunicações à CEE previstas nos «artigos 12.º, 31.º, 39.º, 47.º, 57.º e 73.º». O Decreto-Lei n.º 135/2009 (artigo 24.º) revogou o capítulo IV, que inclui o artigo 57.º (comunicação à Comissão sobre águas balneares); os outros cinco artigos citados continuam em vigor. A citação é uma lista em que só um dos artigos desapareceu, e a norma continua a servir para os restantes. Pode ler-se como remissão parcialmente quebrada ou como remissão ainda útil. O texto não permite escolher.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1998-430457",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253"
+  ]
+}

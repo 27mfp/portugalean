@@ -2,11 +2,11 @@
   "finding": "F-af11deb1ac",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "O art. 19.º, n.º 2, do DL n.º 39/2000 define o destacamento pelos n.os 1 a 4 do art. 27.º do DL n.º 427/89. O capítulo IV do DL n.º 39/2000 mantém-se (art. 9.º do DL n.º 197/2008), mas o art. 116.º da Lei n.º 12-A/2008 revogou o DL n.º 427/89. A Lei n.º 12-A/2008 converte os destacamentos existentes em mobilidade, mas não redireciona esta remissão. Foram abertos o DL n.º 197/2008 e o DL n.º 6/2024, que só altera o art. 7.º e o anexo II do DL n.º 39/2000; o DL n.º 121/2008 (mapa VIII; arts. 8.º e anexo I) não foi aberto. O registo consolidado não lista retificação do DL n.º 39/2000; não foram pesquisadas retificações da Lei n.º 12-A/2008 nem do DL n.º 197/2008.",
+  "note": "O art. 19.º, n.º 2, do DL n.º 39/2000 define o destacamento pelos n.os 1 a 4 do art. 27.º do DL n.º 427/89. O capítulo IV do DL n.º 39/2000 mantém-se (art. 9.º do DL n.º 197/2008), mas o art. 49.º, al. b), da Lei n.º 53/2006 já tinha revogado o art. 27.º do DL n.º 427/89, sem redirecionar a referência, antes da revogação geral pelo art. 116.º da Lei n.º 12-A/2008. A Lei n.º 12-A/2008 converte os destacamentos existentes em mobilidade, mas não redireciona esta remissão. Foram abertos o DL n.º 197/2008 e o DL n.º 6/2024, que só altera o art. 7.º e o anexo II do DL n.º 39/2000; o DL n.º 121/2008 (mapa VIII; arts. 8.º e anexo I) não foi aberto. O registo consolidado não lista retificação do DL n.º 39/2000; não foram pesquisadas retificações da Lei n.º 12-A/2008 nem do DL n.º 197/2008.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
@@ -14,6 +14,7 @@
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2024-836117868",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
-    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575"
   ]
 }

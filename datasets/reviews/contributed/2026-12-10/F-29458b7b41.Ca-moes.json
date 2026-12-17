@@ -2,11 +2,11 @@
  "finding": "F-29458b7b41",
  "snapshot": "2026-12-10",
  "verdict": "rejected",
- "note": "O art. 5.º, n.º 4, afasta o n.º 4 do art. 20.º do CCP, revogado só pelo art. 4.º do DL 149/2012. O regime excepcional do DL 34/2009 só se aplica a procedimentos com decisão de contratar até 31/12/2010 (art. 11.º, n.º 1, redação do DL 29/2010). A remissão estava válida durante esse período: é um preceito esgotado, não um defeito vigente.",
+ "note": "O art. 5.º, n.º 4, afasta o n.º 4 do art. 20.º do CCP, revogado só pelo art. 4.º do DL 149/2012. A Resolução da Assembleia da República n.º 52/2010 fez cessar a vigência do DL 29/2010. Na redação inicial do art. 11.º do DL 34/2009, o n.º 1 limitava o regime às decisões de contratar até 31 de dezembro de 2010 e o n.º 2 limitava o ajuste direto a 31 de dezembro de 2009. A remissão era válida no período aplicável e o regime esgotou-se.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
@@ -14,6 +14,7 @@
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
   "https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2010-332747"
  ]
 }

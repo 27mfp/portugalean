@@ -1,12 +1,12 @@
 {
   "finding": "F-c97f043405",
   "snapshot": "2026-12-10",
-  "verdict": "confirmed",
-  "note": "O art. 12.º, n.º 1, do DL n.º 39/2000 rege o estágio da polícia municipal pelo art. 6.º do DL n.º 427/89. O capítulo IV do DL n.º 39/2000 mantém-se (art. 9.º do DL n.º 197/2008), mas o art. 116.º da Lei n.º 12-A/2008 revogou o DL n.º 427/89 sem cláusula sobre estas remissões. O DL n.º 6/2024 não altera o art. 12.º.",
+  "verdict": "uncertain",
+  "note": "O art. 12.º, n.º 1, do DL n.º 39/2000 rege o estágio da polícia municipal pelo art. 6.º do DL n.º 427/89. O capítulo IV do DL n.º 39/2000 mantém-se (art. 9.º do DL n.º 197/2008), mas o art. 116.º da Lei n.º 12-A/2008 revogou o DL n.º 427/89 sem cláusula sobre estas remissões. O DL n.º 6/2024 não altera o art. 12.º. O preâmbulo do DL n.º 6/2024 identifica a polícia municipal como carreira não revista. Para estas carreiras, o art. 41.º, n.º 1, al. b), subal. i), da Lei n.º 35/2014 mantém as normas aplicáveis em 31 de dezembro de 2008 com as adaptações aí previstas. A revogação só produziu efeitos em 1 de janeiro de 2009, com a entrada em vigor do RCTFP (art. 118.º, n.º 7, da Lei n.º 12-A/2008 e art. 23.º da Lei n.º 59/2008). Apesar da revogação geral, o art. 6.º pode assim continuar a reger o estágio.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
@@ -14,6 +14,8 @@
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2024-836117868",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
-    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975"
   ]
 }

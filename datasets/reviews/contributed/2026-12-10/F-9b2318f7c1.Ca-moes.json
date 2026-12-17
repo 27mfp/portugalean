@@ -1,0 +1,17 @@
+{
+  "finding": "F-9b2318f7c1",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 15.º da Lei n.º 12-A/2010 (aberta), que ressalva do limite de novos empréstimos das autarquias «os n.os 5 a 7 do artigo 39.º da Lei n.º 2/2007», e em particular o n.º 7 (exceção para empréstimos de recuperação de infraestruturas afetadas por calamidade pública). A Lei n.º 2/2007 (aberta) foi revogada na íntegra pelo artigo 91.º da Lei n.º 73/2013 (aberta), em vigor desde 1 de janeiro de 2014, sem cláusula que reencaminhe as remissões. A Lei n.º 73/2013 tem, no artigo 53.º, uma exceção de calamidade pública de sentido próximo, mas incide sobre o limite da dívida total (artigo 52.º), não sobre o limite de aumento do endividamento líquido do artigo 15.º, n.º 1, da Lei n.º 12-A/2010; a correspondência é funcional, não uma remissão. O artigo 15.º não tem prazo próprio nem alteração no texto consolidado, mas o seu n.º 1 pode ter caducado com as leis orçamentais seguintes, o que não verifiquei. Duas leituras plausíveis (remissão para norma revogada, ou norma de consolidação do seu tempo) e não as separo. Esta leitura trata só do n.º 7; o n.º 5 do mesmo intervalo tem leitura própria. Não abri retificações destes atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2010-292110",
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528"
+  ]
+}

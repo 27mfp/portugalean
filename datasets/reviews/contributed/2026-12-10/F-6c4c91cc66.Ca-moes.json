@@ -1,0 +1,17 @@
+{
+ "finding": "F-6c4c91cc66",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 52.º, n.º 5, do Decreto-Lei n.º 564/99, como publicado, remete para o «n.º 1 do artigo 66.º do presente diploma». O artigo 66.º («Contagem do prazo») tem corpo único com alíneas a) a d) e não tem n.º 1: é lapso de origem. Porém, o artigo 22.º, n.º 1, do Decreto-Lei n.º 111/2017 revogou o Decreto-Lei n.º 564/99 e o n.º 2 manda continuar a aplicar o seu regime «até à regulação das matérias» que careçam de regulamentação, designadamente a «tramitação dos procedimentos de recrutamento e seleção». A Portaria n.º 154/2020 regulou essa tramitação (exclusão, audiência prévia e recurso hierárquico nos artigos 23.º, 24.º e 32.º) e aplica-se aos procedimentos publicitados depois da sua entrada em vigor (artigo 35.º); não revoga expressamente nada. Não verifiquei se ainda correm procedimentos anteriores a 2020 sujeitos ao regime antigo, nem pesquisei declarações de retificação. Por isso a remissão pode estar esgotada ou ainda produzir efeitos residuais.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2017-108079190",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/154-2020-136365113"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-7386e946cb",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 11.º, n.º 3, do decreto-lei de 2019 sobre prédios sem dono conhecido (aberto), que manda deduzir à entrega ao proprietário, «sendo o caso», o montante da taxa a que se refere o artigo 17.º da Lei n.º 62/2012 (aberta). O artigo 17.º, n.º 1, da Lei n.º 62/2012 apenas autoriza a portaria do artigo 4.º, n.º 2, a fixar uma taxa por custos de gestão, até 2 % do valor do ato ou do contrato de cedência de prédios disponibilizados na bolsa de terras; não cria por si a taxa, e não verifiquei se a portaria a fixou. O artigo 17.º está revogado: a Lei n.º 49/2023 (aberta), artigo 24.º, n.º 1, revoga a Lei n.º 62/2012 desde 1 de dezembro de 2023, faz cessar os atos regulamentares e comete ao Governo um regime transitório para os arrendamentos em vigor. Não encontrei esse regime transitório nem diploma de execução (o artigo 22.º dava 120 dias), pelo que não posso afirmar que a taxa deixou de ser devida nos contratos já existentes. A nova lei não prevê taxa, mas mantém o procedimento do decreto-lei de 2019 no artigo 6.º, n.os 4, 5 e 9 (restituição ao proprietário, com ressarcimento de despesas pela entidade gestora do fundo). Duas leituras plausíveis: remissão para norma revogada sem substituto, ou taxa que subsiste para contratos anteriores até ao regime transitório; não as separo. Não abri retificações destes atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/62-2012-190577",
+    "https://diariodarepublica.pt/dr/detalhe/lei/49-2023-220280193",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2019-118051708"
+  ]
+}

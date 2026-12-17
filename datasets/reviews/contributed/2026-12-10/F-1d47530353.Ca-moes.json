@@ -1,0 +1,16 @@
+{
+ "finding": "F-1d47530353",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 3, do Regulamento da Acção 2.4.1 do PRODER (Portaria 596-B/2008) diz que «os pedidos de apoio referidos no número anterior» revestem a forma de um PEA. No texto de 2008, o n.º 2 regulava os pedidos de apoio nos anos de plano de ação plurianual. A Portaria 1327/2010 reescreveu o artigo 10.º, com um novo n.º 1 geral sobre a submissão dos pedidos (concurso, período definido ou contínuo), manteve o n.º 3 como «...» (sem o reescrever) e revogou o n.º 2 e o n.º 5 (artigo 2.º), em vigor no dia seguinte ao da publicação de 30 de dezembro de 2010. O «número anterior» do n.º 3 passou assim a apontar ao n.º 2 revogado, no mesmo ato que o revogou. Ler a remissão como feita ao n.º 1 reescrito seria corrigir o texto e não lê-lo; a portaria não tem cláusula de remissões. Li a Portaria 596-B/2008 (artigo 10.º, texto de 2008) e a Portaria 1327/2010; não abri a Portaria 1229-B/2008, que o relatório indica como alteração anterior, nem alterações posteriores. O texto publicado da Portaria 1327/2010 não refere retificação e duas pesquisas pelo seu número não encontraram declaração de retificação, o que não prova que não exista.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/596-b-2008-408478",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1327-2010-306631"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-23a8a1d37f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 24.º, n.º 2, do decreto-lei de 2019 do programa de apoio ao arrendamento, que manda aplicar aos contratos de programas municipais os n.os 3, 4, 6 e 7 do artigo 19.º. O decreto-lei de 2023 revoga o n.º 4 do artigo 19.º (artigo 23.º, alínea b)) e, no seu artigo 16.º, altera os artigos 19.º, 20.º, 21.º e 24.º do mesmo decreto-lei de 2019. No artigo 19.º reescreve os n.os 1 a 3 e 7 e imprime os n.os 5, 6 e 8 como «[...]»; no artigo 24.º reescreve o n.º 1 e imprime o n.º 2 como «[...]». As reticências indicam texto mantido, não reescrito, pelo que o mesmo ato que revogou o n.º 4 tocou o artigo citante e deixou a lista intacta; não há cláusula que equipare o n.º 4 a outra norma. O decreto-lei de 2022 só revoga a alínea a) do n.º 1 do artigo 19.º. Abri a Declaração de Retificação n.º 16/2023 (DR n.º 146/2023, de 28 de julho, retifica o decreto-lei de 2023): corrige apenas os n.os 7 e 11 do artigo 8.º, o artigo 12.º, o n.º 1 do artigo 29.º do decreto-lei de 2007 (artigo 17.º) e os n.os 3 do artigo 16.º-A e 2 do artigo 16.º-C (artigo 18.º); não toca nos artigos 16.º, 19.º nem 24.º do decreto-lei de 2019 e só refere o artigo 20.º deste último, como citado pelo n.º 11 do artigo 8.º. Não afeta a leitura.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2019-122373682",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2023-213650805",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-c-2022-205557210",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/16-2023-216254974"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-719767341a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 2.º, n.º 1, da Portaria n.º 142/2015 (calendário venatório) refere as espécies cinegéticas «referidas no número anterior»; o artigo 1.º, que as lista, não tem números, pelo que o destinatário evidente é o artigo 1.º. O defeito de redação existe, mas a portaria vale só para as épocas venatórias de 2015-2016, 2016-2017 e 2017-2018, limite que o próprio artigo 1.º e o n.º 1 do artigo 2.º repetem, e as Portarias n.º 277-A/2016, n.º 274/2017 e n.º 333-A/2017 só aditam ou alteram o artigo 3.º-A. A regra caducou assim pelos seus próprios termos (não por revogação expressa, que não encontrei nos textos abertos), e não há remissão em vigor a avaliar. Verifiquei a Portaria n.º 142/2015 e essas três portarias.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/142-2015-67250271",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2016-75584777",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/274-2017-108155298",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/333-a-2017-114145455"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-46eb95b7b4",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 221.º da Lei Tutelar Educativa, que pune a violação das normas do ficheiro informatizado do registo de medidas tutelares educativas «nos termos dos artigos 43.º a 47.º da Lei n.º 67/98». A Lei n.º 58/2019, artigo 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o artigo 62.º, n.º 1, só mantém as normas de legislação especial, não os artigos da lei revogada. O artigo 67.º, n.º 3, da Lei n.º 59/2019 manda ler as remissões à lei de 1998 como feitas a essa lei quando respeitem a tratamentos por autoridades competentes para prevenção, investigação ou repressão de infrações penais, e o artigo 68.º, n.º 2, remete os dados do sistema judicial para outra lei. O registo é gerido pela Direção-Geral dos Serviços Judiciários no âmbito da justiça de menores, o que torna plausível tanto a leitura de que a remissão ficou redirecionada como a de que ficou sem destino; duas leituras. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/166-1999-570567",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

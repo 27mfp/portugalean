@@ -1,0 +1,18 @@
+{
+  "finding": "F-0459ddc7f6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a portaria de 2020 que remete para o n.º 1 do artigo 68.º do Decreto-Lei n.º 172/2006, na redação atual. O decreto-lei de 2012 só revogou os n.os 2 a 6 do artigo 68.º, deixando o n.º 1; o decreto-lei de 2022 revoga o de 2006 por inteiro (artigo 305.º, alínea d)) e não tem cláusula geral de equiparação de remissões, mas o artigo 306.º mantém em vigor a regulamentação relativa aos diplomas revogados, em tudo o que não contrarie o novo regime. Admitem-se duas leituras: remissão quebrada, ou portaria ainda aplicável por força daquela norma transitória.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

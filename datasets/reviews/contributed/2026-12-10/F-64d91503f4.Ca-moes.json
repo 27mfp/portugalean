@@ -1,0 +1,16 @@
+{
+ "finding": "F-64d91503f4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 167.º, n.º 1, do Regulamento Geral das Capitanias (DL 265/72) remete para a «alínea ee) do n.º 1 do artigo 10.º» (auxílio e socorro a náufragos). O artigo 23.º, n.º 1, do DL 44/2002 revoga o artigo 10.º do DL 265/72, pelo que a alínea ee) deixou de existir. Mas o n.º 2 do mesmo artigo 23.º mantém em vigor as disposições legais correspondentes até à regulamentação do novo diploma, e o DL 44/2002 redefine as competências da autoridade marítima, pelo que a remissão pode ler-se como apontando para o regime que sucedeu ao artigo 10.º. Duas leituras plausíveis: remissão quebrada ou remissão para o regime sucessor.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

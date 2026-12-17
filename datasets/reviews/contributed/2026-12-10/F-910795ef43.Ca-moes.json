@@ -1,0 +1,16 @@
+{
+ "finding": "F-910795ef43",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 63.º, n.º 1, do DL 519-F2/79 (orgânica dos registos e do notariado) manda que os emolumentos pessoais cobrados pela elaboração de requerimentos «a que se refere o n.º 1 do artigo 68.º do presente diploma» revertam a favor dos funcionários da repartição. O artigo 68.º, que fixava a taxa por esses requerimentos, foi revogado pelo DL 145/2019 (artigo 14.º, alínea b), com efeitos a 1 de janeiro de 2020). O mesmo decreto-lei, no artigo 6.º, n.º 1, mantém expressamente o direito dos conservadores e oficiais de registos ao abono dos emolumentos pessoais «previstos no artigo 63.º», pelo que o artigo 63.º subsiste no mesmo ato que revogou o artigo 68.º. Não há cláusula de remissões nem norma transitória sobre o artigo 68.º. Li o DL 519-F2/79 (artigos 52.º, 53.º, 61.º, 63.º e 68.º, texto publicado) e o DL 145/2019 (artigos 6.º, 14.º e 15.º); não abri alterações posteriores ao artigo 63.º nem retificações do DL 145/2019, e a Portaria 996/98, citada no artigo 6.º, não foi aberta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2019-124917021"
+ ]
+}

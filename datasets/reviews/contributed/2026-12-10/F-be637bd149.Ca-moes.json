@@ -1,0 +1,18 @@
+{
+ "finding": "F-be637bd149",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 31.º, n.º 5, do Decreto Legislativo Regional n.º 4/2021/M (carreiras da Autoridade Tributária da Madeira) refere a «alínea b) do n.º 1», mas o n.º 1 não tem alíneas: a suplência por alíneas está no n.º 2 (alíneas a) e b)). O n.º 4 repete o lapso («segunda parte da alínea a) do n.º 1»), enquanto o n.º 3 diz bem «do número anterior». O Decreto Legislativo Regional n.º 28/2022/M (primeira alteração) republica o artigo 31.º com a mesma remissão. O Decreto Legislativo Regional n.º 2/2025/M e o n.º 6/2024/M (orçamentos) têm artigos 31.º sem relação com o tema. A remissão aponta para n.º sem alíneas e nada a corrige. Verifiquei os Decretos Legislativos Regionais n.º 4/2021/M, n.º 28/2022/M, n.º 6/2024/M e n.º 2/2025/M.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710"
+ ]
+}

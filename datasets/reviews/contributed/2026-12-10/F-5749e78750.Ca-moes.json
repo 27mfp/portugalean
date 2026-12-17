@@ -1,0 +1,19 @@
+{
+ "finding": "F-5749e78750",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 4, da Portaria n.º 214/2019 (redação da Portaria n.º 23/2021, mantida pela Portaria n.º 114/2023) aplica-se ao «caso previsto na alínea d) do número anterior». O n.º 3 só tem texto corrido sobre as alíneas a) e b) do n.º 2; a alínea d), do encerramento da atividade profissional, está no n.º 2. As Portarias n.º 36-A/2020 e n.º 114/2023 não alteram esta remissão. A remissão aponta para alínea que não existe no número anterior e nada posterior a corrige. Verifiquei as Portarias n.º 214/2019, n.º 373/2019, n.º 36-A/2020, n.º 23/2021 e n.º 114/2023.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/214-2019-122960401",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/373-2019-125290656",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/36-a-2020-128832423",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/23-2021-155601285",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684"
+ ]
+}

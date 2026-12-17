@@ -1,0 +1,17 @@
+{
+ "finding": "F-a87e26bae9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 52.º, n.º 1, do DL 84/2022 trata o incumprimento do disposto «nos n.os 1 ou 3 do artigo 8.º». O DL 85/2025 revogou os artigos 5.º e 8.º do DL 84/2022 (artigo 3.º, n.º 1), mas o n.º 2 do mesmo artigo determina que as remissões feitas para os artigos revogados «têm-se por referentes, com as devidas adaptações» ao n.º 1 do artigo 22.º-A e aos n.os 1 e 2 do artigo 25.º da Diretiva (UE) 2018/2001; o decreto produz efeitos seis meses após a publicação de 24 de junho de 2025, isto é, antes do instantâneo. A remissão é, portanto, coberta por uma cláusula de remissões, e não é um defeito. O DL 219-A/2026 (publicado em 3 de dezembro de 2026) revoga todo o DL 84/2022 e o DL 85/2025, mas só entra em vigor no décimo dia seguinte ao da publicação, isto é, em 13 de dezembro de 2026, três dias depois do instantâneo de 10 de dezembro de 2026; a revogação do DL 84/2022 não vigorava no instantâneo e esta leitura assenta na cláusula de remissões do DL 85/2025. Li o DL 84/2022 (artigos 8.º e 52.º), o DL 85/2025 e os artigos 65.º e 68.º do DL 219-A/2026; não abri retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-620e1ebdfc",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o decreto-lei de 2020 que fixa o regime contraordenacional da situação de calamidade e remete para os artigos 12.º e 13.º do decreto-lei de 13 de março de 2020. O Decreto-Lei n.º 66-A/2022 considera revogados aqueles artigos (artigo 2.º, n.º 1, alínea a)), sem cláusula de substituição, mas o seu artigo 5.º, n.º 2, ressalva a produção de efeitos futuros de factos ocorridos durante a vigência dos atos revogados. Duas leituras plausíveis: remissão quebrada, ou remissão histórica que delimita ilícitos cometidos em vigor.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-7b0f9256fe",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 10.º, n.º 2, do Decreto-Lei n.º 116/97 (segurança a bordo dos navios de pesca), na redação do artigo 9.º do Decreto-Lei n.º 101-F/2020 (e na republicação em anexo, com o mesmo texto), pune a violação dos «n.os 1, 2 e 5 do artigo 9.º-A». O Decreto-Lei n.º 116/97 não tem artigo 9.º-A. O artigo 9.º-A («Aptidão física e psíquica do tripulante») foi aditado pelo artigo 3.º do mesmo decreto-lei à Lei n.º 15/97 (contrato individual de trabalho a bordo das embarcações de pesca) e só tem os n.os 1 e 2. Quer a remissão se leia como dirigida a esse artigo (sem indicar o diploma) quer como engano por outro artigo, o n.º 5 citado não existe e não encontrei leitura em que funcione; não encontrei declaração de retificação. Verifiquei os Decretos-Leis n.º 116/97 e n.º 101-F/2020 e as Leis n.º 15/97, n.º 113/99 e n.º 3/2014.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1997-385205",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706",
+    "https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124",
+    "https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052",
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-1997-352173"
+  ]
+}

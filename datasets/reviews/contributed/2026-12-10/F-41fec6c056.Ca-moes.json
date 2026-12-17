@@ -1,0 +1,16 @@
+{
+  "finding": "F-41fec6c056",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 20.º, n.º 1, alínea b), do regulamento de avaliação do mérito dos militares do Exército (portaria de 2002), que remete para o n.º 9 do artigo 18.º (consulta das fichas de avaliação antes da promoção por escolha). A portaria de 2016 revoga a de 2002 «com a exceção do artigo 20.º» (artigo 3.º, alínea c)), pelo que a norma que cita sobrevive e o artigo 18.º, onde está o destino da remissão, deixa de vigorar. Não há norma de equiparação de remissões; as disposições complementares do artigo 2.º tratam só da conversão de classificações anteriores. Não abri alterações posteriores ao regulamento de 2016 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1246-2002-631603",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/301-2016-105283926"
+  ]
+}

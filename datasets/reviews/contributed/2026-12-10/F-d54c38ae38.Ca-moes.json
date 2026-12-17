@@ -1,0 +1,17 @@
+{
+ "finding": "F-d54c38ae38",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Publicidade, artigo 34.º, n.º 1, alínea a): pune a violação do artigo 25.º (inserção da publicidade na televisão). A Lei n.º 8/2011, artigo 8.º, alínea b), revoga o artigo 25.º. A Lei n.º 30/2019 reimprimiu a alínea com a remissão, sem repor o artigo. Não há no diploma revogatório norma transitória nem de remissão que mantenha a disposição.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/330-1990-565417",
+  "https://diariodarepublica.pt/dr/detalhe/lei/8-2011-276860",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2019-122151046"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-47df257d1b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Publicidade, artigo 34.º, n.º 1, alínea b): pune a violação dos artigos 17.º, 18.º e 19.º. A Lei n.º 37/2007 (lei do tabaco) revoga o artigo 18.º (publicidade ao tabaco), sem adaptar o artigo 34.º. A Lei n.º 30/2019, artigo 3.º, deu ao artigo 34.º, n.º 1, novo proémio e nova alínea a) e imprimiu a alínea b) como «...», pelo que a alínea b), com a remissão para o artigo 18.º, se mantém. Não há no diploma revogatório norma transitória nem de remissão que mantenha a disposição.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/330-1990-565417",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2007-636938",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2019-122151046"
+ ]
+}

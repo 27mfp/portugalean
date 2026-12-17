@@ -1,0 +1,16 @@
+{
+ "finding": "F-6760bca741",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Código da Propriedade Industrial, artigo 303.º, n.º 1: «as entidades referidas na alínea a) do n.º 1 do artigo 301.º». O Decreto-Lei n.º 194/2026, artigo 19.º, alínea b), revoga os artigos 301.º e 302.º e não altera o artigo 303.º. Mas o artigo 18.º mantém-nos aplicáveis aos pedidos de registo de indicações geográficas de produtos artesanais e industriais apresentados antes de 1 de dezembro de 2025 e ainda não decididos, pelo que a regra antiga se mantém para alguns casos. O artigo 303.º trata do registo internacional de denominações de origem ao abrigo do Acordo de Lisboa e o artigo 18.º refere só indicações geográficas de produtos artesanais e industriais, sem mencionar o artigo 303.º: o texto não diz se o artigo 301.º mantido serve esta remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2026-1173491823"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-5e3fecffa7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Publicidade, artigo 41.º, n.º 3 (redação do Decreto-Lei n.º 275/98): provas «nos termos do disposto nos n.os 4 e 5 do artigo 11.º». O Decreto-Lei n.º 57/2008, artigo 27.º, alínea a), revoga os n.os 4 e 5 do artigo 11.º; o artigo 23.º reescreveu o artigo 11.º, passando a prova para os n.os 2 e 3, sem adaptar o artigo 41.º. Não há no diploma revogatório norma transitória nem de remissão que mantenha a disposição.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504"
+ ]
+}

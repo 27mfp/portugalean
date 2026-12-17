@@ -1,0 +1,17 @@
+{
+ "finding": "F-82fb09a1c8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código dos Valores Mobiliários, artigo 133.º, n.º 2: a oferta suspende-se «quando se verifiquem as circunstâncias referidas no artigo 142.º». A Lei n.º 99-A/2021, artigo 21.º, alínea g), revoga os artigos 134.º a 143.º, incluindo o 142.º, sem alterar o artigo 133.º nem redirecionar a remissão. O artigo 19.º não mantém a norma revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983"
+ ]
+}

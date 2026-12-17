@@ -1,0 +1,19 @@
+{
+ "finding": "F-b0a26ca06f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 2.º, n.º 1, alínea c), do Regulamento (Portaria n.º 1059/2014) remete para a autorização do artigo 5.º, n.º 5, do Decreto-Lei n.º 55/2014, que existia. O Decreto-Lei n.º 114/2021, artigo 8.º, n.º 1, alínea c), revogou o Decreto-Lei n.º 55/2014 sem redirecionar remissões para os seus artigos (o artigo 7.º, n.º 4, só redireciona as referências ao próprio Fundo para o Fundo Ambiental). O artigo 1.º, alínea d), do Decreto-Lei n.º 114/2021 extingue o FSSSE e, no Decreto-Lei n.º 42-A/2016 por ele republicado, a receita da contribuição sobre o setor energético passa a ser do Fundo Ambiental (artigo 4.º, n.º 1, alínea m)), com afetação definida anualmente por despacho (artigo 4.º, n.º 3). O Regulamento (alterado só pela Portaria n.º 133-A/2017, que adita o artigo 2.º-A) rege um fundo extinto e pode ter caducado, pelo que é duvidoso que haja um defeito vivo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1059-2014-65921553",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/133-a-2017-106868464",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2014-25343981",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2018-117327593",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959"
+ ]
+}

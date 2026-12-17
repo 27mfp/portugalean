@@ -1,0 +1,21 @@
+{
+ "finding": "F-3015a71a20",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 103/2023, artigo 13.º, n.º 3, publicado: 'previstas nas alíneas a) e b) do número anterior'. O n.º 2 ('As condições previstas no número anterior são cumulativas…') não tem alíneas; as 18 horas de trabalho normal e as 6 de suplementar estão nas alíneas a) e b) do n.º 1. A alínea a) citada não existe no n.º 2 (lapso de origem; visava o n.º 1). Lidos os seis decretos-lei que o DRE regista como alterando o 103/2023 (118/2023, 17/2024, 81/2024, 13-A/2025, 46/2025 e 65/2025): nenhum altera a redação dos artigos 6.º ou 13.º do corpo do decreto-lei. O DRE não regista retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2023-223906279",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2023-808125339",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2024-894487441",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-a-2025-910323298",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2025-912653923",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2025-914597187"
+ ]
+}

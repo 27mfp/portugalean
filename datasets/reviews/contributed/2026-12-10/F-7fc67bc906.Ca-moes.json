@@ -1,0 +1,18 @@
+{
+ "finding": "F-7fc67bc906",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 47.º, n.º 1, alínea b), da Portaria n.º 254/2017 eleva para 90 % a comparticipação prevista no artigo 15.º, n.º 1, da Portaria n.º 131/2017, que existia (80 % em certos casos). A Portaria n.º 206/2020, artigo 25.º, revogou a Portaria n.º 131/2017, mas o artigo 26.º, n.º 1, mantém-na para as candidaturas já apresentadas até ao fim dos processos (o n.º 3 só redireciona remissões noutros âmbitos, como os fundos comunitários). A medida dos incêndios de 2017 aplica esse regime, pelo que a remissão pode ainda reger esses processos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/254-2017-107995244",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/35-2017-108284889",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624"
+ ]
+}

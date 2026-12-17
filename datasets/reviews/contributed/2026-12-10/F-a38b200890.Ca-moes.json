@@ -1,0 +1,19 @@
+{
+ "finding": "F-a38b200890",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º, n.º 1, do Decreto-Lei n.º 15/2018 remete para o artigo 22.º do Decreto-Lei n.º 132/2012 (candidatos ao concurso interno, que existia) no concurso interno antecipado. O artigo 1.º, n.º 2, do Decreto-Lei n.º 15/2018 limita este procedimento ao ano de 2018, quando o Decreto-Lei n.º 132/2012 vigorava. O Decreto-Lei n.º 32-A/2023, artigo 57.º, revogou-o cinco anos depois, mas a norma já tinha produzido os seus efeitos; não é um defeito atual.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2018-114825661",
+  "https://diariodarepublica.pt/dr/detalhe/lei/17-2018-115138847",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2012-178492",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101"
+ ]
+}

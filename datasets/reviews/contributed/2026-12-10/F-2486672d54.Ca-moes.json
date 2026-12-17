@@ -1,0 +1,16 @@
+{
+ "finding": "F-2486672d54",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código dos Valores Mobiliários, artigo 110.º-A, n.º 1: refere o n.º 3 do artigo 112.º. A Lei n.º 99-A/2021, artigo 21.º, alínea g), revoga os n.os 3 e 4 do artigo 112.º (e os artigos 110.º e 110.º-B) mas deixa o artigo 110.º-A, sem o adaptar. O artigo 19.º (disposições transitórias) não mantém a norma revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

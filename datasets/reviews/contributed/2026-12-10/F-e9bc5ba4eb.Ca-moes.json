@@ -1,0 +1,18 @@
+{
+ "finding": "F-e9bc5ba4eb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "CCP, artigo 28.º: «caso previsto na alínea b) do n.º 1 do artigo anterior». O Decreto-Lei n.º 111-B/2017 inseriu o artigo 27.º-A, sem números nem alíneas, imediatamente antes do artigo 28.º; a Lei n.º 30/2021, artigo 26.º, revogou-o. A republicação do Decreto-Lei n.º 177/2026 imprime «Artigo 27.º-A Consulta prévia [Revogado.]» antes do artigo 28.º, que mantém a remissão. Há duas leituras: à letra, o artigo anterior é o 27.º-A, revogado e que nunca teve alínea b); como artigo anterior ainda em vigor, é o 27.º, cujo n.º 1, alínea b), existe e corresponde à remissão original de 2008. O texto não decide entre as duas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2021-163728569",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779"
+ ]
+}

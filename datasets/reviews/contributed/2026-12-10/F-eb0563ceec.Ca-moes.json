@@ -1,0 +1,19 @@
+{
+ "finding": "F-eb0563ceec",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 15.º, n.º 2, alíneas a) e b), do Decreto-Lei n.º 20-B/2023 remete para a «alínea c) do n.º 1 do artigo anterior». Na versão original o artigo anterior era o 14.º, cujo n.º 1, alínea c), fixa o limite de rendimento. O Decreto-Lei n.º 91/2023, artigo 13.º, aditou o artigo 14.º-A (dever de diligência reforçado, só com alíneas, sem n.º 1) entre o 14.º e o 15.º, e não alterou o artigo 15.º. Lida à letra, a remissão «artigo anterior» passa a apontar para o 14.º-A, onde não há n.º 1 nem alínea c). O mesmo critério do «artigo anterior» depois de um aditamento foi aplicado noutros casos confirmados. O Decreto-Lei n.º 103-B/2023, o Decreto-Lei n.º 43/2024 e a Lei n.º 56/2023 não mexem no artigo 15.º. O regime de apoio ao crédito (artigos 13.º a 21.º-A) vigorou, pelo artigo 25.º, n.º 3, na redação do Decreto-Lei n.º 91/2023, até 31 de dezembro de 2024. A remissão ficou defeituosa a partir do aditamento do artigo 14.º-A (2023), enquanto o regime estava em funcionamento; o fim da vigência não a tornou defeituosa. Esta leitura não afirma que o regime seja hoje aplicável.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2023-222645051",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-b-2023-224081985",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2024-870515825",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+ ]
+}

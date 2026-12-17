@@ -1,0 +1,18 @@
+{
+ "finding": "F-ddfd5e2c5c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 15.º, n.º 3, do DL 157/2006 (obras em prédios arrendados), na redação do art. 2.º da Lei 30/2012, permite à entidade promotora das obras coercivas arrendar o local após as obras «nos termos do artigo 20.º», para se ressarcir da indemnização paga ao arrendatário. A alínea a) do art. 6.º do DL 66/2019 (em vigor 30 dias após a publicação de 2019-05-21) revogou o art. 20.º e não alterou o art. 15.º; a Lei 13/2019, art. 7.º, reescreveu o n.º 1 do art. 15.º e deixou o n.º 3 inalterado («...»). A Declaração de Retificação 59-B/2012 corrige só o n.º 1 do art. 15.º (n.os 3 a 5 do art. 6.º). Não há cláusula de remissão nem norma transitória para o art. 20.º; o art. 7.º do DL 66/2019 só trata de prazos do RJRU. Li a Lei 30/2012, a Lei 13/2019 (art. 7.º), o DL 66/2019 (arts. 6.º a 8.º) e a DRect 59-B/2012; não abri as outras alterações do DL 157/2006 (DL 306/2009 e Leis 42/2017 e 43/2017).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-b-2012-406280"
+ ]
+}

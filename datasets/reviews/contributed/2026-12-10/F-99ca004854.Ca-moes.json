@@ -1,0 +1,17 @@
+{
+ "finding": "F-99ca004854",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 9.º, n.º 2, do DL 135/99 (atendimento nos serviços públicos), na redação do DL 73/2014, dá prioridade aos portadores de convocatória e aos utentes com marcação prévia «sem prejuízo do disposto no número anterior ou em legislação especial aplicável». O n.º 1 (prioridade aos idosos, doentes, grávidas e outros casos) foi revogado pelo art. 12.º do DL 58/2016, em vigor 120 dias depois da publicação (2016-12-27), o mesmo ato que instituiu a obrigatoriedade de atendimento prioritário a essas pessoas para todas as entidades públicas e privadas (art. 1.º). Duas leituras: a remissão do n.º 2 ficou a apontar para um número revogado; ou o regime do n.º 1 passou para o DL 58/2016, que o n.º 2 abrange como «legislação especial aplicável». Não há cláusula de remissão. Por isso uncertain. Li o DL 73/2014 e o DL 58/2016; a única retificação ligada à consolidação, a 7-A/2023, corrige o DL 11/2023 e não estes atos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2014-25343691",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2016-75216373",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507"
+ ]
+}

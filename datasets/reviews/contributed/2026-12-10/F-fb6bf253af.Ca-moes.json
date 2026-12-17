@@ -1,0 +1,16 @@
+{
+ "finding": "F-fb6bf253af",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 23.º, n.º 4, do Estatuto do Pessoal do Corpo da Guarda Prisional (DL 3/2014) permite o afastamento temporário de funções quando o resultado dos «exames e testes referidos no número anterior» indicie necessidade de apoio clínico. O n.º 3 fixava por despacho os procedimentos dos exames e testes; o art. 25.º da Lei 6/2017 (em vigor desde 2017-03-03) reescreveu o n.º 2 («nos termos e nas condições a definir em lei própria», que é a própria Lei 6/2017), revogou o n.º 3 e manteve os n.os 4 a 6. O art. 16.º, n.º 2, da Lei 6/2017 refere expressamente os n.os 4 a 6 do art. 23.º do Estatuto como preceitos que continuam a aplicar-se. Duas leituras: o n.º 4 remete para um número revogado; ou o número a que se refere, quanto ao conteúdo (exames e testes), passou para o regime da Lei 6/2017, que a lei mantém ligado ao n.º 4. Não há cláusula de remissão. Por isso uncertain. Li o DL 3/2014 (art. 23.º) e a Lei 6/2017 (arts. 16.º e 25.º); a consolidação do Estatuto não liga retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2014-606115",
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2017-106542300"
+ ]
+}

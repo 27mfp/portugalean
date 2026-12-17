@@ -1,0 +1,19 @@
+{
+  "finding": "F-a43d5d0c47",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 7.º, n.º 1 da Portaria n.º 275-B/2011, que obriga a divulgar a informação prevista no «artigo 9.º do Decreto-Lei n.º 102/2011». O Decreto-Lei n.º 102/2011 criou o apoio social extraordinário ao consumidor de energia (ASECE), e a Portaria n.º 275-B/2011 regula os procedimentos da sua aplicação. O artigo 215.º, n.º 1, alínea l) da Lei n.º 7-A/2016 revoga o Decreto-Lei n.º 102/2011, e o artigo 201.º, n.º 2 só financia em 2016 os apoios atribuídos até à revogação; nenhuma das duas tem cláusula de remissão, nem precisava: o apoio acabou e a portaria de execução ficou sem objeto. A citação é de um regime esgotado, feita para o regime que então vigorava. A Portaria n.º 278-B/2014 (aberta) alterou os artigos 2.º a 4.º da portaria; não encontrei revogação expressa da portaria (a consolidação do DRE só indica aquela alteração e a Lei n.º 7-A/2016 não a nomeia), o que é limite desta leitura. A Declaração de Retificação n.º 10/2016 (aberta) não toca os artigos 201.º e 215.º da Lei n.º 7-A/2016. A leitura segue a de F-79dc68ede9 e F-c7e0ec4610 (rejected), que incidem sobre a mesma portaria mas citam outro decreto-lei, revogado só em 2022; aqui o decreto-lei citado é o do próprio apoio, revogado em 2016.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/275-b-2011-149199",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/278-b-2014-66006093",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2011-671201",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2016-74539104"
+  ]
+}

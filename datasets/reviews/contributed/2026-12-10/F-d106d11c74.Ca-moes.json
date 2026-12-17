@@ -1,0 +1,17 @@
+{
+ "finding": "F-d106d11c74",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 85.º, n.º 2, da Lei n.º 49/86 (Orçamento do Estado para 1987) fala na «alínea b) do n.º 1 deste artigo», mas o n.º 1 do artigo 85.º, como publicado, é um período único (IVA à taxa de 37,5 %) e não tem alíneas. O lapso é interno do próprio artigo e a lei é de um só ano, mas o texto publicado imprime a referência assim. A Lei n.º 2/88 (Orçamento para 1988) e o Acórdão do Tribunal Constitucional n.º 461/87 não tocam no artigo 85.º. A consolidação da DRE não mostra alterações nem retificações desse artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-1986-627050",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-1988-662751",
+  "https://diariodarepublica.pt/dr/detalhe/acordao/461-1988-283372"
+ ]
+}

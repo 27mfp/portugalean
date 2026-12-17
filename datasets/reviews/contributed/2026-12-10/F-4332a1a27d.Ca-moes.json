@@ -1,0 +1,19 @@
+{
+ "finding": "F-4332a1a27d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 86.º, n.º 1, do Decreto-Lei n.º 291/2007 pune a infração ao disposto nos «n.os 1 a 3 e 6 do artigo 37.º», mas o artigo 37.º, como publicado, só tem os n.os 1 a 5. O n.º 6 não existe na versão original, a Declaração de Retificação n.º 96/2007 e o Decreto-Lei n.º 153/2008 não mexem nestes artigos, e o Decreto-Lei n.º 26/2025 (que republica o regime) volta a imprimir o artigo 37.º com cinco números e o artigo 86.º com a mesma remissão. A Lei n.º 32/2023 também não os altera. A referência aponta para um número que nunca existiu.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/291-2007-640637",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-2007-629136",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2008-455419",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2025-911648872",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2023-215375650"
+ ]
+}

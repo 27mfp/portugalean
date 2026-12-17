@@ -1,0 +1,16 @@
+{
+ "finding": "F-e9856e0fe3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 5.º, n.º 2, do DR 8/99 (registo de órgãos de comunicação social) manda efetuar oficiosamente pela ERC os atos de registo dos operadores de rádio e televisão e de distribuição, «sem prejuízo do disposto no número seguinte e no artigo 8.º». O n.º 3 (atos respeitantes aos serviços de programas difundidos exclusivamente pela Internet, dependentes de requerimento) foi revogado pelo DR 7/2021 (norma revogatória; em vigor desde 2022-01-01), que republicou o decreto regulamentar com o n.º 2 a manter a remissão («sem prejuízo do disposto no número seguinte») e o n.º 3 como «(Revogado.)». O DR 7/2021 não altera a remissão nem a substitui por outra norma. A remissão aponta, assim, para um número revogado pelo mesmo ato que reimprimiu o n.º 2. Li o DR 2/2009 (onde o n.º 2 foi escrito) e o DR 7/2021 (norma revogatória, republicação e entrada em vigor); a consolidação só liga a retificação 10-BC/1999, que é anterior. O DR 7/2021 reimprime o n.º 2 com palavras novas («ERC», «na sua redação atual»), mas mantém a remissão «sem prejuízo do disposto no número seguinte».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2009-602996",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2021-175397117"
+ ]
+}

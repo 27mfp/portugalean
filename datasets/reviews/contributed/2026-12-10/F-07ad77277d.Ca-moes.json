@@ -1,0 +1,16 @@
+{
+ "finding": "F-07ad77277d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º, n.º 5, do Decreto-Lei n.º 129/2012 (orgânica do Turismo de Portugal) diz «alíneas g) e h) do número anterior», mas o n.º 4 não tem alíneas: os níveis g) e h) estão no n.º 3. O lapso é de unidade (número anterior por n.º 3) com destino reconhecível; o texto publicado e o consolidado são iguais. O artigo 17.º não tem alterações na consolidação da DRE; o Decreto-Lei n.º 127/2023 não o menciona.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2012-178510",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2023-835674292"
+ ]
+}

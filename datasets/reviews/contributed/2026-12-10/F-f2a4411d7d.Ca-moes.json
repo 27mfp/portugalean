@@ -1,0 +1,17 @@
+{
+ "finding": "F-f2a4411d7d",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 6.º, n.º 1, da Portaria n.º 140/2012 calcula o prémio de energia renovável a que se refere a «alínea d) do n.º 3 do artigo 4.º do Decreto-Lei n.º 23/2010». O Decreto-Lei n.º 68-A/2015, artigo 25.º, substituiu o n.º 3 do artigo 4.º por uma norma de prazo sem alíneas e revogou os n.os 4 a 12. O artigo 37.º, n.º 7, do mesmo decreto-lei mantém, para as cogerações renováveis anteriores (n.os 7 e 8), a tarifa de referência, o prémio de energia renovável e o prémio de eficiência por um período máximo de 120 meses, contados do termo dos prazos dos n.os 2 e 3 ou da entrada em vigor do decreto-lei, e o n.º 9 mantém o prémio de participação no mercado. A fórmula pode ainda servir esses casos, pelo que a remissão tanto pode ser lida como a texto substituído como a regime transitório preservado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+ ]
+}

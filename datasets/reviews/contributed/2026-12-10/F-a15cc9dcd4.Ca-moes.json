@@ -1,0 +1,16 @@
+{
+ "finding": "F-a15cc9dcd4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 48.º, n.º 5, do DR 61/94 (controlo de precursores de drogas), na redação do art. 1.º do DR 28/2009, manda conservar durante três anos «os registos a que se reporta o n.º 1». O mesmo ato escreveu o art. 48.º com os n.os 1 e 2 como «(Revogado.)» e revogou-os na norma revogatória (arts. 48.º, n.os 1 e 2); o sistema de registo pormenorizado passou a constar do n.º 3. A remissão do n.º 5 aponta, assim, para um número que o próprio ato revogou, e não há norma transitória nem cláusula de remissão. Li o DR 28/2009 (art. 48.º, norma revogatória e republicação); a consolidação do DR 61/94 não liga retificações do DR 28/2009. O texto de base do DR 61/94 (art. 48.º, «Controlo estatístico») tinha o sistema de registo no n.º 4 e a conservação por três anos no n.º 6; o DR 28/2009 reescreveu o artigo, o registo passou ao n.º 3, e o n.º 5 manteve «n.º 1». O preceito citante e a revogação constam do mesmo ato (DR 28/2009).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/61-1994-619306"
+ ]
+}

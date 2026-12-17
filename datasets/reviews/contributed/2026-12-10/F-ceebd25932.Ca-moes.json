@@ -1,0 +1,19 @@
+{
+  "finding": "F-ceebd25932",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 116.º, n.º 2, alínea c) da Lei n.º 75-B/2020, que autoriza transferências para «contratos de execução ao abrigo do artigo 12.º do Decreto-Lei n.º 144/2008, ou outros contratos interadministrativos de delegação de competências». O artigo 70.º, alínea d) do Decreto-Lei n.º 21/2019 revoga o Decreto-Lei n.º 144/2008, mas o artigo 71.º, n.º 1 mantém os contratos de execução celebrados com os municípios «até à plena produção de efeitos» do novo decreto-lei, e o n.º 2 caduca-os quando cada município passa a exercer as novas competências; não há cláusula de remissão. A citação identifica contratos já celebrados, que o artigo 71.º conserva, mais do que remete para uma regra viva. Duas leituras plausíveis: referência sem destino (confirmed), ou descrição de contratos mantidos (rejected). A Declaração de Retificação n.º 6/2021 (aberta) corrige os artigos 69.º, 74.º, 150.º, 250.º, 385.º, 391.º e 439.º da Lei n.º 75-B/2020, não o 116.º; a n.º 10/2019 (aberta) só corrige o n.º 2 do artigo 76.º do Decreto-Lei n.º 21/2019.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2021-158238384",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2019-121403441"
+  ]
+}

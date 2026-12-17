@@ -1,0 +1,19 @@
+{
+ "finding": "F-f4b0653e7b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º-A, n.º 2, do Decreto Legislativo Regional n.º 37/2006/M (aditado pelo DLR n.º 23/2009/M e alterado pelo DLR n.º 7/2011/M) fala no «n.º 2 do artigo 8.º-A». Esse diploma regional não tem artigo 8.º-A: adapta à Madeira o regime jurídico da urbanização e da edificação (RJUE, Decreto-Lei n.º 555/99), tal como o n.º 1 do mesmo artigo cita os artigos 13.º-A e 126.º, que também são do RJUE. O artigo 3.º do DLR n.º 7/2011/M confirma que o artigo 8.º-A é do RJUE, ao falar do «sistema informático instituído no artigo 8.º-A» do Decreto-Lei n.º 555/99. Na versão que o Decreto-Lei n.º 26/2010 republicou, o artigo 8.º-A (sistema informático) existe e o seu n.º 2 manda regulamentar por portaria conjunta, como o n.º 2 do artigo 5.º-A do DLR. O texto original do Decreto-Lei n.º 555/99 não tinha esse artigo. A referência é a um artigo de outro ato, não a uma remissão interna em falta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/37-2006-538807",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2009-493516",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2011-278213",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626"
+ ]
+}

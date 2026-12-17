@@ -1,0 +1,16 @@
+{
+ "finding": "F-72dcb9f190",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 18.º, n.º 3, do DL 68-A/2015, na redação anterior ao DL 64/2020, falava em custos «na situação prevista no número anterior». O art. 2.º do DL 64/2020 reimprime o art. 18.º (agora «Custo do acesso às informações sobre contagem e faturação de eletricidade e gás») como «1 - [...] 2 - (Revogado.) 3 - (Revogado.)», e o art. 6.º revoga os n.os 2 e 3. As palavras visadas pelo finding («custos resultantes da atribuição a terceiro das tarefas de medição, repartição e contagem de consumo individual, na situação prevista no número anterior») são hoje as do n.º 3 do novo art. 18.º-A, aditado pelo art. 3.º do DL 64/2020 (aquecimento, arrefecimento e água quente), cujo número anterior, o n.º 2, existe. A consolidação da DRE mantém um n.º 3 do art. 18.º com a redação de 2015 depois de marcar o n.º 2 como revogado: é um erro da consolidação, e o n.º 3 citante foi revogado pelo próprio DL. Não há defeito no texto publicado. A Declaração de Retificação 30-A/2015 não toca no art. 18.º e não encontrei retificação do DL 64/2020 (a 40-C/2020 respeita ao DL 62/2020). Li o DL 68-A/2015 e o DL 64/2020 (arts. 2.º, 3.º, 6.º e 7.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103"
+ ]
+}

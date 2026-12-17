@@ -1,0 +1,18 @@
+{
+  "finding": "F-7869ce0e9b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 15.º, n.º 1 do Decreto-Lei n.º 57/2016, na redação do artigo 2.º da Lei n.º 57/2017, que remete para os «artigos 10.º, 11.º e 12.º do Estatuto da Carreira de Investigação Científica»; o artigo 12.º é o dos investigadores-coordenadores. O artigo 4.º da Lei n.º 55/2025 revoga o Estatuto (Decreto-Lei n.º 124/99), «sem prejuízo do disposto no artigo anterior», que mantém em vigor só os artigos 7.º, 8.º, 39.º e 40.º; não há cláusula de remissão para o novo Estatuto. A consolidação do DRE não liga retificações ao artigo citado, e não encontrei retificação do ato revogatório entre as declarações que consultei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-1999-534996",
+    "https://diariodarepublica.pt/dr/detalhe/lei/55-2025-916177977"
+  ]
+}

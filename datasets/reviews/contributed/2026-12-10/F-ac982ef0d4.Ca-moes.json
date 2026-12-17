@@ -1,0 +1,19 @@
+{
+ "finding": "F-ac982ef0d4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 41.º, n.º 3, do DL 241/2007 (regime dos bombeiros) dá recurso hierárquico facultativo para o presidente da ANPC das decisões aplicadas «nos termos do n.º 3 do artigo anterior», isto é, a pena disciplinar aplicada ao comandante do corpo de bombeiros pelo comandante operacional distrital (art. 40.º, n.º 3, original). A alínea b) da norma revogatória do DL 45/2019 (em vigor desde 2019-04-02) revogou o art. 40.º, n.º 3, e o art. 41.º, n.º 3 ficou inalterado. Mas o mesmo DL 45/2019, na lei orgânica da ANEPC, atribui o exercício da competência disciplinar sobre os comandantes dos corpos de bombeiros (alínea m)). Duas leituras: remissão a número revogado; ou remissão ao regime sucessor, que o mesmo ato passou para a lei orgânica. Não há cláusula de remissão. Por isso uncertain. Li o DL 241/2007 (arts. 40.º e 41.º), o DL 249/2012 (art. 41.º) e o DL 45/2019 (norma revogatória, entrada em vigor e a alínea m) citada); as Declarações de Retificação 3/2013 e 4-A/2013, ligadas à consolidação e abertas, corrigem o DL 249/2012 (a 3/2013 os arts. 34.º e 35.º; a 4-A/2013 os arts. 2.º, 3.º, 6.º, 29.º, 32.º a 35.º-B, 42.º e 43.º) e não mencionam os arts. 40.º nem 41.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-2007-639318",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2012-191076",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2013-257040",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-a-2013-289588"
+ ]
+}

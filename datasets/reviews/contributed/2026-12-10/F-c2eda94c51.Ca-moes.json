@@ -1,0 +1,20 @@
+{
+  "finding": "F-c2eda94c51",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 25.º, n.º 1 da Portaria n.º 295-A/2018, segundo o qual os beneficiários cumprem as obrigações aí previstas «sem prejuízo das obrigações previstas no artigo 14.º da Portaria n.º 169/2015». O artigo 14.º era a lista de obrigações das organizações e agrupamentos de produtores reconhecidos; o artigo 22.º da Portaria n.º 298/2019 também se intitula «Obrigações», mas nenhuma cláusula o indica como destino. A Portaria n.º 298/2019 revoga a Portaria n.º 169/2015 (artigo 35.º, alínea a)), sem cláusula de remissão; o artigo 34.º só trata de adaptações, controlos e formas jurídicas das organizações reconhecidas e da manutenção das condições de reconhecimento dos agrupamentos. As três alterações da Portaria n.º 295-A/2018 foram abertas: a primeira (Portaria n.º 306/2019) só mudou o artigo 44.º e o anexo II; a segunda (Portaria n.º 166/2023) acrescentou n.os 6 a 8 ao artigo 7.º, deixando o n.º 5 como «[...]», e não tocou no artigo 25.º; a terceira (Portaria n.º 189/2024/1) só mudou o artigo 10.º. A consolidação do DRE não liga retificações aos artigos citados. Os beneficiários são organizações de produtores (artigo 6.º, alínea a), que também remete para a Portaria n.º 169/2015), não agrupamentos, pelo que o artigo 34.º, n.º 5 não os abrange.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/295-a-2018-116877128",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/169-2015-67401244",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/306-2019-124642995",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/166-2023-214618955",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/189-2024-877330564"
+  ]
+}

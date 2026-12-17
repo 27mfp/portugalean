@@ -1,0 +1,19 @@
+{
+  "finding": "F-3ed26e2c76",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Spent temporary COVID-19 measure: Portaria n.º 82-C/2020, artigo 10.º, n.º 1 (originally set to 31 December 2020 by Portaria n.º 162/2020) was extended to 30 June 2021 by Portaria n.º 302/2020 and to 31 March 2022 by Portaria n.º 314/2021, so the measure had still expired long before Portaria n.º 118/2025/1, artigo 19.º repealed Portaria n.º 128/2009 in March 2025 (and artigo 20.º, n.º 1 keeps Portaria n.º 128/2009 applicable to existing applications).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/82-c-2020-130956136",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/302-2020-152197940",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/314-2021-176317415",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451"
+  ]
+}

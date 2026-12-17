@@ -1,0 +1,16 @@
+{
+  "finding": "F-31c6237b29",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Decreto-Lei n.º 219/2001, artigo 6.º, alínea c) exempts from stamp duty operations of depositaries 'a que se refere o artigo 24.º do mesmo diploma' (Decreto-Lei n.º 453/99). Lei n.º 69/2019, artigo 7.º expressly repealed artigos 23.º and 24.º of DL 453/99 with no redirect clause, but artigo 6.º contains a transitional rule: n.º 1 keeps securitisation operations carried out before its entry into force subject to the previous legal regime, and n.º 2 lets fund managers maintain the depositary, so artigo 24.º still applies to those pre-existing operations.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2001-522869",
+    "https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706"
+  ]
+}

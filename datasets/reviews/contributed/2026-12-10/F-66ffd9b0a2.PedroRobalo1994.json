@@ -1,0 +1,17 @@
+{
+  "finding": "F-66ffd9b0a2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 261/2009, artigo 3.º, n.º 4 (unchanged by Portaria n.º 47/2012) conditions tacit approval on paying the fee 'devida nos termos do artigo 4.º'. Decreto-Lei n.º 186/2015, artigo 9.º, alínea d) expressly repealed artigos 4.º and 11.º of Portaria n.º 261/2009 while artigo 8.º, n.º 1 kept the rest of the portaria in force ('com exceção dos artigos 4.º e 11.º'), leaving artigo 3.º, n.º 4 pointing at a repealed article.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/261-2009-605312",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/47-2012-542983",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162"
+  ]
+}

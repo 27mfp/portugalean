@@ -1,0 +1,15 @@
+{
+  "finding": "F-2192ada942",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Decreto-Lei n.º 191/98 (Anexo N.º 1) as published, artigo 133.º, n.º 2, alínea a) cites 'alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º', but artigo 114.º, n.º 2 is a single sentence on 'Pack A' marking with no alíneas; alínea h) is in n.º 1 of artigo 114.º.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046"
+  ]
+}

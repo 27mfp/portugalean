@@ -1,0 +1,16 @@
+{
+  "finding": "F-dbecb86f4b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Error of DRE's consolidation (and spent transitional rule). Decreto-Lei n.º 324/93, artigo 71.º, n.º 1 expressly repealed not only artigos 56.º a 66.º of Decreto-Lei n.º 252-A/82, but also 'os artigos 127.º a 147.º', which includes the citing artigo 128.º itself. DRE's consolidated text failed to mark artigo 128.º as repealed.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-a-1982-306028",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-1993-653126"
+  ]
+}

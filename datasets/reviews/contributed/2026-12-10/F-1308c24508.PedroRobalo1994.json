@@ -1,0 +1,15 @@
+{
+  "finding": "F-1308c24508",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "In Despacho Normativo n.º 18/99 (Anexo, Estatutos da ESEnfFG) as published, artigo 35.º has an unnumbered opening clause followed directly by alíneas a) to e), with no numbered paragraphs. Alínea b) prints 'Além dos casos previstos no número anterior' where there is no n.º 1 (meant 'alínea anterior').",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-1999-542780"
+  ]
+}

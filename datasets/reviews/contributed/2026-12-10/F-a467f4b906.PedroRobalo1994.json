@@ -1,0 +1,16 @@
+{
+  "finding": "F-a467f4b906",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Annual budget provision limited in time: Lei n.º 82/2023 (Orçamento do Estado para 2024), artigo 217.º, n.º 1 expressly limits the simplified procedure to 'Até 30 de junho de 2024' (citing the law of its time). Furthermore, Decreto-Lei n.º 37-A/2024, artigo 3.º, n.º 2 kept the repealed artigo 89.º, n.º 2 of Lei n.º 23/2007 applicable to procedures already initiated.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979"
+  ]
+}

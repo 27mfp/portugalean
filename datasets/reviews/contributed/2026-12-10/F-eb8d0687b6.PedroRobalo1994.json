@@ -1,0 +1,17 @@
+{
+  "finding": "F-eb8d0687b6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Lei n.º 5/2008, artigo 24.º, n.º 2 cites n.º 1 of artigo 11.º of Lei n.º 67/98 (repealed by Lei n.º 58/2019, artigo 66.º, n.º 1 without a general redirect). However, Lei n.º 59/2019, artigo 67.º, n.º 3 redirects references to Lei n.º 67/98 where they concern personal-data processing for criminal law enforcement; since the DNA database covers both civil and criminal identification, the citation is redirected for criminal records but not for civil ones.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/5-2008-248015",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

@@ -12,7 +12,7 @@ Last updated 2026-12-15. The repository was made public on 2026-12-10.
 | 4 | Reference parser and resolver, dependency graph | done: 12,813 references, incoming and outgoing queries |
 | 5 | Static analysis with the eight classifications | done |
 | 6 | Lean 4 verification | done: 27,205 provisions, 123 theorems, axiom audit clean |
-| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 802 for review. |
+| 7 | Reports (JSON and Markdown) and manual cross-check | Evidence gathered for all 34 candidates, all reviewed. Samples cover 40 resolved references in the codes and 60 across the whole corpus. The full run gathered evidence for all candidates and sampled 852 for review. |
 | 8 | Monitoring | design in docs/architecture.md, as the brief asks; its first steps exist: a second snapshot (2026-12-11) and `ptlaw diff`, and a check of the citations an amending act left behind (`ptlaw left-behind`), run on two acts |
 | 9 | Tests, CI, documented commands | 302 tests; CI runs them, on Windows too, and the Lean check and the schema checks on every push |
 | 10 | Final report | delivered with this state |
@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,504 (22 verified, 2,482 potential; 2,461 with a kernel-checked theorem) |
 | by kind | 758 missing targets, 1,146 repealed targets, 600 targets in an act with no article in force |
 | citing words found in an act as published | 2,129 |
-| Read | 34 by the project's review (the nine codes), 1,172 contributed readings by AI agents, of 1,138 candidates: 721 of the samples (379 read by the project's agent, 342 by four contributors'), 22 second readings of the sixth sample by a sixth contributor, 388 chosen (385 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
+| Read | 34 by the project's review (the nine codes), 1,263 contributed readings by AI agents, of 1,229 candidates: 769 of the samples (379 read by the project's agent, 390 by four contributors'), 22 second readings of the sixth sample by a sixth contributor, 431 chosen (428 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,023 theorems audited, the same three axioms |
@@ -91,17 +91,18 @@ they are now recorded there, and so is one of the second sample since #72. A fou
 #31, #36). An eighth and a ninth, the next 50 and the 52 after them, were read by the
 agents of two of those contributors (#39, #46) and, for three candidates that sat in a pull
 request open at the time, by a fourth contributor's (#40). A tenth, the next 50, was read
-by three models for one of those contributors (#47). One reading of the fifth left the
+by three models for one of those contributors (#47), and an eleventh by another's agent
+(#49). One reading of the fifth left the
 board with a later rule (#35), and one of the sixth with another (#44); three more of the
-fifth, four of the sixth and one of the tenth left with #48 and #74. The
-721 readings are in
+fifth, four of the sixth, one of the tenth and two of the eleventh left with #48 and #74. The
+769 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
-| missing target | 226 | 131 | 5 | 90 |
-| repealed target | 322 | 131 | 73 | 118 |
-| target in an act with no article in force | 173 | 94 | 29 | 50 |
+| missing target | 241 | 139 | 5 | 97 |
+| repealed target | 344 | 141 | 78 | 125 |
+| target in an act with no article in force | 184 | 99 | 32 | 53 |
 
 The second and third samples are the better measure, because each was drawn from the whole
 board as it stood: of the second 200, 89 confirmed, 31 uncertain, 80 rejected; of the third,
@@ -255,6 +256,17 @@ published, with the acts that came later; four notes did not hold, the contribut
 corrected them on the pull request, one verdict changing, and all 50 are recorded as
 corrected. One of the rejected left the board with #48. It too was drawn from what was
 still unread.
+
+The eleventh sample (dwjorgeb, GPT-6.3 Astra, #49) came, like the fifth, from the account of
+the contributor's agent, and is the next 50 by the draw on the board as it stood before the
+three rules: 23 confirmed, 8 uncertain, 19 rejected. Two other passes of the same model went
+over the notes, as the pull request reports. The deciding provision of each was read in the
+act as published, with the acts that came later, and all are recorded as they came. One
+rejection rests, like one of the ninth, on the term of a programme that is set in a
+regulation of the EEC, which DRE does not hold and which was not opened here (Decreto-Lei
+n.º 483-D/88, art. 3.º, n.º 5); and two notes name the facsimile of the Diário, where the
+text of the act at DRE shows the same. Two of the rejected cite acts that #48 now knows to
+be redirected: they had left the board before the merge, and their readings are not kept.
 
 **A chosen sample.** A contributor's agent (vreabernardo, GPT-6.3-astra, #5) read 50
 candidates picked as likely false alarms, grouped by the passage they share: 23 alíneas of
@@ -423,6 +435,15 @@ rows of a table on page 3032-(46) of the Diário, read here in the facsimile. Th
 confirmed are in Portaria n.º 536/95, art. 15.º, n.º 3, which cites alíneas of the "número
 anterior" that are in n.º 1.
 
+The seventh contributor's agents (Ca-moes; Claude Sonnet 5.5 wrote the readings, in
+Portuguese, and Claude Opus 5.5 reviewed them, as the pull requests report) then set out to
+read everything still unread, in 34 pull requests and not in the order of the draw. Each
+pull request is merged when the deciding provision of every one of its readings has been
+read in the act as published, with the acts that came later, and the notes hold. So far
+1 pull request is in (#51): 45 readings, 43 of them of candidates still on the board, 21 confirmed,
+14 uncertain and 8 rejected, recorded as they came. The other 2 had rejected candidates that
+left with #48. These readings are chosen, not drawn, and are not in the table above.
+
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26 and the 12 of #34, each drawn by another hash from what
 others had left unread, and the 24 of #32, which add no candidate.
@@ -548,7 +569,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 1,332 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,241 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

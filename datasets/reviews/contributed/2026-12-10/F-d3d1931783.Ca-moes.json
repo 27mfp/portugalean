@@ -1,0 +1,15 @@
+{
+ "finding": "F-d3d1931783",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 86-A/2010, Regulamento anexo, artigo 181.º, n.º 3, alínea a), publicado: 'características referidas no n.º 1 do artigo 143.º'. O artigo 143.º ('Definições'), como publicado, é um corpo único com alíneas, sem n.º 1 (lapso de origem). O DRE não regista alterações a estes artigos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

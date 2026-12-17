@@ -1,0 +1,17 @@
+{
+ "finding": "F-4a8ecf3249",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 176/2003, artigo 61.º, n.º 2: os elementos são obtidos «nos termos dos artigos 8.º e 9.º». O Decreto-Lei n.º 70/2010, artigo 24.º, alínea b), revogou o artigo 8.º, mas o Decreto-Lei n.º 133/2012 aditou o artigo 61.º-A, cujo n.º 1 diz que as remissões para o artigo 8.º se consideram efetuadas para o artigo 4.º do Decreto-Lei n.º 70/2010; a republicação mantém a remissão. Falso alarme: o próprio diploma diz para onde ela aponta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2003-652702"
+ ]
+}

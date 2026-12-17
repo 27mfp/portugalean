@@ -1,0 +1,18 @@
+{
+ "finding": "F-3f69b83a04",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 21.º, n.º 1, alínea c), da Portaria n.º 347-A/2017 remete para o transporte do artigo 14.º da Portaria n.º 131/2017, que existia. A Portaria n.º 206/2020, artigo 25.º, revogou a Portaria n.º 131/2017, mas o artigo 26.º, n.º 1, mantém-na para as candidaturas já apresentadas até ao fim dos processos (o n.º 3 só redireciona remissões noutros âmbitos). A medida dos incêndios aplica esse regime, pelo que a remissão pode ainda reger esses processos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/347-a-2017-114200691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-2019-122529723",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624"
+ ]
+}

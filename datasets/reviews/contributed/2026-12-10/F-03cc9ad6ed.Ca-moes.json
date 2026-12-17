@@ -1,0 +1,16 @@
+{
+ "finding": "F-03cc9ad6ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 2/2013, artigo 26.º, n.º 3: «Sem prejuízo do disposto [no] n.º 1 do artigo 33.º». A Lei n.º 12/2023, artigo 7.º, alínea a), revoga o n.º 1 do artigo 33.º e não altera este número (imprime-o como «[...]»). A norma transitória (artigo 5.º) não mantém o n.º 1 do artigo 33.º, e não há regra que redirecione a remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2013-588802"
+ ]
+}

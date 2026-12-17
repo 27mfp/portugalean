@@ -1,0 +1,17 @@
+{
+ "finding": "F-7f885d2ea7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 20.º, n.º 1, alínea d), da Portaria n.º 347-A/2017 afasta o artigo 6.º, n.º 6, da Portaria n.º 34/2017 no apoio aos concelhos dos incêndios. A Portaria n.º 207/2020, artigo 21.º, revogou a Portaria n.º 34/2017, mas o artigo 22.º, n.º 4, manda considerar efetuadas para o novo regime as remissões legais ou regulamentares para ela («designadamente» no âmbito dos fundos comunitários, sem se limitar a ele). É uma cláusula de redireção, não um defeito.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/347-a-2017-114200691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/34-2017-105770337",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625"
+ ]
+}

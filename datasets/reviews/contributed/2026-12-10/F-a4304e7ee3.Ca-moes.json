@@ -1,0 +1,15 @@
+{
+ "finding": "F-a4304e7ee3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Falso alarme do programa. Decreto-Lei n.º 564/99, artigo 35.º, alínea c): 'até um número limite previamente fixado no aviso de abertura, desde que este número se verifique'. 'Este número' é o número-limite de lugares vagos, não um número (parágrafo) de artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/564-1999-661768"
+ ]
+}

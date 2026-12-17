@@ -1,0 +1,15 @@
+{
+ "finding": "F-0355f75f20",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 102/2015, artigo 10.º, n.º 1, publicado: 'sem prejuízo da suspensão prevista nos n.os 5 e 6 do artigo anterior'. O artigo 9.º, como publicado, tem n.os 1 a 4; a suspensão está nos n.os 3 e 4. Os n.os 5 e 6 não existem (lapso de origem). O texto consolidado coincide e o DRE não regista alterações a estes artigos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773"
+ ]
+}

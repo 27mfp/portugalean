@@ -1,0 +1,17 @@
+{
+ "finding": "F-af445f0f3c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "CIRE (Decreto-Lei n.º 53/2004), artigo 294.º, n.º 2, na redação do Decreto-Lei n.º 79/2017, publicado: 'alínea c) do n.º 1 do artigo 62.º do Código de Processo Civil'. O artigo 62.º do CPC (Lei n.º 41/2013), como publicado e no texto consolidado, é um corpo único com alíneas a), b) e c), sem n.º 1. A alínea c) existe e é a visada; o 'n.º 1' não existe (lapso de origem). A Declaração de Retificação n.º 36/2013 não menciona o artigo 62.º, e o DRE não regista alterações a esse artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684",
+  "https://diariodarepublica.pt/dr/detalhe/lei/41-2013-497406",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2013-499191"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-040edfdb9f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento anexo à Portaria n.º 229-B/2008, artigo 11.º, n.º 2: são elegíveis as áreas que cumpram os compromissos «previstos nos artigos 9.º e 10.º». A Portaria n.º 427-A/2009, artigo 7.º, n.º 2, revogou o artigo 10.º do Regulamento, sem alterar o artigo 11.º, sem ressalvar a regra antiga e sem redirecionar a remissão. O artigo 9.º mantém-se.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/229-b-2008-226244",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/24-b-2008-218515"
+ ]
+}

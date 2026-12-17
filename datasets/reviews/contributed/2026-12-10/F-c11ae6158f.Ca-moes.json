@@ -1,0 +1,22 @@
+{
+ "finding": "F-c11ae6158f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º, n.º 2, do Estatuto da Carreira Docente, como republicado em anexo ao Decreto-Lei n.º 1/98, remete para o «n.º 3 do artigo 31.º da Lei de Bases do Sistema Educativo». Esta numeração já era a de 1986: a Lei n.º 115/97 tinha reescrito o artigo 31.º (o n.º 3 passou a tratar das instituições de formação e a regra dos licenciados com formação pedagógica foi para o n.º 7), e a Lei n.º 49/2005 renumerou depois a lei (formação inicial no artigo 34.º). O Decreto-Lei n.º 1/98, artigo 7.º, publica em anexo a versão integral do Estatuto de 1990, e a frase está nesse anexo, não no corpo do decreto-lei. Essa versão foi substituída: o Decreto-Lei n.º 15/2007 (artigo 28.º) republicou o Estatuto no anexo III, e o Decreto-Lei n.º 270/2009 (artigo 10.º, anexo I) e o Decreto-Lei n.º 41/2012 voltaram a fazê-lo. Em todas essas versões o artigo 2.º é um corpo único, sem n.º 2 e sem remissão para a Lei de Bases. O texto citante já não está em vigor. A Declaração de Retificação n.º 7-F/98, a única que a consolidação da DRE lista, só suprime o n.º 3 do artigo 53.º do anexo e não toca nesta norma.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-1998-224179",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418",
+  "https://diariodarepublica.pt/dr/detalhe/lei/115-1997-653145",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2009-491219",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2012-542994",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2007-522638",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-f-1998-276179"
+ ]
+}

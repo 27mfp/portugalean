@@ -1,0 +1,16 @@
+{
+ "finding": "F-cf520206c0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 9.º do Decreto-Lei n.º 98/2018, como publicado, tem os n.os 1 e 2: o n.º 1 remete para «o disposto no número seguinte» e o n.º 2 trata do ano de 2019. A Declaração de Retificação n.º 2/2019 corrige o texto do n.º 2 (retira «e as entidades intermunicipais»), o que confirma que o n.º 2 existe. A consolidação da DRE perdeu a numeração do n.º 2 e mostra um corpo único: é erro da consolidação, e a remissão está certa.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2018-117128624",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-2019-118406928"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-88fc4a281f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 8.º-A, n.º 2, al. b), do DL 372/2007 (certificação PME), aditado pelo art. 3.º do DL 13/2020, declara nula a certificação quando, «por ausência de resposta às solicitações da entidade certificadora previstas no artigo seguinte», não seja possível confirmar o estatuto. O mesmo art. 3.º adita, no mesmo bloco, o art. 8.º-A e o art. 9.º-A («Fiscalização»), cujo n.º 1 prevê que a entidade certificadora pode solicitar documentos e informações às empresas; o art. 5.º, n.º 1, revoga o art. 9.º (em vigor desde 2020-07-01), cujo texto original tratava da revogação e caducidade da certificação. Duas leituras: à letra, o artigo seguinte ao 8.º-A é o art. 9.º, revogado; ou a remissão visa o art. 9.º-A, que na sequência inserida pelo ato vem a seguir ao 8.º-A e trata das solicitações. O texto não permite afirmar qual era a intenção. Não há cláusula de remissão. Por isso uncertain. Li o DL 372/2007 e o DL 13/2020; a consolidação não liga retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/372-2007-629439",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2020-131193418"
+ ]
+}

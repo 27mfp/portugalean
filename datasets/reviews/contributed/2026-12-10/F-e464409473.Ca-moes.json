@@ -1,0 +1,21 @@
+{
+  "finding": "F-e464409473",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 5.º-A, n.º 7 do Decreto-Lei n.º 176/95 (instrumentos de captação de aforro estruturados), na redação do Decreto-Lei n.º 357-A/2007, que manda aplicar o «artigo 183.º do Decreto-Lei n.º 94-B/98» (efeitos do exercício do direito de renúncia). O Decreto-Lei n.º 72/2008 revogou o artigo 183.º (artigo 6.º, n.º 2, alínea d), com efeitos desde 2009-01-01), o que a Declaração de Retificação n.º 17/2009 (aberta) reflete na republicação; o regime passou para a «livre resolução» do artigo 118.º do Decreto-Lei n.º 72/2008, que inclui os ICAE, mas sem cláusula de remissão expressa. A Lei n.º 147/2015 diz no artigo 33.º, n.º 1 que as remissões para o Decreto-Lei n.º 94-B/98 «consideram-se feitas para as correspondentes normas do RJASR», e no texto do RJASR que li não encontrei artigo sobre os efeitos da renúncia ou resolução do contrato de seguro. Duas leituras plausíveis: a remissão geral cobre o caso, ou a norma correspondente está no regime do contrato de seguro e a citação ficou sem destino. Difere do caso do artigo 123.º, que ainda existia em 2015. O Decreto-Lei n.º 60/2004, que aditou o artigo 5.º-A, foi aberto.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-1995-484984",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2004-541272",
+    "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670"
+  ]
+}

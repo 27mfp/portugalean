@@ -1,0 +1,17 @@
+{
+ "finding": "F-3e6044dd43",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 6.º-B, n.º 3, do DL 109/2008 (entidade coordenadora dos aeroportos), aditado pelo art. 3.º do DL 96/2018, diz que as despesas da entidade coordenadora são as de coordenação, «sem prejuízo do disposto no número seguinte»; o n.º 4 limitava a 20 % dos gastos operacionais a contratação de serviços a outras entidades. O art. 4.º do DL 7/2020 (norma revogatória, em vigor desde 2020-03-04) revogou o n.º 4 do art. 6.º-B e não reescreveu o n.º 3, que ficou com a remissão. Não há cláusula de remissão nem regra transitória (o art. 3.º do DL 7/2020 trata só de trabalhadores) e nada passa o limite para outra norma. A consolidação só liga os DL 96/2018 e 7/2020 e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-2008-456225",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2020-129793718"
+ ]
+}

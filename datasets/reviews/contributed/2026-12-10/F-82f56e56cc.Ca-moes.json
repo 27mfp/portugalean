@@ -1,0 +1,19 @@
+{
+ "finding": "F-82f56e56cc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 4.º, n.º 8, al. a), subal. i), do DL 96/89 (Registo Internacional de Navios da Madeira) fala em atos das organizações reconhecidas «tal como definidos no n.º 3 do artigo 1.º e no artigo 2.º, nos termos do acordo previsto no n.º 1 do artigo 8.º, do Decreto-Lei n.º 13/2012, de 20 de janeiro». Li o DL 13/2012: o seu art. 1.º, n.º 3, refere os atos e operações das organizações reconhecidas, o art. 2.º é o âmbito de aplicação (convenções internacionais) e o art. 8.º, n.º 1, prevê o acordo prévio com a DGRM. As três remissões são do DL 13/2012. O «artigo 2.º» do DL 96/89, que o programa registou como alvo, foi de facto revogado pelo art. 2.º do DL 393/93, mas não é o citado. O texto foi escrito pela Lei 56/2020 (art. 2.º, no então n.º 5, al. a)) e renumerado pelo DL 17/2022. Leitura errada da remissão, sem defeito. A consolidação do DL 96/89 não liga retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-1989-614782",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2020-141259622",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2022-177796599",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2012-544378",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-1993-674418"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-c5876eb730",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A Portaria n.º 39/2023, que alterou a Portaria n.º 242/2013 (programa «Agora Nós»), escreveu no artigo 21.º, n.º 2, do regulamento «entidade promotora, nos termos previstos no n.º 5 do artigo 4.º». O artigo 4.º do regulamento («Destinatários») só tem dois números; o n.º 4 do artigo 5.º é que permite ao IPDJ exercer a atividade de entidade promotora. O texto vem assim impresso na portaria que o escreveu e a consolidação da DRE não mostra alteração posterior nem retificação. O destino reconhece-se (n.º 4 do artigo 5.º), mas a remissão escrita não existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/242-2013-498539",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/39-2023-207062782"
+ ]
+}

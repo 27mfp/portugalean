@@ -1,0 +1,20 @@
+{
+  "finding": "F-e81095dbc2",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 2.º, n.º 1 do Decreto-Lei n.º 317/94 (registo individual do condutor, RIC), com a redação do Decreto-Lei n.º 130/2009: o presidente da ANSR é o responsável pela base de dados «nos termos e para os efeitos do disposto na alínea d) do artigo 3.º da Lei n.º 67/98». O artigo 66.º, n.º 1 da Lei n.º 58/2019 revoga a Lei n.º 67/98 sem cláusula de remissão (não encontrei nenhuma), mas o artigo 67.º, n.º 3 da Lei n.º 59/2019 faz as referências à Lei n.º 67/98 valer para esse regime quando respeitem ao tratamento por autoridades competentes para «prevenção, deteção, investigação ou repressão de infrações penais». O RIC visa sobretudo os processos contraordenacionais (artigo 1.º, n.º 2 do texto original), que não são infrações penais, mas regista também «decisões em medida de segurança que impliquem cassação da licença de condução» (artigo 4.º, n.º 1, alínea d)). Duas leituras plausíveis: contexto administrativo (confirmed) ou parcialmente penal (rejected). A consolidação do DRE não liga retificações aos artigos citados.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1994-575295",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2009-494197",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2006-345542",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

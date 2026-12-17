@@ -1,0 +1,18 @@
+{
+  "finding": "F-ed08d68ce3",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 24.º do Decreto-Lei n.º 98/2011 (fusão do IDP e do IPJ no IPDJ), que fixa «nos termos do artigo 13.º da Lei n.º 53/2006» os critérios gerais e abstratos de seleção do pessoal necessário. O artigo 45.º, alínea a) da Lei n.º 80/2013 revoga a Lei n.º 53/2006, e o artigo 48.º diz que as referências à Lei n.º 53/2006 «consideram-se feitas … para a presente lei». Além disso, o artigo 24.º fixa critérios para uma fusão concreta, feita em 2011; a revogação posterior do regime geral não deixa a norma sem objeto, e a citação identifica o procedimento histórico em que os critérios foram fixados. A Lei n.º 64-B/2011 (aberta) deu nova redação ao artigo 13.º da Lei n.º 53/2006 (artigo 38.º), sem mexer na sua função de critérios de seleção em fusões. A consolidação do DRE não liga retificações ao artigo 24.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2011-671032",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+  ]
+}

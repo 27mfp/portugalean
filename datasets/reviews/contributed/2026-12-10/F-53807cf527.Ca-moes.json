@@ -1,0 +1,16 @@
+{
+ "finding": "F-53807cf527",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 330.º, n.º 1, da Lei 114/2017 (OE 2018) autoriza o Governo a revogar, entre outros, «a alínea h) do n.º 2 do artigo 92.º do Código do IRC». É uma autorização legislativa que, nos termos do n.º 3, dura o ano económico a que a lei respeita. O Governo usou-a no DL 45/2018, que no art. 17.º, al. b), revogou essa alínea (em vigor desde 2018-06-20), e a autorização esgotou-se; a alínea h) revogada é, aliás, a que a autorização visava revogar. A remissão descreve a norma a revogar, não regula conduta atual, pelo que não é defeito num texto em vigor. A consolidação da Lei 114/2017 não foi usada; li os textos publicados e não procurei retificação do DL 45/2018.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2018-115536002"
+ ]
+}

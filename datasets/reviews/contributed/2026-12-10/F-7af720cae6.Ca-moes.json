@@ -1,0 +1,18 @@
+{
+ "finding": "F-7af720cae6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 72.º, n.º 10, do RJIGT (DL 80/2015) fala na «reclassificação a que se refere o número anterior». A Lei 53-A/2025 (arts. 2.º e 4.º), em vigor desde 2025-04-14, reescreveu o art. 72.º com «9 - (Revogado.)» seguido do n.º 10 com essa remissão, e o art. 4.º revoga o n.º 9 do art. 72.º na redação do DL 117/2024. O número anterior ao n.º 10 é, portanto, um número revogado pelo mesmo ato que escreveu a remissão (a remissão vinha do DL 117/2024, onde o n.º 9 ainda existia, e a renumeração não a corrigiu). Que a intenção fosse o n.º 8 não está dito: não há cláusula de remissão nem retificação ligada à consolidação, e é a situação do precedente F-cf65f300da, de remissão relativa deixada pelo ato que revoga o número. Li o DL 117/2024 e o DL 10/2024 (que também alteram o art. 72.º); a consolidação não liga retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-a-2025-914316314",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2024-901535572",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484"
+ ]
+}

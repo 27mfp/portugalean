@@ -1,0 +1,17 @@
+{
+ "finding": "F-61d833dd1a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 22.º, alínea f), dos estatutos da ENMC (anexo ao Decreto-Lei n.º 339-D/2001, republicados pelo Decreto-Lei n.º 165/2013) remete para «o n.º 4 do artigo 24.º». A Declaração de Retificação n.º 9-A/2014 corrige essa alínea, que passa a remeter para o «n.º 4 do artigo 20.º» (o fundo estatutário está no artigo 20.º, n.º 4). A consolidação da DRE ainda mostra «artigo 24.º», sem aplicar a retificação: é erro da consolidação, e a remissão publicada é a do artigo 20.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-d-2001-421437",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223"
+ ]
+}

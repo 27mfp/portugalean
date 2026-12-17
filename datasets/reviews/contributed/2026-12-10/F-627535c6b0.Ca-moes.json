@@ -1,0 +1,16 @@
+{
+ "finding": "F-627535c6b0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 4.º do DLR 1/2012/M («Norma interpretativa») diz que o subsídio «a que se referem os artigos 2.º e 3.º do presente diploma» abrange, quanto a dirigentes em Porto Santo, apenas os que optaram pela remuneração de origem. O DLR 17/2015/M (Orçamento 2016), artigo 56.º, n.º 3, revogou os artigos 2.º e 3.º do DLR 1/2012/M; o artigo 4.º não foi tocado e não há remissão nem regime transitório que o mantenha ligado a esses artigos (os n.os 4 a 6 do artigo 56.º tratam da reposição gradual do subsídio do DLR 2/92/M). Ressalva: por ser norma interpretativa, o artigo 4.º pode continuar a relevar para o período de 2012 a 2015, em que os artigos 2.º e 3.º vigoraram. Alterações e retificações posteriores verificadas: a consolidação do DLR 1/2012/M só mostra o DLR 17/2015/M (artigos 2.º e 3.º), o DLR 6/2024/M e o DLR 8/2025/M (artigo 1.º); o artigo 4.º não foi alterado e não há retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305"
+ ]
+}

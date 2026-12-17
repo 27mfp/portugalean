@@ -1,0 +1,20 @@
+{
+  "finding": "F-8031010d12",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 5 do artigo 7.º da Portaria n.º 82-C/2020, medida temporária de resposta à pandemia: a majoração das bolsas dos CEI e CEI+ é comparticipada pelo IEFP «sem prejuízo da normal aplicação do disposto nos n.os 4 a 6 do artigo 13.º da Portaria n.º 128/2009». A frase está impressa no texto aberto. A Portaria n.º 128/2009 foi revogada por inteiro pelo artigo 19.º da Portaria n.º 118/2025/1 (entrada em vigor 30 dias úteis após a publicação), cujo artigo 20.º, n.º 2, só reencaminha as remissões do Decreto-Lei n.º 290/2009. Mas a Portaria n.º 82-C/2020 vigorava por três meses (artigo 10.º) e, na redação da Portaria n.º 162/2020, até 31 de dezembro de 2020: o regime extraordinário, e com ele a remissão, esgotou-se antes da revogação e descreve o quadro do seu tempo, quando os n.os 4 a 6 do artigo 13.º existiam. A Portaria n.º 164/2011 (aberta) só revogou o n.º 5 do artigo 7.º e o n.º 2 do artigo 13.º da Portaria n.º 128/2009, não os n.os 4 a 6 do artigo 13.º. O Decreto-Lei n.º 290/2009 foi aberto, sem alterar esta leitura. Não procurei retificações das portarias abertas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/82-c-2020-130956136",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/128-2009-601747",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/164-2011-276811",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685"
+  ]
+}

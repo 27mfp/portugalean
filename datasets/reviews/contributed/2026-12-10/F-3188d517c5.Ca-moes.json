@@ -1,0 +1,16 @@
+{
+ "finding": "F-3188d517c5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 41.º, n.º 4, do Decreto-Lei n.º 26/2008 (regime público de capitalização), tal como republicado pelo Decreto-Lei n.º 82/2018, remete para a «alínea c) do n.º 1 do artigo 5.º». O artigo 5.º não tem n.º 1: é um proémio seguido das alíneas a) a c) (a alínea c) é a transferência para plano de filhos e cônjuge, o que o n.º 4 pressupõe). A remissão mantém um número que não existe, mas o destino é único. Na publicação original o preceito (então n.º 3 do artigo 41.º) já citava o «n.º 1 do artigo 5.º»; o Decreto-Lei n.º 82/2018 só atualizou a remissão do proémio do artigo 5.º para o n.º 3 do artigo 41.º (antes n.º 2) e não corrigiu esta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2008-247682",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2018-116696175"
+ ]
+}

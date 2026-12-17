@@ -1,0 +1,17 @@
+{
+ "finding": "F-e88bbf9989",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 10.º da Portaria 261/2009 (turismo de natureza) manda aplicar as contraordenações do uso indevido do logótipo e da designação «turismo de natureza» «nos termos do disposto nas alíneas j) e l) do n.º 1 do artigo 67.º do Decreto-Lei n.º 39/2008». Na versão publicada do DL 39/2008, as als. j) e l) do n.º 1 tipificavam a violação do art. 41.º (identificação dos empreendimentos) e a adoção de classificação ou características inexistentes (art. 42.º, n.º 1). O DL 9/2021, art. 86.º, deu nova redação ao art. 67.º: o n.º 1 ficou «(Revogado.)» e as mesmas infrações passaram para o n.º 4, als. d) e e), como contraordenações leves, puníveis nos termos do RJCE. A lei revogadora fornece assim, no mesmo artigo, o regime sucessor com outra numeração, mas não tem cláusula de remissões que mande ler a portaria nesse sentido, e o art. 10.º da portaria não foi alterado desde 2009. Duas leituras plausíveis: remissão para norma revogada, ou remissão que se lê para as disposições que a substituíram. Incerto. Li a Portaria 261/2009 (art. 10.º), o DL 39/2008 (art. 67.º, versão publicada) e o DL 9/2021 (arts. 86.º, 87.º e entrada em vigor, 180 dias após a publicação).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-2009-605312",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

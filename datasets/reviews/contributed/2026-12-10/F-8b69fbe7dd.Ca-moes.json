@@ -1,0 +1,19 @@
+{
+ "finding": "F-8b69fbe7dd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 8.º do Regulamento da Contribuição Especial (anexo ao Decreto-Lei n.º 43/98) fala da «declaração referida no número anterior»; o artigo 8.º não tem números e a declaração do alvará está nos n.os 1 e 2 do artigo 7.º, pelo que a redação original já continha um lapso de unidade com destino identificável. No entanto, o artigo 4.º, n.º 1, do decreto-lei que aprovou o Regulamento deu à contribuição «uma duração de 20 anos», contada desde 1998, e o prazo terminou em março de 2018. Nem a Lei n.º 64-B/2011 (artigo 167.º altera os artigos 2.º, 3.º e 7.º do Regulamento e o artigo 168.º só dá natureza interpretativa às alterações quanto às comunicações prévias do RJUE) nem a Lei n.º 66-B/2012 (artigo 235.º só revoga o artigo 27.º) prorrogam o prazo ou mantêm procedimento de liquidação em curso. O preceito está esgotado e a referência não tem efeito prático. O Decreto-Lei n.º 472/99 e a Declaração de Retificação n.º 4-C/2000 não alteram o artigo 8.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1998-218486",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-c-2000-596725",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448"
+ ]
+}

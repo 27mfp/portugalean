@@ -1,0 +1,17 @@
+{
+ "finding": "F-a2a85846fe",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 49.º, n.º 1, do Decreto-Lei n.º 110/2007 (repovoamento de explorações, transposição da Diretiva 2005/94/CE), tal como publicado, manda observar o disposto «nos n.os 2 a 6 do presente artigo». O artigo 49.º só tem os n.os 1 a 5; não existe n.º 6. O destino é identificável (os n.os 2 a 5, as medidas de repovoamento) e o lapso de limite do intervalo está na publicação original. A consolidação não regista alteração do artigo 49.º; o Decreto-Lei n.º 79/2011 só altera o artigo 51.º e o Decreto-Lei n.º 9/2021 não toca neste artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2007-519614",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

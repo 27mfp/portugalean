@@ -1,0 +1,19 @@
+{
+  "finding": "F-95e2e9f191",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 37.º do Decreto-Lei n.º 215/2012 (orgânica da DGRSP): aos dirigentes superiores e intermédios dos serviços centrais é abonado «o suplemento previsto no artigo 1.º do Decreto Regulamentar n.º 38/82, de 7 de julho». A frase está impressa no texto aberto do decreto-lei de 2012, cujo artigo 37.º não foi alterado. O artigo 27.º, alínea c), do Decreto-Lei n.º 187/2026, de 16 de setembro, revoga o Decreto Regulamentar n.º 38/82 por inteiro, com produção de efeitos a 1 de julho de 2025 (artigo 28.º); foi publicado antes da data do retrato (10 de dezembro de 2026) e não é posterior a ele. O mesmo diploma, porém, aditou ao Decreto-Lei n.º 215/2012 os artigos 26.º-A e 26.º-B, que atribuem aos dirigentes e aos restantes trabalhadores da DGRSP um novo suplemento de risco e ressalvam os suplementos mais altos já auferidos, sem tocar no artigo 37.º, n.º 3. Duas leituras plausíveis: remissão sem destino, deixada por quem revogou o decreto regulamentar no próprio ato que o substitui (confirmed); ou norma de 2012 que o novo regime dos artigos 26.º-A e 26.º-B substitui na prática, remissão a ler como relativa ao suplemento de risco hoje devido (rejected). O Decreto-Lei n.º 187/2026 não tem cláusula que reencaminhe as remissões a este decreto regulamentar (o artigo 23.º só trata das carreiras extintas); o artigo 28.º só fixa a produção de efeitos (retroativa, a 1 de julho de 2025) e o texto aberto não tem artigo próprio de entrada em vigor, pelo que esta segue a regra supletiva do artigo 2.º, n.º 2, da Lei n.º 74/98, na redação da Lei n.º 43/2014 (ambas abertas; entra em vigor no quinto dia após a publicação, contado nos termos do n.º 4, isto é, em 21 de setembro de 2026), em qualquer caso antes do retrato; a retroatividade do artigo 28.º não altera a leitura de que a remissão ficou sem destino. O Decreto Regulamentar n.º 38/82 (aberto) institui no artigo 1.º um subsídio de risco para funcionários prisionais. Não encontrei declaração de retificação ao Decreto-Lei n.º 187/2026 na cache e não tenho meio de a procurar no DRE, pelo que não a excluo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2012-175545",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2026-1171382774",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/38-1982-394533",
+    "https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316",
+    "https://diariodarepublica.pt/dr/detalhe/lei/43-2014-25345900"
+  ]
+}

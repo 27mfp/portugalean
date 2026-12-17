@@ -1,0 +1,19 @@
+{
+  "finding": "F-740344b226",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 3.º da Portaria n.º 155/2013 (programa IDA), na redação da Portaria n.º 242/2026/1: são elegíveis candidaturas com jovens estagiários dos 18 aos 35 anos que se enquadrem nas situações previstas no «artigo 3.º da Portaria n.º 131/2017, de 7 de abril, na sua redação atual». A frase foi escrita pela Portaria n.º 242/2026/1, de 29 de maio de 2026, e está impressa no texto aberto. O artigo 25.º da Portaria n.º 206/2020 revogou a Portaria n.º 131/2017 (efeitos a partir de 28 de agosto de 2020). O artigo 26.º, n.º 3, daquela portaria só reencaminha as remissões efetuadas para as portarias antigas «no âmbito do Decreto-Lei n.º 290/2009» e da legislação dos financiamentos comunitários, âmbito que, no texto aberto da Portaria n.º 155/2013, de 2013, não é o desta (não invoca o Decreto-Lei n.º 290/2009; o Decreto-Lei n.º 290/2009 foi aberto, sem alterar esta leitura); o n.º 1 do mesmo artigo só mantém as candidaturas já apresentadas. A portaria de 2026 foi escrita depois da revogação e trata a Portaria n.º 131/2017 como em vigor, o que a leitura toma como reedição da remissão. Não verifiquei se a Portaria n.º 206/2020 foi, ela própria, alterada ou substituída depois, nem se existe norma que designe a medida «Estágios Profissionais» noutro diploma; não procurei retificações. O texto aberto da Portaria n.º 155/2013 é anterior à reescrita de 2026 e confirma que o n.º 2 do artigo 3.º é da redação nova; o artigo 3.º da Portaria n.º 131/2017 aberto define os destinatários (jovens de 18 a 30 anos e outros), como a remissão pressupõe.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/242-2026-1128002429",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/131-2017-106844789",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/155-2013-260408",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/290-2009-491685"
+  ]
+}

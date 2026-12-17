@@ -1,0 +1,17 @@
+{
+ "finding": "F-76f9f47617",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º, n.º 3, do Decreto-Lei n.º 201/2003, tal como publicado pelo Decreto-Lei n.º 226/2008, diz «Para efeitos da alínea e) do número anterior, considera-se existir interesse atendível…», texto igual ao do n.º 2. O Decreto-Lei n.º 226/2008 (artigo 7.º) reescreveu o n.º 1 e repetiu o texto do n.º 2 (dado pela Lei n.º 60-A/2005, artigo 45.º), passando o antigo n.º 2 a n.º 3; no n.º 3 o «número anterior» é agora o n.º 2, que não tem alíneas, e a alínea e) está no n.º 1. O destino pretendido (alínea e) do n.º 1) é identificável. A consolidação não regista alteração posterior do artigo 6.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2003-511826",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234"
+ ]
+}

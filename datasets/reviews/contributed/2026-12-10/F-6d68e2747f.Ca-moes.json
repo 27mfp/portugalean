@@ -1,0 +1,18 @@
+{
+  "finding": "F-6d68e2747f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 26/2001/M, que adapta à Madeira o Decreto-Lei n.º 6/2001: a competência para definir as orientações sobre a diversificação das ofertas curriculares, atribuída «no n.º 3 do artigo 11.º do Decreto-Lei n.º 6/2001» aos ministros da Educação e do Trabalho, pertence ao Secretário Regional de Educação. A frase está impressa no texto aberto; o Decreto Legislativo Regional n.º 20/2003/M só reescreve o n.º 2 do artigo 2.º e deixa o n.º 3 como estava. O artigo 37.º do Decreto-Lei n.º 139/2012 revoga o Decreto-Lei n.º 6/2001 por inteiro (efeitos desde o ano letivo de 2012-2013, artigo 38.º), sem cláusula que reencaminhe as remissões; o artigo 36.º apenas ressalva as competências dos órgãos de governo próprio das regiões em matéria de educação, o que não indica outro destino para a remissão. Não abri outro diploma regional que tenha substituído a adaptação (a consolidação do DRE, que consultei sem a incluir nas fontes, continua a mostrá-la em vigor). O artigo 11.º, n.º 3, do Decreto-Lei n.º 6/2001 (aberto) contém de facto a competência por despacho dos ministros da Educação e do Trabalho. Não procurei retificações dos diplomas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2001-515634",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2003-673636",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-2001-338986"
+  ]
+}

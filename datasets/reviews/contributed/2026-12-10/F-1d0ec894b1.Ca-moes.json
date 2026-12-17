@@ -1,0 +1,16 @@
+{
+ "finding": "F-1d0ec894b1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 22.º, n.º 1, alínea e), da Lei n.º 2-B/85 (Orçamento do Estado para 1985) autoriza o Governo a «alterar a alínea f) do artigo 37.º do referido Código» (Código da Contribuição Industrial), para elevar para 1 500 000$00 o limite da base das reintegrações de viaturas. A alínea f) existia: o artigo 1.º do Decreto-Lei n.º 128/82 deu ao artigo 37.º do Código a redação em que a alínea f) exclui as reintegrações de viaturas ligeiras de passageiros na parte que exceda 1100 contos por viatura (e as de barcos de recreio), com efeitos desde os exercícios de 1981 (artigo 3.º). A remissão acerta no objeto e o limite a elevar é esse. A falha vem de a consolidação do Código mostrar o artigo 37.º só com as alíneas a) a e), por não incorporar o Decreto-Lei n.º 128/82. Li a Lei n.º 2-B/85 (artigo 22.º) e o Decreto-Lei n.º 128/82; não li alterações entre 1982 e fevereiro de 1985 nem pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-b-1985-190671",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1982-606557"
+ ]
+}

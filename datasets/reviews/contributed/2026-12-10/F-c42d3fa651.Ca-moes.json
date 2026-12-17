@@ -1,12 +1,12 @@
 {
  "finding": "F-c42d3fa651",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O art. 112.º, n.º 15, do CIMI manda comunicar a identificação dos prédios em ruínas à administração fiscal «nos termos e prazos referidos no n.º 13». A Lei 64-A/2008, art. 93.º, escreveu este n.º 15 quando o n.º 13 ainda era a regra da comunicação das deliberações. A Lei 82-B/2014, art. 213.º, inseriu um novo n.º 13 (redução da taxa por dependentes) e renumerou os seguintes («14 - (Anterior n.º 13.)»), e a Lei 7-A/2016, art. 161.º, imprimiu o n.º 13 como «(Revogado.)». Não é erro da consolidação: o n.º 13 foi revogado por ato publicado. A Lei 56/2023, art. 31.º, voltou a imprimir o art. 112.º com os n.os 13 e 15 como [...], sem corrigir a remissão, e, na consolidação de DRE, o n.º 16 do artigo remete para o n.º 14 («nos termos e prazos referidos no n.º 14»), o que mostra qual é a norma visada. Não encontrei norma transitória nem cláusula de remissão. Uma remissão com destino claro, mas com o número errado, é uma remissão para número revogado: confirmo. Li o DL 287/2003 (texto publicado), a Lei 64-A/2008 (art. 93.º), a Lei 82-B/2014 (art. 213.º), a Lei 7-A/2016 (art. 161.º) e a Lei 56/2023 (art. 31.º).",
+ "verdict": "rejected",
+ "note": "O art. 112.º, n.º 15, do CIMI manda comunicar a identificação dos prédios em ruínas à administração fiscal «nos termos e prazos referidos no n.º 13». A Lei 64-A/2008, art. 93.º, escreveu este n.º 15 quando o n.º 13 ainda era a regra da comunicação das deliberações. A Lei 82-B/2014, art. 213.º, inseriu um novo n.º 13 (redução da taxa por dependentes) e renumerou os seguintes («14 - (Anterior n.º 13.)»), e a Lei 7-A/2016, art. 161.º, imprimiu o n.º 13 como «(Revogado.)». A mesma renumeração passou o anterior n.º 15 a n.º 16. A Lei 2/2020, art. 352.º, reescreveu o n.º 16 com a referência correta ao n.º 14. A frase de 2008 ainda apresentada no n.º 15 é um erro da consolidação do DRE.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
@@ -14,6 +14,7 @@
   "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
   "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
   "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
-  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692"
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
  ]
 }

@@ -1,12 +1,12 @@
 {
  "finding": "F-b2b3bdcb25",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O art. 114.º do RGICSF, na redação do art. 1.º do DL 201/2002, permite exceder «os limites previstos nos artigos 100.º e 101.º» em aquisições em reembolso de crédito próprio. O art. 24.º, al. a), do DL 157/2014 revogou o art. 100.º (limite de participações em relação aos fundos próprios) e a consolidação não mostra alteração posterior do art. 114.º. O art. 101.º está em vigor, mas aprecia-se à parte: não repara a referência ao art. 100.º. O art. 22.º do DL 157/2014 só redireciona «remissões efetuadas noutros diplomas» para o RGICSF, não as remissões internas do próprio regime, pelo que não cobre esta referência; não há outra cláusula de remissão nem retificação conhecida sobre o art. 114.º (a consolidação lista as DR 4-E/97, 4/2023, 6-A/2023 e 3/2026). As quatro foram lidas: tratam de outros artigos (199.º-H e 208.º do DL 232/96; 138.º-AM a 138.º-AW e 138.º-AE da Lei 23-A/2022; 138.º-AH da Lei 73/2025) e não dos arts. 100.º, 101.º ou 114.º.",
+ "verdict": "rejected",
+ "note": "O art. 114.º do RGICSF, na redação do art. 1.º do DL 201/2002, permite exceder «os limites previstos nos artigos 100.º e 101.º» em aquisições em reembolso de crédito próprio. O art. 24.º, al. a), do DL 157/2014 revogou o art. 100.º (limite de participações em relação aos fundos próprios). As republicações de 2014 e 2015 conservaram a referência, mas o anexo V da Lei 35/2018 e a republicação pela Lei 23-A/2022 só mencionam os limites do art. 101.º. Não identifiquei um artigo de alteração que explique a diferença. Nos dois textos republicados mais recentes já não consta a referência ao art. 100.º.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
@@ -16,6 +16,8 @@
   "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-1997-261287",
   "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
   "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823",
-  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2026-1017369015"
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2026-1017369015",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612"
  ]
 }

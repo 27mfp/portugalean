@@ -2,7 +2,7 @@
   "finding": "F-77564cd8ea",
   "snapshot": "2026-12-10",
   "verdict": "rejected",
-  "note": "False alarm (external EU regulation scope): in Portaria n.º 85/2024/1 (Anexo), artigo 11.º, n.º 1, alínea a), subalínea v) reads 'sem prejuízo do artigo 7.º, n.º 1.º, terceiro período do RGIC', referring to the EU General Block Exemption Regulation (RGIC), not to artigo 7.º of Portaria n.º 85/2024/1.",
+  "note": "False alarme (external EU regulation scope): artigo 11.º of the regulation annexed to Portaria n.º 262/2021, in the wording of Portaria n.º 85/2024/1 (which has no annex of its own), n.º 1, alínea a), subalínea v) reads 'sem prejuízo do artigo 7.º, n.º 1.º, terceiro período do RGIC'. It refers to the EU General Block Exemption Regulation (RGIC), not to artigo 7.º of the regulation annexed to Portaria n.º 262/2021. The rejection stands.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",

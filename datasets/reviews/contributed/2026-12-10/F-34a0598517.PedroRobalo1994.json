@@ -1,8 +1,8 @@
 {
   "finding": "F-34a0598517",
   "snapshot": "2026-12-10",
-  "verdict": "rejected",
-  "note": "False alarm (body vs annex resolution): in the Lei das Comunicações Eletrónicas (Anexo of Lei n.º 16/2022) as published, artigo 13.º ('Recusa do pedido de resolução de litígios') explicitly has n.os 1, 2 and 3; the checker resolved artigo 13.º against the approving law's artigo 13.º ('Entrada em vigor'), which only has n.os 1 and 2.",
+  "verdict": "uncertain",
+  "note": "Neither a plain resolution error nor a confirmed defect. Artigo 13.º of the annexed Lei das Comunicações Eletrónicas (Lei n.º 16/2022) has n.os 1 to 3 as originally published. Decreto-Lei n.º 125/2025, artigo 5.º, gives new wording to \"o artigo 13.º da Lei das Comunicações Eletrónicas\" with only n.os 1 and 2, and the new n.º 2 is the entry-into-force rule of artigo 13.º of Lei n.º 16/2022 itself (it speaks of the Lei das Comunicações Eletrónicas \"aprovada em anexo à presente lei\"). So DRE's text of the annex article, without n.º 3, follows the amending act literally, but the act seems to have aimed at the approving law's article. Whether this is an error of DRE's consolidation or of the amending act cannot be settled from the text: uncertain.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",
@@ -10,6 +10,7 @@
   },
   "date": "2026-12-16",
   "checked_against": [
-    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401"
   ]
 }

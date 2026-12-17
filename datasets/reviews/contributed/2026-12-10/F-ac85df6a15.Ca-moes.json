@@ -1,0 +1,15 @@
+{
+ "finding": "F-ac85df6a15",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. Decreto-Lei n.º 61/2013, artigo 4.º-F, n.º 2, cita a 'alínea h) do n.º 1 do artigo 4.º-E'. A Lei n.º 26/2026 (artigo 6.º), como publicada, reescreve o artigo 4.º-E com uma nova alínea f) e '[Anterior alínea f).]' como g) e '[Anterior alínea g).]' como h), e produz efeitos a 1 de janeiro de 2026. O texto consolidado perdeu o cabeçalho da alínea g) e mostra a lista só até g). A alínea h) existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702"
+ ]
+}

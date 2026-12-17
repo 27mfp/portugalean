@@ -1,0 +1,19 @@
+{
+ "finding": "F-df3c6f5815",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 310/2002, artigo 47.º, n.º 1, alínea b): pune a violação dos deveres das «alíneas a), f) e g) do artigo 5.º»; esta remissão é a da alínea f). O artigo 5.º publicado tem dois números e nenhuma alínea, pelo que a remissão já não tinha alvo (os deveres do guarda-noturno estão no artigo 8.º). A Lei n.º 105/2015, artigo 42.º, n.º 1, alínea b), revogou os artigos 4.º a 9.º-I do Decreto-Lei n.º 310/2002 e não alterou o artigo 47.º; não tem regra sobre remissões, e o artigo 41.º, n.º 2, sujeita os guardas-noturnos em atividade à nova lei. O Decreto-Lei n.º 82/2021 só revoga o n.º 1 do artigo 39.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2012-174799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/105-2015-70095691",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2011-277581"
+ ]
+}

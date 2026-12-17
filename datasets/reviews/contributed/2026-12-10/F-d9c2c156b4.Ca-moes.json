@@ -1,0 +1,16 @@
+{
+ "finding": "F-d9c2c156b4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 279/2000, Regulamento, artigo 7.º, n.º 1, publicado: 'os concursos referidos no número anterior'. O n.º 1 é o primeiro número do artigo, não há número anterior; a abertura dos concursos está no artigo 5.º (lapso de origem). A Declaração de Retificação n.º 7-F/2000 só corrige o artigo 1.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/279-2000-299997",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-f-2000-145026"
+ ]
+}

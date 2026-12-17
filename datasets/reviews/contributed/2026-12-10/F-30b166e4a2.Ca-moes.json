@@ -1,0 +1,17 @@
+{
+ "finding": "F-30b166e4a2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento anexo à Portaria n.º 229-B/2008, artigo 16.º, n.º 1, alínea b): comunicar ao IFAP a redução de animais objeto de apoio «nos termos do n.º 6 do artigo 22.º». A Portaria n.º 47/2013, artigo 3.º, alínea c), revoga os n.os 6 e 7 do artigo 22.º e mantém esta alínea (impressa como «[...]»). Aplica-se aos compromissos em curso (artigo 4.º, n.º 1) e não ressalva a regra antiga nem redireciona a remissão, embora o artigo 22.º passe a regular a redução de áreas e efetivos noutros números.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/47-2013-258082",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/814-2010-343948",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/229-b-2008-226244"
+ ]
+}

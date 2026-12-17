@@ -1,0 +1,15 @@
+{
+ "finding": "F-b765efefd5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 86-A/2010, Regulamento anexo, artigo 328.º, n.º 2, publicado: 'o motociclo referido na alínea c) do n.º 1 do artigo 323.º'. O artigo 323.º, como publicado, tem um corpo único com alíneas a), b) e c), sem n.º 1; o motociclo está na alínea c) (lapso de origem, só no 'n.º 1'). O DRE não regista alterações a estes artigos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194"
+ ]
+}

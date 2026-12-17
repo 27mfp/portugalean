@@ -1,0 +1,15 @@
+{
+ "finding": "F-ef4976361a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Falso alarme do programa. Decreto-Lei n.º 94/2015, artigo 23.º, n.º 1, como publicado, cita a 'subalínea iv) da alínea a) do n.º 1 da base XXIII', 'aprovadas pelos Decretos-Leis n.os 319/94 … e 162/96': remete para as bases anexas a esses dois decretos-leis, não para números do próprio artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2015-67348947"
+ ]
+}

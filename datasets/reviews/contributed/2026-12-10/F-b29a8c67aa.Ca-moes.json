@@ -1,0 +1,15 @@
+{
+ "finding": "F-b29a8c67aa",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 148/2008, artigo 87.º, n.º 2, publicado: 'o disposto na alínea a) do n.º 4 do artigo 2.º'. O n.º 4 do artigo 2.º, como publicado, é uma só frase sobre a legislação comunitária, sem alíneas (lapso de origem). O texto consolidado coincide.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810"
+ ]
+}

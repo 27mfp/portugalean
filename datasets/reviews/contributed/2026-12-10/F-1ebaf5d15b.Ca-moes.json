@@ -1,0 +1,16 @@
+{
+ "finding": "F-1ebaf5d15b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 279/2000, Regulamento, artigo 8.º, publicado: 'nos termos previstos no número anterior'. O artigo 8.º não tem números; o aviso do concurso está regulado no artigo 7.º (lapso de origem). A Declaração de Retificação n.º 7-F/2000 só corrige o artigo 1.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/279-2000-299997",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-f-2000-145026"
+ ]
+}

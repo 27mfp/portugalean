@@ -1,0 +1,18 @@
+{
+ "finding": "F-b0a609d0ec",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 6.º, n.º 1, remete para a quota prevista no «artigo anterior» (art. 5.º), revogado pelo art. 3.º, n.º 1, do DL 85/2025; o n.º 2 desse artigo redireciona as remissões para os arts. 22.º-A, n.º 1, e 25.º, n.os 1 e 2, da Diretiva (UE) 2018/2001. Além disso, o DL 219-A/2026, art. 65.º, al. c), revoga todo o DL 84/2022 a partir de 13/12/2026 (depois da data da cópia).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2025-922231851",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

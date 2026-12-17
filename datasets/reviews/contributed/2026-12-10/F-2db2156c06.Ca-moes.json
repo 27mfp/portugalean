@@ -1,0 +1,18 @@
+{
+  "finding": "F-2db2156c06",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Quanto à al. c) do n.º 1 do art. 2.º da Lei n.º 1/2005 (segurança de pessoas e bens e prevenção de crimes), citada no art. 15.º, al. a), do DL n.º 137/2019: há cláusula expressa no art. 27.º da Lei n.º 95/2021 que transfere as referências à lei revogada. Na nova lei esse fim passou para a al. d) do art. 3.º, n.º 1; a diferença de letra cabe nas «necessárias adaptações».",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/55-2019-125603192",
+    "https://diariodarepublica.pt/dr/detalhe/lei/95-2021-176714548",
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-2005-457049"
+  ]
+}

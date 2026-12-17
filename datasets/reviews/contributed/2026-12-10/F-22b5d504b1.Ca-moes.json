@@ -1,0 +1,17 @@
+{
+ "finding": "F-22b5d504b1",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O n.º 5 \"Para efeitos do disposto na alínea e) do n.º 1\" foi introduzido pela Portaria n.º 417/2015, artigo 2.º, no artigo 9.º da Portaria n.º 224/2015 (prescrição), cujo n.º 1 tem a alínea e), sobre a entidade financeira responsável. A consolidação colocou-o no artigo 9.º da Portaria n.º 223/2015 (pagamento), à qual a Portaria n.º 417/2015 só aditou o artigo 9.º-A.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/417-2015-72812702",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/223-2015-69879390",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/224-2015-69879391"
+ ]
+}

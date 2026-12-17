@@ -1,0 +1,16 @@
+{
+ "finding": "F-1e1f144403",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 20.º, n.º 1, do regulamento do anexo I do Decreto-Lei n.º 79/2011, já na publicação original, remete para as condições \"referidas no número anterior\", mas é o primeiro número do artigo. As condições dos participantes na rede estão no artigo anterior (19.º). O Decreto-Lei n.º 180/2015 deixa o n.º 1 inalterado; pesquisa dirigida não encontrou retificação ao Decreto-Lei n.º 79/2011.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2015-70133814"
+ ]
+}

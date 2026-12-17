@@ -1,0 +1,18 @@
+{
+  "finding": "F-f16c334d1e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 93.º, n.º 3, do Regime Jurídico dos Jogos e Apostas Online (DL n.º 66/2015) impõe sigilo «de acordo com o disposto» no art. 17.º da Lei n.º 67/98. O art. 66.º, n.º 1, da Lei n.º 58/2019 revogou essa lei, sem cláusula geral de remissão. A do art. 67.º, n.º 3, da Lei n.º 59/2019 vale apenas para tratamentos com fins de justiça penal, o que não é o caso do jogo online. O dever de sigilo mantém-se escrito, mas o preceito remetido desapareceu. Sem retificação localizada nem alteração do art. 93.º posterior a 2019 na consolidação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

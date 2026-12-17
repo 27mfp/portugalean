@@ -1,0 +1,19 @@
+{
+ "finding": "F-eab42b4c3e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 29.º, n.º 3, na consolidação e na redação da Portaria 148/2016 remete para as als. d), e), h) e k) do n.º 1 do art. 30.º, e a al. k) foi revogada pelo art. 4.º, al. k), da Portaria 159/2019. Porém, o regulamento republicado por essa mesma portaria traz o n.º 3 só com as als. d) e e), embora o artigo alterador deixe o n.º 3 inalterado. A republicação admite outra leitura do texto vigente.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-c-2015-66646042",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-a-2023-808130617"
+ ]
+}

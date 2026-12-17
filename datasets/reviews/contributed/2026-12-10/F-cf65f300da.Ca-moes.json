@@ -1,0 +1,16 @@
+{
+ "finding": "F-cf65f300da",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 46.º do DL 69/2023 dá nova redação ao art. 61.º do DL 194/2009 com o n.º 5 a referir «as entidades referidas no número anterior», sendo o n.º 4 revogado (também pelo art. 54.º, al. b)). A remissão relativa aponta assim para um número revogado, já no texto publicado do ato alterador; não se encontrou retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144"
+ ]
+}

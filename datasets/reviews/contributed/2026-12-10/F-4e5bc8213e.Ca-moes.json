@@ -1,0 +1,18 @@
+{
+ "finding": "F-4e5bc8213e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 9.º, n.º 4, alínea a), do regulamento anexo à Portaria n.º 113/2020 cita \"a alínea b) do n.º 1 do artigo 6.º\", correta na publicação original. A Portaria n.º 204-A/2020, retificada pela Declaração de Retificação n.º 40/2020, inseriu um novo n.º 1 e passou essas alíneas para o n.º 2 sem adaptar a remissão; a Portaria n.º 286-A/2020 também não o fez.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/113-2020-133459192",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2020-145440391",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-3dd2c49b84",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 16.º, n.º 3, do Regulamento remete para as als. a) e b) do n.º 2 do art. 7.º do DL 159/2014. O art. 5.º, al. b), do DL 127/2019 revoga a al. b), mas passa as contribuições em espécie para a al. a), e o art. 4.º, n.º 1, aplica as alterações a candidaturas ainda não decididas quando mais favoráveis, o que mantém o regime anterior relevante para parte das operações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467"
+ ]
+}

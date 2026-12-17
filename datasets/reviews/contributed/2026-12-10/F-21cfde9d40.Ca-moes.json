@@ -1,0 +1,15 @@
+{
+ "finding": "F-21cfde9d40",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 1, alínea d), da Lei n.º 36/2003, na redação da Lei n.º 20/2014, cita \"a alínea c) do n.º 5 do artigo 8.º\", mas o n.º 5 do artigo 8.º, impresso no mesmo diploma, é uma única frase sobre a comunicação dos atos, sem alíneas. A execução de pedidos de cooperação está na alínea c) do n.º 4. Pesquisa dirigida não encontrou retificação à Lei n.º 20/2014.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2014-25344018"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-1e2b7fc96e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No artigo 30.º, n.º 2, alínea a), subalínea ii), do Decreto-Lei n.º 148/2008, \"o relatório referido na alínea anterior\" é o da subalínea i): a alínea a) é a primeira e não tem alínea anterior. O lapso é na unidade citada e não há outro alvo possível. Pesquisa dirigida não encontrou retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-41a287e1c0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O Decreto-Lei n.º 72/2007 aditou ao Decreto-Lei n.º 277/99 o artigo 4.º-A, \"Obrigações específicas dos detentores de PCB\", que o artigo 12.º cita. O texto consolidado não inclui esse artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2007-520260"
+ ]
+}

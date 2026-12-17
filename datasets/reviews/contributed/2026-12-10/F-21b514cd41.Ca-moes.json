@@ -1,0 +1,15 @@
+{
+ "finding": "F-21b514cd41",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 1, do regime anexo ao Decreto-Lei n.º 10/2015 refere o \"relatório final referido no número anterior\", mas é o primeiro número do artigo. O relatório final é o do artigo anterior (15.º, n.º 1). Pesquisa dirigida não encontrou retificação que o corrija.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856"
+ ]
+}

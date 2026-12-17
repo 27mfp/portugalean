@@ -1,0 +1,18 @@
+{
+ "finding": "F-c6e23abc00",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 56.º, n.º 2, do DLR 28/2006/M remete para a al. a) do art. 18.º do DL 48405, revogado pelo art. 50.º, al. a), do DL 132/2019 (carreiras da AT). Porém, o art. 41.º, n.º 1, do DLR 4/2021/M mantém os suplementos do art. 56.º nas condições em que vêm sendo auferidos e o DLR 6/2024/M ainda identifica o suplemento de residência pela mesma alínea. A remissão pode valer como incorporação do regime anterior ou como remissão para norma revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2006-537579",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644"
+ ]
+}

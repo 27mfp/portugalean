@@ -1,0 +1,15 @@
+{
+ "finding": "F-26d37cae38",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No artigo 98.º, n.º 3, alínea a), subalínea iv), do Regulamento n.º 594/2018, as leituras \"referidas na alínea anterior\" são as da subalínea iii): a alínea a) é a primeira. O lapso é na unidade citada e não há outro alvo possível. Pesquisa dirigida não encontrou retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/594-2018-116307752"
+ ]
+}

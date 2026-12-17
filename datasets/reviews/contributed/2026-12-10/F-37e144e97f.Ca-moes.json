@@ -1,0 +1,15 @@
+{
+ "finding": "F-37e144e97f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No artigo 12.º, n.º 1, alínea d), do regulamento anexo à Portaria n.º 116/2016, as \"valências previstas no número anterior\" não têm número anterior, por se estar no n.º 1. As valências (apreciação técnica e estratégica) estão nas alíneas anteriores do mesmo número. Pesquisa dirigida não encontrou retificação que o corrija.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/116-2016-74306010"
+ ]
+}

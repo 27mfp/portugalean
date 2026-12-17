@@ -1,0 +1,17 @@
+{
+ "finding": "F-d9fade91a7",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 40.º-A, n.º 1, aditado pelo DLR 18/2014/M, remete para o n.º 3 do art. 37.º do DLR 28/2006/M. O art. 3.º, n.º 2, do DLR 28/2022/M revoga os arts. 37.º a 47.º, mas não refere o art. 40.º-A, e o mesmo diploma extingue o fundo (FET-M) a que o art. 40.º-A respeita. Ficam duas leituras: norma sobrevivente com remissão para artigo revogado, ou norma esgotada com a extinção do fundo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2006-537579",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2014-66012654",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-8d81e9e937",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 67.º, n.º 12, do DL 194/2009 (aditado pela Lei 12/2014) remete para os serviços referidos no n.º 9. O art. 54.º, al. b), do DL 69/2023 revoga os n.os 9 a 11 e mantém o n.º 12 sem o alterar. O conteúdo do antigo n.º 9 passou em parte para o art. 67.º-A, n.º 1, aditado pelo mesmo diploma, sem cláusula que redirecione a remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2009-488144",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2014-572145",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

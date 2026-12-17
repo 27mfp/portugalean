@@ -1,0 +1,19 @@
+{
+  "finding": "F-6ac0d165fa",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 14.º, n.º 7, do regime do jogo online ressalva quem foi reabilitado nos termos do art. 15.º (cancelamento definitivo) da Lei n.º 57/98, revogada dias depois da publicação pelo art. 46.º da Lei n.º 37/2015. Esta trata a matéria no art. 11.º, sem cláusula de remissão. «Tenham sido reabilitados» pode referir reabilitações obtidas ao abrigo da lei antiga, que continuam a valer, ou a regra para o futuro, hoje sem alvo. A retificação n.º 28/2015 só altera o art. 14.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359",
+    "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/28-2015-67477874",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-1998-244888"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-1e3da62e44",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 51.º, n.º 2, do DLR 28/2006/M remete para o art. 64.º do DL 100/99 (faltas por prisão), revogado pelo art. 16.º, al. c), da Lei 66/2012 (arts. 55.º a 71.º), antes da revogação de todo o DL 100/99 pela Lei 35/2014. O art. 42.º, n.º 3, desta lei manda ler as referências aos diplomas revogados como feitas às normas correspondentes da LTFP; não se identificou norma correspondente sobre faltas por prisão, mas a cláusula geral impede afirmar o defeito sem reserva.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2006-537579",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-2012-189513",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-1999-138777"
+ ]
+}

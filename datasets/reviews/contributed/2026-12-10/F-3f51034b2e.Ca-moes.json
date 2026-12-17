@@ -1,0 +1,21 @@
+{
+  "finding": "F-3f51034b2e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 6.º-A, n.º 5, da Portaria n.º 91/2020 (na redação da portaria de dezembro de 2021), que presume cumpridas as condições de conversão de empréstimos de renda em comparticipação não reembolsável «nos termos previstos nos n.os 2, 3 e 5 do artigo 5.º da Lei n.º 4-C/2020». A Lei n.º 4-C/2020 (aberta) é um regime excecional e temporário para as rendas em mora durante a pandemia: o decreto-lei de dezembro de 2020 (aberto) alterou o seu artigo 5.º (conversão de empréstimos em comparticipação não reembolsável) e o decreto-lei de julho de 2021 (aberto) fixou que os empréstimos apresentados até 1 de julho de 2021 podem ser atribuídos até três meses depois da cessação do regime. A Lei n.º 31/2023 (aberta) declara, nos artigos 1.º e 2.º, alínea d), a cessação de vigência da Lei n.º 4-C/2020, e o artigo 3.º, n.º 2, não prejudica os efeitos futuros de factos ocorridos durante a vigência; o n.º 1 não altera o momento da cessação das normas que já tinham caducado. Há uma leitura viva: a portaria de dezembro de 2021 (aberta) manda aplicar a portaria a todos os pedidos apresentados, qualquer que seja a fase, e a conversão de empréstimos já concedidos poderia subsistir ao abrigo do artigo 3.º, n.º 2. Não a sigo: o regime de apoio tem termo fixado em 2021, o artigo 6.º-A só regula a fase final desse regime e a Lei n.º 31/2023 limita-se a constatar a caducidade, sem deixar remissão por redirecionar, pelo que a norma é uma medida temporária esgotada. Não abri retificações destes atos nem regulamento do IHRU.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/91-2020-131393119",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/26-a-2021-156252085",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/325-2021-176714559",
+    "https://diariodarepublica.pt/dr/detalhe/lei/4-c-2020-131193441",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-b-2021-166660387"
+  ]
+}

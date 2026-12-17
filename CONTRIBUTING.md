@@ -156,6 +156,24 @@ already have an exported full snapshot (created with `make full-export`), `make 
 (or `make full-offline SNAPSHOT_URL=<base-url>`) imports and verifies it in about a minute
 without hitting DRE.
 
+## Check the published counts
+
+Run `python scripts/check_counts.py` before publishing a report. CI and the Pages build
+run it too. It rebuilds the nine codes' references in a temporary database, leaving
+your build and reports alone. It checks the totals and breakdowns under `counts`,
+the coverage per instrument, and the ranked candidates against the saved findings.
+Reference findings are counted by classification and distinct data issues by rule.
+It also checks the arithmetic in the review and Lean summaries. The proof audit
+still runs separately with `make check`.
+
+The full report can come from an earlier run. The script checks its internal sums
+separately when it is present. A checkout lacks the full source rows, so changes
+that keep those sums consistent can go undetected, including changes to data issue
+counts and amendment dates. For a recount, pass
+`--full-db build/full/build/ptlaw.sqlite` from the corresponding full pipeline run.
+Use `--as-of YYYY-MM-DD` to select the snapshot for both reports. For an older
+snapshot, use the revision of the parser that produced its report.
+
 ## What gets merged
 
 Pull requests are read and merged by the maintainer; CI must pass. Nothing an AI writes

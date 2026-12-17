@@ -163,6 +163,27 @@ class Pipeline(unittest.TestCase):
         ref = self.ws.reference("b1/art-1102/n-1/al-c", "alínea e) do n.º 2")
         self.assertEqual((ref["status"], ref["method"], ref["confidence"], ref["target_article"]), (M.TARGET_MISSING, "shared_head", "high", "1097"))
 
+    def test_shared_head_missing_there_and_found_in_the_citing_article(self):
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def first(text):
+            ctx = ArticleContext(corpus, dict(corpus.prov[f"{CT}#b1/art-285"], text=text))
+            return resolve_citation(ctx, 0)[0][0]
+
+        # Lei n.º 7/2007, art. 14.º, n.º 6: "devendo ser feitas as inscrições previstas no n.º 3 e
+        # no n.º 1 do artigo 15.º". Here artigo 463.º has three números and artigo 285.º fourteen.
+        ref = first("devendo ser feitas as inscrições previstas no n.º 6 e no n.º 1 do artigo 463.º")
+        self.assertEqual((ref.status, ref.method), (M.AMBIGUOUS, "shared_head"))
+        self.assertIn("the head may not be shared", ref.note)
+        # In neither article: missing however the sentence is read.
+        ref = first("devendo ser feitas as inscrições previstas no n.º 20 e no n.º 1 do artigo 463.º")
+        self.assertEqual((ref.status, ref.confidence), (M.TARGET_MISSING, "high"))
+        # In the article named: the head is shared.
+        ref = first("devendo ser feitas as inscrições previstas no n.º 3 e no n.º 1 do artigo 463.º")
+        self.assertEqual((ref.status, ref.target_id), (M.RESOLVED, f"{CT}#b1/art-463/n-3"))
+
     def test_nothing_is_broken_merely_for_not_being_ingested(self):
         conn = self.ws.db()
         instruments = {row[0] for row in conn.execute("SELECT id FROM instrument")}

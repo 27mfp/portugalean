@@ -1241,6 +1241,13 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
             if own not in corpus.prov and article["status"] != "revoked" and article["structure_ok"]:
                 target.confidence = "high"
                 also = f"; nor in artigo {article['designation']}, the only other reading"
+            elif own in corpus.prov and corpus.prov[own]["status"] != "revoked":
+                # Found there, the other reading is the likely one: "devendo ser feitas as
+                # inscrições previstas no n.º 3 e no n.º 1 do artigo 15.º" (Lei n.º 7/2007,
+                # art. 14.º, n.º 6), where artigo 15.º has two números and artigo 14.º six;
+                # "das indemnizações referidas na alínea c) do n.º 1 e no n.º 7 do artigo 80.º"
+                # (Estatuto dos Militares das Forças Armadas, art. 171.º, n.º 4).
+                raise _Stop(M.AMBIGUOUS, f"{what} not found in artigo {row['designation']}, but artigo {article['designation']}, where the citation is, has it: the head may not be shared", target_id=article_id)
         raise _Stop(M.TARGET_MISSING, f"{what} not found in artigo {row['designation']}{also}", target_id=article_id)
 
     if num_token is not None:

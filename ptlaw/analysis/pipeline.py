@@ -382,6 +382,11 @@ class Corpus:
                 numbered[(number, inst["ano"], qualifier)].append(inst["id"])
                 if qualifier in ("1", "2"):
                     numbered[(number, inst["ano"], "")].append(inst["id"])
+        # Names long enough to be one act's: a code by two words, anything else by three.
+        by_name: dict[str, list[str]] = {name: [self.by_slug[slug]["id"]] for name, slug in self.names_folded.items() if slug in self.by_slug}
+        for name, ids in self.designations.items():
+            by_name.setdefault(name, []).extend(ids)
+        by_name = {name: ids for name, ids in by_name.items() if len(name.split()) >= (2 if name.startswith("codigo") else 3)}
         opening = lambda art: re.sub(r"\W+", "", (self.prov[art]["text"] or "").lower())[:60]
         latest = lambda arts: max((self.prov[art]["version_date"] or "" for art in arts), default="")
         for inst_id, bodies in list(self.bodies.items()):
@@ -389,12 +394,24 @@ class Corpus:
             if inst_id in self.checked or not annexes or 0 not in bodies:
                 continue
             named: set[str] = set()
-            for art in self.articles[(inst_id, 0)]:
+            # The clause is in the act's own articles, whichever numbering they are in: artigo
+            # 41.º of Decreto-Lei n.º 68-A/2015 ("É republicado, no anexo X ao presente
+            # decreto-lei, do qual faz parte integrante, o Decreto-Lei n.º 23/2010, de 25 de
+            # março, com a redação atual") follows the articles that amend other acts.
+            own = [art for body in bodies for art in self.articles[(inst_id, body)] if body == 0 or "Anexo" not in (self.prov[art]["path"] or "")]
+            for art in own:
                 for sentence in _SENTENCE_END.split(self.prov[art]["text"] or ""):
                     if _REPUBLISHED.search(sentence):
                         for number, year, qualifier in _ACT_NUMBER.findall(sentence):
                             year = int(year) + 1900 if len(year) == 2 else int(year)
                             named.update(numbered.get((number.lower(), year, qualifier.lower()), []))
+                        # A code goes by its name: "É republicado, no anexo iii ao presente
+                        # decreto-lei, do qual faz parte integrante, o Código dos Contratos
+                        # Públicos, com a redação atual" (Decreto-Lei n.º 111-B/2017, art. 11.º).
+                        folded = f" {_name_key(sentence)} "
+                        for name, homes_named in by_name.items():
+                            if f" {name} " in folded or f" {name}, " in folded:
+                                named.update(homes_named)
             named.discard(inst_id)
             homes = {home: [art for body in self.bodies[home] for art in self.articles[(home, body)]] for home in named}
             for body in annexes:

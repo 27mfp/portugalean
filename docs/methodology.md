@@ -174,9 +174,19 @@ Rules that keep false positives out, each found by reading real cases:
   identificados no artigo seguinte consideram-se feitas para o presente decreto-lei`
   (Decreto-Lei n.º 102-D/2020, art. 16.º). A citation of an article that DRE records as
   repealed by an act with such a clause is `ambiguous`: which provision takes its place, and
-  whether one does, the clause leaves to the reader. The note names the clause. Clauses that
-  name the repealed act instead of calling it repealed, and repealed articles for which DRE
-  gives no repealing act, are not covered.
+  whether one does, the clause leaves to the reader. The note names the clause. A clause may
+  also name the act by its number: `As remissões constantes de disposições legais,
+  regulamentares ou administrativas para o Decreto-Lei n.º 94-B/98, de 17 de abril,
+  consideram-se feitas para as correspondentes normas do RJASR` (Lei n.º 147/2015,
+  art. 33.º). It counts for the act it names, as a whole, and only for articles that this
+  same act repealed. If another act had repealed the article before, the clause does not
+  reach it and the citation stays as it is (Decreto-Lei n.º 94-B/98, art. 178.º, repealed by
+  Decreto-Lei n.º 72/2008). An act named as the amendment of another (`alterado pela Lei
+  n.º 21/2008`) is not redirected, and neither is a clause on references to an article, to a
+  term of the old act, to some cases only, or that reads them as references to what the act
+  changes in another one (`as correspondentes disposições legais decorrentes das alterações
+  introduzidas pelo presente decreto-lei`). Clauses that name the act through a description
+  of it, and repealed articles for which DRE gives no repealing act, are not covered.
 - **A republication is the other act at that date.** `É republicado, em anexo ao presente
   decreto-lei, ..., o Decreto-Lei n.º 555/99, de 16 de dezembro, com a redação atual`
   (Decreto-Lei n.º 136/2014, art. 10.º). Where an act has one such clause and one annex, the

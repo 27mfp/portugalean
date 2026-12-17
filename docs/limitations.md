@@ -130,8 +130,9 @@ nine codes applies there, and more:
     arts. 152.º and 154.º);
   - a republication annexed to an amending act that names no act by number, or that a later
     republication replaced (Decreto-Lei n.º 270/2009);
-  - a repealing act that says how references are read by naming what it repeals instead of
-    calling it repealed, repealed articles for which DRE names no repealing act, and a
+  - a repealing act that says how references are read by describing what it repeals (`o
+    regime jurídico ... aprovado pelo Decreto-Lei n.º 317/2009`) instead of naming its
+    number or calling it repealed, repealed articles for which DRE names no repealing act, and a
     clause on references in an act other than the one that repeals (Lei n.º 59/2019,
     art. 67.º, n.º 3, for Lei n.º 67/98, which Lei n.º 58/2019 repealed);
   - a provision that did its work once (`cessam com a entrada em vigor do presente diploma`;

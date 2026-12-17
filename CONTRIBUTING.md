@@ -68,11 +68,13 @@ is in `reports/2026-12-10-all/report.json.gz`, under `defects`.
   The act as published decides.
 - A repealing act that says what becomes of references to what it repeals ("Todas as
   referências aos diplomas ora revogados entendem-se feitas para as correspondentes normas da
-  presente lei"). The program knows the clauses that call the act repealed, not those that
-  name it. The clause may be in another act: Lei n.º 58/2019, which repealed Lei n.º 67/98,
-  has none, and Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references to Lei n.º 67/98
-  where they concern data processed by the authorities to prevent, investigate or punish
-  crime, and only those.
+  presente lei"). The program knows the clauses that call the act repealed and those that
+  name it by number ("remissões para o Decreto-Lei n.º 94-B/98 consideram-se feitas para as
+  correspondentes normas do RJASR"), not those that name it through a description ("o regime
+  jurídico ... aprovado pelo Decreto-Lei n.º 317/2009"). The clause may be in another act:
+  Lei n.º 58/2019, which repealed Lei n.º 67/98, has none, and Lei n.º 59/2019, artigo 67.º,
+  n.º 3, redirects references to Lei n.º 67/98 where they concern data processed by the
+  authorities to prevent, investigate or punish crime, and only those.
 - A provision that did its work once ("cessam com a entrada em vigor do presente diploma", a
   mandate to regulate within a period that has run), or a sentence that keeps something alive
   on purpose ("Mantêm-se em vigor ...").

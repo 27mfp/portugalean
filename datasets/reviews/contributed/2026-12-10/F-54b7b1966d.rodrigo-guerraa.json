@@ -1,0 +1,9 @@
+{
+ "finding": "F-54b7b1966d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 8/2010, artigo 7.º, n.º 1, as published (the article has not been amended since; Decreto-Lei n.º 22/2011 and Decreto-Lei n.º 136/2015 amended other articles), says the mental-health continuing-care units work with 'os SLSM, previstos no artigo 10.º do Decreto-Lei n.º 35/99, de 5 de Fevereiro'. Decreto-Lei n.º 113/2021, artigo 34.º, reads 'É revogado o Decreto-Lei n.º 35/99, de 5 de fevereiro, na sua redação atual'; the serviços locais de saúde mental are now provided for in its artigo 15.º. DL 113/2021 has no clause redirecting references to DL 35/99 and did not amend DL 8/2010.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2010-616776", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-1999-169001", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2021-175865938"]
+}

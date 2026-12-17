@@ -1,0 +1,9 @@
+{
+ "finding": "F-3394fe0f55",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 38/2001, artigo 1.º, n.º 1, gave artigo 3.º of Decreto-Lei n.º 418-B/98 a n.º 3 conferring on Porto 2001, S. A., powers of the município do Porto under contrato-programa, and its n.º 3 added artigo 7.º-A, which transfers to the Câmara Municipal 'à data da extinção da sociedade' the investments made 'nos termos do n.º 3 do artigo 3.º'. Decreto-Lei n.º 147/2002, artigo 1.º, rewrote artigo 3.º with only n.os 1 and 2, so n.º 3 no longer exists, and it did not touch artigo 7.º-A. The structural fact holds, but artigo 7.º-A describes investments made under n.º 3 from the company's constitution (the powers were given 'com efeitos a retroagir à data da sua constituição') until Decreto-Lei n.º 147/2002 took effect on 30 June 2002, so the reference can still identify them. The same act's new statutes say the company 'dissolve-se ... aquando da criação da entidade que irá gerir a Casa da Música', and Decreto-Lei n.º 18/2006 created that foundation, so artigo 7.º-A may be spent; dissolution is not extinction, and two readings remain.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/418-b-1998-570507", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2001-319899", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2002-158620", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2006-541194"]
+}

@@ -1,0 +1,9 @@
+{
+ "finding": "F-21cce81f01",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Regulamento approved by Decreto Regulamentar Regional n.º 21/87/M, artigo 14.º, n.º 3, as republished by Decreto Regulamentar Regional n.º 23/2016/M, reads 'Sem prejuízo do disposto no n.º 2 do artigo 10.º deste Regulamento, poderão os requerentes ... desistir do pedido'. Decreto Regulamentar Regional n.º 7/2024/M, artigo 4.º, repealed 'o n.º 2 do artigo 10.º' and its artigo 2.º prints '2 - (Revogado.)'; it did not touch artigo 14.º and has no remission clause. The reference was already stale before the repeal: DRR 23/2016/M inserted a new n.º 2 in artigo 10.º and renumbered the old n.º 2 (refund of the fee when authorisation is refused for reasons not imputable to the applicant) as n.º 3 ('3 - (Anterior n.º 2)'), leaving artigo 14.º, n.º 3 unchanged.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/23-2016-75784269", "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2024-840060201"]
+}

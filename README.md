@@ -3,7 +3,7 @@
 # portugalean
 
 <!-- progress: written by `make readme`, not by hand -->
-`███████████████░░░░░░░░░░░░░░░` **50% read.** 1,263 of the 2,504 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,263 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+`███████████████░░░░░░░░░░░░░░░` **51% read.** 1,281 of the 2,504 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,281 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
 <!-- /progress -->
 
 Static analysis of the cross-references in Portuguese legislation, with the structural
@@ -71,7 +71,7 @@ this output; AI agents read eleven samples of it. It is published so that it can
 | Theorems checked by the Lean kernel | 51,023 |
 | Defect candidates | 2,504 |
 | of which the citing words were found in an act as published | 2,129 |
-| of which read by anyone | the 34 above, and 1,229 by AI agents |
+| of which read by anyone | the 34 above, and 1,247 by AI agents |
 
 **Expect false alarms among them.** AI agents read eleven samples drawn by hash, 852
 candidates in all, against the acts as published: they confirmed 379, found 117 uncertain and
@@ -130,7 +130,7 @@ facsimile of the Diário shows. Three rules that came in pull requests then took
 readings in this paragraph off the board with their candidates, 45 of them rejected: 34 of
 the first contributor's 200, 9 of the second contributor's and one each of three other sets.
 The seventh contributor's agents then set out to read all that was still unread, not in the
-order of the draw: 43 of those readings are in, 21 confirmed, 14 uncertain and 8 rejected,
+order of the draw: 61 of those readings are in, 22 confirmed, 28 uncertain and 11 rejected,
 checked the same way and recorded as they came. A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, a second reading adds no candidate, and

@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,504 (22 verified, 2,482 potential; 2,461 with a kernel-checked theorem) |
 | by kind | 758 missing targets, 1,146 repealed targets, 600 targets in an act with no article in force |
 | citing words found in an act as published | 2,129 |
-| Read | 34 by the project's review (the nine codes), 1,263 contributed readings by AI agents, of 1,229 candidates: 769 of the samples (379 read by the project's agent, 390 by four contributors'), 22 second readings of the sixth sample by a sixth contributor, 431 chosen (428 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
+| Read | 34 by the project's review (the nine codes), 1,281 contributed readings by AI agents, of 1,247 candidates: 769 of the samples (379 read by the project's agent, 390 by four contributors'), 22 second readings of the sixth sample by a sixth contributor, 449 chosen (446 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,023 theorems audited, the same three axioms |
@@ -440,8 +440,8 @@ Portuguese, and Claude Opus 5.5 reviewed them, as the pull requests report) then
 read everything still unread, in 34 pull requests and not in the order of the draw. Each
 pull request is merged when the deciding provision of every one of its readings has been
 read in the act as published, with the acts that came later, and the notes hold. So far
-1 pull request is in (#51): 45 readings, 43 of them of candidates still on the board, 21 confirmed,
-14 uncertain and 8 rejected, recorded as they came. The other 2 had rejected candidates that
+5 pull requests are in (#51, #85, #86, #87, #89): 63 readings, 61 of them of candidates still on the board,
+22 confirmed, 28 uncertain and 11 rejected, recorded as they came. The other 2 had rejected candidates that
 left with #48. These readings are chosen, not drawn, and are not in the table above.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
@@ -569,7 +569,7 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 1,241 unread candidates of the whole corpus get read**, by people and by AI agents
+2. **The 1,223 unread candidates of the whole corpus get read**, by people and by AI agents
    (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.

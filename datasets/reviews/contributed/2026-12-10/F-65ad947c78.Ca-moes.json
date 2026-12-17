@@ -1,0 +1,21 @@
+{
+  "finding": "F-65ad947c78",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea a) do artigo 3.º do regulamento anexo à Portaria n.º 424-F/2008 (apoios do PROMAR 2007-2013): os promotores devem ter, à data da candidatura, autorização válida para modificação da embarcação «nos termos do artigo 70.º do Decreto Regulamentar n.º 43/87, de 17 de Julho, republicado pelo Decreto Regulamentar n.º 7/2000». A frase está impressa no texto aberto da portaria, feita ao abrigo do Decreto-Lei n.º 81/2008, que enquadra os apoios do PROMAR 2007-2013; o artigo 70.º, n.º 1, do Decreto Regulamentar n.º 7/2000 (aberto) sujeitava a autorização prévia a modificação de embarcações. O Decreto-Lei n.º 73/2020 revogou o Decreto Regulamentar n.º 43/87 «na sua redação atual» (artigo 52.º, alínea c)) sem norma de remissão, mas a condição pertence ao regime de apoios do seu tempo: o artigo 14.º, n.º 3, da portaria fixava o encerramento das candidaturas em 31 de outubro de 2013 e a Portaria n.º 312/2013 (aberta, artigo 1.º) deu-lhe a redação «31 de dezembro de 2013, se outra data não for fixada pelo Gestor», republicando o regulamento em anexo (artigo 3.º) com o artigo 3.º, alínea a), inalterado; o Decreto-Lei n.º 168/2014 (aberto) diz que a execução do programa terminará em 31 de dezembro de 2015. A condição era aferida à data da candidatura, ou seja, em candidaturas já encerradas. A portaria e o Decreto-Lei n.º 81/2008 constam em vigor na consolidação do DRE, sem revogação; não abri avisos do gestor que fixassem outra data de encerramento nem a Portaria n.º 109/2014, que a consolidação indica como alteração posterior (não aberta), e não procurei retificações. Se alguma candidatura ainda pudesse ser aceite, a leitura seria outra; o texto aberto não mostra essa hipótese.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/424-f-2008-551631",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/43-1987-420460",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2000-292958",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2008-249263",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/312-2013-503051"
+  ]
+}

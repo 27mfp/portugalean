@@ -1,0 +1,18 @@
+{
+ "finding": "F-d4772a79a6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 146.º, n.º 1, do RGICSF, tal como publicado na republicação em anexo à Lei n.º 23-A/2022, manda tratar como urgentes, «nos termos da alínea a) do n.º 1 do artigo 103.º do Código do Procedimento Administrativo», as decisões do Banco de Portugal. A Lei n.º 23-A/2022 só reproduz o artigo na republicação (o artigo 2.º não o altera), pelo que a redação é anterior. No CPA aprovado pelo Decreto-Lei n.º 4/2015 o artigo 103.º trata do local de apresentação dos requerimentos e não tem alíneas; a dispensa de audiência por urgência está no artigo 124.º, n.º 1, alínea a). A remissão repete a numeração do CPA de 1991 e não foi atualizada; o Decreto-Lei n.º 4/2015 não tem cláusula de remissões. Declarações de Retificação n.os 4/2023 e 6-A/2023 verificadas: não tocam neste artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823"
+ ]
+}

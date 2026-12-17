@@ -1,0 +1,16 @@
+{
+ "finding": "F-3de9c737cb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 55.º, n.º 5, do Regulamento de Apoio à Habitação do Município de Braga manda ter em conta, em caso de data de entrada coincidente, «os critérios de hierarquização e ponderação previstos nos n.os 2 e 3 do artigo 12.º do presente Regulamento». No texto republicado pelo Regulamento 1128/2024 (art. 5.º) o art. 12.º, n.º 3, aparece como «(Revogado.)»; o n.º 2 do mesmo artigo está em vigor e contém os critérios gerais de apreciação. O art. 12.º é um dos artigos alterados pelo art. 1.º, n.º 1, do mesmo regulamento e a norma revogatória do art. 3.º só revoga os arts. 5.º n.º 2 al. c), 10.º n.º 3 e 45.º n.º 3, por isso o regulamento republicou a remissão para um número já revogado sem a corrigir. Não há norma transitória nem cláusula de remissão que mande ler a referência para outra disposição. A remissão fica parcialmente válida (n.º 2), mas a parte que visa o n.º 3 aponta para norma revogada. Confirmo. Li o Regulamento 1128/2024 (arts. 1.º a 5.º e republicação dos arts. 12.º e 55.º) e a Declaração de Retificação 877/2024/2, que só republica o anexo II.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1128-2024-890219460",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/877-2024-892738910"
+ ]
+}

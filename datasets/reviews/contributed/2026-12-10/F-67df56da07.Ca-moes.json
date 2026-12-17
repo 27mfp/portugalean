@@ -1,0 +1,20 @@
+{
+  "finding": "F-67df56da07",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 78.º da Lei n.º 12/2022 (Orçamento do Estado para 2022): nos casos do n.º 1 do artigo 71.º do Decreto-Lei n.º 21/2019, o montante do FSM destina-se a competências de educação e aos «transportes escolares relativos ao 3.º ciclo do ensino básico, conforme previsto no n.º 3 do artigo 9.º do Decreto-Lei n.º 144/2008». A frase está impressa no texto aberto da lei. O artigo 9.º do Decreto-Lei n.º 144/2008 foi revogado com o diploma pelo artigo 70.º, alínea d), do Decreto-Lei n.º 21/2019, mas o artigo 71.º, n.º 1, mantém os contratos de execução celebrados com os municípios até à plena produção de efeitos do novo regime, e é a esses casos que o n.º 4 se aplica. A Declaração de Retificação n.º 10/2019 não toca nos artigos 70.º e 71.º. As Leis n.os 64-B/2011, 66-B/2012 e 83-C/2013 (abertas) reescrevem o artigo 9.º do Decreto-Lei n.º 144/2008 em cada ano, mas só quanto às atualizações anuais e ao n.º 3 («a partir de 2013/2014/2015, incluídas no FSM»), sem o revogar nem o remeter; o n.º 3 do artigo 9.º (transportes escolares do 3.º ciclo) existiu, pois, até à revogação de 2019. A leitura segue a da Lei n.º 75-B/2020, artigo 104.º, n.º 3, já lida como uncertain, que usa a mesma frase. Duas leituras plausíveis: remissão para artigo revogado, ou regra de um orçamento anual que remete para o regime dos contratos de execução ainda mantidos; nenhum texto aberto escolhe. Não procurei retificações da Lei n.º 12/2022.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2019-121403441",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404"
+  ]
+}

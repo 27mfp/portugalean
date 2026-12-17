@@ -1,0 +1,17 @@
+{
+ "finding": "F-4121a3b506",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 5.º, n.º 1, al. b), do DL 219/2001 isenta de IVA as operações «dos depositários a que se refere o artigo 24.º» do DL 453/99 (titularização de créditos). A Lei 69/2019, art. 7.º, revogou os arts. 23.º e 24.º do DL 453/99 (a secção do depositário), sem alterar o DL 219/2001, e o art. 6.º da mesma lei traz normas transitórias: as operações de titularização anteriores à entrada em vigor «continuam sujeitas ao regime jurídico em vigor àquela data» (n.º 1) e as sociedades gestoras podem manter o depositário ou comunicar à CMVM a sua supressão (n.º 2). Assim, o art. 24.º continua a ser a norma que define as funções dos depositários que ainda existam em fundos anteriores a 2019, e a isenção do DL 219/2001 pode ainda lhes ser aplicada, mas pode também ler-se como remissão para norma sem aplicação. Não encontrei cláusula de remissão. Há duas leituras plausíveis; fica incerto. Li o DL 219/2001 (art. 5.º), o DL 453/99 (arts. 23.º e 24.º na versão publicada em 1999) e a Lei 69/2019 (arts. 6.º, 7.º e 8.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2001-522869",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/453-1999-693810",
+  "https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-43637a01ca",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea rr) do artigo 2.º do Decreto-Lei n.º 91/2018 (regime dos serviços de pagamento): «rede de comunicações eletrónicas» é uma rede na aceção do «artigo 3.º, alínea dd), da Lei n.º 5/2004, de 10 de fevereiro». A frase está impressa no texto aberto do decreto-lei. A Lei n.º 16/2022 revoga a Lei n.º 5/2004 (artigo 11.º, alínea a)), mas o seu artigo 8.º dispõe que «todas as remissões para a Lei n.º 5/2004 consideram-se feitas para as correspondentes disposições da Lei das Comunicações Eletrónicas», que tem a definição de «rede de comunicações eletrónicas» (alínea mm) das definições). A Declaração de Retificação n.º 25/2022 corrige o n.º 3 do artigo 10.º e o n.º 5 do artigo 138.º da lei anexa e não toca nos artigos 8.º e 11.º. A alínea dd) do artigo 3.º da Lei n.º 5/2004 vem de alterações posteriores ao texto aberto, que é o original. Não procurei retificações do Decreto-Lei n.º 91/2018.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932",
+    "https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061",
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "finding": "F-21a7e1933a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 16.º da Lei n.º 41/2004: em tudo o que não esteja previsto, aplicam-se as disposições sancionatórias «dos artigos 33.º a 39.º da Lei da Protecção de Dados Pessoais», nome que o n.º 2 do artigo 1.º dá à Lei n.º 67/98. Este achado é o do artigo 39.º (concurso de infrações). A frase está impressa no texto aberto da Lei n.º 41/2004. A Lei n.º 58/2019 revoga a Lei n.º 67/98 no artigo 66.º, n.º 1, sem cláusula que reencaminhe as remissões; o artigo 62.º, n.º 1, só mantém as «normas relativas à proteção de dados pessoais previstas em legislação especial» compatíveis com o RGPD, o que não torna a lei revogada aplicável. A Lei n.º 59/2019, artigo 67.º, n.º 3, só reencaminha as referências à Lei n.º 67/98 quando respeitem ao tratamento por autoridades competentes para fins penais, o que não é o caso. A Declaração de Retificação n.º 22/98 só corrige o artigo 27.º da Lei n.º 67/98. A Lei n.º 46/2012, primeira alteração à Lei n.º 41/2004, altera os artigos 1.º, 2.º, 3.º, 5.º a 8.º, 14.º e 15.º e republica a lei; o artigo 16.º («Legislação subsidiária») não foi alterado e mantém na republicação as «disposições sancionatórias [...] 33.º a 39.º da Lei da Proteção de Dados Pessoais». A Lei n.º 16/2022 só altera os artigos 7.º e 10.º. O sumário da Lei n.º 16/2022 indica a Lei n.º 41/2004 só entre os diplomas alterados, não entre os revogados. Não procurei retificações da Lei n.º 58/2019 nem da Lei n.º 59/2019 além das declarações em cache.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/41-2004-480710",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-1998-210469",
+    "https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793",
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-3337edb9de",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 6.º, n.º 2, dos estatutos da ANAC (DL 40/2015) manda aplicar à ANAC, no âmbito da sucessão das atribuições da Comissão de Planeamento de Emergência do Transporte Aéreo (n.º 1), «as disposições constantes dos artigos 4.º a 8.º do Decreto-Lei n.º 73/2012». O DL 43/2020, art. 21.º, al. a), revogou os arts. 4.º a 8.º do DL 73/2012 (em vigor desde 2020-07-22) e, no mesmo diploma, criou o Sistema Nacional de Planeamento Civil de Emergência, sem cláusula de remissão para as normas revogadas. O DL 75/2024 alterou outros artigos dos estatutos e não o art. 6.º. Duas leituras: (1) a remissão aponta para artigos revogados; (2) a matéria (planeamento civil de emergência, incluindo as entidades setoriais) passou para o regime sucessor do DL 43/2020, que o próprio ato revogatório instituiu, e o n.º 2 do art. 6.º é, em parte, norma de sucessão já executada. Por isso uncertain. Li o DL 40/2015 (art. 6.º), o DL 73/2012, o DL 43/2020 (art. 21.º e arts. 3.º a 5.º) e o DL 75/2024.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2012-553925",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2020-138461839",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865"
+ ]
+}

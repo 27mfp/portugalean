@@ -1,0 +1,20 @@
+{
+  "finding": "F-60c318915a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 3.º do Decreto-Lei n.º 262/2009: o presidente do conselho diretivo do IMTT é responsável pela base de dados do RNC «nos termos do disposto na alínea d) do artigo 3.º da Lei n.º 67/98» (definição de responsável pelo tratamento). A frase está impressa no texto aberto do decreto-lei; o artigo citado existia. A Lei n.º 58/2019 revoga a Lei n.º 67/98 no artigo 66.º, n.º 1, sem cláusula que reencaminhe as remissões; o artigo 62.º, n.º 1, só mantém as «normas relativas à proteção de dados pessoais previstas em legislação especial» compatíveis com o RGPD, o que não torna a lei revogada aplicável. A Lei n.º 59/2019, artigo 67.º, n.º 3, só reencaminha as referências à Lei n.º 67/98 quando respeitem ao tratamento por autoridades competentes para fins penais, o que não é o caso. A Declaração de Retificação n.º 22/98 só corrige o artigo 27.º da Lei n.º 67/98. O Decreto-Lei n.º 12/2017, primeira alteração ao Decreto-Lei n.º 262/2009, só altera o artigo 4.º, e o artigo 3.º, n.º 1, mantém a redação publicada; não encontrei outra alteração nem retificação do decreto-lei. Não procurei retificações da Lei n.º 58/2019 nem da Lei n.º 59/2019 além das declarações em cache.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2009-490691",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-1998-210469",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2017-105780422"
+  ]
+}

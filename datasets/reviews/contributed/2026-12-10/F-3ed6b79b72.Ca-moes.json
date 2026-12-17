@@ -1,0 +1,17 @@
+{
+ "finding": "F-3ed6b79b72",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 30.º, n.º 3, da Portaria 360/2024/1 (apoio à agricultura biológica) é uma norma transitória que, «em derrogação do disposto na alínea d) do artigo 13.º e na alínea e) do artigo 18.º, excecionalmente, no ano de 2025», dá aos beneficiários prazo até à submissão do pedido único para concluírem a formação específica (a Declaração de Retificação 10/2025/1 corrigiu a remissão do art. 12.º para o art. 13.º). A Portaria 482-B/2025/1, art. 4.º, imprimiu o art. 18.º com as alíneas d) e e) como «(Revogada.)», mas o seu art. 10.º, n.º 1, só lhe dá efeitos a partir de 1 de janeiro de 2026 e o n.º 2 do mesmo artigo não inclui o art. 18.º entre as disposições com efeitos a 2025. A derrogação só vale para o ano de 2025, em que a alínea e) do art. 18.º ainda estava em vigor; a exigência de formação passou para o novo art. 19.º, n.º 1, al. g). A remissão serviu enquanto a regra existiu e esgotou-se no ano a que respeitava, por isso não é uma remissão partida: rejeito. Li a Portaria 360/2024/1 (arts. 18.º e 30.º), a Declaração de Retificação 10/2025/1 e a Portaria 482-B/2025/1 (arts. 4.º, 7.º, 10.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/360-2024-901536092",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2025-905458729",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591"
+ ]
+}

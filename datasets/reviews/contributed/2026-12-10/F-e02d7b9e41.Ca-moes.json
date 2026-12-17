@@ -1,0 +1,16 @@
+{
+ "finding": "F-e02d7b9e41",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 136.º, n.º 4, alínea b), subalínea iii), da Lei das Comunicações Eletrónicas, tal como publicada em anexo à Lei n.º 16/2022, manda aplicar «os limites estabelecidos na alínea i)». O n.º 4 só tem as alíneas a) e b); a unidade com os limites do período de fidelização inicial é a subalínea i) da alínea b), de modo que a remissão usa o nível errado (alínea em vez de subalínea) mas tem um destino identificável. A Declaração de Retificação n.º 25/2022 só toca no artigo 136.º por o citar noutro artigo; a consolidação não regista alteração posterior do artigo 136.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496"
+ ]
+}

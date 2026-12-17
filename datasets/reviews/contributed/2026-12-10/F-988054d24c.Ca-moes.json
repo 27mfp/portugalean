@@ -1,0 +1,17 @@
+{
+ "finding": "F-988054d24c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 24.º, n.º 2, do Código Fiscal do Investimento (RFAI) diz que o RFAI é cumulável com a DLRR até aos limites «previstos nos n.os 5 e 6 do artigo anterior». Na redação original, com a Declaração de Retificação n.º 49/2014 (que corrigiu «n.os 4 a 6» para «n.os 5 e 6»), o artigo anterior era o artigo 23.º, cujos n.os 5 e 6 fixam os limites dos auxílios. A Lei n.º 7-A/2016, artigo 195.º, aditou o artigo 23.º-A («benefícios fiscais municipais», só com n.os 1 a 3) entre os artigos 23.º e 24.º sem alterar o artigo 24.º nem prever remissões, pelo que «artigo anterior» passou a ser o 23.º-A, que não tem n.os 5 e 6. O destino pretendido é identificável (artigo 23.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2014-59231564",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
+ ]
+}

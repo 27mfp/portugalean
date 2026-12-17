@@ -2,11 +2,11 @@
  "finding": "F-8f6ce67f51",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O artigo 5.º-A, n.º 2, do Decreto-Lei n.º 176/95 (aditado pelo Decreto-Lei n.º 60/2004 e reescrito pelo Decreto-Lei n.º 357-A/2007) remete para a «alínea j) do artigo 1.º», a definição de ICAE. O Decreto-Lei n.º 72/2008, artigo 6.º, n.º 2, alínea e), revoga os artigos 1.º a 5.º e 8.º a 25.º do Decreto-Lei n.º 176/95, a partir de 1 de janeiro de 2009, sem tocar no artigo 5.º-A nem noutro lado reproduzir a definição. A remissão aponta para artigo revogado sem sucessor. Verifiquei os quatro diplomas; a consolidação não indica alteração posterior.",
+ "note": "O artigo 5.º-A, n.º 2, do Decreto-Lei n.º 176/95 (aditado pelo Decreto-Lei n.º 60/2004 e reescrito pelo Decreto-Lei n.º 357-A/2007) remete para a «alínea j) do artigo 1.º», a definição de ICAE. O Decreto-Lei n.º 72/2008, artigo 6.º, n.º 2, alínea e), revoga os artigos 1.º a 5.º e 8.º a 25.º do Decreto-Lei n.º 176/95, a partir de 1 de janeiro de 2009, sem tocar no artigo 5.º-A. O artigo 206.º, n.º 1, do regime anexo ao Decreto-Lei n.º 72/2008 reproduz a definição de instrumentos de captação de aforro estruturados. A definição tem sucessor, mas não encontrei cláusula que redirecione para ele a remissão da alínea j).",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [

@@ -2,17 +2,18 @@
   "finding": "F-89aec3dc13",
   "snapshot": "2026-12-10",
   "verdict": "uncertain",
-  "note": "Esta leitura incide sobre o artigo 1.º, n.º 1, da Portaria n.º 284/2011, que fixa o valor da redução anual da tarifa de referência «previsto no n.º 5 do artigo 11.º do Decreto-Lei n.º 363/2007», na redação republicada em 2010 pelo Decreto-Lei n.º 118-A/2010, de 25 de outubro (a portaria indica 2011 por lapso). Nessa redação o n.º 5 do artigo 11.º fixa as tarifas de 400 e 240 euros por MWh, reduzidas anualmente em 20 euros, e é essa a regra a que a portaria se refere. O Decreto-Lei n.º 153/2014 revogou todo o Decreto-Lei n.º 363/2007 (artigo 47.º) e fechou o registo de novas unidades, mas o artigo 45.º, n.º 1, manda manter os regimes remuneratórios das unidades de microprodução que deles beneficiem até ao termo do respetivo prazo, e a portaria não foi revogada. Pode, por isso, ler-se a remissão como quebrada, ou como ainda operante para essas unidades. Uma pesquisa pública não revelou retificação do Decreto-Lei n.º 118-A/2010, mas não abri esses resultados nem alterações posteriores.",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 1, da Portaria n.º 284/2011, que fixa o valor da redução anual da tarifa de referência «previsto no n.º 5 do artigo 11.º do Decreto-Lei n.º 363/2007», na redação republicada em 2010 pelo Decreto-Lei n.º 118-A/2010, de 25 de outubro (a portaria indica 2011 por lapso). Nessa redação o n.º 5 do artigo 11.º fixa as tarifas de 400 e 240 euros por MWh, reduzidas anualmente em 20 euros, e é essa a regra a que a portaria se refere. O Decreto-Lei n.º 153/2014 revogou todo o Decreto-Lei n.º 363/2007 (artigo 47.º) e fechou o registo de novas unidades, mas o artigo 45.º, n.º 1, manda manter os regimes remuneratórios das unidades de microprodução que deles beneficiem até ao termo do respetivo prazo. A Portaria n.º 431/2012, artigo 4.º, revogou o artigo 2.º da Portaria n.º 284/2011, deixando intacto o artigo 1.º. Pode, por isso, ler-se a remissão como quebrada, ou como ainda operante para essas unidades.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/portaria/284-2011-146707",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-2007-629412",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974",
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-a-2010-646164",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/431-2012-189509"
   ]
 }

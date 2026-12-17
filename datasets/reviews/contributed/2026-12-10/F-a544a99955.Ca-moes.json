@@ -2,11 +2,11 @@
   "finding": "F-a544a99955",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "O artigo 14.º, n.º 2, alínea f), do Decreto-Lei n.º 23/2010, na redação do Decreto-Lei n.º 68-A/2015, remete para o «conceito de calor útil definido no artigo 2.º». O mesmo diploma revoga o artigo 2.º (artigo 42.º, n.º 1, alínea c)) e adita o artigo 2.º-A, que contém a definição de «calor útil», sem corrigir a remissão. O artigo 14.º não foi alterado depois, segundo a consolidação. A remissão aponta para artigo revogado, com sucessor único no artigo 2.º-A. Verifiquei os Decretos-Leis n.º 23/2010 e n.º 68-A/2015 e a Declaração de Retificação n.º 30-A/2015, que corrige o artigo 12.º, n.º 4, e os artigos 13.º e 4.º-C do Decreto-Lei n.º 23/2010, mas não os artigos 2.º, 2.º-A ou 14.º.",
+  "note": "O artigo 14.º, n.º 2, alínea f), do Decreto-Lei n.º 23/2010, na redação inicial, remete para o «conceito de calor útil definido no artigo 2.º». O Decreto-Lei n.º 68-A/2015 imprime «f) [...]» e revoga o artigo 2.º (artigo 42.º, n.º 1, alínea c)) e adita o artigo 2.º-A, que contém a definição de «calor útil», sem corrigir a remissão. O artigo 14.º não foi alterado depois, segundo a consolidação. A remissão aponta para artigo revogado, com sucessor único no artigo 2.º-A. Verifiquei os Decretos-Leis n.º 23/2010 e n.º 68-A/2015 e a Declaração de Retificação n.º 30-A/2015, que corrige o artigo 12.º, n.º 4, e os artigos 13.º e 4.º-C do Decreto-Lei n.º 23/2010, mas não os artigos 2.º, 2.º-A ou 14.º.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [

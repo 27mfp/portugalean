@@ -1,0 +1,16 @@
+{
+  "finding": "F-ad2051a561",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "False alarm: in Portaria n.º 1213/2010 (Anexo I) as published, and unchanged for subalínea ii) by Portaria n.º 193-A/2013, artigo 3.º, n.º 2, alínea c) contains subalíneas i) to iv), including subalínea ii) ('A cumprir os requisitos de natureza técnica e financeira enunciados no artigo 17.º'). The parser missed the nesting under alínea c).",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1213-2010-306888",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/193-a-2013-499046"
+  ]
+}

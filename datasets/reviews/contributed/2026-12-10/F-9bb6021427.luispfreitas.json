@@ -1,0 +1,16 @@
+{
+ "finding": "F-9bb6021427",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 79/2021, artigo 6.º, added articles 3.º-A to 3.º-G to Lei n.º 109/2009 (Lei do Cibercrime), and its artigo 20.º republished that law in annex. In the official text, artigo 3.º-C ('Aquisição de cartões ou outros dispositivos de pagamento contrafeitos') is a single unnumbered paragraph, with no n.º 1. Artigo 3.º-F, alínea a), nevertheless sets a minimum penalty for facts 'previstos no n.º 1 do artigo 3.º-B, no n.º 1 do artigo 3.º-C, no artigo 3.º-D e no artigo 3.º-E'. The citation to n.º 1 of artigo 3.º-C was printed in Lei n.º 79/2021, in force 30 days after publication (artigo 21.º), and DRE's consolidated text shows artigos 3.º-C and 3.º-F unchanged since 2021-11-24. The cited numbered provision does not exist.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631",
+  "https://diariodarepublica.pt/dr/detalhe/lei/109-2009-489693"
+ ]
+}

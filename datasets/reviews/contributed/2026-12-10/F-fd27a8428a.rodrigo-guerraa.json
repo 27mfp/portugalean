@@ -1,0 +1,9 @@
+{
+ "finding": "F-fd27a8428a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Despacho Normativo n.º 264/93, Regulamento annexed, artigo 19.º, n.º 2, as published, says the decision is taken 'tendo em conta o disposto no n.º 2 e na alínea b) do n.º 4 do artigo 18.º'. Artigo 18.º (Critérios de selecção) has only three números and no alíneas. The words fit artigo 17.º, whose n.º 2 refers to 'o n.º 2 do artigo 19.º' and whose n.º 4, alínea b), sets the time for the applicant's alegações, so this is a slip in the act as published, never corrected in the consolidated text.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/despacho-normativo/264-1993-661934"]
+}

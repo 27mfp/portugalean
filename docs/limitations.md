@@ -103,7 +103,7 @@ What the results do not show, and what a reader should check before relying on t
 nine codes applies there, and more:
 
 - **Most of it was not read, and none of it by a lawyer.** Of 2,496 candidates, 34 have the
-  project's review and 1,891 a contributed reading by an AI agent. Of those, 1,042 were chosen,
+  project's review and 1,900 a contributed reading by an AI agent. Of those, 1,051 were chosen,
   not drawn, and 36 were drawn by two contributors, each by a hash of their own, from what was
   still unread: neither is a measure of the rate on the board. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
@@ -138,10 +138,11 @@ nine codes applies there, and more:
     number nor by a name the corpus has, or that a later republication replaced (Decreto-Lei
     n.º 270/2009), and one of an act whose articles DRE labels without the word "Artigo"
     (Portaria n.º 1473-B/2008, in anexo III of Portaria n.º 296-A/2013);
-  - a repealing act that says how references are read by describing what it repeals (`o
-    regime jurídico ... aprovado pelo Decreto-Lei n.º 317/2009`) instead of naming its
-    number or calling it repealed, repealed articles for which DRE names no repealing act, and a
-    clause on references in an act other than the one that repeals (Lei n.º 59/2019,
+  - a clause on references to a regime described through the act that approved it (`o
+    regime jurídico ... aprovado pelo Decreto-Lei n.º 317/2009`). The cross-check can
+    show the published wording for two forms of this clause. A missing quotation does
+    not rule out a redirect. The resolver cannot follow a repeal when DRE gives no
+    repealing act or when a different act redirects the references (Lei n.º 59/2019,
     art. 67.º, n.º 3, for Lei n.º 67/98, which Lei n.º 58/2019 repealed);
   - a provision that did its work once (`cessam com a entrada em vigor do presente diploma`;
     `é prorrogado por mais dois anos`; `Até 30 de maio de 2021 é publicado`), a rule of

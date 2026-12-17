@@ -1,0 +1,16 @@
+{
+ "finding": "F-a9c3d7713b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 99/2001, artigo 11.º, n.º 4 is a one-off transitional rule: 'O património das escolas a que se referem os artigos 2.º e 3.º passa a integrar o património dos institutos politécnicos e da universidade em que são integradas.' It operated when the schools were integrated (the diploma produces effects from 1 de Janeiro de 2001, artigo 13.º). Decreto-Lei n.º 175/2004, artigo 13.º, n.º 2 revoked artigos 2.º, 4.º, 5.º and n.º 1 do artigo 6.º of Decreto-Lei n.º 99/2001, but it reorganized the network and re-enacted the patrimony rules for the affected schools in artigos 3.º, 9.º and 12.º. The reference to the revoked artigo 2.º identifies the old list of schools in a spent provision, so it is not a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2001-344966",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637"
+ ]
+}

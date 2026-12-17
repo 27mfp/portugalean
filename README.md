@@ -3,7 +3,7 @@
 # portugalean
 
 <!-- progress: written by `make readme`, not by hand -->
-`███████████████████████░░░░░░░` **77% read.** 1,925 of the 2,496 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,925 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+`███████████████████████░░░░░░░` **77% read.** 1,934 of the 2,496 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,934 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
 <!-- /progress -->
 
 Static analysis of the cross-references in Portuguese legislation, with the structural
@@ -71,7 +71,7 @@ this output; AI agents read twelve samples of it. It is published so that it can
 | Theorems checked by the Lean kernel | 51,015 |
 | Defect candidates | 2,496 |
 | of which the citing words were found in an act as published | 2,124 |
-| of which read by anyone | the 34 above, and 1,891 by AI agents |
+| of which read by anyone | the 34 above, and 1,900 by AI agents |
 
 **Expect false alarms among them.** AI agents read twelve samples drawn by hash, 902
 candidates in all, against the acts as published: they confirmed 401, found 128 uncertain and
@@ -131,7 +131,9 @@ readings in this paragraph off the board with their candidates, 45 of them rejec
 the first contributor's 200, 9 of the second contributor's and one each of three other sets.
 The seventh contributor's agents then set out to read all that was still unread, not in the
 order of the draw: 662 of those readings are in, 306 confirmed, 177 uncertain and 179 rejected,
-checked the same way and recorded as they came. A
+checked the same way and recorded as they came. Five contributors' agents then read 92 more,
+83 of them second readings of candidates already read and 9 chosen: 48 confirmed, 13
+uncertain and 31 rejected, checked the same way and recorded as they came. A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, a second reading adds no candidate, and
 none of these are in the table.

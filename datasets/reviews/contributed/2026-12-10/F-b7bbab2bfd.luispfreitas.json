@@ -1,0 +1,16 @@
+{
+ "finding": "F-b7bbab2bfd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 207-A/2017, artigo 10.º, n.º 1, makes aid eligible for alcohol obtained from 'bagaço de uvas, borras de vinho e vinho entregues para a destilação referida no n.º 1 do artigo 4.º' of the same portaria. Portaria n.º 134/2023, artigo 9.º, repealed 'o n.º 1 do artigo 1.º e os artigos 2.º a 8.º' of Portaria n.º 207-A/2017, including artigo 4.º, with effects from 1 August 2023 (artigo 10.º). Artigo 10.º of Portaria n.º 207-A/2017 was not revoked and remains unchanged. Portaria n.º 134/2023 has no clause on how references to the repealed articles are read; its own artigo 4.º, n.º 1, now governs elimination by distillation. The citation therefore points at a repealed provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2017-107677706",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/134-2023-213069633"
+ ]
+}

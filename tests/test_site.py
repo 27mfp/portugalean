@@ -3,6 +3,7 @@
 import gzip
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -109,7 +110,250 @@ class Progress(unittest.TestCase):
         self.assertEqual([readme.count(mark) for mark in make_site.PROGRESS_MARKS], [1, 1])
 
 
+@unittest.skipUnless(shutil.which("node"), "node is not installed")
+class Board(unittest.TestCase):
+    def run_board(self, checks: str, fragment: str = "", setup: str = ""):
+        # Exercise the shipped handlers with a small board independent of the current snapshot.
+        script = r"""
+        const assert = require('node:assert/strict');
+        const REVIEW = '', fields = {};
+        const summary = {focus() { document.activeElement = this; }};
+        const document = {
+          getElementById: id => fields[id] ??= {
+            value: id === 'state' ? 'open' : '', open: id === 'cited',
+            addEventListener(type, fn) { this['on' + type] = fn; },
+            insertAdjacentHTML(where, html) { this.innerHTML += html; },
+            querySelector: selector => selector === 'summary' ? summary : null,
+          }
+        };
+        const instruments = [['Lei n.º 7/2009', 'Código do Trabalho', '', 0],
+                             ['Lei n.º 67/98', 'Lei da Protecção de Dados Pessoais', '', 1]];
+        const candidate = (i, s, t) => ({i, s, t, k: 0, c: '', q: '', w: '', r: []});
+        const candidates = [candidate('F-local', 0, -1), candidate('F-other', 1, 0),
+          ...Array.from({length: 31}, (_, i) => candidate('F-row-' + i, 0, 1))];
+        candidates[1].r = [['ai', 'confirmed', '']];
+        candidates[1].k = 1;
+        const window = {CANDIDATES: {instruments, candidates}};
+        const input = (id, value) => { get(id).value = value; get(id).oninput(); };
+        const optionIds = () => [...get('options').innerHTML.matchAll(/value="([0-9]+)"/g)].map(m => m[1]);
+        const choose = value => {
+          assert.ok(!value || optionIds().includes(value), 'unavailable act ' + value);
+          get('acts').onchange({target: {value, matches: () => false}});
+        };
+        const cards = () => [...get('list').innerHTML.matchAll(/<code>([^<]+)<\/code>/g)].map(m => m[1]);
+        """
+        script += setup + f"const location = {{hash: {json.dumps(fragment)}}};\n" + make_site.BOARD_JS + checks
+        result = subprocess.run(["node", "-"], input=script, capture_output=True, encoding="utf-8")
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_internal_and_external_references_share_the_same_target(self):
+        self.run_board("""
+        choose('0');
+        assert.deepEqual(cards(), ['F-local']);
+        input('state', '');
+        assert.deepEqual(cards(), ['F-local', 'F-other']);
+        input('scope', 'other');
+        assert.deepEqual(cards(), ['F-other']);
+        input('search', 'F-row-');
+        assert.deepEqual(cards(), []);
+        assert.equal(get('chosen').textContent, 'Lei n.º 7/2009 (0)');
+        assert.ok(get('retained').innerHTML.includes('value="0" checked'));
+        input('search', '');
+        assert.deepEqual(cards(), ['F-other']);
+        """)
+
+    def test_counts_follow_other_filters_but_not_the_selected_act(self):
+        self.run_board("""
+        const totals = () => [...get('options').innerHTML.matchAll(/<b>([0-9]+)</g)].map(m => Number(m[1]));
+        choose('0');
+        input('state', '');
+        assert.deepEqual(totals(), [31, 2]);
+        input('kind', '0');
+        assert.deepEqual(totals(), [31, 1]);
+        get('dead').checked = true;
+        get('dead').oninput();
+        assert.deepEqual(totals(), [1]);
+        assert.deepEqual(cards(), ['F-local']);
+        """)
+
+    def test_act_search_narrows_choices_and_selection_resets_pagination(self):
+        self.run_board(r"""
+        get('more').onclick();
+        assert.equal(cards().length, 32);
+        input('act-search', 'codigo TRABALHO');
+        assert.match(get('options').innerHTML, /7\/2009/);
+        assert.doesNotMatch(get('options').innerHTML, /67\/98/);
+        assert.equal(cards().length, 32);
+        input('act-search', '67/98');
+        assert.match(get('options').innerHTML, /67\/98/);
+        choose('1');
+        assert.equal(cards().length, 30);
+        assert.equal(get('more').hidden, false);
+        get('more').onclick();
+        assert.equal(cards().at(-1), 'F-row-30');
+        assert.equal(get('more').hidden, true);
+        choose('');
+        assert.equal(cards()[0], 'F-local');
+        """)
+
+    def test_search_accepts_portuguese_variants_without_rewriting_the_title(self):
+        self.run_board("""
+        for (const term of ['Lei nº 67/98', 'Lei n.º 67/98', 'Proteção de dados', 'proteccao de dados']) {
+          input('act-search', term);
+          assert.ok(get('options').innerHTML.includes('Lei da Protecção de Dados Pessoais'), term);
+        }
+        choose('1');
+        input('act-search', 'trabalho');
+        assert.ok(get('retained').innerHTML.includes('value="1" checked'));
+        assert.ok(get('retained').innerHTML.includes('Seleção atual'));
+        assert.ok(!get('options').innerHTML.includes('67/98'));
+        assert.equal(cards()[0], 'F-row-0');
+        choose('0');
+        assert.equal(get('retained').innerHTML, '');
+        assert.deepEqual(cards(), ['F-local']);
+        """)
+
+    def test_act_search_keeps_partial_words_and_the_preposition_no(self):
+        self.run_board("""
+        for (const term of ['Protec', 'Protecç', 'Protecçã', 'Protecção', 'Lei n.', 'Lei n.º', 'Lei n.º 6']) {
+          input('act-search', term);
+          assert.ok(optionIds().includes('1'), term);
+        }
+        input('act-search', 'Lei no 2009');
+        assert.deepEqual(optionIds(), []);
+        input('act-search', 'Lei n.o 7/2009');
+        assert.deepEqual(optionIds(), ['0']);
+        """)
+
+    def test_base_number_precedes_substrings_but_not_the_full_number(self):
+        self.run_board("""
+        input('act-search', '6/2015');
+        assert.deepEqual(optionIds(), ['2', '0', '1']);
+        input('act-search', '6/2015/A');
+        assert.deepEqual(optionIds(), ['0']);
+        """, setup="""
+        instruments[0][0] = 'Decreto Legislativo Regional n.º 6/2015/A';
+        instruments[1][0] = 'Lei n.º 26/2015';
+        instruments.push(['Lei n.º 6/2015', '', '', 0]);
+        candidates.push(candidate('F-exact', 0, 2));
+        """)
+
+    def test_only_act_search_resets_the_open_list_and_close_discards_options(self):
+        self.run_board("""
+        get('options').scrollTop = 100;
+        input('state', '');
+        assert.equal(get('options').scrollTop, 100);
+        input('act-search', '7/2009');
+        assert.equal(get('options').scrollTop, 0);
+        choose('0');
+        input('act-search', '67/98');
+        get('cited').open = false;
+        get('cited').ontoggle();
+        assert.equal(get('options').innerHTML, '');
+        assert.equal(get('retained').innerHTML, '');
+        assert.equal(get('no-acts').hidden, true);
+        get('cited').open = true;
+        get('cited').ontoggle();
+        assert.deepEqual(optionIds(), ['1', '0']);
+        assert.deepEqual(cards(), ['F-local', 'F-other']);
+        """)
+
+    def test_exact_act_number_precedes_more_frequent_partial_matches(self):
+        self.run_board("""
+        input('act-search', '7/2009');
+        assert.deepEqual(optionIds(), ['0', '1']);
+        input('act-search', '2009 7/2009');
+        assert.deepEqual(optionIds(), ['0', '1']);
+        """, setup="instruments[1][0] = 'Decreto-Lei n.º 317/2009';")
+
+    def test_clear_act_keeps_the_other_filters(self):
+        self.run_board("""
+        input('act-search', '7/2009');
+        choose('0');
+        input('scope', 'other');
+        assert.deepEqual(cards(), []);
+        assert.equal(get('clear-act').hidden, false);
+        get('clear-act').onclick();
+        assert.equal(get('clear-act').hidden, true);
+        assert.equal(get('act-search').value, '');
+        assert.equal(get('all-acts').checked, true);
+        assert.equal(document.activeElement, summary);
+        assert.equal(cards()[0], 'F-row-0');
+        """)
+
+    def test_equal_counts_use_natural_act_order(self):
+        self.run_board("""
+        candidates.splice(3);
+        candidates.reverse();
+        input('state', 'open');
+        assert.deepEqual(optionIds(), ['0', '1']);
+        """)
+
+    def test_escape_preserves_selection(self):
+        self.run_board("""
+        choose('0');
+        get('cited').onkeydown({key: 'Escape'});
+        assert.equal(get('cited').open, false);
+        assert.equal(document.activeElement, summary);
+        assert.deepEqual(cards(), ['F-local']);
+        """)
+
+    def test_keyboard_selection_reveals_the_row_or_just_the_radio_if_too_tall(self):
+        self.run_board("""
+        let revealed;
+        const row = {offsetHeight: 171, parentElement: {clientHeight: 256}, scrollIntoView() { revealed = this; }};
+        const target = {value: '0', matches: () => true, closest: () => row, scrollIntoView() { revealed = this; }};
+        get('acts').onchange({target});
+        assert.equal(revealed, row);
+        row.offsetHeight = 420;
+        get('acts').onchange({target});
+        assert.equal(revealed, target);
+        """)
+
+    def test_direct_link_includes_a_reviewed_candidate(self):
+        self.run_board("assert.deepEqual(cards(), ['F-other']);", "#F-other")
+
+
 class Site(unittest.TestCase):
+    def test_repeal_note_and_redirect_on_the_board_are_optional(self):
+        full = json.loads((paths.REPORTS_DIR / "2026-12-10" / "report.json").read_text(encoding="utf-8"))
+        defect = next(d for d in full["defects"] if d["rule"] == "repealed_target")
+        full["defects"] = [defect]
+        defect.pop("repeal_note", None)
+        defect["as_published"] = None
+        old, = make_site.board_data(full, {}, {})["candidates"]
+        self.assertNotIn("repeal", old)
+        url = "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+        defect["repeal_note"] = {"url": url, "cited_article": "Artigo 28.º", "article": "Artigo 3.º", "act": None, "effective_date": None}
+        offline, = make_site.board_data(full, {}, {})["candidates"]
+        self.assertEqual(offline["repeal"]["redirects"], [])
+        clause = {"article": "Artigo 61.º", "annex": "ANEXO", "text": "Quaisquer remissões para o regime jurídico do SERAM…"}
+        defect["as_published"] = {"target": [{"url": "https://other.invalid", "possible_redirects": [clause]}, {"url": url, "possible_redirects": [clause]}]}
+        current, = make_site.board_data(full, {}, {})["candidates"]
+        note = current.pop("repeal")
+        self.assertEqual(note["redirects"], [clause])
+        self.assertEqual((note["cited_article"], note["article"]), ("Artigo 28.º", "Artigo 3.º"))
+        self.assertEqual(current, old)
+
+    def test_repeal_scope_uses_the_cited_act_and_keeps_the_published_words(self):
+        # DL 178/99, art. 9.º: adjacent entries both name artigo 3.º.
+        other = "g) Os artigos 2.º e 3.º do Decreto-Lei n.º 214/76, de 24 de Março;"
+        line = ("h) O n.º 1 do artigo 3.º do Decreto-Lei n.º 3/74, de 8 de Janeiro, com a nova redacção "
+                "dada pelo artigo 1.º do Decreto-Lei n.º 58/84, de 21 de Fevereiro, para os produtos do sector vitivinícola;")
+        url = "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573"
+        evidence = {"target": [{"url": url, "repeal_clauses": [other, line]}]}
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 3/74"), [[url, line]])
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 214/76"), [])
+        self.assertEqual(make_site.repeal_scope(evidence, "Lei n.º 3/74"), [])
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 58/84"), [])
+        self.assertEqual(make_site.repeal_scope(None, "Decreto-Lei n.º 3/74"), [])
+
+    def test_repeal_exception_is_evidence_even_when_it_names_another_paragraph(self):
+        line = "É revogado o Decreto-Lei n.º 33/2020, de 1 de julho, com exceção do n.º 5 do artigo 2.º"
+        url = "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-c-2021-169269297"
+        evidence = {"target": [{"url": url, "repeal_clauses": [line]}]}
+        self.assertEqual(make_site.repeal_scope(evidence, "Decreto-Lei n.º 33/2020"), [[url, line]])
+
     def test_pages_are_built_from_the_committed_reports(self):
         with tempfile.TemporaryDirectory() as out:
             subprocess.run([sys.executable, str(paths.ROOT / "scripts" / "make_site.py"), "--out", out], check=True, capture_output=True)

@@ -1,0 +1,9 @@
+{
+ "finding": "F-0069128f65",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Legislativo Regional n.º 1/2012/M, artigo 4.º, n.º 1 ('Norma interpretativa'), limits 'o abono do subsídio a que se referem os artigos 2.º e 3.º do presente diploma' for holders of cargos dirigentes in Porto Santo; artigo 2.º set at 15 % the subsidy 'referido na alínea a) do artigo 61.º' of Decreto Legislativo Regional n.º 2/2011/M for the workers it names and artigo 3.º amended artigo 1.º of Decreto Legislativo Regional n.º 2/92/M. Decreto Legislativo Regional n.º 17/2015/M, artigo 56.º, n.º 3, repealed 'os artigos 2.º e 3.º do Decreto Legislativo Regional n.º 1/2012/M' and, in n.º 1, rewrote artigo 1.º of DLR 2/92/M, which still grants the subsidy; it says nothing about artigo 4.º. The cited articles are repealed, but artigo 4.º still has an object for the subsidy paid under them from 2012 to 2015, and arguably for the subsidy of DLR 2/92/M, artigo 1.º, that artigo 3.º amended; two readings.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2012-553469", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2015-72991305"]
+}

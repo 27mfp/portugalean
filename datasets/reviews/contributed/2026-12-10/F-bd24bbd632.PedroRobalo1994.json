@@ -1,0 +1,17 @@
+{
+  "finding": "F-bd24bbd632",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Annual budget provision (Lei n.º 2/2020, Orçamento do Estado para 2020, artigo 101.º, n.º 3; unchanged by Lei n.º 27-A/2020) for the 2020 fiscal year. Moreover, while Decreto-Lei n.º 21/2019, artigo 70.º, alínea d) repealed Decreto-Lei n.º 144/2008, its artigo 71.º, n.º 1 expressly kept existing education execution contracts under DL 144/2008 in force during the decentralization transition.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+    "https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848"
+  ]
+}

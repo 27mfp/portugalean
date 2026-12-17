@@ -229,6 +229,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Text**: c) A prisão fixada em dias é contada considerando-se cada dia um período de vinte e quatro horas, sem prejuízo do que no ⟦artigo 481.º⟧ se dispõe quanto ao momento da libertação.
 - **Resolution**: resolved_revoked, method implicit_same_instrument, confidence high. Artigo 479.º, alínea c) cites "artigo 481.º"; the provision it points at (Artigo 481.º) is repealed.
 - **Dates**: citing article 1995-11-28, target article 2009-10-12: target changed after the citing article was last amended.
+- **DRE repeal note for Artigo 481.º**: [Lei n.º 115/2009](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), Artigo 8.º, effective 2010-04-10.
 - **As published**: citing words found in [Decreto-Lei n.º 317/95](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590).
 - **Formal evidence**: `PtLaw.Data.Cpp.repealed_dd16fc25a1` (kernel-checked)
 - **Review** (confirmed, 2026-12-10): Código de Processo Penal art. 479.º n.º 1 c) cites 'artigo 481.º'. Printed so in Decreto-Lei n.º 317/95. Lei n.º 115/2009 art. 8.º n.º 2 a) repealed 'os artigos 476.º, 480.º a 486.º, ...' of the code.
@@ -240,6 +241,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Text**: …e erro imputável aos serviços, são liquidados juros indemnizatórios nos termos do artigo 43.º da Lei Geral Tributária. 7 - A faculdade referida no n.º 1 é igualmente aplicável ao pagamento especial por conta previsto no ⟦artigo 106.º⟧, nos termos e com os fundamentos estabelecidos no artigo 133.º do Código de Procedimento e de Processo Tributário.
 - **Resolution**: resolved_revoked, method implicit_same_instrument, confidence high. Artigo 137.º, n.º 7 cites "artigo 106.º"; the provision it points at (Artigo 106.º) is repealed.
 - **Dates**: citing article 2014-01-16, target article 2022-06-27: target changed after the citing article was last amended.
+- **DRE repeal note for Artigo 106.º**: [Lei n.º 12/2022](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662), Artigo 329.º, effective 2022-06-28.
 - **As published**: citing words found in [Código do Imposto sobre o Rendimento das Pessoas Coletivas](https://diariodarepublica.pt/dr/detalhe/lei/2-2014-571007).
   - Target in [Lei n.º 12/2022](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662): repeal clause: "c) A subalínea 1) da alínea b) do n.º 1 e a alínea d) do n.º 2 do artigo 90.º, o artigo 93.º, o n.º 2 e as alíneas b) e c) do n.º 3 do artigo 102.º e o artigo 106.º do Código do IRC;"; transitional clause: "a) A revogação é aplicável a partir, inclusive, dos períodos de tributação que se iniciem em ou após 1 de janeiro de 2022;"
   - Target in [Lei n.º 119/2019](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094): repeal clause: "a) Os n.os 4 e 5 do artigo 106.º do Código do IRC;"
@@ -265,6 +267,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Text**: 1 - O registo das operações mencionadas na alínea a) do n.º 2 do artigo anterior deve ser efectuado após a emissão das correspondentes facturas, até à apresentação das declarações a que se referem os ⟦artigos 41.º ou 43.º⟧, se enviadas dentro do prazo legal, ou até ao fim desse prazo, se essa obrigação não tiver sido cumprida.
 - **Resolution**: resolved_revoked, method implicit_same_instrument, confidence high. Artigo 45.º, n.º 1 cites "artigos 41.º ou 43.º"; the provision it points at (Artigo 43.º) is repealed.
 - **Dates**: citing article 2025-03-27, target article 2025-03-27: citing article amended on or after the date of the target's current version.
+- **DRE repeal note for Artigo 43.º**: [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), Artigo 199.º, effective 2013-04-01.
 - **As published**: citing words found in [Código do IVA](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902); [Decreto-Lei n.º 197/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548) prints the número as `1 - ...`.
   - Target in [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448): repeal clause: "São revogados o n.º 33 do artigo 9.º e o artigo 43.º do Código do IVA."
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_0532df0083` (kernel-checked)
@@ -277,6 +280,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Text**: …to das operações mencionadas nas alíneas b) e c) do n.º 2 do artigo 44.º deve ser efetuado após a receção das correspondentes faturas e guias ou notas de devolução, até à apresentação das declarações a que se referem os ⟦artigos 41.º ou 43.º⟧, se enviadas dentro do prazo legal, ou até ao fim desse prazo, se essa obrigação não tiver sido cumprida.
 - **Resolution**: resolved_revoked, method implicit_same_instrument, confidence high. Artigo 48.º, n.º 1 cites "artigos 41.º ou 43.º"; the provision it points at (Artigo 43.º) is repealed.
 - **Dates**: citing article 2025-03-27, target article 2025-03-27: citing article amended on or after the date of the target's current version.
+- **DRE repeal note for Artigo 43.º**: [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), Artigo 199.º, effective 2013-04-01.
 - **As published**: citing words found in [Decreto-Lei n.º 197/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548).
   - Target in [Lei n.º 66-B/2012](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448): repeal clause: "São revogados o n.º 33 do artigo 9.º e o artigo 43.º do Código do IVA."
 - **Formal evidence**: `PtLaw.Data.Civa.repealed_0a62535224` (kernel-checked)
@@ -394,6 +398,7 @@ Catalog headers fetched: 6065 of 6120. A citation of an instrument outside the n
 - **Text**: Não cabe recurso do convite à alteração dos acordos previstos nos ⟦artigos 1776.º e 1777.º do Código Civil⟧.
 - **Resolution**: resolved_revoked, method named_instrument, confidence high. Artigo 999.º cites "artigos 1776.º e 1777.º do Código Civil"; the provision it points at (Artigo 1777.º) is repealed.
 - **Dates**: citing article 2013-06-26, target article 2008-10-31: citing article amended on or after the date of the target's current version.
+- **DRE repeal note for Artigo 1777.º**: [Decreto-Lei n.º 272/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2001-621556), Artigo 21.º, effective 2002-01-01.
 - **As published**: citing words found in [Código de Processo Civil](https://diariodarepublica.pt/dr/detalhe/lei/41-2013-497406).
   - Target in [Decreto-Lei n.º 272/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2001-621556): repeal clause: "a) O artigo 1777.º do Código Civil;"
 - **Formal evidence**: `PtLaw.Data.Cc.repealed_30559bec94` (kernel-checked)

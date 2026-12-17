@@ -1,0 +1,18 @@
+{
+ "finding": "F-3cad4a9d23",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código dos Valores Mobiliários (annex to Decreto-Lei n.º 486/99), artigo 44.º, n.º 3, as published: 'O registo da emissão é reproduzido, quanto aos elementos referidos nas alíneas a), b) e c) do número anterior e suas alterações'. The número anterior is n.º 2, one sentence with no alíneas ('O registo das alterações a que se refere a alínea e) do número anterior deve ser feito no prazo de 30 dias'); alíneas a), b) and c) are in n.º 1. The two rectifications of the Code, Declarações de Rectificação n.os 23-F/99 and 1-A/2000, do not touch artigo 44.º, and DRE's consolidated text prints the article in its 1999 wording. As printed, the reference points at an alínea c) of n.º 2 that does not exist.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://files.diariodarepublica.pt/1s/1999/11/265a00/79688040.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253"
+ ]
+}

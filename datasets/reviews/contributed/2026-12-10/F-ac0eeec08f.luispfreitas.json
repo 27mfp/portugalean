@@ -1,0 +1,17 @@
+{
+ "finding": "F-ac0eeec08f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "DRE consolidation error. Decreto-Lei n.º 100/2017, artigo 2.º, amended Lei n.º 26/2015, artigo 29.º, so that n.º 1 has alíneas a) a g) (a) atividades sociais e de assistência; b) ações de formação; c) promoção de obras; d) incentivo à criação cultural; e) prevenção de infrações; f) investigação e divulgação; g) internacionalização). Decreto-Lei n.º 89/2019, artigo 2.º, replaced artigo 29.º and kept n.º 1 unchanged ('1 - [...]'), so its n.º 3, alínea a), correctly refers to 'alíneas b) a g) do n.º 1'. DRE's consolidated text of Lei n.º 26/2015 wrongly shows the original 2015 wording of n.º 1 without any alíneas (and n.º 4 as not revoked), which is where the program read artigo 29.º; the acts as published decide, and the cited alíneas exist. This should be reported to DRE as a consolidation error.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2015-66970759",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2019-122920907"
+ ]
+}

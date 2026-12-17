@@ -1,0 +1,17 @@
+{
+ "finding": "F-d7bb0fb7ff",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 15/2022, artigo 13.º, n.º 4 (wording as published in 2022 and republished with amendments by Decreto-Lei n.º 99/2024, artigo 7.º and annex) provides that the caução is paid within 20 days of the notification 'a que se refere a alínea a) do n.º 8 do artigo 19.º'. In the 2024 republication, artigo 19.º, n.º 8, had alíneas a) and b), alínea a) being the notification to provide caução. Decreto-Lei n.º 130/2026, artigo 2.º, amended artigo 19.º: the current n.º 8 is a single paragraph without alíneas (it contains that notification for unrestricted capacity) and artigo 13.º was not amended. However, Decreto-Lei n.º 130/2026, artigo 9.º (Aplicação no tempo), says its amendments apply only to procedures initiated after its entry into force (artigo 10.º: 60 days after publication, i.e. 2026-08-28), so the old artigo 19.º, n.º 8, alínea a) remains applicable to pending procedures. The cited alínea is missing in the current official text, but the transitional rule keeps the old rule applicable to some cases: uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2026-1139897687"
+ ]
+}

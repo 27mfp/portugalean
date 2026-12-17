@@ -1,0 +1,18 @@
+{
+ "finding": "F-d626f0639a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 71/2007, artigo 22.º, n.º 8, as published (Decreto-Lei n.º 8/2012 rewrote other números of the article and its republication prints n.º 8 unchanged), applies to gestores públicos, 'com as necessárias adaptações', 'o disposto nos artigos 8.º, 9.º, 9.º-A, 11.º, 12.º e 14.º e no n.º 4 do artigo 13.º da Lei n.º 64/93, de 26 de Agosto'. Lei n.º 64/93, artigo 13.º, n.º 4, as published, makes breach of artigo 5.º a cause of three years' inhibition from office; n.º 1 confines that sanction regime to titulares de altos cargos públicos. Lei n.º 52/2019, artigo 24.º, n.º 1, alínea b), repeals Lei n.º 64/93 and has no clause on references to it, but n.º 2 keeps in force, until the Estatutos Político-Administrativos of the Autonomous Regions are amended, the provisions of Lei n.º 64/93 applicable to the holders of 'alínea b) do n.º 2 do artigo 1.º' (the members of the Governos Regionais), and artigo 23.º makes the new law depend on those statutes for them. Gestores públicos are not among the holders saved, but the cited provisions are still law for some office holders; whether a renvoi that imports them for gestores públicos still has an object allows two readings: uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+  "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180"
+ ]
+}

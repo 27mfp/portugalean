@@ -1,0 +1,17 @@
+{
+ "finding": "F-0223ac72e2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 140/2012, artigo 13.º, n.º 2, in Capítulo II ('Transição das cogerações existentes para o novo regime remuneratório'), is a transitional rule fixing the start date of the transition only for cogenerators that exercised the option under artigo 34.º do Decreto-Lei n.º 23/2010, de 25 de março. Decreto-Lei n.º 68-A/2015, artigo 42.º, n.º 1, alínea c), repealed artigos 25.º, 33.º and 34.º of Decreto-Lei n.º 23/2010, and its artigos 37.º and 38.º set a new transitional remuneration regime for existing cogenerations and a new option to enter the general regime. The citation names the old option as it stood in the 2012 portaria; that one-time transition is long completed and the provision is spent, not a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+ ]
+}

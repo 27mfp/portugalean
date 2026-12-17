@@ -1,0 +1,19 @@
+{
+ "finding": "F-4177a0d1e8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 164/1999, artigo 3.º, n.º 1, alínea a), as published and as kept in force by Decreto-Lei n.º 70/2010 and Lei n.º 64/2012 (which did not change this alínea or its citation), refers to the forms of enforcing maintenance 'previstas no artigo 189.º do Decreto-Lei n.º 314/78, de 27 de Outubro'. Lei n.º 141/2015, artigo 6.º, alínea a), revokes Decreto-Lei n.º 314/78 (Organização Tutelar de Menores) in full; its article 4.º transitional rule preserves only the adoption provisions of articles 146.º and 147.º and secção I of capítulo II do título III until the adoption regime applies, and article 5.º applies the new RGPTC to pending proceedings. No transitional clause keeps article 189.º alive, and Lei n.º 141/2015 has no clause redirecting references to the revoked diploma. The corresponding rule is now artigo 48.º of the RGPTC, so the citation in DL n.º 164/1999 is a confirmed reference to a repealed provision.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1999-321716",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2012-190201",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-1978-327823",
+  "https://diariodarepublica.pt/dr/detalhe/lei/141-2015-70215245"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-fc15359340",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Error of DRE's consolidation. Portaria n.º 225/2019 repealed n.os 3 and 4 of artigo 3.º of Portaria n.º 274/2015, moved their rules into new artigo 3.º-A, and amended the definition of 'Intervenções com escala territorial relevante' (now artigo 3.º, n.º 1, alínea k)) to cite 'sem prejuízo do disposto no artigo seguinte'. DRE's consolidated text kept the superseded alínea j) wording from Portaria n.º 42-A/2019.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/42-a-2019-118894326",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900"
+  ]
+}

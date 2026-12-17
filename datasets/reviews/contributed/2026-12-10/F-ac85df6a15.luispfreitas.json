@@ -1,0 +1,16 @@
+{
+ "finding": "F-ac85df6a15",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 61/2013, artigo 4.º-F, n.º 2, as amended by Lei n.º 26/2026, artigo 6.º, cites 'alínea h) do n.º 1 do artigo 4.º-E' as printed in the published Lei n.º 26/2026. The same artigo 6.º gives Decreto-Lei n.º 61/2013, artigo 4.º-E, n.º 1, a new alínea f) on electronic-money deposit accounts and expressly renumbers the former alíneas f) and g) as g) ('[Anterior alínea f).]') and h) ('[Anterior alínea g).]'). The former alínea g) is the catch-all for low-risk excluded accounts included in the list referred to in artigo 4.º-F, so alínea h) exists in the law as published and the citation is correct. DRE's consolidated Decreto-Lei n.º 61/2013 (as of 2026-12-10) is wrong: it inserts the new alínea f) but leaves the former g) as g) and omits h). The act as published decides; this is a DRE consolidation error to report, not a defect of the law.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2013-261156"
+ ]
+}

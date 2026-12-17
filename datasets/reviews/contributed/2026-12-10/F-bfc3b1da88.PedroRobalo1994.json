@@ -1,0 +1,17 @@
+{
+  "finding": "F-bfc3b1da88",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 107/2009, artigo 3.º, alínea e) cites 'alínea a) do n.º 1 do artigo 7.º da Lei da Água' (Lei n.º 58/2005). Decreto-Lei n.º 130/2012 rewrote artigo 7.º, n.º 1 of Lei n.º 58/2005 into a single unlettered paragraph designating APA, I.P. (eliminating alíneas a) and b)) with no redirect clause.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2009-608704",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+  ]
+}

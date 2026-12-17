@@ -1,0 +1,18 @@
+{
+ "finding": "F-43e56af1b4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 133/2009, artigo 2.º, n.º 2, in the wording given by Decreto-Lei n.º 42-A/2013, artigo 2.º (left unchanged as '2 - [...]' by Decreto-Lei n.º 74-A/2017, artigo 43.º), provides that for overdraft contracts repayable on demand or within three months only the listed provisions apply, including 'os artigos 15.º, 18.º, 21.º'. Decreto-Lei n.º 133/2009, artigo 21.º ('Cessão de crédito e cessão da posição contratual do credor'), was repealed by Decreto-Lei n.º 103/2025, artigo 13.º, alínea b), which enters into force 90 days after publication (artigo 15.º, n.º 1, i.e. 10 December 2025), and has no clause redirecting references. Yet Decreto-Lei n.º 103/2025, artigo 14.º, n.º 1 ('Aplicação no tempo'), applies the decree-law only to credit or contractual-position assignments occurring after its entry into force, so the old rule may still apply to earlier assignments and pending cases, and its content is a renvoi to the Código Civil. The structural fact holds but the temporal rule keeps the old provision applicable to some cases; uncertain.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232"
+ ]
+}

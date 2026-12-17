@@ -1,0 +1,16 @@
+{
+ "finding": "F-d4ae280836",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 115/2009, Anexo (Código da Execução das Penas e Medidas Privativas da Liberdade), Livro II, Título IV, Capítulo VI, Secção II, artigo 195.º, n.º 1, as published: 'O incidente de incumprimento inicia-se com a autuação da comunicação referida no número anterior'. The article begins at n.º 1, so it has no número anterior; the communication is in artigo 194.º (Comunicação de incumprimento), a single unnumbered paragraph in the preceding article. The official PDF prints the same words and the consolidated text retains them unchanged, with no later amendment. The provision cites a previous número that does not exist.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690",
+  "https://files.diariodarepublica.pt/1s/2009/10/19700/0742207464.pdf"
+ ]
+}

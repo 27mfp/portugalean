@@ -1,0 +1,9 @@
+{
+ "finding": "F-3aec3de338",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 262/2012, artigo 10.º, n.º 1, in the wording of Decreto-Lei n.º 135/2017, makes the operator give civil protection the information for 'o plano de emergência externo a que se refere o artigo 10.º do Decreto-Lei n.º 174/2002, de 25 de julho, na sua redação atual'. Decreto-Lei n.º 108/2018, artigo 206.º, alínea g), repealed Decreto-Lei n.º 174/2002 as a whole (in force 120 days after publication, artigo 207.º, n.º 1), with no clause redirecting references; external emergency plans are now in its artigos 122.º, n.º 1, alínea b), and 124.º. DRE shows no amendment of DL 262/2012 after DL 135/2017.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2002-197360", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785"]
+}

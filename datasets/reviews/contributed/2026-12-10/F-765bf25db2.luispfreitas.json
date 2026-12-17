@@ -1,0 +1,19 @@
+{
+ "finding": "F-765bf25db2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A provision that did its work once, citing the law of its time. Portaria n.º 91/2020, artigo 1.º, in the wording given by Portaria n.º 26-A/2021, artigo 2.º, defines, 'em execução do disposto no n.º 2 do artigo 3.º e no n.º 12 do artigo 5.º da Lei n.º 4-C/2020', the demonstration of income loss for the temporary COVID-19 rent support, for rents due between 1 April 2020 and 'a data legalmente fixada para o termo deste apoio'. Lei n.º 4-C/2020, artigo 14.º, n.º 2, in the wording of Decreto-Lei n.º 106-A/2020, limited artigos 5.º and 11.º to rents due up to 1 July 2021. Lei n.º 31/2023, artigo 2.º, alínea d), declared Lei n.º 4-C/2020 revoked among the COVID-19 laws whose vigência had ceased, and its artigo 3.º, n.º 2, keeps only the future effects of facts that occurred while it was in force. The portaria regulated a spent pandemic scheme; its citation is not a live defect.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated/corrected by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/91-2020-131393119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/26-a-2021-156252085",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-c-2020-131193441",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821"
+ ]
+}

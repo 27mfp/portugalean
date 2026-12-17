@@ -82,6 +82,29 @@ def verdicts(nine: dict, as_of: str) -> dict[str, list[list[str]]]:
     return found
 
 
+_SCOPE = re.compile(
+    r"\b(?:com excep?ção|excep?to|sem prejuízo|na parte em que|na parte relativa|"
+    r"no que se refere|para os produtos do sector)\b", re.IGNORECASE,
+)
+
+
+def repeal_scope(published: dict | None, act: str) -> list[list[str]]:
+    """Show qualifications for a reader to check, without deciding whom they cover."""
+    # DL 178/99, art. 9.º, g) and h) both mention artigo 3.º. Only h) names
+    # DL 3/74 and limits the repeal to "produtos do sector vitivinícola".
+    found = []
+    for entry in (published or {}).get("target", []):
+        # Entries built without the cross-check's clauses (as in a test) have none to show.
+        for line in entry.get("repeal_clauses", ()):
+            if not _SCOPE.search(line):
+                continue
+            # The next act may just be an amendment. Keep the first named act.
+            named = re.search(r"(?<![\w-])(?:Decreto-Lei|Decreto Regulamentar|Lei) n\.º [\w/-]+", line, re.IGNORECASE)
+            if named and named.group().casefold() == act.casefold():
+                found.append([entry["url"], line])
+    return found
+
+
 def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> dict:
     """What quadro.html shows, with instruments listed once. `proofs` gives, for the findings
     of the nine codes, the line of their checked theorem and their verification status."""
@@ -109,6 +132,17 @@ def board_data(full: dict, read: dict, proofs: dict[str, tuple[str, bool]]) -> d
             # The act as published in which the cross-check found the citing words, if it found them.
             "p": (((defect["as_published"] or {}).get("citing_words_found_in")) or {}).get("url") or "",
         })  # fmt: skip
+        if note := defect.get("repeal_note"):
+            # The note is available offline. The wording comes only from the published act.
+            entries = (defect.get("as_published") or {}).get("target", [])
+            candidates[-1]["repeal"] = {
+                **note, "act": (note["act"] or "").split(" - ")[0],
+                "redirects": [clause for entry in entries if entry["url"] == note["url"] for clause in entry.get("possible_redirects", [])],
+            }
+        if defect["rule"] in ("repealed_target", "repealed_act"):
+            scope = repeal_scope(defect["as_published"], coverage[target]["act"])
+            if scope:
+                candidates[-1]["scope"] = scope
         if defect["id"] in proofs:
             # The nine codes can have newer proofs than the full-corpus run.
             link, verified = proofs[defect["id"]]
@@ -297,6 +331,20 @@ def board(full: dict, data: dict) -> str:
     <select id="kind"><option value="">Tipo / Kind</option><option value="0">Norma que não existe / Missing</option><option value="1">Norma revogada / Repealed</option><option value="3">Diploma revogado / Repealed act</option></select>
     <select id="scope"><option value="">Onde / Where</option><option value="same">No mesmo diploma / Same act</option><option value="other">Noutro diploma / Another act</option></select>
     <select id="state"><option value="open">Por ler / Unread</option><option value="">Todos / All</option><option value="ai">Lidos por IA / Read by AI</option><option value="people">Lidos por pessoas / Read by people</option></select>
+    <div id="act-filter">
+      <details id="cited">
+        <summary><span><span id="act-title">{both('Diploma citado', 'Cited act')}</span><span id="chosen" lang="pt-PT"></span></span></summary>
+        <label class="visually-hidden" for="act-search">{both('Pesquisar por nome ou número do diploma', 'Search by act name or number')}</label>
+        <input id="act-search" type="search" name="act-search" autocomplete="off" placeholder="Código Civil, 67/98…">
+        <div id="acts" role="radiogroup" aria-labelledby="act-title">
+          <label><input id="all-acts" type="radio" name="act" value="" checked> {both('Todos os diplomas', 'All acts')}</label>
+          <div id="retained"></div>
+          <div id="options"></div>
+          <p id="no-acts" role="status" hidden>{both('Não há diplomas que correspondam aos filtros.', 'No acts match these filters.')}</p>
+        </div>
+      </details>
+      <button id="clear-act" type="button" hidden><span aria-hidden="true">×</span><span class="visually-hidden">{both('Limpar diploma citado', 'Clear cited act')}</span></button>
+    </div>
     <label><input id="dead" type="checkbox"> {both('Esconder remissões para diplomas sem nenhum artigo em vigor', 'Hide references into acts with no article in force')}</label>
   </div>
   <p id="count" class="count"></p>
@@ -338,6 +386,47 @@ h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.1;margin:.5rem 0 1rem;max-widt
 .controls{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 .6rem}
 .controls input[type=search],.controls select{font:inherit;font-size:.95rem;padding:.45rem .6rem;border:1px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink);max-width:100%}
 .controls input[type=search]{flex:1 1 16rem}.controls label{font-size:.9rem;color:var(--soft)}.count{color:var(--soft);font-size:.9rem}
+#act-filter{position:relative;width:100%;min-width:0}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#clear-act{position:absolute;top:1px;right:2rem;width:2.75rem;height:2.75rem;padding:0;cursor:pointer;
+  background:transparent;border:0;color:var(--green);font-size:1.35rem}
+#clear-act:focus-visible,#act-search:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
+#cited{--focus-gap:2px;--control-radius:6px;--control-border:1px;overflow:clip;color-scheme:light dark;
+  border:var(--control-border) solid var(--line);border-radius:var(--control-radius);background:var(--panel)}
+#act-search::placeholder,#no-acts{color:var(--soft)}
+#cited summary{cursor:pointer;min-height:2.75rem;padding:.5rem .75rem;scroll-margin-top:8rem;display:flex;align-items:center;gap:.65rem;list-style:none}
+#cited summary::-webkit-details-marker{display:none}
+#cited summary::after{content:"";flex:none;margin:0 .25rem 0 auto;width:.45rem;height:.45rem;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+#cited[open] summary{border-bottom:1px solid var(--line)}
+#cited[open] summary::after{transform:rotate(225deg)}
+#chosen{overflow-wrap:anywhere;font-weight:600}
+@media (max-width:41.99rem){#chosen{display:block}}
+@media (min-width:42rem){#chosen:not(:empty){margin-left:.65rem}}
+#cited:has(#chosen:not(:empty)) summary>span{padding-right:2.75rem}
+#cited:has(#chosen:not(:empty)) summary{background:var(--green-bg);color:var(--green)}
+#cited #act-search{font-size:1rem;min-height:2.75rem;width:calc(100% - 1.5rem);margin:.75rem}
+#options{position:relative}
+#options:has(> label:nth-child(2)){max-height:min(20rem,45vh);overflow:auto;overscroll-behavior-y:contain}
+#acts input{flex:none;margin:0;width:1rem;height:1rem;accent-color:var(--green);scroll-margin-block:1rem}
+#acts label{display:flex;align-items:center;gap:.65rem;min-height:2.75rem;cursor:pointer;color:var(--ink);
+  padding:.55rem .75rem;border-top:1px solid var(--line);overflow-wrap:anywhere}
+#options label{align-items:flex-start}#options input{margin-top:.2rem}
+#acts small{display:block;color:var(--soft);font-size:.85rem}
+#acts b{flex:none;margin-left:auto;font-variant-numeric:tabular-nums;color:var(--green)}
+#acts label:has(:checked){background:var(--green-bg)}#no-acts{margin:.75rem}
+#cited summary:focus-visible,#acts label:has(:focus-visible){position:relative}
+#cited summary:focus-visible,#acts label:has(:focus-visible) input{outline:none}
+#cited summary:focus-visible::before,#acts label:has(:focus-visible)::before{
+  content:"";position:absolute;inset:var(--focus-gap);pointer-events:none;border:2px solid var(--green);
+  border-radius:calc(var(--control-radius) - var(--control-border) - var(--focus-gap));
+}
+@media (hover:hover) and (pointer:fine){
+  #clear-act:hover{color:var(--ink)}
+  #acts label:not(:has(:checked)):hover,#cited summary:hover{color:var(--green);background:var(--bg)}
+  #cited:has(#chosen:not(:empty)) summary:hover{background:color-mix(in srgb,var(--green) 8%,var(--green-bg))}
+}
+/* Allow for the sticky menu above the scrollable list, including its wrapped mobile layout. */
+html:has(#cited[open]){scroll-padding-top:8rem;scroll-behavior:auto}
 .findings{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,30rem),1fr));gap:.9rem;margin:0 0 1.5rem}
 .finding{display:flex;flex-direction:column;gap:.55rem}.finding[hidden]{display:none}
 .finding header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem}.finding h3{margin:0;font-size:1.05rem;flex:1}
@@ -390,10 +479,23 @@ const TIER = {ai: ['IA', 'AI'], lawyer: ['Jurista', 'Lawyer'], person: ['Pessoa'
 const VERDICT = {confirmed: ['confirmado', 'confirmed'], uncertain: ['incerto', 'uncertain'], rejected: ['rejeitado', 'rejected']};
 const state = c => c.r.some(r => r[0] !== 'ai') ? 'people' : c.r.length ? 'ai' : 'open';
 const STATE = {open: both('Por ler', 'Unread'), ai: both('Lido por IA', 'Read by AI'), people: both('Lido por pessoas', 'Read by people')};
+const citedAct = c => c.t >= 0 ? c.t : c.s;
 ALL.forEach(c => {
-  const source = ACTS[c.s], target = c.t >= 0 ? ACTS[c.t] : source;
-  c.text = [c.i, c.w, source[0], source[1], target[0], target[1], c.q].join(' ').toLowerCase();
+  const source = ACTS[c.s], target = ACTS[citedAct(c)];
+  const repeal = c.repeal ? [c.repeal.act, c.repeal.cited_article, c.repeal.article, ...c.repeal.redirects.map(r => r.article)] : [];
+  c.text = [c.i, c.w, source[0], source[1], target[0], target[1], c.q, ...repeal].join(' ').toLowerCase();
 });
+function repealEvidence(note) {
+  if (!note) return '';
+  const act = [note.act, note.article].filter(Boolean).map(esc).join(', ');
+  const cited = note.cited_article ? esc(note.cited_article) + ' · ' : '';
+  const date = note.effective_date ? ' · ' + both('com efeitos a', 'effective') + ' ' + esc(note.effective_date) : '';
+  const clauses = note.redirects.map(r => `<details>
+    <summary>${[r.annex, r.article].filter(Boolean).map(esc).join(', ')} · ${both('Remissões — verificar se há uma norma equivalente', 'References — check for an equivalent provision')}</summary>
+    <blockquote lang="pt">${esc(r.text)}</blockquote>
+  </details>`).join('');
+  return `<p class="act">${cited}${both('Revogação segundo o DRE', 'DRE repeal note')} · <a href="${esc(note.url)}">${act || both('Diploma', 'Act')}</a>${date}</p>${clauses}`;
+}
 function card(c) {
   const source = ACTS[c.s], target = c.t >= 0 ? ACTS[c.t] : null, s = state(c);
   const context = esc(c.c).replace('⟦', '<mark>').replace('⟧', '</mark>');
@@ -406,6 +508,11 @@ function card(c) {
   <p class="what">${WHAT[c.k](esc(c.q))}</p>
   <blockquote lang="pt">${context}</blockquote>
   ${cited}
+  ${repealEvidence(c.repeal)}
+  ${c.scope ? `<details><summary>${both('Verificar o alcance da revogação', 'Check the scope of the repeal')}</summary>
+    <p>${both('A ressalva pode dizer respeito a outra disposição. Verifique o artigo e o número citados.', 'The qualification may concern a different provision. Check the cited article and paragraph.')}</p>
+    ${c.scope.map(([url, line]) => `<blockquote lang="pt">${esc(line)}${line.length === 400 ? '…' : ''}</blockquote><p><a href="${esc(url)}">${both('Diploma revogatório', 'Repealing act')}</a></p>`).join('')}
+  </details>` : ''}
   <dl>
     <div><dt>${both('Confiança do programa', 'Program confidence')}</dt><dd>${c.f === 'high' ? both('alta', 'high') : both('média', 'medium')}</dd></div>
     <div><dt>Lean</dt><dd>${c.l ? both('provado sobre os dados', 'proved on the data') : both('sem teorema', 'no theorem')}</dd></div>
@@ -416,17 +523,105 @@ function card(c) {
 </article>`;
 }
 const get = id => document.getElementById(id);
+// Keep the preposition "no" distinct from the abbreviations "n.º", "nº" and "n.o".
+function fold(text) {
+  return text.toLowerCase().replace(/\\bn(?:\\.?[º°]\\.?|\\.o?\\.?(?=\\s|\\d|$))/gu, ' ')
+    .normalize('NFD').replace(/\\p{M}/gu, '');
+}
+const modern = text => text.replace(/cc(?=ao|oes)/g, 'c');
+// Index both spellings so typing "protecç" still finds "protecção" before the word is complete.
+const actNames = ACTS.map(([act, name]) => {
+  const title = fold(act + ' ' + name);
+  const variant = modern(title);
+  return title === variant ? title : title + ' ' + variant;
+});
+const actNumbers = ACTS.map(([act]) => fold(act).trim().split(/\\s+/).pop());
+const byAct = new Intl.Collator('pt', {numeric: true});
+let selectedAct = null, baseMatches = [];
+function actOption(id, n, retained = false) {
+  const [act, name] = ACTS[id];
+  const detail = retained ? both('Seleção atual', 'Current selection') : esc(name);
+  return `<label><input type="radio" name="act" value="${id}"${selectedAct === id ? ' checked' : ''}>
+    <span><span lang="pt-PT">${esc(act)}</span><small>${detail}</small></span><b>${n}</b></label>`;
+}
+function showActs(resetScroll = false) {
+  // Count before applying the selection so a reviewer can switch acts, even at zero matches.
+  const counts = new Map();
+  for (const c of baseMatches) {
+    const id = citedAct(c);
+    counts.set(id, (counts.get(id) || 0) + 1);
+  }
+  const words = modern(fold(get('act-search').value)).split(/\\s+/).filter(Boolean);
+  // For "6/2015", prefer the full number, then "6/2015/A", then substrings like "26/2015".
+  function rank(id) {
+    const number = actNumbers[id];
+    if (words.includes(number)) return 2;
+    return words.some(word => word.includes('/') && number.startsWith(word + '/')) ? 1 : 0;
+  }
+  const options = [...counts].filter(([id]) => words.every(word => actNames[id].includes(word)))
+    .sort(([a, x], [b, y]) => rank(b) - rank(a) || y - x || byAct.compare(ACTS[a][0], ACTS[b][0]));
+  // A new search narrows the choices, but does not change the active filter.
+  const retain = selectedAct !== null && !options.some(([id]) => id === selectedAct);
+  get('retained').innerHTML = retain ? actOption(selectedAct, counts.get(selectedAct) || 0, true) : '';
+  get('options').innerHTML = options.map(([id, n]) => actOption(id, n)).join('');
+  // Reveal the selection in the list without scrolling the surrounding page.
+  if (resetScroll) {
+    const current = !words.length && get('options').querySelector(':checked');
+    get('options').scrollTop = current ? current.closest('label').offsetTop : 0;
+  }
+  get('no-acts').hidden = options.length > 0;
+}
+function updateFilters() {
+  const words = get('search').value.toLowerCase().split(/\\s+/).filter(Boolean);
+  const kind = get('kind').value, scope = get('scope').value, wanted = get('state').value, hideDead = get('dead').checked;
+  baseMatches = ALL.filter(c =>
+    (kind === '' || String(c.k) === kind) &&
+    (scope === '' || (scope === 'other') === (c.t >= 0)) &&
+    (wanted === '' || state(c) === wanted) &&
+    !(hideDead && c.t >= 0 && ACTS[c.t][3]) &&
+    words.every(word => c.text.includes(word)));
+  if (get('cited').open) showActs();
+  render(true);
+}
+get('cited').onkeydown = event => {
+  if (event.key === 'Escape' && get('cited').open && !event.isComposing) {
+    get('cited').open = false;
+    get('cited').querySelector('summary').focus();
+  }
+};
+get('cited').ontoggle = () => {
+  if (get('cited').open) return showActs(true);
+  get('act-search').value = '';
+  get('options').innerHTML = get('retained').innerHTML = '';
+  get('no-acts').hidden = true;
+};
+get('act-search').oninput = () => showActs(true);
+get('clear-act').onclick = () => {
+  selectedAct = null;
+  get('act-search').value = '';
+  get('all-acts').checked = true;
+  if (get('cited').open) showActs(true);
+  render(true);
+  get('cited').querySelector('summary').focus();
+};
+get('acts').onchange = event => {
+  selectedAct = event.target.value === '' ? null : Number(event.target.value);
+  // Leave the newly focused radio in place for arrow-key navigation.
+  get('retained').innerHTML = '';
+  render(true);
+  // A long act number can wrap in the summary after the browser has moved focus.
+  if (event.target.matches(':focus-visible')) {
+    const label = event.target.closest('label');
+    const target = label.offsetHeight <= label.parentElement.clientHeight ? label : event.target;
+    target.scrollIntoView({block: 'nearest'});
+  }
+};
 let shown = 0, matches = [];
 function render(reset) {
   if (reset) {
-    const words = get('search').value.toLowerCase().split(/\\s+/).filter(Boolean);
-    const kind = get('kind').value, scope = get('scope').value, wanted = get('state').value, hideDead = get('dead').checked;
-    matches = ALL.filter(c =>
-      (kind === '' || String(c.k) === kind) &&
-      (scope === '' || (scope === 'other') === (c.t >= 0)) &&
-      (wanted === '' || state(c) === wanted) &&
-      !(hideDead && c.t >= 0 && ACTS[c.t][3]) &&
-      words.every(word => c.text.includes(word)));
+    matches = selectedAct === null ? baseMatches : baseMatches.filter(c => citedAct(c) === selectedAct);
+    get('clear-act').hidden = selectedAct === null;
+    get('chosen').textContent = selectedAct === null ? '' : `${ACTS[selectedAct][0]} (${matches.length})`;
     shown = 0; get('list').innerHTML = '';
   }
   const next = matches.slice(shown, shown + 30);
@@ -435,11 +630,11 @@ function render(reset) {
   get('count').innerHTML = both(`${shown} de ${matches.length} candidatos`, `${shown} of ${matches.length} candidates`);
   get('more').hidden = shown >= matches.length;
 }
-['search', 'kind', 'scope', 'state', 'dead'].forEach(id => get(id).addEventListener('input', () => render(true)));
+['search', 'kind', 'scope', 'state', 'dead'].forEach(id => get(id).addEventListener('input', updateFilters));
 get('more').onclick = () => render(false);
 // A link to one candidate shows it whatever its state; the list otherwise opens on the unread ones.
 if (location.hash.startsWith('#F-')) { get('search').value = location.hash.slice(1); get('state').value = ''; }
-render(true);
+updateFilters();
 """
 
 

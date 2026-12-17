@@ -1,0 +1,9 @@
+{
+ "finding": "F-331a85d6b4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 28/2006/M, annex, artigo 48.º, n.º 1, in the wording of Decreto Legislativo Regional n.º 29/2009/M, refers to 'o suplemento previsto no artigo 37.º do presente diploma'. Decreto Legislativo Regional n.º 28/2022/M, artigo 3.º, n.º 2, repealed artigos 37.º to 47.º and n.os 2 to 5 of artigo 48.º, keeping n.º 1. The fund that artigo 37.º set up is extinguished in terms by the same act, in its new wording of artigo 41.º of Decreto Legislativo Regional n.º 4/2021/M: 'É extinto o fundo autónomo não personalizado previsto e regulamentado nos artigos 37.º e seguintes' (n.º 6). The supplements that survive for workers already in the careers are those 'a que se referem os artigos 34.º e seguintes' (artigo 41.º, n.º 1, of DLR 4/2021/M); no rule keeps artigo 37.º applicable.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2009-482640", "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449"]
+}

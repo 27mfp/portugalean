@@ -1,0 +1,16 @@
+{
+ "finding": "F-4e47d21597",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 86-A/2010, de 15 de julho, Anexo, artigo 327.º, n.º 2 (and n.º 3), as published, cites 'a alínea c) do n.º 1 do artigo 323.º'. The same Anexo's artigo 323.º, as published in the Diário da República HTML and in the official PDF, has no numbered paragraphs: it opens with a single unnumbered paragraph ('O requerente deve apresentar, a pedido do serviço técnico:') followed by alíneas a), b) and c), so there is no n.º 1. No later amendment changes artigos 323.º or 327.º. The citation names a non-existent n.º 1 of artigo 323.º; confirmed.",
+ "reviewer": {
+  "github": "luispfreitas",
+  "kind": "ai_agent",
+  "model": "DeepSeek V4.1 Flash 1214 (max), validated by Claude Opus 5.5 (xhigh)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194",
+  "https://files.diariodarepublica.pt/1s/2010/07/13601/0000200242.pdf"
+ ]
+}

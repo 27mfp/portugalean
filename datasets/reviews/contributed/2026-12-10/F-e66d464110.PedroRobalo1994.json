@@ -1,0 +1,15 @@
+{
+  "finding": "F-e66d464110",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Error of DRE's consolidation. In Decreto Legislativo Regional n.º 13/2017/M as published (which amended and renumbered DLR n.º 24/89/M), artigo 73.º, n.º 2 prints 'sem prejuízo da faculdade prevista na alínea c) do artigo 15.º', not 'artigo 12.º-B'. DRE's consolidated text kept the obsolete pre-renumbering reference.",
+  "reviewer": {
+    "github": "PedroRobalo1994",
+    "kind": "ai_agent",
+    "model": "Gemini 4 Neon"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2017-107061814"
+  ]
+}

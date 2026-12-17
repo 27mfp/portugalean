@@ -2,11 +2,11 @@
  "finding": "F-3645fa704b",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O art. 69.º-A da Lei da Televisão (Lei 27/2007), aditado pela Lei 74/2020, art. 3.º, impõe medidas de proteção aos fornecedores de plataformas de partilha de vídeos «sem prejuízo do disposto nos artigos 12.º a 16.º do Decreto-Lei n.º 7/2004». A Lei 12-A/2026, art. 35.º, al. a), revogou os arts. 12.º a 19.º do DL 7/2004, incluindo o art. 16.º. A mesma lei reescreveu, no art. 32.º, o art. 11.º do DL 7/2004 para dizer que a responsabilidade dos prestadores de serviços em rede «está sujeita ao regime comum, com as especificações constantes do Regulamento (UE) 2022/2065». Isso indica onde passou a estar o regime material de responsabilidade, mas é uma norma geral sobre o art. 11.º: não redireciona a remissão do art. 69.º-A nem os arts. 12.º a 16.º revogados, e a Lei 12-A/2026 não tem cláusula de remissões nem norma transitória que os mantenha, nem alterou a Lei 27/2007. Por isso a remissão aponta para artigos que já não existem; o art. 32.º é a prova em contrário a ter em conta, mas só fornece o regime substantivo sucessor. Confirmo. Li a Lei 12-A/2026 (arts. 32.º a 35.º e pesquisa de normas de remissão), a Lei 74/2020 (art. 69.º-A), a Lei 27/2007 e o DL 7/2004; não abri o Regulamento (UE) 2022/2065.",
+ "note": "O art. 69.º-A da Lei da Televisão (Lei 27/2007), aditado pela Lei 74/2020, art. 3.º, impõe medidas de proteção aos fornecedores de plataformas de partilha de vídeos «sem prejuízo do disposto nos artigos 12.º a 16.º do Decreto-Lei n.º 7/2004». A Lei 12-A/2026, art. 35.º, al. a), revogou os arts. 12.º a 19.º do DL 7/2004, incluindo o art. 16.º. A mesma lei reescreveu, no art. 32.º, o art. 11.º do DL 7/2004 para dizer que a responsabilidade dos prestadores de serviços em rede «está sujeita ao regime comum, com as especificações constantes do Regulamento (UE) 2022/2065». Isso indica onde passou a estar o regime material de responsabilidade, mas é uma norma geral sobre o art. 11.º: não redireciona a remissão do art. 69.º-A nem os arts. 12.º a 16.º revogados, e a Lei 12-A/2026 não tem cláusula de remissões nem norma transitória que os mantenha, nem alterou a Lei 27/2007. O art. 33.º da Lei 12-A/2026 aditou o art. 13.º-A, que fica dentro do intervalo numérico, mas não repôs os arts. 12.º, 13.º, 14.º, 15.º e 16.º abrangidos pela remissão original. O defeito respeita a esses artigos. Não abri o Regulamento (UE) 2022/2065.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [

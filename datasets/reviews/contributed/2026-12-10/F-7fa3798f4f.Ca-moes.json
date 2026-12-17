@@ -1,0 +1,21 @@
+{
+ "finding": "F-7fa3798f4f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 1, alínea a), da Lei n.º 108/91 diz que o presidente do Conselho Económico e Social é eleito pela Assembleia da República «nos termos da alínea h) do artigo 166.º da Constituição». Em 1991 era exatamente essa a norma (a Lei Constitucional n.º 1/89 trocou aí o «presidente do Conselho Nacional do Plano» pelo «presidente do Conselho Económico e Social»). A Lei Constitucional n.º 1/97 (artigo 107.º) passou o artigo 166.º a 163.º, sem cláusula de atualização de remissões; o artigo 166.º atual é «Forma dos actos». As Leis n.º 80/98, 128/99, 37/2004 e 81/2017 imprimem a alínea a) como «...», sem a reeditar. O destino atual, único, é a alínea h) do artigo 163.º. Verifiquei as alterações abertas e não encontrei retificações; não abri as Leis n.º 12/2003, 75-A/2014 e 135/2015.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+  "https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1989-496551",
+  "https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-1997-653562",
+  "https://diariodarepublica.pt/dr/detalhe/lei/80-1998-216511",
+  "https://diariodarepublica.pt/dr/detalhe/lei/128-1999-434006",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2004-508871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+ ]
+}

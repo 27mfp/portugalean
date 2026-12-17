@@ -1,0 +1,18 @@
+{
+ "finding": "F-df115a7183",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 11.º remete para o «n.º 3 do artigo 6.º» (reorganização não obrigatória em municípios com quatro ou menos freguesias) da Lei 22/2012. A Lei 39/2021 (artigo 29.º, alínea a)) revogou os artigos 4.º a 10.º da Lei 22/2012 e entrou em vigor 180 dias após a publicação de 24 de junho de 2021, mas deixou os artigos 11.º a 15.º. Estes regulam o procedimento único da reorganização das freguesias de 2012: pronúncia da assembleia municipal no prazo de 90 dias a contar da entrada em vigor da lei (artigo 12.º), Unidade Técnica e prazos de 20 dias (artigos 13.º a 15.º). A remissão aponta para uma norma revogada, mas a norma que a contém é de um procedimento esgotado, cujos prazos se esgotaram há muito (o de 90 dias contava da entrada em vigor da lei, em 2012) e que não pode voltar a ser executado (a correção transitória de agregações passou a seguir o artigo 25.º da Lei 39/2021 com critérios próprios), pelo que não há remissão partida a corrigir. Li também a Lei 11-A/2013, cujo artigo 1.º, n.º 1, declara dar cumprimento à obrigação de reorganização da Lei 22/2012 e cujo n.º 2 manda aplicar os critérios dela; não altera os artigos 11.º a 15.º, não repõe o regime dos artigos revogados e foi ela própria revogada pela Lei 39/2021 (artigo 29.º, alínea b)), o que confirma o carácter esgotado do procedimento. Não encontrei retificação da Lei 22/2012: a Declaração de Retificação 27/2012, da mesma edição do Diário da República, que abri, retifica a Portaria 119/2012; a 27-A/2012 não a abri no sítio oficial e, segundo pesquisa, retifica a Portaria 142-B/2012.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2012-177812",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-a-2013-373798",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2012-177811"
+ ]
+}

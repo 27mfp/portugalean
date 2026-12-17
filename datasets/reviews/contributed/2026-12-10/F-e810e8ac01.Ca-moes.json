@@ -1,0 +1,19 @@
+{
+  "finding": "F-e810e8ac01",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 12.º, n.º 6, do Decreto Regulamentar Regional n.º 8/2015/M (orgânica da Secretaria Regional do Ambiente e Recursos Naturais), que manda atualizar a lista nominativa do sistema centralizado de gestão de recursos humanos «de acordo com o n.º 12 do artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M». O artigo 23.º do Decreto Regulamentar Regional n.º 5/2020/M (aberto) revoga o Decreto Regulamentar Regional n.º 8/2015/M, exceto as normas ligadas às atribuições do setor do mar, e o artigo 12.º, n.º 6, regula a lista nominativa do sistema centralizado de toda a Secretaria, não esse setor. A orgânica de 2020 repete a norma no seu artigo 13.º, n.º 6, agora remetendo para o artigo 9.º do Decreto Legislativo Regional n.º 11/2018/M (aberto), que revogou o Decreto Legislativo Regional n.º 1/2009/M no artigo 43.º. A norma citante está, portanto, revogada e substituída por texto com a remissão atualizada. O Decreto Legislativo Regional n.º 9/2010/M (aberto) aditou o artigo 5.º-A ao Decreto Legislativo Regional n.º 1/2009/M, e o seu n.º 12 manda atualizar a lista nominativa sempre que haja recrutamento por tempo indeterminado, pelo que a remissão correspondia ao n.º 12 citado. O texto aberto do Decreto Legislativo Regional n.º 1/2009/M é o original e não tem esse artigo. Não abri o diploma da orgânica do departamento do mar.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2009-397327",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-332756"
+  ]
+}

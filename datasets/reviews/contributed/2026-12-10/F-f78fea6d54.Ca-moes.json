@@ -1,0 +1,18 @@
+{
+  "finding": "F-f78fea6d54",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 16.º, n.º 1, do Decreto-Lei n.º 135/2009 (águas balneares), que remete para a alínea p) do artigo 2.º do Decreto-Lei n.º 173/2008 a noção de «público interessado». O Decreto-Lei n.º 173/2008 foi revogado na íntegra pelo artigo 119.º, alínea e), do Decreto-Lei n.º 127/2013, que não tem cláusula de remissões; só mantém o anexo I (artigo 117.º, n.º 3) e as licenças ambientais já emitidas. A noção equivalente passou para o artigo 2.º, alínea ss), do Decreto-Lei n.º 127/2013, mas a remissão continua a apontar para a norma revogada. O Decreto-Lei n.º 113/2012 reproduziu a frase em maio de 2012, antes da revogação, pelo que não a reedita. No texto aberto do Decreto-Lei n.º 173/2008, a alínea p) do artigo 2.º define «Público» e a alínea q) define «Público interessado»; a letra citada não coincide com o termo no texto aberto, que não vi alterado. O registo do DRE ainda o dá como vigente, o que se explica por o artigo 117.º, n.º 3, do Decreto-Lei n.º 127/2013 manter em vigor o seu anexo I; isso não abrange o artigo 2.º. A letra não altera a leitura, porque o decreto-lei foi revogado (artigo 119.º, alínea e)) e nada na sua definição é reencaminhado. Não verifiquei alterações posteriores ao Decreto-Lei n.º 135/2009.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2012-177865",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2008-453550"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-c9ebfcd5b2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 29.º, n.º 1, alínea e), subalínea x), do Decreto-Lei n.º 82/2022 pune o distribuidor que não preste informação e documentação «em violação do disposto na alínea i) do artigo 10.º». O artigo 10.º só tem as alíneas a) a h); a obrigação descrita é a da alínea g) (fornecer informação e documentação às entidades fiscalizadoras). A Declaração de Retificação n.º 5/2023 corrige o artigo 29.º apenas nas subalíneas xiii) e xiv) da alínea d) e não toca nesta subalínea nem no artigo 10.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995"
+ ]
+}

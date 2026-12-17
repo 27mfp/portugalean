@@ -1,0 +1,19 @@
+{
+ "finding": "F-097ff069e3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 11.º, n.º 1, da Orgânica da Secretaria Regional das Finanças (Decreto Regulamentar Regional n.º 12/2025/M) cita os «artigos 140.º e 141.º da Lei n.º 13/91», «revista pelas Leis n.os 130/99 e 12/2000». O programa procurou o artigo 141 no texto original da Lei n.º 13/91, que só tem 78 artigos. O Estatuto foi republicado e renumerado pela Lei n.º 130/99, e nessa numeração o artigo 141.º existe (competências para a concessão de benefícios e incentivos fiscais). A Lei n.º 12/2000 só alterou o artigo 15.º. O Decreto Regulamentar Regional n.º 5/2026/M mantém o n.º 1 como «[...]» e alterou só o n.º 2, pelo que a citação continua correta. Não verifiquei outras alterações à orgânica.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2025-933746511",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2026-1068974016",
+  "https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666"
+ ]
+}

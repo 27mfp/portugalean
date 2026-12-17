@@ -1,0 +1,20 @@
+{
+ "finding": "F-dd89986ee5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 2.º do DL 211/98 (sociedades de garantia mútua), na redação do DL 309-A/2007 e mantido em «[...]» pela Declaração de Retificação 8/2022, só permite adquirir para carteira própria «os valores mobiliários referidos no n.º 5 do artigo 229.º do Código dos Valores Mobiliários». Na versão original do Código (DL 486/99), o n.º 5 do artigo 229.º listava as obrigações de dívida pública, das regiões autónomas, de institutos públicos e garantidas pelo Estado, o que condiz com o sentido do n.º 4. O DL 357-A/2007 reestruturou o Código: esse elenco passou para o n.º 5 do artigo 230.º e o artigo 229.º passou a tratar da admissão de ações, com um n.º 5 sobre capitalização bolsista. Não encontrei no DL 357-A/2007 norma que remeta as referências antigas para os novos números. A remissão ficou assim desalinhada desde 2007 e, desde 1 de setembro de 2026, o n.º 5 do artigo 229.º está também revogado pelo DL 171/2026 (artigo 15.º). Em qualquer das leituras a remissão aponta para uma norma que não corresponde ao que o n.º 4 pretende. Li o DL 12/2022 e a Declaração de Retificação 8/2022: o diploma altera o artigo 2.º do DL 211/98 mas, segundo a retificação (que corrige a numeração dos artigos do diploma), mantém o n.º 4 em «[...]», e o anexo I republica o n.º 4 com a remissão tal como estava, sem a atualizar. Não encontrei no DL 12/2022 nem na retificação norma sobre as remissões para o Código dos Valores Mobiliários. Negativa limitada aos textos abertos: não procurei outras retificações do DL 12/2022 nem alterações posteriores ao DL 211/98.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/309-a-2007-683003",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/8-2022-180034738",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2022-177528433"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-ec5d336f02",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 96.º do regulamento do POOC Vilamoura-Vila Real de Santo António (Resolução do Conselho de Ministros n.º 103/2005): às contraordenações por violação do plano aplica-se «o regime previsto no artigo 104.º do Decreto-Lei n.º 380/99, de 22 de Setembro». A frase está impressa no texto aberto da resolução. O artigo 205.º, alínea a), do Decreto-Lei n.º 80/2015 (aberto) revoga o Decreto-Lei n.º 380/99, «sem prejuízo do disposto no n.º 4 do artigo 199.º», mas o artigo 202.º, n.º 4, mantém em vigor as contraordenações dos artigos 104.º e 113.º do Decreto-Lei n.º 380/99 «até à publicação do diploma previsto no n.º 5 do artigo 131.º» (diploma próprio para as contraordenações por violação de planos municipais e intermunicipais). Duas leituras plausíveis: a remissão ainda opera porque o artigo 104.º foi mantido transitoriamente (rejected); ou o diploma próprio já foi publicado, ou a manutenção não abrange os planos especiais como o POOC, e a remissão ficou sem destino (confirmed). O artigo 104.º do Decreto-Lei n.º 380/99 (aberto) é o das coimas por violação de planos municipais e especiais de ordenamento. Não verifiquei se o diploma do n.º 5 do artigo 131.º foi publicado nem a situação atual do POOC.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/103-2005-234096",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019"
+  ]
+}

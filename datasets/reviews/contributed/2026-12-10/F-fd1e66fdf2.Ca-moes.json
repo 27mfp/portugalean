@@ -1,0 +1,18 @@
+{
+  "finding": "F-fd1e66fdf2",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 6.º, n.º 4, do Decreto-Lei n.º 282/2009 (extinção do INSCOOP), que remete para o n.º 3 do artigo 14.º da Lei n.º 53/2006. Essa lei foi revogada pela Lei n.º 80/2013 (artigo 45.º, alínea a)), mas a norma citante é uma regra transitória de uma só vez: concede um prazo de um ano para os trabalhadores do INSCOOP optarem pelo contrato individual de trabalho, contado de uma notificação ou publicitação de 2009/2010. O prazo já se esgotou e a remissão descreve o regime da transição de então, pelo que não há referência viva a corrigir. A Lei n.º 53/2006 (aberta) tem o n.º 3 do artigo 14.º sobre as listas e o mapa de pessoal, e a Lei n.º 64-B/2011 (aberta) não altera o artigo 14.º no artigo 38.º, n.º 1, que lista outros artigos. Não verifiquei a redação do artigo 14.º entre 2009 e 2013 além do texto aberto.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2009-491420",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+  ]
+}

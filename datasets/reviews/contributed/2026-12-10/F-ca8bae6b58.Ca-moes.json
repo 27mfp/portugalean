@@ -1,0 +1,19 @@
+{
+ "finding": "F-ca8bae6b58",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º, n.º 1, alínea ee), do Decreto-Lei n.º 42/2017 define variedade geneticamente modificada «como se encontra disposto na alínea b) do n.º 2 do artigo 2.º do Decreto-Lei n.º 72/2003». O artigo 2.º do Decreto-Lei n.º 72/2003 é um corpo único sem números, e a alínea b) é a definição de OGM, que corresponde exatamente ao texto; o n.º 2 não existe. Os Decretos-Leis n.º 154/2019 e 78/2020 não alteraram este artigo 2.º, e a terceira alteração do Decreto-Lei n.º 72/2003 só mexeu nos anexos. O Decreto-Lei n.º 164/2004, primeira alteração, só aditou os artigos 15.º-A, 26.º-A e 38.º-A e o n.º 3 do artigo 26.º, sem tocar no artigo 2.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2017-106825053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2003-226806",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2004-517436"
+ ]
+}

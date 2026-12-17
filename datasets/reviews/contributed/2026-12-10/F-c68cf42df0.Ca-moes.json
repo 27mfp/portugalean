@@ -1,0 +1,16 @@
+{
+ "finding": "F-c68cf42df0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 24.º, n.º 2, do regulamento do Plano de Ordenamento da Albufeira de Vale de Gaio diz «Exceptuam-se da alínea anterior os veículos afectos a actividades agrícolas…». O n.º 2 não é uma alínea e não tem alínea anterior; só o n.º 1, alínea c) (circulação de veículos), fala de veículos, pelo que o destino é plano, mas a unidade escrita não existe. A Declaração de Retificação n.º 2-A/2009 corrige apenas o artigo 3.º; não encontrei outras alterações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/173-2008-439810",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-a-2009-592897"
+ ]
+}

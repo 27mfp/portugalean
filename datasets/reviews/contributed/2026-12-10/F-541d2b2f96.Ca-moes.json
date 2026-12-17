@@ -1,0 +1,20 @@
+{
+ "finding": "F-541d2b2f96",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º, n.º 9, alínea a), do Código do IRS, na versão anexa ao Decreto-Lei n.º 198/2001, falava no «prazo mencionado na alínea anterior». A alínea a) é a primeira do número e o n.º 8 não indica prazo, pelo que a remissão já nascia sem destino; a Declaração de Retificação n.º 14-C/2001 não a corrige. O defeito original manteve-se enquanto os n.os 8 e 9 ficaram «...» nas Leis n.º 109-B/2001, 16-A/2002 e 32-B/2002, mas a Lei n.º 82-E/2014 reescreveu o n.º 9 (fusão e cisão) e passou a perda de residência para o novo artigo 10.º-A, sem aquelas palavras, e republicou o Código. A disposição em vigor já não contém a remissão: a versão assinalada está substituída por uma republicação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/14-c-2001-168629",
+  "https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-a-2002-533809",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085"
+ ]
+}

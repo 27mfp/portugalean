@@ -1,0 +1,19 @@
+{
+ "finding": "F-45f4989394",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 3 do artigo 17.º da Portaria 140/2012, aditado pela Portaria 325-A/2012, reduz de 30 para 15 dias o prazo de inscrição na plataforma da EEGO das instalações de cogeração cuja remuneração pelo regime anterior tenha cessado «nos termos e por força do disposto no n.º 4 do artigo 33.º do Decreto-Lei n.º 23/2010» «antes da entrada em funcionamento da plataforma». A condição define um conjunto fechado e já passado: a plataforma devia iniciar o funcionamento até 30 de junho de 2012 (artigo 16.º, n.º 2, na redação original, depois revogado pela Portaria 325-A/2012) e a inscrição do n.º 2 do artigo 17.º contava dessa entrada em funcionamento. O DL 68-A/2015 revogou o artigo 33.º (artigo 42.º, n.º 1, alínea c)), mas o artigo 37.º, n.os 2 a 4, reproduz os mesmos prazos e o n.º 4 é o sucessor do antigo n.º 4 do artigo 33.º (depois dos prazos dos n.os 2 e 3, passa por até 120 meses ao regime do artigo 10.º da portaria). Os limites: no n.º 2, o regime anterior terminava aos 180 meses da entrada em exploração ou aos 120 meses da entrada em vigor do DL 23/2010, o que ocorresse primeiro (o decreto-lei não tem cláusula própria de entrada em vigor, pelo que, na regra geral, o limite cairia por volta de 2020, inferência minha); no n.º 3, aos 120 meses da entrada em exploração, e não da data da licença (a licença de exploração tinha de ser obtida nos 36 meses seguintes a uma licença de estabelecimento anterior a 2010, mas o texto não limita o intervalo até à entrada em exploração, por isso não fixo uma data final categórica). Esse intervalo é irrelevante para esta regra, porque só contam cessações anteriores à plataforma, em 2012, e nenhuma cessação posterior pode cair nela. A Lei 19/2010, a única alteração intercalar do DL 23/2010 que li, só mexe nos artigos 4.º, 5.º, 6.º e 18.º. A remissão aponta para artigo revogado, mas a regra é transitória e esgotada, pelo que não há remissão partida a corrigir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-a-2012-316477",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464"
+ ]
+}

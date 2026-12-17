@@ -1,0 +1,19 @@
+{
+ "finding": "F-0223ac72e2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 13.º da Portaria 140/2012 (cogeração) regula a transição para o novo regime remuneratório dos cogeradores que exerceram a opção de mudança «em conformidade com o previsto no artigo 34.º do Decreto-Lei n.º 23/2010». O DL 68-A/2015 revogou o artigo 34.º (artigo 42.º, n.º 1, alínea c)) sem alterar a portaria. A opção do artigo 34.º estava sujeita aos limites do artigo 33.º: o n.º 1 só a permitia enquanto não decorressem 180 meses da entrada em exploração ou 120 meses da entrada em vigor do decreto-lei (por volta de 2020, inferência minha) e o n.º 2 enquanto não decorressem 120 meses da entrada em exploração, contados desta e não da data da licença. O artigo 37.º, n.os 2 a 4, do DL 68-A/2015 reproduz esses prazos e o n.º 4 prevê o regime do artigo 10.º da portaria depois deles, sem reabrir a opção do artigo 34.º. O artigo 38.º do mesmo diploma cria uma opção permanente pela submodalidade A do regime geral, mas com mecanismo próprio: notificação à DGEG nos termos do artigo 6.º do DL 23/2010 (n.º 2). O n.º 2 do artigo 13.º só se refere ao artigo 34.º e não à nova opção; não encontrei norma que o estenda a ela, pelo que a regra visa uma opção esgotada e é transitória. A Lei 19/2010 não alterou os artigos 33.º e 34.º. Contra esta conclusão, e sem a mudar, fica que o texto não limita o intervalo entre licença e entrada em exploração no n.º 3 do artigo 33.º (não fixo um termo categórico) e que quem optou pelo artigo 38.º poderia invocar o n.º 2 do artigo 13.º por analogia, o que os textos lidos não indicam. Remissão a artigo revogado, mas regra transitória esgotada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2010-343464",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-a-2012-316477"
+ ]
+}

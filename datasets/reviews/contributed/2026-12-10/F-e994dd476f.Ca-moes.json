@@ -1,0 +1,19 @@
+{
+  "finding": "F-e994dd476f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea xx) do artigo 3.º do Decreto-Lei n.º 39/2018 (emissões de poluentes para o ar): «Resíduos» são as substâncias ou objetos de que o detentor se desfaz, «na aceção da alínea ee) do artigo 3.º do Decreto-Lei n.º 178/2006, de 5 de setembro, na sua redação atual». No artigo 3.º republicado pelo Decreto-Lei n.º 73/2011 (aberto), a alínea ee) é «Resíduos», com a mesma definição, pelo que a letra citada corresponde. O artigo 17.º, alínea a), do Decreto-Lei n.º 102-D/2020 (aberto) revoga o Decreto-Lei n.º 178/2006, mas o artigo 16.º («Referências legais») manda considerar feitas ao novo decreto-lei as remissões para os diplomas revogados, e o artigo 3.º, alínea aa), do novo decreto-lei define «Resíduos» nos mesmos termos. O artigo 2.º do Decreto-Lei n.º 124/2026 (aberto) imprime a alínea xx) como «[...]», o que apenas assinala texto inalterado e não reedita a remissão. A remissão tem por isso destino expresso e não está sem objeto. Não abri alterações do Decreto-Lei n.º 178/2006 posteriores a 2011 nem retificações do Decreto-Lei n.º 124/2026.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034"
+  ]
+}

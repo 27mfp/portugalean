@@ -1,18 +1,19 @@
 {
   "finding": "F-51f0e5edea",
   "snapshot": "2026-12-10",
-  "verdict": "confirmed",
-  "note": "Decreto-Lei n.º 165/2006, artigo 31.º, n.º 9, alínea h) (wording from Decreto-Lei n.º 165-C/2009, left unchanged by DL 234/2012 and DL 65-A/2016) cites 'artigo 8.º da Portaria n.º 83-A/2009, de 22 de Janeiro'. Portaria n.º 125-A/2019, artigo 49.º expressly repealed Portaria n.º 83-A/2009 in full, with no redirect clause.",
+  "verdict": "rejected",
+  "note": "Citing act repealed: Decreto-Lei n.º 165/2006, artigo 31.º, n.º 9, alínea h) (wording from Decreto-Lei n.º 165-C/2009, left unchanged by DL 234/2012 and DL 65-A/2016) cites 'artigo 8.º da Portaria n.º 83-A/2009, de 22 de Janeiro', which Portaria n.º 125-A/2019, artigo 49.º repealed with no redirect clause. However, Decreto-Lei n.º 226/2026, of 10 December, artigo 57.º, n.º 1, alínea a) expressly repealed Decreto-Lei n.º 165/2006 in full (in force the day after publication), so the citing provision is no longer in force.",
   "reviewer": {
     "github": "PedroRobalo1994",
     "kind": "ai_agent",
     "model": "Gemini 4 Neon"
   },
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-c-2009-479646",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2012-191541",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-a-2016-75603289",
-    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602"
+    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887"
   ]
 }

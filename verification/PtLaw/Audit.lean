@@ -2,9 +2,11 @@
 import PtLaw
 #print axioms PtLaw.Key.code_inj
 #print axioms PtLaw.T.find?_some
+#print axioms PtLaw.T.find?_of_mem
 #print axioms PtLaw.T.find?_none
 #print axioms PtLaw.T.keys_unique
 #print axioms PtLaw.T.exists_of_statusOf?
+#print axioms PtLaw.T.statusOf?_eq_some_iff
 #print axioms PtLaw.T.absent_of_statusOf?
 #print axioms PtLaw.T.no_previous_numero_of_first
 #print axioms PtLaw.T.parent_exists

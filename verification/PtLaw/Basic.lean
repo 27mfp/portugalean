@@ -156,34 +156,30 @@ theorem find?_some {t : T} {c : Nat} {n : Node} (h : t.find? c = some n) :
       · have := ihr h
         exact ⟨Or.inr (Or.inr this.1), this.2⟩
 
+/-- Every stored provision is found by its code in a well-formed tree. -/
+theorem find?_of_mem {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true) {n : Node}
+    (hn : n ∈ t.toList) : t.find? n.key.code = some n := by
+  induction t generalizing lo hi with
+  | leaf => simp [toList] at hn
+  | node l x r ihl ihr =>
+    simp only [wf, Bool.and_eq_true, decide_eq_true_eq] at hwf
+    obtain ⟨⟨⟨⟨_, _⟩, _⟩, hl⟩, hr⟩ := hwf
+    simp only [toList, List.mem_append, List.mem_cons] at hn
+    rcases hn with hn | rfl | hn
+    · have hlt := (wf_bounds hl n hn).2.1
+      simpa only [find?, ite_eq_right (Nat.ne_of_lt hlt), ite_eq_left hlt] using ihl hl hn
+    · simp [find?]
+    · have hge := (wf_bounds hr n hn).1
+      have hne : n.key.code ≠ x.key.code := by omega
+      have hnlt : ¬ n.key.code < x.key.code := by omega
+      simpa only [find?, ite_eq_right hne, ite_eq_right hnlt] using ihr hr hn
+
 /-- In a well-formed tree, when `find?` returns nothing there is nothing to find. -/
 theorem find?_none {t : T} {lo hi c : Nat} (hwf : t.wf lo hi = true) (h : t.find? c = none) :
     ∀ n ∈ t.toList, n.key.code ≠ c := by
-  induction t generalizing lo hi with
-  | leaf => intro n hn; simp [toList] at hn
-  | node l x r ihl ihr =>
-    have hwf' := hwf
-    simp only [wf, Bool.and_eq_true, decide_eq_true_eq] at hwf'
-    obtain ⟨⟨⟨⟨_, _⟩, _⟩, hl⟩, hr⟩ := hwf'
-    simp only [find?] at h
-    intro n hn
-    simp only [toList, List.mem_append, List.mem_cons] at hn
-    split at h
-    · cases h
-    · next hne =>
-      split at h
-      · next hlt =>
-        rcases hn with hn | rfl | hn
-        · exact ihl hl h n hn
-        · exact fun heq => hne heq.symm
-        · have := (wf_bounds hr n hn).1
-          omega
-      · next hge =>
-        rcases hn with hn | rfl | hn
-        · have := (wf_bounds hl n hn).2.1
-          omega
-        · exact fun heq => hne heq.symm
-        · exact ihr hr h n hn
+  intro n hn heq
+  rw [← heq, find?_of_mem hwf hn] at h
+  cases h
 
 /-- Codes strictly increase along the tree: no two provisions share a code. -/
 theorem wf_sorted {t : T} {lo hi : Nat} (h : t.wf lo hi = true) :
@@ -232,6 +228,17 @@ theorem exists_of_statusOf? {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true) {k :
       obtain ⟨hmem, hcode⟩ := find?_some hf
       exact ⟨n, hmem, Key.code_inj (wf_bounds hwf n hmem).2.2 hk hcode, h⟩
   · cases h
+
+/-- A status answer is exact in both directions: lookup returns the status of
+every stored provision, and only of a provision with the requested key. -/
+theorem statusOf?_eq_some_iff {t : T} {lo hi : Nat} (hwf : t.wf lo hi = true)
+    {k : Key} {s : Status} :
+    t.statusOf? k = some s ↔ ∃ n ∈ t.toList, n.key = k ∧ n.status = s := by
+  constructor
+  · exact exists_of_statusOf? hwf
+  · rintro ⟨n, hn, rfl, rfl⟩
+    simp only [statusOf?, (wf_bounds hwf n hn).2.2, ↓reduceIte,
+      find?_of_mem hwf hn, Option.map_some]
 
 /-- **Non-existence.** No answer for a key within bounds means that no provision of
 the instrument has that key. This is a statement about the whole instrument, not

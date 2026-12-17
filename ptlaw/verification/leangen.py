@@ -446,9 +446,11 @@ def generate(*, log=print) -> dict:
     core = [
         "Key.code_inj",
         "T.find?_some",
+        "T.find?_of_mem",
         "T.find?_none",
         "T.keys_unique",
         "T.exists_of_statusOf?",
+        "T.statusOf?_eq_some_iff",
         "T.absent_of_statusOf?",
         "T.no_previous_numero_of_first",
         "T.parent_exists",

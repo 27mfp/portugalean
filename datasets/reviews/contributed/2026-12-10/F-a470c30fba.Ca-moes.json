@@ -1,0 +1,16 @@
+{
+ "finding": "F-a470c30fba",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º do Decreto Legislativo Regional n.º 10/2005/A (Plano Regional Anual para 2005) diz que «Foram ouvidos os Conselhos de Ilha, nos termos da alínea f) do n.º 1 do artigo 89.º do Estatuto Político-Administrativo da Região Autónoma dos Açores». No Estatuto na versão que a Lei n.º 61/98 publica em anexo, vigente em 2005, o artigo 89.º é «Atribuições e competências» do conselho de ilha, o n.º 1 tem alíneas a) a h) e a alínea f) é «Dar parecer sobre o Plano regional, designadamente numa perspectiva de ilha». A remissão acerta no Estatuto da época, e a frase é uma declaração do que se fez em 2005. A falha vem de o Estatuto atual (revisto depois de 2005) ter outra numeração. Li o Decreto Legislativo Regional n.º 10/2005/A e a Lei n.º 61/98 (alterações e Estatuto em anexo); não abri a revisão posterior do Estatuto nem pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2005-227672",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681"
+ ]
+}

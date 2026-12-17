@@ -1,0 +1,19 @@
+{
+ "finding": "F-a22208fdcd",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 5 do artigo 12.º do Decreto Legislativo Regional n.º 18/2004/A não existia no texto de 2004 (o artigo tinha quatro números); foi aditado em 2006 pelo artigo 1.º do Decreto Legislativo Regional n.º 40/2006/A, que manda comunicar a reprovação para efeitos da «alínea g) do n.º 1 do artigo 167.º do Código da Estrada». Na versão do Código dada pelo Decreto-Lei n.º 265-A/2001, o artigo 167.º era «Apreensão do documento de identificação do veículo» e a alínea g) do n.º 1 (veículo que em inspeção não oferece condições de segurança) era a regra visada. O Decreto-Lei n.º 44/2005 (em vigor 30 dias após 23 de fevereiro de 2005) republicou o Código com nova numeração: esse artigo passou a artigo 161.º, com a mesma alínea g), e o artigo 167.º passou a «Hipoteca», sem alíneas; a Lei n.º 72/2013 manteve essa numeração. O artigo 20.º do Decreto-Lei n.º 44/2005 só manda ler como feitas ao Código revisto as remissões ao Código de 1954, e o decreto legislativo regional de 2006 já foi publicado depois da nova numeração, sem a acompanhar. A remissão visa assim uma unidade que não existe. Li os Decretos Legislativos Regionais n.º 18/2004/A e n.º 40/2006/A e o Código da Estrada nos Decretos-Leis n.º 265-A/2001 e n.º 44/2005 e na Lei n.º 72/2013; não pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2006-546001",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-a-2001-245683",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743",
+  "https://diariodarepublica.pt/dr/detalhe/lei/72-2013-499526"
+ ]
+}

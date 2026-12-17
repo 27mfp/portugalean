@@ -1,0 +1,16 @@
+{
+ "finding": "F-6180ad5f0d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 8.º do PRAHABITAR (DLR 10/2020/M) manda outorgar os contratos nos prazos fixados «na portaria referida no artigo 28.º, sem prejuízo do disposto no artigo 4.º do mesmo». No texto original, o n.º 3 dizia apenas «sem prejuízo do disposto no artigo 4.º», e o artigo 4.º era o «Prazo de manutenção de propostas de venda» (caducidade da proposta ao fim de 120 dias, renovável), isto é, uma norma do próprio diploma. O artigo 1.º do DLR 20/2022/M reescreveu o n.º 3 e acrescentou «do mesmo», em masculino, que concorda com «diploma» e não com «portaria»; o artigo 2.º do mesmo ato revoga o artigo 4.º do DLR 10/2020/M, sem cláusula de remissões. O artigo 5.º, n.º 1, faz entrar o ato em vigor no 1.º dia do mês seguinte à publicação da portaria de regulamentação, e o n.º 2 só mantém em vigor os apoios já aprovados ao abrigo da versão anterior, o que não dá ao artigo 4.º vigência para os casos novos. A remissão foi, assim, reescrita no mesmo ato que revogou o seu alvo. Não abri a portaria de regulamentação. Li o DLR 10/2020/M (artigos 4.º, 5.º e 8.º) e o DLR 20/2022/M (artigos 1.º, 2.º, 5.º e anexo); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2022-187245595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2020-138963714"
+ ]
+}

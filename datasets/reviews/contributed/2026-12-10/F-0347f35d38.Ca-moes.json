@@ -1,0 +1,21 @@
+{
+  "finding": "F-0347f35d38",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 3.º, alínea j), do decreto-lei de 2003 sobre o transporte ferroviário, que define «especificações técnicas de interoperabilidade (ETI)» «conforme definido na alínea a) do artigo 2.º do decreto-lei de 2000 […] e na alínea a) do artigo 2.º do Decreto-Lei n.º 75/2003, de 16 de abril». A redação com esta remissão foi escrita pelo decreto-lei de 2014 (artigo 2.º, aberto), e os decretos-leis de 2015, 2018 e 2020 (abertos) alteram o artigo 3.º sem a reescrever. O Decreto-Lei n.º 75/2003 (aberto), cujo artigo 2.º, alínea a), definia «sistema ferroviário transeuropeu convencional», foi revogado pelo artigo 43.º, alínea b), do Decreto-Lei n.º 27/2011 (aberto), em 2011, antes dessa redação de 2014. O Decreto-Lei n.º 27/2011 não tem cláusula que equipare as remissões aos diplomas revogados; define a ETI no seu artigo 5.º, mas não manda ler a remissão como feita a esse artigo. O artigo 40.º do Decreto-Lei n.º 27/2011, transitório, trata do alargamento do âmbito das ETI e não mantém o Decreto-Lei n.º 75/2003 em vigor. Não encontrei norma transitória que o faça nem redirecionamento, pelo que a remissão fica sem destino. Não abri retificações do decreto-lei de 2014.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2003-239589",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2014-58273537",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352"
+  ]
+}

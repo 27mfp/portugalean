@@ -1,0 +1,18 @@
+{
+  "finding": "F-db92735b42",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 2.º, alínea g), do decreto-lei de 2009 sobre proteção e produção integradas, que define «produtos biocidas de uso veterinário» pela «alínea m) do n.º 1 do artigo 3.º do Decreto-Lei n.º 121/2002». Essas palavras foram introduzidas pelo decreto-lei de março de 2013 (aberto), que reescreve o artigo 2.º; no decreto-lei de 2009 original (aberto) a alínea não existe. A alínea m) do n.º 1 do artigo 3.º do Decreto-Lei n.º 121/2002 (aberto) define «Produto biocida de uso veterinário». O Decreto-Lei n.º 140/2017 (aberto) revoga o Decreto-Lei n.º 121/2002 (artigo 20.º, n.º 1, com manutenção transitória do artigo 38.º, artigo 19.º), em vigor em 1 de janeiro de 2018 (artigo 21.º), mas o artigo 20.º, n.º 2, manda entender as remissões para o Decreto-Lei n.º 121/2002 como feitas para o regulamento europeu e para o novo decreto-lei, cujo artigo 2.º define «produto biocida de uso veterinário» em termos quase iguais. A remissão tem por isso destino expresso. Não abri atos posteriores ao Decreto-Lei n.º 140/2017 nem retificações do decreto-lei de 2013.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-2009-490451",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2013-259760",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2002-371034",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787"
+  ]
+}

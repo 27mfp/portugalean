@@ -1,0 +1,17 @@
+{
+ "finding": "F-ed96c72574",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Republicação com norma já esgotada. A citação está no texto do Estatuto da Carreira Docente Universitária (Decreto-Lei n.º 448/79) publicado em anexo à Lei n.º 19/80: o artigo 84.º, n.º 5, manda publicar os quadros «até ao final do prazo fixado no n.º 4 do artigo 87.º», que só tem três números. O lapso é de origem, mas a norma só fixava o prazo de 1980 para publicar os primeiros quadros e cumpriu a sua função. O Decreto-Lei n.º 205/2009 deu depois outra redação ao artigo 84.º, revogou os artigos 86.º a 104.º, incluindo o 87.º, e republicou o Estatuto, pelo que a remissão já não existe no texto em vigor. A Rectificação de 1980 à Lei n.º 19/80 só corrige o artigo 74.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485",
+  "https://diariodarepublica.pt/dr/detalhe/rectificacao/1980-425923"
+ ]
+}

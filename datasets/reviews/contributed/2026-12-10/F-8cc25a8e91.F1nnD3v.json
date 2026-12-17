@@ -1,0 +1,16 @@
+{
+ "finding": "F-8cc25a8e91",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Disposição que já cumpriu a sua função. O Decreto-Lei n.º 99/2001, artigo 11.º, n.º 2, afetou de uma só vez, com efeitos a 1 de janeiro de 2001 (artigo 13.º), o património do Estado às escolas de enfermagem e de tecnologia da saúde, incluindo as do artigo 4.º, então não integradas. O Decreto-Lei n.º 175/2004, artigo 13.º, n.º 2, revogou o artigo 4.º porque integrou essas escolas em universidades (artigo 1.º, n.º 2), e voltou a regular o destino do património nos artigos 3.º, 9.º e 12.º. A remissão só identificava os beneficiários de um ato já consumado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2001-344966",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-cf58f75119",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem. Na Portaria n.º 277-A/2024/1, o artigo 16.º, n.º 1, alínea b), pertence, no ato publicado, ao Regulamento do anexo II (Turismo de Portugal) e remete para o relatório «a que se refere a alínea g) do artigo 13.º do presente regulamento». O artigo 13.º desse Regulamento trata dos pedidos de pagamento, em seis números, e não tem alínea g). O relatório de execução está no artigo 14.º, alínea h), que é provavelmente o que se quis citar. Confirmado no PDF do Diário da República. A Portaria n.º 312/2024/1 só altera o artigo 2.º. Nota para o DRE: o texto consolidado coloca este artigo 16.º no anexo I, cujo artigo 13.º (Incumprimento) também não tem alínea g); o lapso existe nas duas leituras.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2024-893510359",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/312-2024-898867720",
+  "https://files.diariodarepublica.pt/1s/2024/10/20801/0000200019.pdf"
+ ]
+}

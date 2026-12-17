@@ -1,0 +1,20 @@
+{
+ "finding": "F-8fd5b0d962",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 62/2020, artigo 131.º, n.º 2, alínea a), exige que seja exercida por entidade independente a «atividade prevista no artigo 70.º do Decreto-Lei n.º 172/2006» (situações transitórias dos contratos de aquisição de energia). O Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), revogou todo o Decreto-Lei n.º 172/2006, sem cláusula que redirecione as remissões; a matéria está agora no artigo 300.º do novo diploma. O artigo 306.º mantém apenas a regulamentação dos decretos-leis revogados, não os próprios. O artigo 131.º não foi ajustado pela Declaração de Retificação n.º 40-C/2020 nem pelos Decretos-Leis n.os 70/2022, 79/2025 e 94/2026, estes três posteriores à revogação.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-c-2020-146805481",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2022-202233711",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2025-918823455",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2026-1102472596"
+ ]
+}

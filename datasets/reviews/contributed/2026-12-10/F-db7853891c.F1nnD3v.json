@@ -1,0 +1,17 @@
+{
+ "finding": "F-db7853891c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem, de forma. No Código da Ação Social dos Açores (Decreto Legislativo Regional n.º 16/2012/A), o artigo 45.º começa por «Para efeitos do número anterior», mas tem um corpo único, sem números. A referência é provavelmente ao artigo anterior, o 44.º (Objetivo). O PDF do Diário da República imprime o mesmo texto. O Decreto Legislativo Regional n.º 21/2013/A só altera o artigo 108.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2012-554387",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2013-503827",
+  "https://files.diariodarepublica.pt/1s/2012/04/06800/0172601741.pdf"
+ ]
+}

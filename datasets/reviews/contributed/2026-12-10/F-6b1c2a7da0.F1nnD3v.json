@@ -1,0 +1,17 @@
+{
+ "finding": "F-6b1c2a7da0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 306/2007, artigo 31.º, n.º 2, alínea p), na redação do Decreto-Lei n.º 152/2017, pune a falta de disponibilização dos registos «nos termos previstos no n.º 4 do artigo 15.º». O Decreto-Lei n.º 69/2023, artigo 54.º, alínea a), revogou o Decreto-Lei n.º 306/2007, e o artigo 55.º, n.º 2, só adia essa revogação para 1 de janeiro de 2028 quanto ao artigo 14.º-A e às alíneas m), n), o) e p) do n.º 2 do artigo 31.º. A alínea p) continua assim em vigor, mas o artigo 15.º não foi ressalvado e está revogado. Parece lapso do diploma revogatório: as alíneas o) e p) do n.º 2 punem infrações ao artigo 15.º, enquanto as alíneas m) a p) do n.º 1 é que respeitam todas ao artigo 14.º-A. Não há cláusula que redirecione a remissão. O Decreto-Lei n.º 9/2021 não altera o dever citado.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

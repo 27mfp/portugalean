@@ -1,0 +1,19 @@
+{
+ "finding": "F-c55b8e6145",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Lei temporária, caducada antes da revogação. A Lei n.º 9/2016 (apoio à Ilha Terceira), artigo 5.º, duplica o período de concessão das prestações dos artigos 37.º e 38.º do Decreto-Lei n.º 220/2006. O seu artigo 10.º fixava o fim da vigência, prorrogado pela Lei n.º 71/2018, artigo 323.º, pela Lei n.º 2/2020, artigo 398.º, e pela Lei n.º 75-B/2020, artigo 434.º, até 1 de janeiro de 2022. A revogação do artigo 38.º só veio com o Decreto-Lei n.º 166/2026, artigo 62.º, alínea j). Acresce que, pelo artigo 63.º desse diploma, ela só produz efeitos em 31 de dezembro de 2026, depois da data deste retrato, embora o DRE já a mostre com data de agosto de 2026.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2016-74007246",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556"
+ ]
+}

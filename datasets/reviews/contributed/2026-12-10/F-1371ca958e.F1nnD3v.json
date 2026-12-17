@@ -1,0 +1,16 @@
+{
+ "finding": "F-1371ca958e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Disposição transitória esgotada antes da revogação. A Portaria n.º 138-D/2021, artigo 7.º, n.º 3, impede acumular os descontos do artigo 4.º com os benefícios do número anterior, que terminaram o mais tardar em 31 de dezembro de 2021. A Portaria n.º 418/2023, artigo 4.º, revogou os artigos 3.º e 4.º com efeitos a 1 de janeiro de 2024, quando já não havia benefícios antigos com que os descontos pudessem concorrer. A norma não tem hoje caso a que se aplique.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/138-d-2021-166153631",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/418-2023-229857694"
+ ]
+}

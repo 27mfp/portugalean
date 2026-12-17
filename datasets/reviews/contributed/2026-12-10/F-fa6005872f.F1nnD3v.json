@@ -1,0 +1,19 @@
+{
+ "finding": "F-fa6005872f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O facto estrutural verifica-se: a Portaria n.º 170-A/2020, artigo 9.º, n.º 3, alínea c), sanciona o incumprimento do n.º 5 do artigo 5.º do Decreto-Lei n.º 27-B/2020 (situação contributiva e tributária regularizada), e este foi revogado por inteiro pelo Decreto-Lei n.º 66-A/2022, artigo 2.º, n.º 1, alínea ff). Mas o artigo 5.º, n.º 2, do diploma revogatório ressalva «a produção de efeitos no futuro de factos ocorridos durante o período de vigência» dos atos revogados, pelo que o dever continua a reger a restituição dos incentivos concedidos nesse período. É um apoio de ocasião, ligado à pandemia, provavelmente esgotado, mas a remissão pode ainda servir casos residuais. As Portarias n.os 294-B/2020 e 205/2022 não alteram o artigo 9.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/170-a-2020-137809012",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-b-2020-136260572",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/294-b-2020-151658533",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/205-2022-187351211"
+ ]
+}

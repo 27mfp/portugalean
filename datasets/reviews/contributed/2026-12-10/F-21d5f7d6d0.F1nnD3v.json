@@ -1,0 +1,19 @@
+{
+ "finding": "F-21d5f7d6d0",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O facto estrutural verifica-se: a Portaria n.º 243/2013, artigo 34.º, diz que as taxas são as fixadas «na portaria a que se refere o n.º 1 do artigo 68.º do Decreto-Lei n.º 172/2006», e o Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), revogou todo esse decreto-lei. Mas o artigo 306.º do diploma revogatório mantém em vigor, até ser atualizada, a regulamentação dos decretos-leis revogados. A remissão serve só para identificar a portaria das taxas, que é hoje a Portaria n.º 15/2020, aprovada ao abrigo do n.º 1 do artigo 68.º e abrangida por essa ressalva, pelo que pode continuar a cumprir a sua função. A nova norma habilitante é o artigo 275.º, n.º 1, do Decreto-Lei n.º 15/2022. A Declaração de Retificação n.º 38-A/2013 e a Portaria n.º 133/2015, que republicou a portaria, não mudaram o artigo 34.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/243-2013-498534",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/133-2015-67212154",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/38-a-2013-420814",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

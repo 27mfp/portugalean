@@ -1,0 +1,17 @@
+{
+ "finding": "F-e72ef8443b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 307/2023, artigo 2.º, n.º 3, ressalva o «disposto no artigo 4.º» (transferência anual de 1 500 000 euros da AIMA para o IRN). O Decreto-Lei n.º 126/2025, artigo 6.º, alínea c), revogou expressamente esse artigo 4.º e não ajustou o artigo 2.º, n.º 3, cuja exceção ficou sem objeto. O artigo 4.º do mesmo decreto-lei manda ainda pagar a contrapartida calculada até 31 de julho de 2025, mas em 30 dias após a entrada em vigor (5 de dezembro de 2025): é um acerto final de prazo já decorrido, que não mantém a exceção para as taxas cobradas depois. A Declaração de Retificação n.º 24/2023 só corrige o ponto XIV do anexo da portaria.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/307-2023-222779383",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2025-962603402",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-2023-224892461"
+ ]
+}

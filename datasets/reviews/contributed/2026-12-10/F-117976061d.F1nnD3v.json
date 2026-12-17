@@ -1,0 +1,17 @@
+{
+ "finding": "F-117976061d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 307/2009, artigo 77.º-C, n.º 4 (aditado pela Lei n.º 32/2012), fixa a coima da «contraordenação prevista na alínea c) do n.º 1» (ocupação de edifícios sem autorização de utilização ou em desacordo com o uso fixado). O Decreto-Lei n.º 10/2024, artigo 24.º, alínea g), revogou expressamente essa alínea c) e não revogou nem alterou o n.º 4, que ficou a punir uma infração sem previsão. Não há norma transitória que a conserve: o artigo 23.º manda aplicar as alterações mesmo aos procedimentos pendentes, com a ressalva única do deferimento tácito. O Decreto-Lei n.º 108/2026, que volta a alterar o regime da reabilitação urbana, só mexe nos artigos 43.º e 67.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2012-175306",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421"
+ ]
+}

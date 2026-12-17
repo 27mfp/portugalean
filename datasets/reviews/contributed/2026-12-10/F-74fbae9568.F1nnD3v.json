@@ -1,0 +1,17 @@
+{
+ "finding": "F-74fbae9568",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem. No Regulamento anexo ao Decreto-Lei n.º 86-A/2010, o artigo 296.º, n.º 2, alínea a), remete para as «características referidas no n.º 1 do artigo 280.º», mas o artigo 280.º (Definições) foi publicado com um corpo único e alíneas, sem números; confirmado também no PDF do Diário da República. As características do modelo de ciclomotor estão na alínea a) do artigo 280.º, que é provavelmente o que se quis citar. O artigo 295.º tem o mesmo lapso («n.º 2 do artigo 280.º», para a definição que está na alínea b)). O Decreto-Lei n.º 139/2014, único ato modificativo registado pelo DRE, altera os artigos 145.º, 146.º, 147.º, 161.º, 191.º e 192.º do Regulamento e não toca nos artigos 280.º, 295.º e 296.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-a-2010-458194",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2014-56819090",
+  "https://files.diariodarepublica.pt/1s/2010/07/13601/0000200242.pdf"
+ ]
+}

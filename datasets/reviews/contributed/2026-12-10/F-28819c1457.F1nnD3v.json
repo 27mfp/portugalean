@@ -1,0 +1,18 @@
+{
+ "finding": "F-28819c1457",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. O Decreto-Lei n.º 18/2022, artigo 2.º, deu nova redação ao artigo 36.º dos Estatutos da Academia das Ciências de Lisboa, que passou a ter n.º 1, com as alíneas a) a h), e n.º 2. A republicação anexa imprime o mesmo. O artigo 37.º, n.º 1, alterado pelo mesmo ato, cita por isso corretamente as alíneas c), d), e) e f) «do n.º 1 do artigo 36.º». O texto consolidado atualizou o artigo 37.º mas continua a mostrar o artigo 36.º na redação de 1978 (Decreto-Lei n.º 5/78), com corpo único e sem números. O Decreto-Lei n.º 67/2023 só alterou os artigos 23.º e 24.º. A corrigir no DRE: artigo 36.º dos Estatutos.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2022-177847668",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2023-216771969",
+  "https://files.diariodarepublica.pt/1s/2022/01/01300/0000200023.pdf"
+ ]
+}

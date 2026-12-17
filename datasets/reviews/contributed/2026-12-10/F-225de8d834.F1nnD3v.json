@@ -1,0 +1,16 @@
+{
+ "finding": "F-225de8d834",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE: a norma que cita também está revogada. A Lei n.º 99-A/2021, artigo 21.º, alínea g), revoga «os artigos 243.º a 248.º-B» do Código dos Valores Mobiliários, o que abrange por inteiro tanto o artigo 245.º como o artigo 247.º, e ainda a secção III do capítulo II do título IV, onde ambos se inseriam. O texto consolidado regista essa revogação na lista de alterações, mas continua a apresentar o artigo 247.º como vigente. A matéria passou para os artigos aditados pela mesma lei (artigo 16.º): o artigo 29.º-O, alínea b), que sucede ao artigo 247.º, alínea b), já cita «os n.os 1 a 4 do artigo 29.º-G e o artigo 29.º-J». A remissão original é a do Decreto-Lei n.º 357-A/2007.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222"
+ ]
+}

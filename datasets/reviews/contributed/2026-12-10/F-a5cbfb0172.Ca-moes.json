@@ -1,0 +1,19 @@
+{
+  "finding": "F-a5cbfb0172",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 11.º da Portaria n.º 102/2015 (sobre-equipamento eólico): a exploração só começa após autorização emitida na sequência de vistoria, «nos termos do artigo 21.º do Decreto-Lei n.º 172/2006, de 23 de agosto, alterado e republicado pelo Decreto-Lei n.º 215-B/2012». A frase está impressa no texto aberto da portaria. O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revoga o Decreto-Lei n.º 172/2006 (na redação atual) sem cláusula de remissão, e o artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados «em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização». O artigo 34.º do Decreto-Lei n.º 15/2022 (aberto) tem hoje a epígrafe «Vistoria», o que torna plausível ler a remissão como feita ao regime atual, e a portaria é regulamentação do Decreto-Lei n.º 94/2014, também revogado (alínea k)). Duas leituras: remissão sem destino (confirmed) ou regulamentação mantida que se lê pelo regime atual (rejected). O artigo 21.º do Decreto-Lei n.º 215-B/2012 (aberto) tem a epígrafe «Vistorias» e o n.º 5 prevê o relatório da vistoria. O n.º 3 do mesmo artigo levanta a mesma dúvida. O artigo 8.º, n.º 2, do Decreto-Lei n.º 94/2014 (aberto) manda aprovar por portaria os elementos instrutórios e prazos do procedimento de sobreequipamento, e o artigo 305.º, alínea k), do Decreto-Lei n.º 15/2022 revoga esse decreto-lei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2014-25676941"
+  ]
+}

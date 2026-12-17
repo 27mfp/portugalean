@@ -1,0 +1,16 @@
+{
+ "finding": "F-39def1526c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 13.º, alínea e), da Portaria n.º 334/84 fala em «n.º 11.º, alínea b, subalínea iii)». A portaria divide-se em números (1.º a 15.º), não em artigos com n.os: a remissão é para o ponto 11.º, alínea b), subalínea iii) («poderão juntar aos requerimentos quaisquer documentos comprovativos da habilitação»), que existe. A Portaria n.º 900/85 só alterou os pontos 1.º, 4.º, 12.º e 15.º e aditou o 1.º-A, sem tocar nos pontos 11.º e 13.º. A leitura do programa, que procura a subalínea no próprio ponto 13.º, é errada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/900-1985-170495"
+ ]
+}

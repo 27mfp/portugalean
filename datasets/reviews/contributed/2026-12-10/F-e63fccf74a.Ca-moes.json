@@ -1,0 +1,21 @@
+{
+  "finding": "F-e63fccf74a",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 19.º do Decreto-Lei n.º 68-A/2015 (eficiência energética), na parte que cita os n.os 4 e 5 do artigo 78.º-A do Decreto-Lei n.º 29/2006: havendo benefício líquido positivo para a instalação de contadores inteligentes, «nos termos da portaria referida nos n.os 4 e 5 do artigo 78.º-A». A frase está impressa no texto aberto do Decreto-Lei n.º 68-A/2015. O n.º 5 do artigo 78.º-A, na redação do Decreto-Lei n.º 215-A/2012 (aberto), diz que a portaria do n.º 4 prevê os requisitos técnicos e funcionais, os calendários de instalação e o financiamento dos custos; o Decreto-Lei n.º 78/2011 (aberto) tinha só os n.os 1 a 4, com aprovação «por lei». Essa portaria existe: a Portaria n.º 231/2013 (aberta) foi aprovada «ao abrigo do disposto nos n.os 4 e 5 do artigo 78.º-A» (artigo 1.º, n.º 1), o artigo 4.º, n.º 1, condiciona a instalação de contadores à existência de benefício líquido positivo e o n.º 5 prevê uma portaria separada para o calendário de instalação. O artigo 305.º, alínea b), do Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 29/2006 sem cláusula de remissão, mas o artigo 282.º do mesmo decreto-lei invoca expressamente os estudos da ERSE «nos termos estabelecidos na Portaria n.º 231/2013» e manda aprovar o cronograma por despacho, em vez de portaria, e o artigo 119.º, n.º 3, prevê nova portaria sobre as funcionalidades dos contadores. Duas leituras plausíveis: o artigo 78.º-A, n.º 5, já não existe e a remissão ficou sem destino (confirmed); ou a expressão «a portaria referida nos n.os 4 e 5» apenas identifica a Portaria n.º 231/2013, que o Decreto-Lei n.º 15/2022 mantém e usa, pelo pormenor de o calendário ser agora aprovado por despacho e não por portaria (rejected). A republicação do Decreto-Lei n.º 15/2022 em anexo ao Decreto-Lei n.º 99/2024 (aberto, de dezembro de 2024) mantém o artigo 282.º, n.º 1, com a mesma remissão para a Portaria n.º 231/2013, e o n.º 2 do artigo 95.º também a cita; isso só mostra que a menção subsiste em 2024, e não verifiquei se a portaria foi alterada ou substituída depois disso. Fico em uncertain.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2006-683861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/231-2013-498106",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2024-898705893"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-a7c7e8b711",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A remissão «n.º 3 do artigo 79.º» no n.º 3 do artigo 80.º da Lei Eleitoral dos Açores (DL 267/80) vem do corpo da Lei Orgânica 2/2000, onde o artigo 79.º-D, n.º 3, escrevia «n.º 3 do artigo 79.º» por lapso de numeração (o 79.º-A é que tinha o n.º 3 sobre delegados). O artigo 6.º dessa lei republicou a lei eleitoral em anexo «com as necessárias correcções materiais, renumeração de artigos e consequentes ajustamentos de remissões internas», e a republicação, onde estes artigos passaram a 77.º a 80.º, imprime o n.º 3 do artigo 80.º com «n.º 3 do artigo 77.º», que existe. A Lei Orgânica 1-B/2020 revogou o artigo 79.º (estudantes) mas imprime o n.º 3 do artigo 80.º como «[...]», isto é, sem alterar a redação da republicação. A palavra «79.º» é por isso um resíduo do texto de alteração na consolidação da DRE, não o que o texto publicado em vigor diz.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-b-2020-140950556"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-9fa36df343",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O ponto 3.º, alínea a), da Portaria n.º 334/84 remete para as «alíneas a), b) e c) do número anterior». O número anterior é o ponto 2.º (condições gerais de promoção), que tem as alíneas a) a d), pelo que as alíneas citadas existem. O programa leu o «número anterior» dentro da própria alínea. A Portaria n.º 900/85 não alterou os pontos 2.º e 3.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/334-1984-384258",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/900-1985-170495"
+ ]
+}

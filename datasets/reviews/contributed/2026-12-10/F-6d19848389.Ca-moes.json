@@ -1,0 +1,18 @@
+{
+  "finding": "F-6d19848389",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 7 do artigo 35.º do Decreto-Lei n.º 270/2001 (pedreiras), na redação do Decreto-Lei n.º 340/2007: se o projeto integrado estiver sujeito a AIA, «tal ‘projecto integrado’ equivale, para efeitos procedimentais, à definição de ‘projecto’ constante da alínea o) do artigo 2.º» do Decreto-Lei n.º 69/2000, de 3 de maio. A frase está impressa no texto aberto do Decreto-Lei n.º 340/2007 (artigo 1.º e republicação em anexo); o texto aberto do Decreto-Lei n.º 270/2001 é o original e não a tem. O artigo 51.º do Decreto-Lei n.º 151-B/2013 (aberto) revoga o Decreto-Lei n.º 69/2000; o artigo 50.º, a única regra transitória, só tira do novo regime os procedimentos de AIA já em curso, e o artigo 45.º trata da articulação com outros regimes, sem reencaminhar remissões. A alínea o) do artigo 2.º do Decreto-Lei n.º 69/2000 (aberto) definia «Projecto» e a definição de «projeto» existe hoje no novo decreto-lei, mas ninguém reescreveu o n.º 7 e a letra «alínea o)» deixou de ter correspondência fixada. A reimpressão de 2007 é anterior à revogação, pelo que não é nova promulgação. A consolidação do DRE (consultada sem a incluir nas fontes) não mostra alteração posterior do artigo 35.º. Não procurei retificações do Decreto-Lei n.º 340/2007.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2001-621169",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2000-281589"
+  ]
+}

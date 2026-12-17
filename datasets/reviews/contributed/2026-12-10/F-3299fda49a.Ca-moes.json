@@ -1,0 +1,19 @@
+{
+  "finding": "F-3299fda49a",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea c) do n.º 2 do artigo 4.º da Portaria n.º 14/2015 (autoconsumo e pequena produção): o pedido de licença de produção e de exploração das UPAC acima de 1 MW segue o artigo 15.º «e o n.º 2 do artigo 33.º-G, do Decreto-Lei n.º 172/2006, de 23 de agosto, na sua atual redação, com as necessárias adaptações». A frase está impressa no texto aberto da portaria. O Decreto-Lei n.º 76/2019 (aberto), na norma revogatória, alínea b), revogou os artigos 33.º-E a 33.º-Z do Decreto-Lei n.º 172/2006 e, na alínea c), disposições do Decreto-Lei n.º 153/2014; depois, O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revoga o Decreto-Lei n.º 172/2006 (na redação atual) sem cláusula de remissão, e o artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados «em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização». Duas leituras plausíveis: a remissão aponta para artigo revogado duas vezes e ficou sem destino (confirmed); ou a portaria, regulamentação do regime do autoconsumo, continua mantida pelo artigo 306.º e a remissão lê-se pelo regime de licenciamento do novo decreto-lei (rejected). O Decreto-Lei n.º 162/2019 (aberto), artigo 31.º, revoga o Decreto-Lei n.º 153/2014, que a portaria regulamenta, «sem prejuízo do disposto nos n.os 1 e 3 do artigo 29.º»: o n.º 1 mantém esse decreto-lei para as instalações de fonte não renovável já existentes e o n.º 3 mantém os contratos com o comercializador de último recurso até ao seu termo ou 31 de dezembro de 2025. Nada disto salvaguarda o artigo 33.º-G do Decreto-Lei n.º 172/2006, já revogado em 2019. A consolidação do DRE (consultada sem a incluir nas fontes) mostra a Portaria n.º 14/2015 só alterada pela Portaria n.º 60-E/2015, sem revogação. Não decido.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/14-2015-66321164",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2019-125692189"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-e4357ff8d5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 98.º, n.º 1, alínea e), do Código das Sociedades Comerciais remete para a «alínea a) do n.º 4 do artigo anterior», ou seja, o artigo 97.º, cujo n.º 4, alínea a), existe (transferência global do património). O programa leu o destino como o novo artigo 96.º-A, aditado pelo Decreto-Lei n.º 114-D/2023, mas esse diploma não inseriu nenhum artigo entre o 97.º e o 98.º. O texto é igual ao da publicação original (Decreto-Lei n.º 262/86). Sem erro de remissão. Não abri outras alterações ao Código.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1986-220107",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-d-2023-225283593"
+ ]
+}

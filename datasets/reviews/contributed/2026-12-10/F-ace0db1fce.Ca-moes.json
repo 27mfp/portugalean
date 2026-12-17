@@ -1,0 +1,16 @@
+{
+ "finding": "F-ace0db1fce",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 20.º do DL 653/70 manda considerar receita geral do Estado «a diferença entre a aplicação do factor estipulado no artigo 1.º do Decreto n.º 38208 e das percentagens fixadas no artigo anterior». O artigo anterior é o 19.º. O DL 697/73 (artigo 15.º), em vigor desde 1 de janeiro de 1974, revogou o artigo 19.º do DL 653/70 e o próprio Decreto n.º 38208, ao substituir a taxa do Fundo de Fomento de Exportação por um imposto sobre a venda de veículos automóveis, e deixou o artigo 20.º por alterar. Li o DL 697/73 na íntegra: sem norma transitória nem remissão. Os dois termos do cálculo do artigo 20.º desapareceram em conjunto, no mesmo ato e na mesma data. Duas leituras plausíveis: remissão que ficou a apontar para um artigo revogado pelo mesmo ato (confirmada); ou norma que caducou tacitamente com o regime fiscal que servia, sem nada a que se aplicar desde 1974 (regra esgotada, rejeitada). O texto não decide entre elas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/653-1970-689182",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/697-1973-411132"
+ ]
+}

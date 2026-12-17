@@ -1,0 +1,18 @@
+{
+  "finding": "F-53565d9f15",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 1.º do Decreto-Lei n.º 230/2008 (renda devida aos municípios), introduzido pelo artigo 211.º da Lei n.º 7-A/2016: «De acordo com o n.º 4 do artigo 44.º do Decreto-Lei n.º 172/2006, de 23 de agosto», é devida aos municípios das regiões autónomas uma contrapartida pela utilização dos bens do domínio público ou privado municipal. A frase está impressa no texto aberto da Lei n.º 7-A/2016, que também (artigo 210.º) aditou esse n.º 4 ao artigo 44.º; o texto aberto do Decreto-Lei n.º 230/2008 é o original e só tem os n.os 1 e 2. O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 revoga o Decreto-Lei n.º 172/2006 (na redação atual) sem cláusula de remissão, e o artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados «em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização». O artigo 306.º não ajuda: o Decreto-Lei n.º 230/2008 é um decreto-lei, não regulamentação, e o artigo 118.º do Decreto-Lei n.º 15/2022 (aberto), que sucede ao artigo 44.º, remete para o Decreto-Lei n.º 230/2008 e repete os antigos n.os 1 a 3, mas não tem o n.º 4 (regiões autónomas). Assim a remissão fica sem destino. A consolidação do DRE (consultada sem a incluir nas fontes) só lista a Lei n.º 7-A/2016 como alteração do artigo 1.º do Decreto-Lei n.º 230/2008, pelo que não houve nova redação do n.º 3 depois dela; não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2008-440570",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

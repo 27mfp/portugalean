@@ -1,0 +1,20 @@
+{
+  "finding": "F-311a68bbf3",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea b) do n.º 2 do artigo 5.º do Decreto-Lei n.º 86-C/2016 (Fundo de Inovação, Tecnologia e Economia Circular): constituem receita do Fundo «10 % da taxa de registo dos pré-certificados e dos certificados do Sistema de Certificação Energética de Edifícios prevista no artigo 18.º do Decreto-Lei n.º 118/2013, de 20 de agosto, alterado e republicado pelo Decreto-Lei n.º 28/2016». A frase está impressa no texto aberto. O Decreto-Lei n.º 46/2018 voltou a imprimir o n.º 2 como «[...]», mas antes da revogação, por isso não é nova promulgação. O artigo 45.º, alínea a), do Decreto-Lei n.º 101-D/2020 (aberto) revoga o Decreto-Lei n.º 118/2013 sem cláusula geral de remissão, com efeitos desde 1 de julho de 2021 (artigo 46.º, n.º 2); o artigo 41.º só reencaminha as referências às entidades do SCE (n.º 1) e a do artigo 12.º, n.º 6, do Decreto-Lei n.º 68-A/2015 (n.º 2), e não a esta alínea. Procurei no texto aberto do Decreto-Lei n.º 101-D/2020 a taxa de registo e não a encontrei, apenas taxas municipais. O artigo 18.º do Decreto-Lei n.º 118/2013 (aberto, texto original) é a norma das taxas de registo, cujos valores eram fixados por portaria, e o artigo 18.º do Decreto-Lei n.º 28/2016 (aberto, republicação) repartia até 10 % da taxa por um fundo de apoio a projetos de eficiência energética, que é o que a alínea cita. O Decreto-Lei n.º 68-A/2015 (aberto) só cita o Decreto-Lei n.º 118/2013 a propósito de auditorias, ligação que o artigo 41.º, n.º 2, reencaminha. Não verifiquei se uma portaria posterior fixa a taxa; o artigo 4.º do Decreto-Lei n.º 46/2018 (aberto) reimprime o n.º 2 do artigo 5.º como «[...]».",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-c-2016-105658706",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-d-2020-150570704",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2013-499237",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2018-115552672",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2016-74774858",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+  ]
+}

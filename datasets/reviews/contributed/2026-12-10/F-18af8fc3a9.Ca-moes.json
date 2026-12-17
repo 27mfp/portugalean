@@ -1,0 +1,17 @@
+{
+  "finding": "F-18af8fc3a9",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea ss) do artigo 2.º do regime anexo ao Decreto-Lei n.º 91/2018 (serviços de pagamento): «Serviço de comunicações eletrónicas» é um serviço «na aceção do artigo 3.º, alínea ff), da Lei n.º 5/2004, de 10 de fevereiro». A frase está impressa no texto aberto do decreto-lei, sem alteração posterior ao artigo 2.º segundo a consolidação do DRE (consultada sem a incluir nas fontes). O artigo 11.º, alínea a), da Lei n.º 16/2022 (aberta) revoga a Lei n.º 5/2004, mas o artigo 8.º («Remissões») da mesma lei manda considerar feitas, para as disposições correspondentes da Lei das Comunicações Eletrónicas aprovada em anexo, todas as remissões para a Lei n.º 5/2004. A remissão tem, por isso, destino expresso, e a definição de serviço de comunicações eletrónicas continua a existir na lei nova. Não verifiquei a alínea correspondente do artigo 2.º da lei nova.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932",
+    "https://diariodarepublica.pt/dr/detalhe/lei/5-2004-581061",
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298"
+  ]
+}

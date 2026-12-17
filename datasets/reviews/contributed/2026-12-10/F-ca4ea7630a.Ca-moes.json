@@ -1,0 +1,19 @@
+{
+ "finding": "F-ca4ea7630a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 6 do artigo 14.º do regime de bens em circulação (DL 147/2003, anexo) considera não emitidos os documentos de transporte quando não observadas as normas de emissão ou de comunicação «dos artigos 5.º e 8.º». O artigo 8.º (impressão tipográfica dos documentos de transporte) foi revogado pelo DL 28/2019, artigo 44.º, alínea e), em vigor no dia seguinte ao da publicação (2019-02-15), e o mesmo decreto-lei alterou os artigos 4.º, 5.º e 6.º do regime sem tocar no artigo 14.º. Porém, o próprio DL 28/2019 passou a regular a mesma matéria no seu artigo 15.º, que se aplica expressamente ao documento de transporte da alínea e) do n.º 1 do artigo 5.º do regime. Duas leituras plausíveis: remissão para um artigo revogado que ficou por corrigir; ou remissão que, quanto à impressão, deve ler-se agora para o regime do artigo 15.º do DL 28/2019 (e, quanto à emissão, para o artigo 5.º, que se mantém). O texto não decide entre elas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2003-667554",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2012-174543",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527"
+ ]
+}

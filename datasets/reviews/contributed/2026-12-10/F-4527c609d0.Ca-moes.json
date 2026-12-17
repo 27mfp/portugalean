@@ -1,0 +1,21 @@
+{
+  "finding": "F-4527c609d0",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea d) do n.º 3 do artigo 3.º do Decreto-Lei n.º 165/2013, na redação do artigo 13.º do Decreto-Lei n.º 130/2014: entre as competências que passaram para a ENMC, E.P.E. estão as do LNEG, I.P. «relativas à investigação no domínio dos biocombustíveis e as competências no âmbito da coordenação do processo de verificação do cumprimento dos critérios de sustentabilidade dos biocombustíveis, previstas no artigo 20.º do Decreto-Lei n.º 117/2010, de 25 de outubro, alterado pelos Decretos-Leis n.os 6/2012 e 224/2012, e na Portaria n.º 8/2012». A frase está impressa no texto aberto do Decreto-Lei n.º 130/2014; o Decreto-Lei n.º 165/2013 (aberto) é a versão original, de 2013, que redenominou a EGREP como ENMC e lhe transferiu competências da DGEG. Esta disposição é a descrição de uma transferência de competências feita em 2013-2014 e já foi ultrapassada: o artigo 2.º do Decreto-Lei n.º 69/2018 (aberto), em vigor no mês seguinte à publicação (artigo 10.º), redenomina a ENMC como ENSE (n.º 1) e transfere para o LNEG a coordenação da verificação dos critérios de sustentabilidade «previstas no artigo 20.º do Decreto-Lei n.º 117/2010» (n.º 2, alínea b)), sem revogar o artigo 3.º do Decreto-Lei n.º 165/2013 (artigo 8.º). O artigo 20.º do Decreto-Lei n.º 117/2010 (aberto, texto original) comete ao LNEG essa coordenação, o Decreto-Lei n.º 8/2021 (aberto) manteve-o (revogou só o n.º 2) e o artigo 57.º, alínea a), do Decreto-Lei n.º 84/2022 (aberto) revoga o decreto-lei de 2010 sem remissão geral; a função está hoje no artigo 18.º, desempenhada pelo LNEG. A Portaria n.º 8/2012 (aberta) aprova o regulamento da entidade coordenadora; não verifiquei se foi revogada. Como a alínea descreve uma transferência histórica, e a competência voltou ao LNEG em 2018, não há remissão viva que a revogação de 2022 tenha deixado sem destino; rejected, mas a falta de atualização da alínea poderia ser lida de outro modo, pelo que não afasto o contrário.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2014-56384882",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2010-307650",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/8-2012-477089"
+  ]
+}

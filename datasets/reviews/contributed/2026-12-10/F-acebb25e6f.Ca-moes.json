@@ -1,0 +1,18 @@
+{
+ "finding": "F-acebb25e6f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 33.º, n.º 1, do Decreto-Lei n.º 301/93 aplica a duração da escolaridade obrigatória «nos termos do n.º 1 do artigo 63.º da Lei n.º 46/86», aos alunos inscritos no 1.º ano em 1987-1988 e seguintes. Na publicação original esse n.º 1 existe com esse conteúdo. A Lei n.º 49/2005 republicou e renumerou toda a Lei de Bases (o antigo artigo 63.º passou a n.º 1 do artigo 66.º, com o mesmo texto) sem cláusula de atualização de remissões; o artigo 63.º atual é outra norma, sem números. A Lei n.º 85/2009 (artigo 7.º, alínea b)) revogou os artigos 1.º, 2.º, 3.º, 5.º, 6.º e 7.º do Decreto-Lei n.º 301/93, mas não o artigo 33.º. A norma é uma regra de aplicação no tempo ligada ao regime de 1986, ultrapassado pela Lei n.º 85/2009, e o destino atual é o n.º 1 do artigo 66.º, que tem as mesmas palavras. Não verifiquei outras alterações à Lei de Bases.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/301-1993-633944",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/85-2009-488826"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-098b1b6b15",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 18.º do Decreto-Lei n.º 310/2002 (acampamentos ocasionais), aditado pelo Decreto-Lei n.º 51/2015: o acampamento de escutistas e guidistas fica sujeito a comunicação prévia, «sem prejuízo do cumprimento das regras a que se refere o n.º 3 do artigo 23.º do Decreto-Lei n.º 124/2006, de 28 de junho». A frase está impressa no texto aberto do Decreto-Lei n.º 51/2015, de 13 de abril de 2015. O artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021 revoga o Decreto-Lei n.º 124/2006 (entrada em vigor a 1 de janeiro de 2022, artigo 81.º). O artigo 79.º só mantém, enquanto vigorarem os planos municipais de defesa da floresta (n.os 1 a 4), as disposições sobre gestão de combustível na rede secundária e as contraordenações respetivas, as comissões municipais, os critérios do anexo e a leitura de «zonas críticas» como APPS (n.º 8); não há cláusula geral de remissão. O n.º 3 do artigo 23.º foi aditado pelo artigo 1.º do Decreto-Lei n.º 17/2009 (aberto), que o prevê como alínea h) do n.º 2 e remete as regras para portaria, e o artigo 23.º só foi depois alterado pelo Decreto-Lei n.º 82/2021, que o revoga. Nada do artigo 79.º cobre o artigo 23.º, n.º 3, que remetia as regras das atividades das organizações de juventude para portaria (texto da consolidação do DRE, consultada sem a incluir nas fontes; o texto aberto do Decreto-Lei n.º 124/2006 é o original e ainda não tem esse número), e o artigo 80.º, alínea b), só revoga o n.º 1 do artigo 39.º do Decreto-Lei n.º 310/2002, sem tocar no artigo 18.º. Não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2002-405693",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2015-66970718",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360"
+  ]
+}

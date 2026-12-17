@@ -1,0 +1,16 @@
+{
+ "finding": "F-159c10ea15",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 133.º, n.º 2, alínea a), do anexo n.º 1 do Decreto-Lei n.º 191/98 manda aplicar às jangadas simplificadas «o equipamento indicado nas alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º». O n.º 2 do artigo 114.º só diz que a marcação deve ser «Pack A» e não tem alíneas. As alíneas citadas existem no n.º 1 (lista do equipamento) e voltam a ser enumeradas no n.º 3 (redução do equipamento), pelo que a referência a n.º 2 não aponta para nenhuma unidade existente. O texto é o da publicação original; a Declaração de Rectificação n.º 11-R/98 só acrescentou os n.os 8 a 12 do artigo 145.º e os artigos 146.º a 153.º. Não abri os Decretos-Leis n.º 271/2001, 138/2002 e 9/2011.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255"
+ ]
+}

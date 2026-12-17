@@ -1,0 +1,19 @@
+{
+  "finding": "F-0242845bbe",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea c) do n.º 3 do artigo 2.º do Regulamento de Conservação Arquivística dos Tribunais (anexo à Portaria n.º 368/2013): os processos da tabela IV conservam-se a partir da data do cancelamento definitivo do registo criminal, «nos termos do artigo 15.º da Lei n.º 57/98, de 18 de agosto, com as alterações introduzidas pela Lei n.º 114/2009». A frase está impressa no texto aberto da portaria. O artigo 15.º da Lei n.º 57/98 (aberta) tinha a epígrafe «Cancelamento definitivo» e o artigo 46.º, n.º 1, da Lei n.º 37/2015 (aberta) revoga essa lei e só o n.º 2 mantém em vigor o Decreto-Lei n.º 381/98 (aberto, regulamenta a identificação criminal), até à regulamentação; não há cláusula que reencaminhe as remissões à lei revogada. O artigo 11.º («Cancelamento definitivo») da Lei n.º 37/2015 trata do mesmo tema, mas a portaria não foi atualizada e não existe regra de leitura em bloco; por isso a remissão está literalmente quebrada. A Declaração de Retificação n.º 7/2014 (aberta) corrige o artigo 1.º da portaria e o n.º 4 do artigo 2.º do anexo, não a alínea c) do n.º 3. Não procurei alterações posteriores da portaria fora da consolidação do DRE, que só lista essa retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/368-2013-483929",
+    "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2014-570742",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1998-217324"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-9d55a5d115",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 5 do artigo 19.º da Portaria 403-B/2015 manda aplicar a taxa de urgência aos serviços indicados nos «artigos 6.º a 8.º e 10.º a 17.º». A Portaria 173/2020, artigo 2.º, revogou os artigos 17.º (taxa mínima por lote) e 21.º, com entrada em vigor no dia seguinte ao da publicação; o preâmbulo explica que se elimina a taxa mínima por lote. A mesma portaria alterou os artigos 3.º e 6.º, mas não tocou o artigo 19.º, e o artigo 18.º, n.º 3, continua a falar da taxa mínima do artigo 17.º. Os artigos 6.º a 8.º e 10.º a 16.º continuam em vigor. Duas leituras plausíveis: o intervalo ficou com um elemento sem objeto (artigo 17.º), ou a taxa de urgência continua a aplicar-se aos restantes artigos do intervalo, sendo a menção ao artigo 17.º simplesmente inoperante.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/403-b-2015-71019975",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/173-2020-138217580"
+ ]
+}

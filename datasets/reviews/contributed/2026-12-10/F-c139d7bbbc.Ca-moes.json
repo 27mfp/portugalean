@@ -1,0 +1,18 @@
+{
+ "finding": "F-c139d7bbbc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea f) do artigo 52.º do Estatuto da Ordem dos Médicos (DL 282/77) escolhe o assessor jurídico «nos termos do n.º 2 do artigo 68.º»; a remissão foi fixada pela Declaração de 19 de agosto de 1977 (DR n.º 211), que corrigiu «artigo 72.º» para «artigo 68.º». O DL 217/94 (artigo 3.º) revogou depois os artigos 68.º e 71.º e deixou o artigo 52.º intacto, pelo que entre 1994 e 2015 a remissão ficou sem objeto. Mas a Lei 117/2015 (artigo 2.º) deu ao Estatuto a redação integral do seu anexo I e revogou o DL 217/94: no texto em vigor o artigo 52.º trata da composição do conselho nacional e não há alínea nem artigo com o assessor jurídico do Conselho Nacional de Disciplina. A versão de 1994 que a consolidação ainda mostra é um texto substituído, não a norma em vigor, e não há remissão partida num texto que já não existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-1977-250585",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-1994-218349",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2015-70139953",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao/1977-285970"
+ ]
+}

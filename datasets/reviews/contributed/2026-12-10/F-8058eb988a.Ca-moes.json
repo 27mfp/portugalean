@@ -1,0 +1,16 @@
+{
+ "finding": "F-8058eb988a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 20.º, n.º 4, do Decreto Legislativo Regional n.º 19/2008/A (área protegida das Feteiras) sujeita a parecer prévio os atos referidos nas «alíneas c), e), g) e h) do n.º 3 do artigo 17.º». O artigo 17.º, n.º 3, só tem as alíneas a) a g); não existe alínea h). O texto é igual ao da publicação original e da republicação em anexo ao Decreto Legislativo Regional n.º 7/2025/A, que não alterou o artigo 17.º nem esta remissão. Não consegui determinar com segurança que alínea se pretendia.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676"
+ ]
+}

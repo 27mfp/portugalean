@@ -1,0 +1,17 @@
+{
+  "finding": "F-2311731c05",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 13.º da Portaria n.º 55/2019 (PROF do Centro Interior): a identificação das áreas florestais sensíveis, com perigosidade de incêndio elevada e muito elevada, «a que se refere o artigo 6.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual». A frase está impressa no texto aberto. O artigo 6.º do decreto-lei de 2006 (aberto, original; a consolidação do DRE consultada sem a incluir nas fontes mostra a redação de 2017) trata das «zonas críticas». O artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021 revoga o Decreto-Lei n.º 124/2006 (entrada em vigor a 1 de janeiro de 2022, artigo 81.º). O artigo 79.º só mantém, enquanto vigorarem os planos municipais de defesa da floresta (n.os 1 a 4), as disposições sobre gestão de combustível na rede secundária e as contraordenações respetivas, as comissões municipais, os critérios do anexo e a leitura de «zonas críticas» como APPS (n.º 8); não há cláusula geral de remissão. Duas leituras plausíveis: a remissão ao artigo 6.º ficou sem destino com a revogação (confirmed); ou, como o artigo 79.º, n.º 8, manda ler as referências a «zonas críticas» como APPS, a remissão é a ler como feita às APPS do novo diploma (rejected). O artigo 40.º («Remissões») do regulamento da própria portaria (aberta) diz que, quando se verificarem alterações às normas legais citadas, as remissões expressas «consideram-se automaticamente remetidas para a nova legislação que resultar daquelas alterações»; isso sustenta a segunda leitura, embora seja discutível que a substituição do Decreto-Lei n.º 124/2006 por um diploma novo seja uma «alteração» para esse efeito. A portaria fala em «áreas florestais sensíveis» e não em «zonas críticas», o que não decide entre as duas. Não procurei retificações nem a PROF posterior.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/55-2019-119386288",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163"
+  ]
+}

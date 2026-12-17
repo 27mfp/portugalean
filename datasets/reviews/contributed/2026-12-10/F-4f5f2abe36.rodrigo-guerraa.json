@@ -1,0 +1,9 @@
+{
+ "finding": "F-4f5f2abe36",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei n.º 31/2009, artigo 9.º, n.º 2, as published in 2009 and as republished by Lei n.º 40/2015, reads 'Nos casos previstos na alínea j) do número anterior, o coordenador do projecto fica obrigado a prestar assistência técnica ... contados da comunicação prevista na alínea anterior'. N.º 2 has no alíneas, so 'alínea anterior' has no literal target; the reference meant is evidently alínea j) of n.º 1, named earlier in the sentence. Since Lei n.º 40/2015, artigo 2.º, added a new alínea k) to n.º 1 ('Cumprir os demais deveres de que seja incumbido por lei'), even the alínea that precedes n.º 2 is not j). Lei n.º 40/2015 printed n.º 2 as '...' and its republication keeps the words: a drafting slip in the official text.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/lei/31-2009-491903", "https://diariodarepublica.pt/dr/detalhe/lei/40-2015-67356985"]
+}

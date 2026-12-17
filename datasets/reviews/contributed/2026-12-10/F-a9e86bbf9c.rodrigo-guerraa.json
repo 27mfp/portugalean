@@ -1,0 +1,9 @@
+{
+ "finding": "F-a9e86bbf9c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 107/2009, artigo 10.º, n.º 2, as published, gives the ARH the task of drafting the POAAP 'nos termos da alínea f) do n.º 6 do artigo 9.º da Lei da Água'; that alínea of Lei n.º 58/2005 existed as published. Decreto-Lei n.º 130/2012, artigo 3.º, repealed 'o artigo 9.º' of Lei n.º 58/2005. Its artigo 4.º, n.º 2 ('onde se lê ... deve ler-se «autoridade nacional da água»') applies only 'para efeitos de republicação' of the Lei da Água, not to other acts, and DL 107/2009, artigo 10.º, has not been amended since 2009.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2009-608704", "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"]
+}

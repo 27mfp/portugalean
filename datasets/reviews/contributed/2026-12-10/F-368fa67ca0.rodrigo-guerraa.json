@@ -1,0 +1,9 @@
+{
+ "finding": "F-368fa67ca0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 102/85, artigo 7.º, as published, orders that the sargentos already in the quadros permanentes at the entry into force of the decree be given diplomas de encarte 'nos termos do n.º 1 do artigo 3.º'; the original artigo 3.º had three números, n.º 1 describing the model annexed to the decree. Decreto-Lei n.º 203/92, artigo 2.º, gave artigo 3.º a single paragraph ('Os modelos dos diplomas de encarte são aprovados por portaria'), so n.º 1 no longer exists. But artigo 7.º is a transitional rule for a closed group (sargentos in service on the 1985 entry into force) and it can no longer apply: the group it covers has long left active service.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1985-325511", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-1992-233309", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698"]
+}

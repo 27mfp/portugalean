@@ -1,0 +1,9 @@
+{
+ "finding": "F-1ecbbabbe2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 29-A/2011, artigo 73.º, n.º 1, added artigo 63.º-A to the Estatuto da Aposentação as a single paragraph, and that paragraph speaks of 'os encargos referidos no número anterior'. The article has no números, so the words have no referent inside it; the same artigo 73.º, n.º 2, repealed n.º 5 of artigo 63.º. DRE's consolidated text shows artigo 63.º-A unchanged since 2011, so no later act corrected it.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-a-2011-144217"]
+}

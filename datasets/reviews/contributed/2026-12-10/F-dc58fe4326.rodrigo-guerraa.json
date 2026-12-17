@@ -1,0 +1,9 @@
+{
+ "finding": "F-dc58fe4326",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 185/2005, artigo 17.º, n.º 1, alínea c), as published, punishes placing on the market animals given the substances of artigo 5.º, alínea a), 'excepto quando os animais em causa tenham sido tratados nos termos do artigo 6.º'. Decreto-Lei n.º 148/2008, artigo 131.º, n.º 1, alínea h), repealed 'artigos 6.º e 11.º do Decreto-Lei n.º 185/2005'. Decreto-Lei n.º 146/2009, artigo 3.º, put the conditions back as a new artigo 6.º-A and, in artigo 2.º, updated artigos 3.º and 4.º to cite 6.º-A, but it did not amend artigo 17.º; neither act redirects references to artigo 6.º.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2005-583786", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2009-491973"]
+}

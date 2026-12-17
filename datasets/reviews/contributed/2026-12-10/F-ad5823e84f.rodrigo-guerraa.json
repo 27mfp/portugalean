@@ -1,0 +1,9 @@
+{
+ "finding": "F-ad5823e84f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código das Sociedades Comerciais, artigo 451.º, n.º 4, in the wording of Decreto-Lei n.º 98/2015 (Decreto-Lei n.º 89/2017 printed it as '4 - [...]'), requires the auditor to check the governance report for 'os elementos referidos no n.º 1 do artigo 245.º-A do Código dos Valores Mobiliários' and alíneas c), d), f), h), i) e m) 'do mesmo artigo'. Lei n.º 99-A/2021, artigo 21.º, alínea g), repealed 'os artigos 243.º a 248.º-B' of the CVM, and the same law moved the governance report to a new artigo 29.º-H of the CVM, with alíneas relettered (the old article had no alínea k); the new one uses it, so old l) to r) became k) to q) and old m) is now l)). Lei n.º 99-A/2021 has no clause redirecting references to artigo 245.º-A, did not amend artigo 451.º, and its transitional rule (artigo 19.º, n.º 1) ran only to 31 December 2022.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2017-107773645", "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"]
+}

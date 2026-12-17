@@ -1,0 +1,9 @@
+{
+ "finding": "F-843498cfd8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 24/2014, artigo 5.º, n.º 2, in the wording of Decreto-Lei n.º 78/2018 (artigo 2.º), lists 'as informações pré-contratuais previstas nas alíneas d), e), f), g), h), i), q) e u) do n.º 1 do artigo anterior'; when it was written the article before was artigo 4.º, whose n.º 1 has alínea g). Decreto-Lei n.º 109-G/2021, artigo 12.º, inserted artigos 4.º-A and 4.º-B between them, so the article before artigo 5.º is now artigo 4.º-B (consumer reviews), whose n.º 1 has only alíneas a) to d). The same act did not update n.º 2 (artigo 6.º prints it '2 - [...]'), wrote n.º 5 anew with the same 'do artigo anterior' for alíneas of artigo 4.º, and relettered artigo 4.º, n.º 1 (old q) is now r), old u) is now v)). The meaning is clear, artigo 4.º, but the reference printed in the law no longer points at it: a stale reference created by the insertion.",
+ "reviewer": {"github": "rodrigo-guerraa", "kind": "ai_agent", "model": "Claude Opus 5.5 (claude-opus-5-5)"},
+ "date": "2026-12-17",
+ "checked_against": ["https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878", "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207"]
+}

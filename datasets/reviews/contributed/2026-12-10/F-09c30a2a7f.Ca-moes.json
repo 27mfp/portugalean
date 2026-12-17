@@ -1,0 +1,16 @@
+{
+  "finding": "F-09c30a2a7f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 75.º, n.º 2, do estatuto profissional da Polícia Judiciária de 2019, que prevê um suplemento a fixar em diploma próprio «sem prejuízo do disposto nos n.os 3 e 4 do artigo 98.º». Esses números mantinham o suplemento de risco do regime anterior até à regulamentação do artigo 75.º. O decreto-lei de dezembro de 2023 é esse diploma próprio: cria o suplemento de missão, revoga os n.os 3 e 4 do artigo 98.º com efeitos a 1 de janeiro de 2023 (artigos 8.º, alínea a), e 10.º) e salvaguarda no artigo 9.º o valor já auferido; o artigo 7.º só fixa o nível remuneratório a considerar para o período anterior e não mantém esses números em vigor. A remissão aponta para uma salvaguarda transitória que cumpriu a sua função, e não para uma norma revogada por lapso. Não encontrei retificação do decreto-lei de 2023.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-c-2023-835994079"
+  ]
+}

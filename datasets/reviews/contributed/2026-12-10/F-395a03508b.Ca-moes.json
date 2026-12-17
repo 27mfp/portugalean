@@ -1,0 +1,20 @@
+{
+ "finding": "F-395a03508b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º do Decreto-Lei n.º 312/84 (ensino médico em articulação com instituições hospitalares) manda aplicar às ações de formação pós-graduada «previstas no n.º 5 do artigo anterior». O artigo 13.º, n.º 5, foi revogado, com todo o artigo 13.º, pelo artigo 42.º, n.º 1, alínea a), do Decreto-Lei n.º 188/2003. Esse decreto-lei e o Decreto-Lei n.º 206/2004 (que revoga os artigos 1.º e 16.º) não tocam no artigo 14.º, e nenhum deles traz cláusula de remissões ou regime que reponha o n.º 5. A remissão visa assim uma norma revogada, sem substituto indicado. Verifiquei os Decretos-Leis n.º 312/84, n.º 294/85, n.º 246/89, n.º 311/94, n.º 188/2003 e n.º 206/2004; não encontrei declarações de retificação do Decreto-Lei n.º 206/2004.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1989-618876",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1994-571600",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2004-480522"
+ ]
+}

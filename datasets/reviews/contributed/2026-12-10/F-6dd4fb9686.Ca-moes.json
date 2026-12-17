@@ -1,0 +1,17 @@
+{
+  "finding": "F-6dd4fb9686",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 2.º, alínea h), da lei de 1992 que autoriza o Governo a legislar sobre as relações coletivas de trabalho, que manda adequar o regime da decisão arbitral ao «artigo 23.º da Lei n.º 31/86». A autorização legislativa tem a duração de 90 dias (artigo 3.º) e esgotou-se com o uso ou com o decurso do prazo, pelo que o artigo 2.º é norma temporária já sem efeito. Acresce que a Lei n.º 63/2011, que revogou a Lei n.º 31/86 (artigo 5.º), manda considerar como feitas à nova Lei da Arbitragem Voluntária todas as remissões para a lei revogada (artigo 3.º). Não abri o decreto-lei que usou a autorização nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-1992-300395",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-1986-218957",
+    "https://diariodarepublica.pt/dr/detalhe/lei/63-2011-145578"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-19e7700f65",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 2, da portaria de janeiro de 2014 sobre a repartição das receitas dos leilões de licenças de emissão, que manda a APA determinar o valor da «subalínea iv) da alínea a) do n.º 3 do artigo 17.º» do Decreto-Lei n.º 38/2013. O decreto-lei de 2020 revoga o de 2013 (artigo 47.º) e mantém em vigor, até 31 de dezembro de 2020 ou até conclusão de procedimentos, só os artigos 10.º a 14.º e 18.º e outras normas indicadas, entre as quais não está o artigo 17.º. O seu artigo 23.º, n.º 3, fixa a repartição das receitas dos leilões, sem cláusula de equiparação de remissões, mas o artigo 46.º, n.º 5, mantém aplicáveis as portarias emitidas ao abrigo do decreto-lei de 2013 até à entrada em vigor das novas. Duas leituras plausíveis: remissão quebrada, ou portaria ainda aplicável com o regime sucessor. Não abri retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444"
+  ]
+}

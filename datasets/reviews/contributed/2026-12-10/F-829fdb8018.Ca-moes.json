@@ -1,0 +1,15 @@
+{
+  "finding": "F-829fdb8018",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 4.º, n.º 2, alínea d), do decreto-lei de 2012 que executa o regulamento europeu sobre classificação, rotulagem e embalagem de substâncias, onde se lê «n.º 6 do artigo 37.º do mesmo Regulamento». No texto publicado, «o mesmo Regulamento» é o Regulamento CLP, referido na própria alínea (anexo VI do Regulamento CLP) e na alínea e), que fala em «n.º 1 e do n.º 6 do artigo 37.º do Regulamento CLP»; o decreto-lei de 2002 sobre biocidas só aparece na alínea b), a propósito de outras consultas. A remissão é para um ato da União, não para o artigo 37.º revogado do decreto-lei nacional, pelo que não há remissão quebrada. Não abri retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2012-175776"
+  ]
+}

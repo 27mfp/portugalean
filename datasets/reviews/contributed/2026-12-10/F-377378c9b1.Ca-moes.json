@@ -1,0 +1,19 @@
+{
+ "finding": "F-377378c9b1",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 23.º da Portaria 278/2013 (nota final de honorários), na redação da Portaria 46/2015, remete para o «n.º 6 do artigo 48.º da Lei n.º 23/2013» (o inventário pode findar na conferência por acordo dos interessados). O artigo 8.º da Lei 117/2019 dá nova redação ao artigo 48.º do regime e imprime o n.º 6 como «...», pelo que o texto do n.º 6 não foi reescrito. A Lei 117/2019 (em vigor em 1 de janeiro de 2020) revoga no artigo 10.º o regime do processo de inventário anexo à Lei 23/2013, «sem prejuízo» do artigo 11.º, cujo n.º 2 mantém esse regime para os inventários pendentes nos cartórios notariais, e o novo regime do inventário notarial, anexo à mesma lei, manda praticar os atos por meios eletrónicos «nos termos da Portaria n.º 278/2013, de 26 de agosto, na sua redação atual». Duas leituras plausíveis: remissão a norma revogada, ou remissão que continua a valer para os inventários pendentes e que a Portaria mantida acompanha. Li a Portaria 278/2013, a Portaria 46/2015 (que reescreve o artigo 23.º e outros artigos da portaria), a Lei 23/2013 e a Lei 117/2019 (artigos 8.º a 11.º e anexo); não li a Portaria 78/2018 além do preâmbulo nem verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2013-499512",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/46-2015-66567261",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/78-2018-114880293"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-b4027a0e4f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 60.º, n.º 4, da portaria de fevereiro de 2023 sobre os apoios a programas de ação em áreas sensíveis, que, quanto à transmissão parcial do compromisso, remete para os «n.os 1 e 2 do artigo 58.º». A portaria de março de 2024 (artigo 5.º, n.º 1) revoga os n.os 1, 2, 3 e 5 do artigo 58.º, com efeitos a 1 de janeiro de 2024, e o preâmbulo explica que se suprime a possibilidade de aumentar a área apoiada, mas não altera o artigo 60.º, nem prevê cláusula de equiparação de remissões. O artigo 6.º, transitório, trata de outra matéria. A norma citante mantém-se com a remissão impressa e o ato revogatório, que alterou outros artigos mas não o 60.º, não prevê sucessor equiparado. Não abri retificações nem atos posteriores.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2024-854483071"
+  ]
+}

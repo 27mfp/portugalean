@@ -1,0 +1,23 @@
+{
+  "finding": "F-1667a4608c",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 16.º, n.º 2, do Decreto-Lei n.º 105/2004 (contratos de garantia financeira), na redação do Decreto-Lei n.º 192/2012, só considera medidas de saneamento as medidas de resolução aplicadas com a dispensa temporária do cumprimento de obrigações, «nos termos do disposto […] na alínea b) do n.º 1 do artigo 145.º-J» do RGICSF. Na redação do Decreto-Lei n.º 31-A/2012 o artigo 145.º-J («Outras providências») tinha no n.º 1 a alínea b) «Dispensa temporária do cumprimento pontual de obrigações anteriormente contraídas». A Lei n.º 23-A/2015 reescreveu o artigo 145.º-J («Procedimento geral», redução e conversão de créditos) e a Lei n.º 23-A/2022 voltou a reescrevê-lo, dando-lhe a redação atual. Em ambas as redações o n.º 1 não tem alíneas e não contém a dispensa temporária do cumprimento de obrigações; o n.º 2 tem alíneas a) e b), mas tratam do efeito sobre os acionistas, tema diferente do da remissão. O texto das duas leis não prevê essa dispensa em lado nenhum. O Decreto-Lei n.º 105/2004 não foi alterado a este respeito pela Lei n.º 23-A/2015, pelo Decreto-Lei n.º 85/2011 nem pela Lei n.º 1/2025 (que só mexe nos artigos 1.º e 3.º), e não há cláusula de remissões. As Declarações de Retificação n.º 4/2023 e n.º 6-A/2023 só corrigem o n.º 10 do artigo 145.º-J, não o n.º 1. A remissão aponta para alínea que já não existe. Verifiquei os Decretos-Leis n.º 105/2004, n.º 85/2011, n.º 192/2012 e n.º 31-A/2012, as Leis n.º 23-A/2015, n.º 23-A/2022 e n.º 1/2025 e as duas declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2004-302527",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2012-175333",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2011-670530",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946",
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336",
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-2025-902120308",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823",
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612"
+  ]
+}

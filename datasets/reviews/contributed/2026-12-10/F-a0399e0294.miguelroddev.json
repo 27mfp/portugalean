@@ -1,0 +1,16 @@
+{
+  "finding": "F-a0399e0294",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 20-B/2023, artigo 15.º, n.º 2, alínea a), cites 'o limite previsto na alínea c) do n.º 1 do artigo anterior', which when published was artigo 14.º (income limit of the sixth IRS bracket). Decreto-Lei n.º 91/2023, artigo 13.º, added artigo 14.º-A (Dever de diligência reforçado: an opening sentence and two alíneas, no números) between them; its artigo 12.º amended artigos 14.º, 16.º, 17.º and 25.º but not artigo 15.º. Since 12 October 2023 'o artigo anterior' is 14.º-A, which has no n.º 1. Alínea b) of the same número has the same slip. Under artigo 25.º, n.º 3, as amended, artigos 13.º to 21.º-A applied until 31 December 2024, so the slip mattered while the bonificação ran.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-b-2023-210543863",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2023-222645051"
+  ]
+}

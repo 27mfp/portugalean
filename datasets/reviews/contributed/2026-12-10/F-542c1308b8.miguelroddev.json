@@ -1,0 +1,17 @@
+{
+  "finding": "F-542c1308b8",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The citing rule is no longer in force. Decreto-Lei n.º 384/2007 as published, artigo 6.º, n.º 3, makes the central register of life-insurance contracts 'sujeito a notificação à Comissão Nacional de Protecção de Dados, nos termos do disposto no artigo 27.º da Lei n.º 67/98'. Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 without a clause on references to it, but its artigo 62.º, n.º 2, provides that 'Todas as normas que prevejam autorizações ou notificações de tratamento de dados pessoais à CNPD, fora dos casos previstos no RGPD e na presente lei, deixam de vigorar à data de entrada em vigor do RGPD'. Artigo 6.º, n.º 3, of Decreto-Lei n.º 384/2007 is a rule of that kind, so the citation sits in a rule that ceased to apply, not in one that operates today.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-2007-628369",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

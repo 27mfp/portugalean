@@ -1,0 +1,16 @@
+{
+  "finding": "F-0133a7ec57",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 127/2013 as published, artigo 18.º, n.º 2, begins 'Sem prejuízo do previsto no artigo 11.º da Lei n.º 19/2006, de 12 de junho' (the law on access to environmental information). Lei n.º 26/2016, artigo 47.º, alínea a), repeals Lei n.º 19/2006 as a whole and contains no clause redirecting references to it; access to environmental information is now governed by Lei n.º 26/2016 itself. Decreto-Lei n.º 127/2013 was not updated.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546",
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807"
+  ]
+}

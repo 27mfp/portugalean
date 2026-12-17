@@ -1,0 +1,17 @@
+{
+  "finding": "F-06d0c440e6",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 344/98, 3.º, added artigo 45.º to the Regulamento approved by Portaria n.º 85/98: 'Os limites estabelecidos no n.º 4 do artigo 41.º e no artigo 42.º não se aplicam [...]'. At the time artigo 41.º, n.º 4, was the rule allowing one increase of up to 2 ha in the area under aid. Portaria n.º 108/2000, 3.º, gave artigo 41.º new wording with only n.os 1 to 3 (modification for arborização or emparcelamento) and left artigo 45.º unchanged, so it cites a número that no longer exists. The regime closed to new applications under 1.º of the same Portaria, so the stale citation now has little practical effect.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/85-1998-209843",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/344-1998-476075",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/108-2000-413396"
+  ]
+}

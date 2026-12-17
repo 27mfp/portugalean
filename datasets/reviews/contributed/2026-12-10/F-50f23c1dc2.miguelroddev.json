@@ -1,0 +1,15 @@
+{
+  "finding": "F-50f23c1dc2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 249/2000 as published, artigo 14.º, n.º 1, requires the câmara municipal to check 'os requisitos previstos nas alíneas a) a c) do n.º 1 do artigo 13.º'. Artigo 13.º (Condições de trânsito) has no números: an opening sentence followed directly by alíneas a) to f). The alíneas meant exist, but the 'n.º 1' does not; the citation should read 'alíneas a) a c) do artigo 13.º'. Both articles keep their 2000 wording.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2000-540864"
+  ]
+}

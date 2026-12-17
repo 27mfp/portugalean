@@ -1,0 +1,16 @@
+{
+  "finding": "F-83622f79f0",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The program resolves the citation to the wrong act. Portaria n.º 8-B/2007, artigo 1.º, n.º 2, says 'As referências aos artigos constantes da presente portaria respeitam ao Decreto-Lei n.º 220/2006'. So artigo 4.º, n.º 2 ('os limites fixados no n.º 4 do artigo 10.º, para efeitos do disposto no artigo 63.º') cites artigos 10.º and 63.º of Decreto-Lei n.º 220/2006, the limits on cessations by agreement, as n.º 1 of the same article does ('n.os 4 e 5 do artigo 10.º'). The Portaria's own artigo 10.º (subsídio social de desemprego subsequente), which Portaria n.º 394/2026/1, artigo 33.º, alínea a), repeals with effect from 31 December 2026, is a single paragraph and is not what is cited.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/8-b-2007-236922",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245"
+  ]
+}

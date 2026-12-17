@@ -1,0 +1,17 @@
+{
+  "finding": "F-3da0860426",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The citing regulation is itself repealed. Regulamento da CMVM n.º 3/2015 as published, artigo 3.º, requires valuation criteria to be justified and filed 'nos termos do disposto na alínea a) do n.º 1 e no n.º 3 do artigo 307.º-B do Código dos Valores Mobiliários'. Lei n.º 35/2018 rewrote artigo 307.º-B and prints its n.º 3 as '(Revogado.)', so the citation was stale from 2018. Regulamento da CMVM n.º 7/2023, artigo 6.º, provides 'São revogados os Regulamentos da CMVM n.os 2/2015 e 3/2015', in force on 1 January 2024 (artigo 7.º, n.º 1); DRE's consolidation of Regulamento n.º 3/2015 does not show this. The defect lasted from 2018 to 2023; no provision in force carries the citation now.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2015-70890433",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680",
+    "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2023-835896543"
+  ]
+}

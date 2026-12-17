@@ -1,0 +1,15 @@
+{
+  "finding": "F-2192ada942",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Same sentence as F-cbbad18a8c: Decreto-Lei n.º 191/98, Regulamento, artigo 133.º, n.º 2, alínea a), cites alínea h) 'do n.º 2 do artigo 114.º'. As published, artigo 114.º, n.º 2, is a single sentence on the «Pack A» marking with no alíneas; the equipment list, including alínea h) (caixa de primeiros socorros), is n.º 1. Both articles keep their 1998 wording. A slip for n.º 1.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046"
+  ]
+}

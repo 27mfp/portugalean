@@ -1,0 +1,16 @@
+{
+  "finding": "F-87401e1147",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Portaria n.º 188/2025/1, artigo 2.º, n.º 7, requires the reports weighing the contributions 'das consultas públicas decorrentes dos n.os 1, 2 e 6' to be published online. Portaria n.º 467/2026/1, artigo 3.º, provides 'É revogado o n.º 1 do artigo 2.º da Portaria n.º 188/2025/1'; n.º 1 required a calendar and work programme before each planning cycle. The same Portaria amends only a point of the anexo and leaves n.º 7 as it was, so n.º 7 still lists a repealed número.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/188-2025-915072123",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/467-2026-1184835235"
+  ]
+}

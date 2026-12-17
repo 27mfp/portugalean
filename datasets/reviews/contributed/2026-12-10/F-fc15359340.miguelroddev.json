@@ -1,0 +1,16 @@
+{
+  "finding": "F-fc15359340",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "An error of DRE's consolidated text. Portaria n.º 225/2019, artigo 2.º, gives artigo 3.º, n.º 1, of Portaria n.º 274/2015 new alíneas and keeps alínea j) as '[...]'. The definition is now alínea k): '«Intervenções com escala territorial relevante» as intervenções que abranjam áreas mínimas de 750 hectares (ha), sem prejuízo do disposto no artigo seguinte'. The republication annexed to the same Portaria prints alínea j) as '«Florestação de terras não agrícolas» [...]' and alínea k) as that definition with 'artigo seguinte'. The 'n.os 3 e 4' wording the program read (from Portaria n.º 42-A/2019) is no longer printed in the act in force.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/42-a-2019-118894326",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900"
+  ]
+}

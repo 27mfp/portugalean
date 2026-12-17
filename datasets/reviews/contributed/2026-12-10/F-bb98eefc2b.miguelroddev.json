@@ -1,0 +1,15 @@
+{
+  "finding": "F-bb98eefc2b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 109-G/2021 gave new wording to artigo 5.º of Decreto-Lei n.º 24/2014. In it, n.º 5 refers to the pre-contractual information (características principais, identidade do profissional, preço total, direito de retratação, etc.) 'referidas nas alíneas a), d), e), f), g), h), i), m) e r) do n.º 1 do artigo anterior'. Its artigo 12.º, in the same act, added artigos 4.º-A and 4.º-B, so the article before artigo 5.º is now 4.º-B (Sistemas de avaliação), whose n.º 1 deals with consumer reviews and does not have these alíneas. The list meant is artigo 4.º, n.º 1, which n.º 6 of the same article names expressly. The defect was created by the act that wrote the sentence.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207"
+  ]
+}

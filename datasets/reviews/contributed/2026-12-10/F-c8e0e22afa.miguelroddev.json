@@ -1,0 +1,16 @@
+{
+  "finding": "F-c8e0e22afa",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 70/2020, artigo 3.º, n.º 1, sets the access age for 'os regimes de antecipação previstos nas alíneas a), b), c), e), f), i) e j) do artigo anterior'. Artigo 2.º, alínea a), was the regime of workers covered by international agreements in the Azores (Lei n.º 32/96). Lei n.º 82/2023 (OE 2024) repeals 'A alínea a) do artigo 2.º do Decreto-Lei n.º 70/2020' in its norma revogatória (alínea g)). In artigos 290.º and 291.º it moves those workers' pension calculation into Lei n.º 32/96 itself, and it does not amend artigo 3.º. The list in artigo 3.º, n.º 1, still names the repealed alínea a).",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2020-142961481",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-ad2051a561",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "The program misreads the sentence. Portaria n.º 1213/2010, anexo I, artigo 22.º, n.º 4, cites 'alíneas a) e c) e subalíneas i), ii), iii) e v) do n.º 2 do artigo 3.º': the subalíneas are those of alínea c) of n.º 2 of artigo 3.º of the same anexo. As published, and in the 2013 wording in DRE's consolidated text, artigo 3.º, n.º 2, alínea c), has subalíneas i) to iv), so subalínea ii) ('A cumprir os requisitos de natureza técnica e financeira enunciados no artigo 17.º') exists. (Only subalínea v) is absent; that is a separate candidate.)",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1213-2010-306888"
+  ]
+}

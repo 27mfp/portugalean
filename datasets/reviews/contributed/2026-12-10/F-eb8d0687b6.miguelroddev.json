@@ -1,0 +1,18 @@
+{
+  "finding": "F-eb8d0687b6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Lei n.º 5/2008 (base de dados de perfis de ADN para fins de identificação civil e criminal), artigo 24.º, n.º 2, applies 'o n.º 1 do artigo 11.º da Lei da Protecção de Dados Pessoais' (the right of access in Lei n.º 67/98). Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 and says nothing about references to it. However, Lei n.º 59/2019, artigo 67.º, n.º 3, provides that references to Lei n.º 67/98 'consideram-se feitas para o regime da presente lei' where they concern processing by the competent authorities for the prevention, investigation or prosecution of criminal offences. The DNA database serves both civil and criminal identification, so the reference is redirected for its criminal part and dangling, or left to the GDPR, for the civil part.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/5-2008-248015",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

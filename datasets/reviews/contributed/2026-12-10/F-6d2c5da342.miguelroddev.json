@@ -1,0 +1,15 @@
+{
+  "finding": "F-6d2c5da342",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "A redirect clause applies. Decreto-Lei n.º 48/2011, artigo 10.º, n.º 3, waives the communication on ceasing to occupy public space when the establishment closes, 'bastando para esse efeito a mencionada no n.º 6 do artigo 4.º'. Decreto-Lei n.º 10/2015, in its norma revogatória, alínea m), repeals 'os artigos 4.º a 9.º' of Decreto-Lei n.º 48/2011 and leaves artigo 10.º as it was. But its artigo 14.º, 'Remissões para disposições revogadas', provides: 'Quando disposições legais ou contratuais remeterem para preceitos legais revogados pelo presente decreto-lei, entende-se que a remissão vale para as correspondentes disposições do RJACSR, salvo se a interpretação daquelas impuser solução diferente'. The citation is read as one to the closure communication in the RJACSR.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856"
+  ]
+}

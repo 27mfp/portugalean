@@ -1,0 +1,16 @@
+{
+  "finding": "F-31c6237b29",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Decreto-Lei n.º 219/2001, artigo 6.º, alínea c), as published, exempts from imposto do selo 'as operações dos depositários a que se refere o artigo 24.º do mesmo diploma' (Decreto-Lei n.º 453/99). Lei n.º 69/2019 repeals artigos 23.º and 24.º of Decreto-Lei n.º 453/99, and its republication prints artigo 24.º (Funções do depositário) as '(Revogado.)', so the structural fact holds. But the same Lei makes the depositário optional rather than abolishing it: management companies 'podem manter o depositário' or notify the CMVM of its removal. It also keeps operations existing at its entry into force under the regime then in force. The exemption may still bite for funds that kept a depositário or remain under the old regime.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2001-522869",
+    "https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706"
+  ]
+}

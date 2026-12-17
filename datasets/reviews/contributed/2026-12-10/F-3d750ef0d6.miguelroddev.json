@@ -1,0 +1,15 @@
+{
+  "finding": "F-3d750ef0d6",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Lei n.º 66/98 as published, artigo 10.º (Estatuto dos dirigentes das ONGD), has no números: one opening sentence ('Os dirigentes das ONGD gozam dos direitos consagrados nas alíneas seguintes') and alíneas a) to c). Alínea a) begins 'Para o exercício das funções referidas no número anterior'. No número precedes it, and the opening sentence describes no functions; artigo 9.º lists areas of intervention, not the dirigentes' functions. The citation points at nothing in the act.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-1998-234902"
+  ]
+}

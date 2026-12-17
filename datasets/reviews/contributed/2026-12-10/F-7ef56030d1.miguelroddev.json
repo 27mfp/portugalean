@@ -1,0 +1,16 @@
+{
+  "finding": "F-7ef56030d1",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Estatuto dos Benefícios Fiscais, artigo 45.º, n.º 1, alínea b), as worded by Lei n.º 114/2017, requires energy-efficiency compliance 'sem prejuízo do disposto no artigo 6.º do Decreto-Lei n.º 53/2014' (the exceptional regime for urban rehabilitation). Decreto-Lei n.º 95/2019, artigo 18.º, n.º 1, repeals Decreto-Lei n.º 53/2014 as a whole with no clause on references to it, and Lei n.º 12/2022 later left this número unchanged. But artigo 20.º of Decreto-Lei n.º 95/2019 keeps Decreto-Lei n.º 53/2014 applicable to the prior-control procedures for rehabilitation works pending at its entry into force. The reference may still matter for buildings rehabilitated under those procedures, and is stale for the rest.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819"
+  ]
+}

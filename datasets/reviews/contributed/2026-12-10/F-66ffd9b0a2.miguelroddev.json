@@ -1,0 +1,16 @@
+{
+  "finding": "F-66ffd9b0a2",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Portaria n.º 261/2009, artigo 3.º, n.º 4, deems the request tacitly granted when the ICNB does not decide in time, 'desde que se mostre paga a taxa devida nos termos do artigo 4.º'. Decreto-Lei n.º 186/2015, artigo 9.º, alínea d), repeals artigos 4.º and 11.º of the Portaria, and its preamble says the fees for recognition are abolished. So the structural fact holds. But artigo 8.º, n.º 1, of the same Decreto-Lei keeps the Portaria applicable 'com as devidas adaptações [...] com exceção dos artigos 4.º e 11.º' until the new portaria. That transitional rule tells the reader to drop the fee condition, so the reference is dealt with by the repealing act rather than left as a live defect.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/261-2009-605312",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162"
+  ]
+}

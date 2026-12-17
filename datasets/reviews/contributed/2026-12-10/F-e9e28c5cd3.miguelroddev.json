@@ -1,0 +1,16 @@
+{
+  "finding": "F-e9e28c5cd3",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Código Administrativo, artigo 363.º, 2.º (wording of Decreto-Lei n.º 8/76), declares void the deliberations of corpos administrativos taken 'com infracção do disposto nos artigos 334.º e 347.º' (quorum and voting). Lei n.º 79/77, artigo 114.º, n.º 1, expressly repeals artigos 328.º a 358.º, including 334.º and 347.º, and keeps 363.º, so the cited articles are repealed. Lei n.º 79/77 itself put quorum and majority rules for the new local bodies in its own text. Its artigo 114.º, n.º 3, also repeals any provision of the Código contrary to it, so whether this list of nullities still applies to today's municipal bodies (later regulated by other laws) is doubtful. The structural fact holds; the effect of the reference is unclear.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277"
+  ]
+}

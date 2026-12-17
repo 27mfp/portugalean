@@ -1,0 +1,17 @@
+{
+  "finding": "F-d8ffd1ad1a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Estatutos da ERSAR (Lei n.º 10/2014), artigo 11.º, alínea e), gives ERSAR rule-making power over approval of products in contact with drinking water 'nos termos previstos no artigo 21.º do Decreto-Lei n.º 306/2007'. Decreto-Lei n.º 69/2023, artigo 54.º, alínea a), repeals Decreto-Lei n.º 306/2007 as a whole. Artigo 55.º, n.º 2, defers that repeal only for artigo 14.º-A and some alíneas of artigo 31.º, and no clause redirecting references was found. Alínea e) itself never stopped applying: Lei n.º 75-B/2020, artigo 428.º, changed only alínea a) of artigo 11.º (to '(Revogada.)'), and it is alínea a) that Decreto-Lei n.º 77/2024 brings back. Alínea e) still cites the repealed act.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2024-892301178",
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825"
+  ]
+}

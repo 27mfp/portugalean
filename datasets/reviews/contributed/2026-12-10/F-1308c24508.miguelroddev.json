@@ -1,0 +1,15 @@
+{
+  "finding": "F-1308c24508",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Despacho Normativo n.º 18/99 as published, Estatutos da Escola Superior de Enfermagem de Francisco Gentil, artigo 35.º (Funcionamento), has no números: an opening sentence and alíneas a) to e). Alínea b) says 'Além dos casos previstos no número anterior, o conselho administrativo reúne, ordinariamente, uma vez por mês'. There is no número before it; the cases meant are the daily sessions of alínea a). The wording should be 'alínea anterior'.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-1999-542780"
+  ]
+}

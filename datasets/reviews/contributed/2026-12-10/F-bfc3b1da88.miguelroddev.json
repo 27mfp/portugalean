@@ -1,0 +1,17 @@
+{
+  "finding": "F-bfc3b1da88",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Decreto-Lei n.º 107/2009, artigo 3.º, alínea e), defines «Autoridade nacional da água» as 'o Instituto da Água, I. P., nos termos previstos na alínea a) do n.º 1 do artigo 7.º da Lei da Água'. When it was written, Lei n.º 58/2005, artigo 7.º, n.º 1, had alíneas a) (INAG) and b) (ARH). Decreto-Lei n.º 130/2012, artigo 2.º, gave artigo 7.º new wording: n.º 1 is now a single sentence naming the Agência Portuguesa do Ambiente, I. P., as autoridade nacional da água, with no alíneas. Decreto-Lei n.º 107/2009 was not updated, so the citation (and the reference to INAG) is stale since 2012.",
+  "reviewer": {
+    "github": "miguelroddev",
+    "kind": "ai_agent",
+    "model": "Claude Opus 5.5 (claude-opus-5-5)"
+  },
+  "date": "2026-12-16",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2009-608704",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512"
+  ]
+}

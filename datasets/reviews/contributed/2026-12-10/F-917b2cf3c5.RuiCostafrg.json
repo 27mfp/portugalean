@@ -1,0 +1,16 @@
+{
+  "finding": "F-917b2cf3c5",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "No artigo 15.º, n.º 3, do Regulamento aprovado pela Portaria n.º 536/95, a indicação do número anterior aponta para o n.º 2, que não tem alíneas. A alínea b) existe no n.º 1. A Portaria n.º 75/2002, n.º 1.º, altera a alínea c) do n.º 1 e mantém por reticências tanto a alínea b) como os n.os 2 e 3, sem corrigir esta remissão.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/536-1995-526051",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/75-2002-235294"
+  ]
+}

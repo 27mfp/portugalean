@@ -1,0 +1,17 @@
+{
+ "finding": "F-25d6160469",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 11.º do Estatuto da Aposentação (DL 498/72) manda descontar quota sobre a remuneração de funções exercidas em comissão ou requisição «por qualquer das entidades referidas no artigo 1.º e que relevem para o direito à aposentação»; estas palavras constam do texto dado pela Lei 30-C/92. O artigo 9.º da Lei 60/2005 revoga o artigo 1.º do Estatuto, em vigor em 1 de janeiro de 2006 (artigo 10.º); o artigo 2.º da lei só faz a Caixa Geral de Aposentações deixar de inscrever subscritores a partir dessa data e o n.º 2 manda inscrever no regime geral o pessoal que inicie funções depois, sem cláusula de remissões; o artigo 7.º salvaguarda condições de aposentação de subscritores existentes, não a remissão ao artigo 1.º. A Lei 60/2005 não extingue a Caixa. Cita só o artigo 1.º, sem o artigo 2.º, que subsiste. Li o DL 498/72 (artigos 1.º, 2.º e 11.º), a Lei 30-C/92 (artigo que reescreve o artigo 11.º) e a Lei 60/2005 (artigos 2.º, 7.º, 9.º e 10.º); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2005-469066",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-c-1992-444447"
+ ]
+}

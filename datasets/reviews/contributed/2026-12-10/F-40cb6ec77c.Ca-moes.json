@@ -1,0 +1,19 @@
+{
+  "finding": "F-40cb6ec77c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 16.º, n.º 6, do Estatuto do Gestor Público das Empresas Públicas da Região Autónoma da Madeira (texto em vigor desde o decreto legislativo regional de 2013, aberto), que torna aplicável aos gestores, com as necessárias adaptações, vários artigos da Lei n.º 64/93 e o seu artigo 13.º, n.º 4, que prevê a inibição de três anos para o exercício de altos cargos por infração ao artigo 5.º (Lei n.º 64/93, aberta). A Lei n.º 52/2019 (aberta) revoga a Lei n.º 64/93 no artigo 24.º, n.º 1, alínea b), sem cláusula sobre remissões feitas para ela; o n.º 2 mantém em vigor, até à alteração dos estatutos político-administrativos das regiões, as disposições aplicáveis aos titulares do artigo 1.º, n.º 2, alínea b), da Lei n.º 64/93 (na redação da Lei n.º 28/95, também aberta), isto é, aos membros dos governos regionais. Os gestores públicos das empresas regionais não estão entre eles. O decreto legislativo regional de 2021 (aberto) alterou o estatuto do gestor público da Madeira mas não tocou neste artigo, e o seu artigo 61.º só redireciona remissões para o regime do setor empresarial regional, não para a Lei n.º 64/93. O artigo 13.º, n.º 4, refere-se a altos cargos políticos e públicos e não está limitado pelo n.º 1 aos altos cargos públicos, pelo que, para os membros dos governos regionais, pode subsistir ao abrigo do artigo 24.º, n.º 2, da Lei n.º 52/2019; é a mesma dúvida da remissão do estatuto dos Açores para a Lei n.º 64/93. Há duas leituras plausíveis (remissão para norma revogada, ou para norma ainda em vigor para alguns titulares) e não as separo. Não abri retificações destes atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2013-484080",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180",
+    "https://diariodarepublica.pt/dr/detalhe/lei/28-1995-434626",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2021-166099800"
+  ]
+}

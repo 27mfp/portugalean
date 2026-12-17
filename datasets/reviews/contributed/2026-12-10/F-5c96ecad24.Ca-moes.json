@@ -1,0 +1,19 @@
+{
+ "finding": "F-5c96ecad24",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 5 do artigo 7.º da Portaria 178-B/2016, na redação da Portaria 45-B/2021, trata a alteração da potência contratada pelo beneficiário «para um valor superior ao estabelecido na alínea c) do n.º 1 do artigo 5.º do Decreto-Lei n.º 138-A/2010», que o DL 172/2014 fixou em 6,9 kVA; o texto citado é de 2021, anterior à revogação do decreto-lei em 2022, e não foi reeditado depois. O artigo 305.º, alínea h), do DL 15/2022 revoga todo o DL 138-A/2010 (em vigor em 15 de janeiro de 2022, artigo 307.º), sem cláusula de remissões; o artigo 306.º mantém em vigor a regulamentação dos decretos-leis revogados e as suas disposições sancionatórias «em tudo o que não contrarie» o novo decreto-lei, «até à respetiva atualização». O regime sucessor da tarifa social consta do artigo 186.º do DL 15/2022 (clientes economicamente vulneráveis), sem remeter a portaria para ele. A Portaria 178-B/2016 só foi alterada pela Portaria 45-B/2021 e não foi revogada nem atualizada depois. Duas leituras plausíveis: remissão a diploma revogado; ou portaria de execução mantida pelo artigo 306.º, cuja remissão se lê para o regime atual. Li a Portaria 178-B/2016, o DL 138-A/2010 e o DL 15/2022 (artigos 186.º e 305.º a 307.º), a Portaria 45-B/2021 e o DL 172/2014 (artigo 2.º); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/45-b-2021-158545440",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505"
+ ]
+}

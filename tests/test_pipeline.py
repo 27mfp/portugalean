@@ -739,13 +739,14 @@ class NotTodaysText(unittest.TestCase):
             prov = {f"{new}#b0/art-5": {"text": clause, "designation": "5", "status": "in_force", "version_date": "2002-03-11"}}
             articles = defaultdict(list, {(new, 0): [f"{new}#b0/art-5"]})
             for number, text in enumerate(openings, 1):
-                prov[f"{new}#b1/art-{number}"] = {"text": text, "designation": str(number), "status": "in_force", "version_date": "2002-03-11"}
+                prov[f"{new}#b1/art-{number}"] = {"text": text, "designation": str(number), "status": "in_force", "version_date": "2002-03-11", "path": f"Diploma > Anexo > Artigo {number}.º"}
                 prov[f"{home}#b0/art-{number}"] = {"text": text, "designation": str(number), "status": home_status, "version_date": home_date}
                 articles[(new, 1)].append(f"{new}#b1/art-{number}")
                 articles[(home, 0)].append(f"{home}#b0/art-{number}")
             corpus = SimpleNamespace(
                 instruments={new: {"id": new, "numero": "57/2002", "ano": 2002}, home: {"id": home, "numero": "168/97", "ano": 1997}},
                 prov=prov, articles=articles, bodies={new: [0, 1], home: [0]}, checked=set(), reprints={},
+                names_folded={}, by_slug={}, designations={},
             )
             Corpus._reprints_by_text(corpus)
             return corpus.reprints
@@ -756,6 +757,65 @@ class NotTodaysText(unittest.TestCase):
         # Lei n.º 72/2013 and Decreto-Lei n.º 44/2005: where the act named stopped earlier than the
         # annex, it is the annex that DRE keeps up to date.
         self.assertEqual(reprints("in_force", "2001-01-01"), {})
+
+    def test_annex_reprinted_by_a_clause_outside_the_first_numbering_or_by_name(self):
+        from collections import defaultdict
+        from types import SimpleNamespace
+
+        def reprints(new, clause_id, clause, annex_body, annex_path, home, home_body, openings, designations, clause_path="Diploma > Capítulo VI > Secção III > Artigo 41.º"):
+            prov = {clause_id: {"text": clause, "designation": clause_id.rsplit("-", 1)[1], "status": "in_force", "version_date": "2017-08-31", "path": clause_path}}
+            clause_body = int(clause_id.split("#b")[1].split("/")[0])
+            articles = defaultdict(list, {(new[0], clause_body): [clause_id]})
+            for number, text in enumerate(openings, 1):
+                mine, theirs = f"{new[0]}#b{annex_body}/art-{number}", f"{home[0]}#b{home_body}/art-{number}"
+                prov[mine] = {"text": text, "designation": str(number), "status": "in_force", "version_date": "2017-08-31", "path": f"{annex_path} > Artigo {number}.º"}
+                prov[theirs] = {"text": text, "designation": str(number), "status": "in_force", "version_date": "2021-05-21", "path": f"Diploma > Artigo {number}.º"}
+                articles[(new[0], annex_body)].append(mine)
+                articles[(home[0], home_body)].append(theirs)
+            corpus = SimpleNamespace(
+                instruments={new[0]: {"id": new[0], "numero": new[1], "ano": new[2]}, home[0]: {"id": home[0], "numero": home[1], "ano": home[2]}},
+                prov=prov, articles=articles, bodies={new[0]: sorted({0, clause_body, annex_body}), home[0]: [home_body]}, checked=set(), reprints={},
+                names_folded={}, by_slug={}, designations=designations,
+            )
+            Corpus._reprints_by_text(corpus)
+            return corpus.reprints
+
+        # Decreto-Lei n.º 68-A/2015: artigo 41.º comes after the articles that amend other acts, in
+        # a numbering of its own, and anexo X begins as Decreto-Lei n.º 23/2010 does.
+        cogeneration = (
+            "1 - O presente decreto-lei estabelece a disciplina da atividade de cogeração e procede à transposição para a ord",
+            "1 - O presente decreto-lei aplica-se à produção de energia eléctrica e mecânica e de calor útil produzidos em co",
+            "1 - A produção em cogeração classifica-se em:\ra) Cogeração de elevada eficiência;\rb) Cogeração eficiente.",
+        )
+        clause = "É republicado, no anexo X ao presente decreto-lei, do qual faz parte integrante, o Decreto-Lei n.º 23/2010, de 25 de março, com a redação atual."
+        new, home = ("pt/dec-lei/68-a/2015", "68-A/2015", 2015), ("pt/dec-lei/23/2010", "23/2010", 2010)
+        self.assertEqual(
+            reprints(new, f"{new[0]}#b1/art-41", clause, 2, "Diploma > Anexo X > Capítulo I", home, 0, cogeneration, {}),
+            {(new[0], 2): home[0]},
+        )
+        # The same words inside another annex are that annex's, not a clause of the act.
+        self.assertEqual(
+            reprints(new, f"{new[0]}#b1/art-41", clause, 2, "Diploma > Anexo X > Capítulo I", home, 0, cogeneration, {}, clause_path="Diploma > Anexo IX > Artigo 41.º"),
+            {},
+        )
+
+        # Decreto-Lei n.º 111-B/2017, artigo 11.º, n.º 1: the code is named, and no act by number.
+        code = (
+            "1 - O presente Código estabelece a disciplina aplicável à contratação pública e o regime substantivo dos contrat",
+            "1 - São entidades adjudicantes:\na) O Estado;\nb) As Regiões Autónomas;\nc) As autarquias locais;",
+            "1 - Para efeitos do presente Código, entende-se por contraentes públicos:\na) As entidades referidas no n.º 1 do",
+        )
+        clause = "1 - É republicado, no anexo iii ao presente decreto-lei, do qual faz parte integrante, o Código dos Contratos Públicos, com a redação atual."
+        new, home = ("pt/dec-lei/111-b/2017", "111-B/2017", 2017), ("pt/dec-lei/18/2008", "18/2008", 2008)
+        named = {"codigo dos contratos publicos": [home[0]], "nona alteracao ao codigo dos contratos publicos": [new[0]]}
+        self.assertEqual(
+            reprints(new, f"{new[0]}#b0/art-11", clause, 1, "Diploma > Anexo III > Parte I > Título I", home, 1, code, named),
+            {(new[0], 1): home[0]},
+        )
+        # Whole words only: the "Código dos Contratos Público-Privados" is not named here.
+        self.assertEqual(reprints(new, f"{new[0]}#b0/art-11", clause, 1, "Diploma > Anexo III > Parte I > Título I", home, 1, code, {"codigo dos contratos publico": [home[0]]}), {})
+        # A name of one word could be any act's.
+        self.assertEqual(reprints(new, f"{new[0]}#b0/art-11", clause, 1, "Diploma > Anexo III > Parte I > Título I", home, 1, code, {"codigo": [home[0]]}), {})
 
     def test_unit_with_no_date_of_repeal(self):
         from types import SimpleNamespace

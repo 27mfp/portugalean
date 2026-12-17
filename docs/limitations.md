@@ -128,8 +128,10 @@ nine codes applies there, and more:
     art. 36.º-A), and a cross-reference kept in the numbering it had before the act was
     renumbered and republished (Estatuto dos Militares das Forças Armadas of 1999,
     arts. 152.º and 154.º);
-  - a republication annexed to an amending act that names no act by number, or that a later
-    republication replaced (Decreto-Lei n.º 270/2009);
+  - a republication annexed to an amending act that names what it republishes neither by
+    number nor by a name the corpus has, or that a later republication replaced (Decreto-Lei
+    n.º 270/2009), and one of an act whose articles DRE labels without the word "Artigo"
+    (Portaria n.º 1473-B/2008, in anexo III of Portaria n.º 296-A/2013);
   - a repealing act that says how references are read by describing what it repeals (`o
     regime jurídico ... aprovado pelo Decreto-Lei n.º 317/2009`) instead of naming its
     number or calling it repealed, repealed articles for which DRE names no repealing act, and a

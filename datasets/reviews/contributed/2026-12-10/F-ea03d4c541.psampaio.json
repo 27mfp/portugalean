@@ -1,0 +1,19 @@
+{
+ "finding": "F-ea03d4c541",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 8.º, n.º 3, alínea g), do Decreto Regulamentar Regional n.º 8/2015/M remete para as unidades de gestão. O artigo 23.º do Decreto Regulamentar Regional n.º 5/2020/M revoga o diploma citante com uma reserva temporária para o setor do mar. O seu artigo 8.º já atribui ao novo gabinete a função equivalente, com remissão para o artigo 16.º, n.º 3, do Decreto Regulamentar Regional n.º 8-A/2019/M. Mesmo seguindo a exceção marítima, o artigo 16.º, n.º 4, do Decreto Regulamentar Regional n.º 8/2020/M conserva as normas só até à criação da Direção Regional do Mar. O Decreto Regulamentar Regional n.º 25/2020/M aprovou a respetiva orgânica e entrou em vigor em 31 de março de 2020 (artigos 1.º e 10.º). A consolidação mantém visível uma remissão de um diploma já revogado.",
+ "reviewer": {
+  "github": "psampaio",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2015-67191204",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2020-128277508",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/25-2020-130829773"
+ ]
+}

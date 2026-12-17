@@ -1,0 +1,19 @@
+{
+ "finding": "F-a69abcf9b7",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 109.º, n.º 4, do Decreto-Lei n.º 555/99 dizia expressamente «nos termos do artigo 108.º». A Lei n.º 60/2007 substituiu a indicação por «artigo anterior» e introduziu o artigo 108.º-A, sobre intervenção da CCDR. Na republicação do Decreto-Lei n.º 108/2026, o artigo 108.º, n.º 1, inclui expressamente os custos de realojamento. O 108.º-A, escolhido pelo programa, está revogado e nem sequer precede imediatamente o 109.º: entre ambos figuram o 108.º-B e o 108.º-C, também este último revogado. A posição e a matéria apontam para artigos diferentes. A redação inicial sustenta a leitura do 108.º sem demonstrar que o legislador quis remeter para o 108.º-A.",
+ "reviewer": {
+  "github": "psampaio",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2024-870515825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421"
+ ]
+}

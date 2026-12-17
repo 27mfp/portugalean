@@ -1,15 +1,16 @@
 {
  "finding": "F-e54ffe723c",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O DL 310/2009 republica o Estatuto (DL 452/99) com o n.º 2 do artigo 15.º como «(Revogado.)» (o seu artigo 9.º revoga esse número) e reimprime o n.º 3 com «as restantes condições exigidas no número anterior», que é o n.º 2 revogado. Não encontrei regra transitória nem redirecionamento no ato; o n.º 3 podia ler-se como remetendo para o n.º 1, mas o texto impresso não o diz.",
+ "verdict": "rejected",
+ "note": "O DL 310/2009 republica o Estatuto (DL 452/99) com o n.º 2 do artigo 15.º como «(Revogado.)» (o seu artigo 9.º revoga esse número) e reimprime o n.º 3 com «as restantes condições exigidas no número anterior», que é o n.º 2 revogado. A consolidação do DL 452/99 termina em 2009, mas o artigo 3.º, n.º 1, da Lei 139/2015 deu nova redação a todo o Estatuto. No anexo I, o artigo 16.º, n.º 4, remete expressamente para as condições do n.º 1, eliminando o lapso.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
-  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145",
+  "https://diariodarepublica.pt/dr/detalhe/lei/139-2015-70196966"
  ]
 }

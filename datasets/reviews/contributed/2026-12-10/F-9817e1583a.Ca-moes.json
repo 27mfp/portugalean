@@ -1,16 +1,17 @@
 {
  "finding": "F-9817e1583a",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O artigo 172.º, n.º 4, do Decreto Legislativo Regional n.º 29/2011/A manda discriminar «os dados a que se referem as alíneas e) a h) do número anterior». O número anterior é o n.º 3, que só tem as alíneas a) e b); as alíneas e) a h) estão no n.º 2 (quantitativos de resíduos). O n.º 3 usa a mesma fórmula corretamente («alíneas b) e c) do número anterior», o n.º 2). O destino é o n.º 2. A republicação do Decreto Legislativo Regional n.º 19/2016/A imprime o artigo 172.º com as mesmas palavras.",
+ "verdict": "rejected",
+ "note": "O artigo 172.º, n.º 4, do Decreto Legislativo Regional n.º 29/2011/A manda discriminar «os dados a que se referem as alíneas e) a h) do número anterior». O número anterior é o n.º 3, que só tem as alíneas a) e b); as alíneas e) a h) estão no n.º 2 (quantitativos de resíduos). O n.º 3 usa a mesma fórmula corretamente («alíneas b) e c) do número anterior», o n.º 2). O destino é o n.º 2. A republicação do Decreto Legislativo Regional n.º 19/2016/A imprime o artigo 172.º com as mesmas palavras. Contudo, o artigo 157.º, alínea a), do Decreto Legislativo Regional n.º 7/2026/A revogou o título II, que termina no artigo 172.º. Apesar da indicação na consolidação do DRE, a norma citante foi revogada.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/29-2011-146215",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2016-75468668"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2016-75468668",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089"
  ]
 }

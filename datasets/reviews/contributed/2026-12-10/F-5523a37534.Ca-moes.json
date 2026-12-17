@@ -2,11 +2,11 @@
   "finding": "F-5523a37534",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "Esta leitura incide sobre o n.º 4 do artigo 2.º da orgânica da Aerogare Civil das Lajes (Decreto Regulamentar Regional n.º 2/2021/A), que comete à Direção Regional dos Transportes Aéreos e Marítimos, «prevista na subalínea i) da alínea a) do n.º 10 do artigo 19.º» do Decreto Regulamentar Regional n.º 28/2020/A, o apoio à Vice-Presidência. O Decreto Regulamentar Regional n.º 6/2022/A revogou o n.º 28/2020/A (artigo 28.º) e extinguiu essa direção regional (artigo 19.º, n.º 3, alínea f)). A única regra de continuidade que encontrei, o n.º 1 do artigo 18.º, substitui a estrutura orgânica anterior pela nova e não é uma cláusula de remissão, e o n.º 2 trata de serviços que mudam de departamento, não de citações. O n.º 4 do artigo 2.º continua a citar o artigo revogado. A consolidação do Decreto Regulamentar Regional n.º 2/2021/A não mostra alterações nem retificações ao artigo 2.º. No texto original do Decreto Regulamentar Regional n.º 28/2020/A, que abri, a Direção Regional dos Transportes Aéreos e Marítimos consta da Secretaria Regional dos Transportes, Turismo e Energia, no n.º 10 do artigo 19.º.",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 2.º da orgânica da Aerogare Civil das Lajes (Decreto Regulamentar Regional n.º 2/2021/A), que comete à Direção Regional dos Transportes Aéreos e Marítimos, «prevista na subalínea i) da alínea a) do n.º 10 do artigo 19.º» do Decreto Regulamentar Regional n.º 28/2020/A, o apoio à Vice-Presidência. O Decreto Regulamentar Regional n.º 6/2022/A revogou o n.º 28/2020/A (artigo 28.º) e extinguiu essa direção regional (artigo 19.º, n.º 3, alínea f)). O artigo 18.º, n.º 4, redireciona as referências aos departamentos do Governo Regional para os departamentos sucessores. A norma citante identifica um serviço subordinado, a direção regional extinta, e não o departamento, a Secretaria Regional dos Transportes, Turismo e Energia. O n.º 4 não identifica um sucessor para essa remissão específica.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [

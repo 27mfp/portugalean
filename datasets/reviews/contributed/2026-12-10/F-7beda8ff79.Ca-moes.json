@@ -2,16 +2,17 @@
   "finding": "F-7beda8ff79",
   "snapshot": "2026-12-10",
   "verdict": "uncertain",
-  "note": "Esta leitura incide sobre o n.º 1 do artigo 4.º da Portaria n.º 3-A/2014, que remete para a subalínea iii) da alínea a) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013 (compensação do diferencial de receitas dos leilões de licenças de emissão). O Decreto-Lei n.º 12/2020 revogou todo o Decreto-Lei n.º 38/2013 (artigo 47.º, alínea a)), e o artigo 46.º não mantém o artigo 17.º; mantém apenas as disposições dos artigos 2.º, 4.º, 9.º a 14.º e 18.º, entre outras. O n.º 5 do artigo 46.º mantém, no entanto, aplicáveis as portarias emitidas ao abrigo do Decreto-Lei n.º 38/2013 até entrarem em vigor as novas, e a portaria trata de apuramentos ligados ao período CELE 2013-2020 (apuramentos «até 30 de setembro de cada ano», com exceções em 2017 e 2021). Pode ler-se como remissão quebrada numa portaria que a lei nova mantém, ou como regime próprio de um período já terminado. O texto não permite escolher. No texto original do Decreto-Lei n.º 38/2013, que abri, a subalínea iii) da alínea a) do n.º 3 do artigo 17.º trata da compensação nos anos seguintes do diferencial de receitas dos leilões, como a Portaria cita.",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 4.º da Portaria n.º 3-A/2014, que remete para a subalínea iii) da alínea a) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013 (compensação do diferencial de receitas dos leilões de licenças de emissão). O artigo 2.º do Decreto-Lei n.º 10/2019 já tinha reescrito a alínea a) sem subalíneas, eliminando a subalínea iii). O Decreto-Lei n.º 12/2020 revogou todo o Decreto-Lei n.º 38/2013 (artigo 47.º, alínea a)), e o artigo 46.º não mantém o artigo 17.º; mantém apenas as disposições dos artigos 2.º, 4.º, 9.º a 14.º e 18.º, entre outras. O n.º 5 do artigo 46.º mantém, no entanto, aplicáveis as portarias emitidas ao abrigo do Decreto-Lei n.º 38/2013 até entrarem em vigor as novas, e a portaria trata de apuramentos ligados ao período CELE 2013-2020 (apuramentos «até 30 de setembro de cada ano», com exceções em 2017 e 2021). Pode ler-se como remissão quebrada numa portaria que a lei nova mantém, ou como regime próprio de um período já terminado. O texto não permite escolher. No texto original do Decreto-Lei n.º 38/2013, que abri, a subalínea iii) da alínea a) do n.º 3 do artigo 17.º trata da compensação nos anos seguintes do diferencial de receitas dos leilões, como a Portaria cita.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457"
   ]
 }

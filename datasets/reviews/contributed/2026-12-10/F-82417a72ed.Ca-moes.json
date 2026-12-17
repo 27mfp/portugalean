@@ -1,0 +1,20 @@
+{
+ "finding": "F-82417a72ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 29.º, n.º 7, do DLR 27/2015/A exclui as propostas com preço anormalmente baixo cujos esclarecimentos «não tenham sido apresentados nos termos da alínea d) do n.º 1 do artigo 57.º do Código dos Contratos Públicos». A alínea d) foi revogada pelo art. 10.º, n.º 1, b), do DL 111-B/2017, em vigor desde 2018-01-01 (art. 13.º). O art. 12.º, n.º 1, deixa a alínea d) a reger apenas os procedimentos iniciados antes de 2018-01-01; nos procedimentos posteriores, a que o art. 29.º, n.º 7, do DLR 27/2015/A também se aplica, a remissão aponta para alínea revogada. Não presumo que os procedimentos antigos estejam concluídos: o texto não o diz, e por isso a leitura vale só para os procedimentos de 2018 em diante. Não há cláusula de remissão; o DL 111-B/2017 reescreveu o n.º 4 do art. 71.º do CCP para tirar a menção à alínea d), mas o DLR dos Açores continua a citá-la (o DLR 3/2017/A, único que a consolidação lista, não altera o art. 29.º; não encontrei diploma regional posterior que o substitua). Que o art. 71.º, n.º 3, do CCP preveja hoje o pedido de esclarecimentos é regime sucessor sem remissão. As DR 36-A/2017 e 42/2017 (CCP) foram lidas: só tocam, no art. 57.º, a alínea c) do n.º 2, e não a alínea d) do n.º 1 nem o art. 71.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2015-72970526",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-a-2017-114132971",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878"
+ ]
+}

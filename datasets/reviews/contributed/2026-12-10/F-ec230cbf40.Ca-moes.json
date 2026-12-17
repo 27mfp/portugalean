@@ -1,0 +1,18 @@
+{
+ "finding": "F-ec230cbf40",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "No artigo 10.º da Portaria n.º 272-A/2017 «este número» é a quantidade de crianças (até 30), não uma remissão para uma norma: «A este número acresce mais um assistente operacional…». O artigo é ainda uma disposição transitória do ano letivo 2017/2018. A Portaria n.º 245-A/2020 altera os artigos 3.º, 7.º e 8.º, a Portaria n.º 73-A/2021 altera os artigos 3.º, 6.º e 7.º, e a Declaração de Retificação n.º 40-A/2020 só corrige o artigo 8.º: nenhuma toca no artigo 10.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/272-a-2017-108141749",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/245-a-2020-145714385",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/73-a-2021-160534625",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-a-2020-145714413"
+ ]
+}

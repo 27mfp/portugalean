@@ -1,0 +1,17 @@
+{
+ "finding": "F-9ccf0ce16c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O Regulamento da CMVM n.º 3/2015, artigo 18.º, n.º 3, a), subalínea xii), manda o relatório do auditor pronunciar-se sobre as matérias das «alíneas v), vi) e vii)». Essas matérias são as subalíneas v), vi) e vii) da mesma alínea a): são subalíneas, não alíneas, e o destino é claro. O Regulamento n.º 5/2020 volta a imprimir o artigo 18.º com o mesmo texto, e o Regulamento n.º 6/2020 só altera os artigos 15.º a 17.º e anexos; a consolidação da DRE só lista estes dois. Não há outra norma que mude a remissão. É um lapso de unidade, como os casos confirmados do dono.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2015-70890433",
+  "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/5-2020-132513579",
+  "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2020-151322794"
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "finding": "F-9b1b5a88a1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 6.º, n.º 2, do DL 68/2004 (ficha técnica da habitação) manda que os elementos da ficha estejam conformes com as telas finais, «de acordo com o previsto nos n.os 4 e 5 do artigo 128.º do Decreto-Lei n.º 555/99». O art. 128.º do RJUE (regime transitório até à entrada em vigor do regime de verificação da qualidade) foi revogado por inteiro pelo art. 3.º da Lei 60/2007, em vigor desde 2008-03-02, sem cláusula que redirecione as remissões para ele. O art. 6.º, n.º 1, da Lei 60/2007 manteve «o regime anteriormente vigente» só para os processos de licenciamento de obras e operações de loteamento pendentes na câmara à data da entrada em vigor; os seus n.os 3 a 6 não repetem a regra das telas finais. Assim o art. 128.º só continua a valer para procedimentos pendentes em 2008, e para qualquer ficha técnica posterior a remissão aponta para norma revogada. O DL 68/2004 nunca foi ajustado: o DL 10/2024 só revoga o seu art. 9.º. Que o RJUE ainda fale de telas finais noutros artigos não é cláusula de remissão. Alterações e retificações: li a Lei 60/2007, o DL 10/2024 e as declarações de retificação ligadas à consolidação do RJUE: a 13-T/2001 só corrige o n.º 1 do art. 128.º («e do 448/91»), e as 5-B/2000, 46-A/2014 e 29-A/2026/1 não tocam nos n.os 4 e 5 do art. 128.º nem em telas finais; a consolidação do DL 68/2004 não liga retificações. Aqui o n.º 4 (telas finais a juntar ao pedido de utilização).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2004-211028",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-t-2001-572075",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-b-2000-462382",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-a-2014-58815340",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-a-2026-1152696606"
+ ]
+}

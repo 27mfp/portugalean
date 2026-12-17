@@ -1,0 +1,18 @@
+{
+ "finding": "F-908bec5a08",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 38.º, n.º 6, da LTFP (escrito pelo art. 1.º da Lei 35/2014 e mantido como «[...]» pelo DL 51/2022 e pelo DL 13/2024) ressalva «o disposto no número seguinte», isto é, o n.º 7, que impedia propor a 1.ª posição remuneratória a licenciados para técnico superior. O art. 8.º do DL 13/2024 reescreve o artigo 38.º com «7 - (Revogado.)» e o art. 13.º revoga expressamente o n.º 7, com efeitos a 2024-01-01 (art. 14.º). O DL 13/2024 só tem regras transitórias de reposicionamento remuneratório de carreiras (art. 10.º), nada que mande ler a ressalva do n.º 6 como remetendo para outra norma; a regra sobre doutorados passou para o n.º 8, sem remissão. Verifiquei as alterações posteriores indicadas na consolidação (DL 51/2022, DL 13/2024) e a DR 37-A/2014 (só corrige a epígrafe do art. 185.º); não encontrei retificação do DL 13/2024.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2022-186663181",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2024-836437685",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-a-2014-56303285"
+ ]
+}

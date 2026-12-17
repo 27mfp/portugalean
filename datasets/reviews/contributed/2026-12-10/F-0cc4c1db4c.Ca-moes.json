@@ -1,0 +1,16 @@
+{
+ "finding": "F-0cc4c1db4c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 89.º, n.º 4, al. h), do Estatuto da OCC (Lei 139/2015, anexo I) sanciona quem viole «as limitações impostas pelo artigo 71.º relativamente à angariação de clientela», e o art. 71.º era o da publicidade. O art. 7.º da Lei 68/2023 revogou o art. 71.º do Estatuto (em vigor desde 2024-03-01, art. 8.º) e, no mesmo ato, reescreveu o art. 89.º com «h) [...]», deixando a alínea h) intacta e só revogando a alínea a) do n.º 4. As disposições transitórias do art. 6.º não mantêm o art. 71.º, e nenhum texto redireciona a remissão para outra norma. Verifiquei a Lei 68/2023, que é a única alteração à consolidação que toca nos dois artigos; a consolidação não liga retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/139-2015-70196966",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2023-225397114"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-b5b57f4c05",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 32.º do Regulamento Geral e Disciplinar dos Centros Educativos, como foi publicado, tem dois parágrafos sem numeração (os artigos vizinhos numeram os seus), e o segundo fala nos «programas referidos no número anterior», que são os do primeiro parágrafo. O destino é claro, mas o artigo não tem números, como em F-1234063fb2 e no caso F-c4a72e3194. A Lei n.º 11/2026 altera outros artigos do diploma e não o 32.º. A consolidação da DRE do diploma não lista nenhuma declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-d-2000-315335",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2026-1072545706"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-2805ad940e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 58.º, n.º 2, do DLR 24/2012/A (óleos alimentares usados do setor industrial) manda emitir um certificado com «o conteúdo referido no n.º 3 do artigo anterior», isto é, o n.º 3 do art. 57.º (certificado do setor HORECA: denominação, morada, data, assinatura). O art. 157.º, al. b), do DLR 7/2026/A revogou os artigos 52.º a 57.º e 59.º do DLR 24/2012/A, em vigor desde 2026-04-10 (art. 158.º), mas deixou o art. 58.º intacto. O DLR 7/2026/A não tem cláusula que redirecione as remissões para o art. 57.º, e o seu art. 155.º (procedimentos em curso, licenças e planos) não mantém em vigor o art. 57.º nem os certificados; o novo regime regional não repete a lista do certificado (não encontrei os termos «certificado de óleos alimentares usados» no seu texto). Verifiquei o ato revogatório; a consolidação do DLR 24/2012/A não liga retificações e não encontrei declaração de retificação do DLR 7/2026/A.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2012-177801",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2026-1070724089"
+ ]
+}

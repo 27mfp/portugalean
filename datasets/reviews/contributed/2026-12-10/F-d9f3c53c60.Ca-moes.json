@@ -1,0 +1,18 @@
+{
+ "finding": "F-d9f3c53c60",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 2, do Decreto-Lei n.º 4/2015 fala da conferência «mencionada no n.º 5 do artigo 77.º do Código», e o artigo 2.º do mesmo decreto-lei define «Código» como o novo Código do Procedimento Administrativo (CPA), aprovado em anexo. O artigo 77.º do CPA, como publicado, tem cinco números, e o n.º 5 existe. A citação está correta; foi o programa que leu «do Código» como outro diploma (o SIR, citado na mesma frase), e não é erro de consolidação. O Decreto-Lei n.º 11/2023 altera os artigos 62.º, 92.º, 108.º, 117.º, 121.º, 128.º e 130.º do CPA; a Lei n.º 72/2020 não toca no artigo 77.º. A Declaração de Retificação n.º 7-A/2023 respeita ao Decreto-Lei n.º 11/2023 e não toca no artigo 77.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800",
+  "https://diariodarepublica.pt/dr/detalhe/lei/72-2020-148599583",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-a-2023-208013507"
+ ]
+}

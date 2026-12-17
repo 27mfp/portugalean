@@ -1,0 +1,19 @@
+{
+ "finding": "F-e20af1381a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 36.º, n.º 2, al. a), do DLR 27/2015/A diz que o Anexo I a que se refere a alínea a) do n.º 1 do art. 57.º do CCP «é substituído pelo Anexo I ao presente diploma». O art. 8.º do DL 177/2026, em vigor desde 2026-10-01, revoga a alínea a) do n.º 1 do art. 57.º e os anexos I, II, V e XIII do CCP, sem cláusula de remissão. Mas o art. 10.º, n.º 1, só aplica as alterações aos procedimentos iniciados após essa data (as exceções do n.º 2 são a modificação objetiva e a resolução de litígios), pelo que a antiga alínea a) e o anexo I continuam a reger os procedimentos em curso: regra transitória genuína, e não só regime sucessor. A DR 39-A/2026/1 retifica o art. 8.º, al. a) (n.º 28, só o art. 43.º, n.º 8, b)) e não toca no art. 57.º. Duas leituras plausíveis (norma regional que remete para alínea revogada; remissão ainda operante para procedimentos em curso); por isso uncertain.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2015-72970526",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2026-1166969779",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2026-1190825186"
+ ]
+}

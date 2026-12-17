@@ -1,0 +1,21 @@
+{
+  "finding": "F-b8992f39e6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a Portaria n.º 53/2019 (PROF do Algarve). O artigo 13.º, n.º 1 do regulamento anexo (Portaria n.º 53/2019, texto original de 2019) diz que a demarcação das áreas florestais sensíveis, em termos de perigosidade de incêndio, «a que se refere o artigo 6.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual» consta da carta de síntese. O artigo 6.º (zonas críticas, «identificadas, demarcadas e alvo de planeamento próprio nos PROF») está revogado na versão de 2021-10-13 do Decreto-Lei n.º 124/2006. O artigo 80.º, alínea c) do Decreto-Lei n.º 82/2021 revoga o diploma «sem prejuízo do disposto nos n.os 3 e 4 do artigo anterior», que mantêm só regras de gestão de combustível e contraordenações. Mas o artigo 79.º, n.º 8 diz: «As referências a «zonas críticas», constantes do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual, consideram-se realizadas para as APPS definidas no presente decreto-lei». Duas leituras plausíveis. (1) O n.º 8 leva a referência ao artigo 6.º, que trata das zonas críticas, para as APPS, e então a citação tem destino (rejected). (2) O n.º 8 fala de referências a «zonas críticas» como expressão e o regulamento cita o artigo 6.º pelo número, a propósito das «áreas florestais sensíveis»; sem artigo equivalente indicado, a citação fica sem destino (confirmed). Não consigo afastar nenhuma. Declarações de Retificação: A n.º 12/2019 (corrige anexos da Portaria n.º 53/2019) não toca no artigo 13.º; as n.º 39-A/2021 e n.º 27/2017 não tocam nos artigos 6.º, 79.º, n.º 8 ou 80.º; a n.º 18/2025/1 só corrige o n.º 2 do artigo 79.º. Decido este caso e o outro PROF da mesma forma.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/53-2019-119386286",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2017-108238704",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/12-2019-122086330",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-2025-911693281"
+  ]
+}

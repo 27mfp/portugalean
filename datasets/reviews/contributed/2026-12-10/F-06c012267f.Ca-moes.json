@@ -1,0 +1,18 @@
+{
+ "finding": "F-06c012267f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 18.º, n.º 2, do Estatuto dos Funcionários Parlamentares (Lei 23/2011, anexo) diz «No caso previsto no artigo anterior», o art. 17.º (consolidação da mobilidade interna). O art. 7.º da Lei 73-C/2025 revogou os arts. 16.º e 17.º, em vigor desde 2026-01-01 (art. 8.º), sem alterar o art. 18.º nem redirecionar a remissão. Primeira leitura: a remissão aponta para artigo revogado. Segunda leitura: o n.º 2 («a avaliação de desempenho e o tempo de serviço contam-se na categoria em que a consolidação teve lugar») continua a ter objeto, porque a Lei 73-C/2025 revogou o poder de consolidar, não os efeitos das consolidações já feitas ao abrigo do art. 17.º antes de 2026-01-01, e o art. 6.º dessa lei não diz nada sobre elas; por isso uncertain. Li também as Leis 103/2019 e 49/2025, que alteram o EFP mas não os arts. 17.º e 18.º; a consolidação não liga retificações e não encontrei retificação da Lei 73-C/2025.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2011-287780",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-c-2025-993605848",
+  "https://diariodarepublica.pt/dr/detalhe/lei/103-2019-124500717",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2025-913636014"
+ ]
+}

@@ -1,12 +1,12 @@
 {
   "finding": "F-47e00ef553",
   "snapshot": "2026-12-10",
-  "verdict": "uncertain",
-  "note": "Esta leitura incide sobre o artigo 14.º, n.º 1, alínea b), do Decreto-Lei n.º 125/97 (redes e ramais de gases combustíveis da 3.ª família), que pune a infração aos «n.os 3, 4 e 5 do artigo 12.º». O Decreto-Lei n.º 97/2017 revogou os artigos 12.º e 13.º (artigo 36.º, alínea c), «sem prejuízo do disposto no artigo 33.º», sem alterar o artigo 14.º. Os n.os 3 a 5 tratam do termo de responsabilidade e do seu envio; o artigo 34.º, n.º 1, do decreto-lei de 2017 mantém em uso os modelos de termo de responsabilidade até haver novos modelos na plataforma, o que permite ler a obrigação como transitoriamente subsistente. Duas leituras plausíveis. Não abri alterações posteriores nem retificações.",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 14.º, n.º 1, alínea b), do Decreto-Lei n.º 125/97 (redes e ramais de gases combustíveis da 3.ª família), que pune a infração aos «n.os 3, 4 e 5 do artigo 12.º». O Decreto-Lei n.º 97/2017 revogou os artigos 12.º e 13.º (artigo 36.º, alínea c), «sem prejuízo do disposto no artigo 33.º», sem alterar o artigo 14.º. Os n.os 3 e 4 referem-se ao termo de responsabilidade e ao seu envio, mas o n.º 5 atribui aos proprietários a manutenção das instalações de gás. O artigo 33.º trata da plataforma eletrónica. O artigo 34.º, n.º 1, mantém modelos de outros preceitos (artigo 11.º, n.º 1, do DL 521/99 e artigo 6.º, n.º 3, do DL 125/2007). Não mantém os deveres do artigo 12.º do DL 125/97 nem redireciona a remissão sancionatória.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [

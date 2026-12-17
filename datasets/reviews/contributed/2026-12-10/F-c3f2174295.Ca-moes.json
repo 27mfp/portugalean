@@ -2,11 +2,11 @@
  "finding": "F-c3f2174295",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O art. 5.º, n.º 3, da Lei 13/2013 (utilização de GPL e GN em veículos), na redação do art. 8.º do DL 10/2015 (em vigor desde 2015-03-01), diz que, «para efeitos do disposto no número anterior», compete às entidades que exercem atividades de fabrico, adaptação e reparação de veículos disponibilizar os elementos de identificação. O mesmo artigo do DL 10/2015 escreve o n.º 2 como «[Revogado]», e a norma revogatória do DL (alínea c)) revoga o n.º 2 do art. 5.º da Lei 13/2013. A remissão do n.º 3 aponta, assim, para um número revogado pelo mesmo ato que a escreveu, sem norma transitória nem cláusula de remissão. Li o DL 10/2015 (art. 8.º e norma revogatória); a consolidação da Lei 13/2013 só liga este ato e não liga retificações. O texto de base da Lei 13/2013 (art. 5.º) só tinha os n.os 1 (vinheta) e 2 (exclusão de categorias); o n.º 3 foi escrito pelo DL 10/2015, no mesmo artigo em que o n.º 2 passou a «[Revogado]». A norma transitória do seu art. 15.º, n.º 5 (impressos a entregar desde 2016-01-01) respeita a outros artigos.",
+ "note": "O art. 5.º, n.º 3, da Lei 13/2013 (utilização de GPL e GN em veículos), na redação do art. 8.º do DL 10/2015 (em vigor desde 2015-03-01), diz que, «para efeitos do disposto no número anterior», compete às entidades que exercem atividades de fabrico, adaptação e reparação de veículos disponibilizar os elementos de identificação. O mesmo artigo do DL 10/2015 escreve o n.º 2 como «[Revogado]», e a norma revogatória do DL (alínea c)) revoga o n.º 2 do art. 5.º da Lei 13/2013. A remissão do n.º 3 aponta, assim, para um número revogado pelo mesmo ato que a escreveu. O art. 14.º do DL 10/2015 redireciona remissões para as disposições correspondentes do RJACSR, salvo interpretação diferente. O antigo n.º 2 excluía categorias de veículos da obrigação de exibir a vinheta. Não identifiquei no RJACSR uma exclusão equivalente para a identificação dos veículos. A obrigação de disponibilizar os elementos de identificação liga-se materialmente ao n.º 1, mas a cláusula não converte «número anterior» nessa referência.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [

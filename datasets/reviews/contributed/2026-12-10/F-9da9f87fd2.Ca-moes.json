@@ -1,16 +1,17 @@
 {
  "finding": "F-9da9f87fd2",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O artigo 16.º, n.º 3, do Decreto Legislativo Regional n.º 47/2008/A (Parque Natural de Santa Maria) cita as «alíneas a), c) a f), i) e l) a o) do n.º 3 do artigo 13.º». O n.º 3 do artigo 13.º acaba na alínea n): não tem alínea o). O DLR n.º 14/2024/A, ligado pela DRE, só revoga a alínea a) do artigo 7.º e o artigo 8.º, e não altera os artigos 13.º e 16.º. A remissão aponta para uma alínea que não existe.",
+ "verdict": "rejected",
+ "note": "O artigo 16.º, n.º 3, do Decreto Legislativo Regional n.º 47/2008/A (Parque Natural de Santa Maria) cita as «alíneas a), c) a f), i) e l) a o) do n.º 3 do artigo 13.º». O artigo 1.º do Decreto Legislativo Regional n.º 39/2012/A alterou ambos os números. O artigo 13.º, n.º 3, continua a terminar na alínea n), mas o artigo 16.º, n.º 3, passou a enumerar diretamente os atos condicionados no Pico Alto, de a) a l), sem a remissão para a Costa Sudoeste. A consolidação conserva a frase antiga. O Decreto Legislativo Regional n.º 14/2024/A não a repôs.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/47-2008-439171",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2024-901147128",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2012-176069"
  ]
 }

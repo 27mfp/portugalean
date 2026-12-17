@@ -1,0 +1,18 @@
+{
+ "finding": "F-c4a78bb38e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 5.º do DL 147/94 (contas consolidadas das seguradoras) proíbe excluir da consolidação, «ao abrigo do n.º 1», as empresas sujeitas à supervisão do Instituto de Seguros de Portugal. A remissão para o «n.º 1» resulta da Declaração de Retificação 86/94, que substituiu o «número anterior» do texto publicado. O DL 35/2005 (artigo 6.º) deu nova redação ao artigo 5.º com o n.º 1 como «(Revogado.)» e os n.os 2, 3 e 4 como «...», isto é, manteve o n.º 3 sem o alterar, de modo que a remissão ficou a apontar para o n.º 1 revogado pelo próprio ato. O DL 35/2005 não tem norma transitória nem de remissão que reponha o n.º 1; o DL 188/2007, o único outro ato modificador na consolidação, só altera o artigo 10.º. Não foi procurada retificação do DL 35/2005.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-1994-269402",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/86-1994-345969",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2007-520659"
+ ]
+}

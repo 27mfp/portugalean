@@ -1,0 +1,17 @@
+{
+ "finding": "F-c6ab4bd4a2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea b) do n.º 5 do artigo 23.º da LO 1/2001 (eleições autárquicas) exige, nas candidaturas de grupos de cidadãos, a «declaração de propositura, de acordo com o disposto no n.º 8». A LO 1/2021 revogou o n.º 8 (artigo 12.º) e, no artigo 4.º, imprimiu o artigo 23.º com «5 - ... 6 - ... 7 - ... 8 - (Revogado.)», mantendo a remissão no mesmo ato. Ressalva: o mesmo ato reescreveu o artigo 19.º com o conteúdo e a forma da declaração dos proponentes (n.os 7 e 9), o que poderia ser lido como regime sucessor, mas não há norma de remissão ou transitória que redirecione a alínea b). Não li a LO 1-A/2020 nem encontrei declaração de retificação da LO 1/2021 nos atos lidos; nenhum ato posterior lido altera o n.º 5 do artigo 23.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2017-106955047",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039"
+ ]
+}

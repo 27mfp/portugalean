@@ -1,0 +1,23 @@
+{
+  "finding": "F-d4b74c7f25",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea c) do artigo 2.º do Decreto-Lei n.º 28-B/2020 (regime contraordenacional da calamidade), na redação do Decreto-Lei n.º 8-A/2021: a obrigatoriedade do uso de máscaras ou viseiras, «nos termos do artigo 13.º-B do Decreto-Lei n.º 10-A/2020 […] ou do artigo 3.º da Lei n.º 62-A/2020 de 27 de outubro, na sua redação atual». A frase está impressa no texto aberto do Decreto-Lei n.º 8-A/2021, de janeiro de 2021. A Lei n.º 31/2023 (aberta) revoga, no artigo 2.º, a Lei n.º 62-A/2020, que o artigo 3.º, n.º 2, diz não prejudicar os efeitos futuros de factos ocorridos durante a vigência, sem remissão; não verifiquei o destino do artigo 13.º-B do Decreto-Lei n.º 10-A/2020, que a alínea também cita. Duas leituras: a alínea ficou a apontar para norma revogada (confirmed); ou é regime contraordenacional do seu tempo, que só opera para factos de 2020-2022 e já se esgotou (rejected). O Decreto-Lei n.º 66-A/2022 não lista o Decreto-Lei n.º 28-B/2020 e não verifiquei se este foi revogado ou caducou, pelo que não decido. O artigo 3.º da Lei n.º 62-A/2020 (aberta) é o artigo do «Uso de máscara». Abri o Decreto-Lei n.º 10-A/2020, mas o texto aberto é o original e não tem o artigo 13.º-B; o que digo sobre esse artigo não o confirma. Discrepância entre texto alterador e republicação: o artigo 6.º do Decreto-Lei n.º 104/2021 (aberto), de novembro de 2021, reimprime o artigo 2.º do Decreto-Lei n.º 28-B/2020 com a alínea c) como «...», ou seja, sem a tocar, e o Decreto-Lei n.º 56-C/2021 (aberto) também a imprime «[...]»; nenhum ato alterador retirou as palavras «ou do artigo 3.º da Lei n.º 62-A/2020». Mas a republicação em anexo ao Decreto-Lei n.º 104/2021 (artigo 19.º) imprime a alínea c) só «nos termos do artigo 13.º-B do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual», sem a referência à Lei n.º 62-A/2020, que não consegui explicar pelo texto alterador. A Declaração de Retificação n.º 41/2021 (aberta) corrige apenas o n.º 2 do artigo 5.º e o n.º 2 do artigo 8.º do anexo, não a alínea c) do artigo 2.º. Em qualquer caso, em novembro de 2021 a Lei n.º 62-A/2020 estava em vigor, pelo que nenhuma das reimpressões é nova promulgação posterior à revogação de 2023. Por isso continuo em uncertain: as palavras constam do texto alterador, mas a versão republicada, que o DRE apresenta como a atual, já não as tem.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2021-154946851",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2023-215097639",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2021-175043500",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/41-2021-175780032",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-c-2021-166981177",
+    "https://diariodarepublica.pt/dr/detalhe/lei/62-a-2020-146435561",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-d52e47bfeb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 1, da Portaria n.º 201/2015 manda aplicar o «n.º 1 do artigo 16.º do Decreto-Lei n.º 137/2014». O artigo 16.º desse decreto-lei trata das competências de coordenação técnica do FEADER e não tem n.º 1. O texto sobre procedimento concursal está no artigo 16.º, n.º 1, do Decreto-Lei n.º 159/2014, que a portaria cita noutros artigos, pelo que o destino pretendido é único. Não encontrei cláusula de atualização de remissões; não consultei retificações da portaria.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/201-2015-69782194",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2014-56747378",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739"
+ ]
+}

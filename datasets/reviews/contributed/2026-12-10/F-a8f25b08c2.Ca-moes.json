@@ -1,0 +1,17 @@
+{
+ "finding": "F-a8f25b08c2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 6 do artigo 33.º do DL 128/2014 dá aos estabelecimentos que já usavam a denominação «hostel» cinco anos, a contar da entrada em vigor do decreto-lei (90 dias após a publicação, em 2014), para se conformarem com os requisitos do artigo 14.º. A Lei 62/2018 (artigo 7.º) revogou o artigo 14.º, em vigor desde 21 de outubro de 2018 (60 dias após a publicação); o n.º 6 do artigo 33.º não foi revogado (a mesma norma revoga os n.os 2 a 7 do artigo 31.º, sobre o sistema informático). A remissão é para um artigo revogado, mas a norma que a contém é um prazo transitório de cinco anos já esgotado (terminou em 2019) e, com o artigo 14.º revogado desde 2018, não há requisitos a cumprir nem caso atual a regular.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2014-56384880",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2018-116152179",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-d72352da1f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 11.º do DL 146/2006 (ruído ambiente) manda reavaliar os mapas estratégicos de ruído e os planos de ação de cinco em cinco anos a contar das datas fixadas nos «n.os 2, 4, 5, 8 e 9 do artigo 9.º» e nos n.os 2, 5, 6, 9 e 10 do artigo 10.º. O DL 84-A/2022 deu nova redação ao artigo 11.º (artigo 2.º), imprimindo o n.º 1 com essa lista, e no artigo 6.º revogou o n.º 8 do artigo 9.º; a republicação em anexo imprime o n.º 8 como «(Revogado.)». O n.º 8 é um dos elementos da lista e foi revogado pelo mesmo ato que reescreveu o n.º 1, que fixou o novo calendário nos n.os 9 e 10 do artigo 9.º. O DL 84-A/2022 não tem norma transitória que reponha o n.º 8 (o artigo 5.º só trata dos mapas de 2021). O DL 23/2023 só refere o n.º 1 do artigo 11.º numa remissão e não o altera. Os restantes números da lista continuam em vigor; a remissão ao n.º 8 é que não tem objeto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2006-539393",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-a-2022-204552601",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2019-124532100",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/57-2006-540393"
+ ]
+}

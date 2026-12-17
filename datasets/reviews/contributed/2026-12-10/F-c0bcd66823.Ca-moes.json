@@ -1,0 +1,16 @@
+{
+ "finding": "F-c0bcd66823",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 27.º do DL 148/2008 (medicamentos veterinários) mantém a obrigação de apresentar, em 15 dias após medidas urgentes de segurança, «o requerimento previsto nos artigos 24.º ou 25.º». O DL 314/2009, artigo 4.º, revogou os artigos 23.º, 24.º e 25.º, e a sua republicação em anexo imprime o n.º 4 do artigo 27.º com a mesma remissão e os três artigos como «(Revogado pelo Decreto-Lei n.º 314/2009)». Foi o próprio ato que revogou os alvos que reimprimiu a remissão. Ressalva: o mesmo decreto-lei reescreveu o artigo 22.º, n.º 2, sujeitando as alterações ao Regulamento (CE) n.º 1234/2008, o que poderia ser lido como regime sucessor; não há, porém, norma de remissão ou transitória que redirecione a remissão do n.º 4, e esta leitura não foi adotada nas remissões equivalentes do mesmo diploma. Não encontrei alteração posterior ao n.º 4 do artigo 27.º nos atos lidos nem declaração de retificação do DL 314/2009.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106"
+ ]
+}

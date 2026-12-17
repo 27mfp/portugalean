@@ -1,0 +1,18 @@
+{
+ "finding": "F-bae0749c9d",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 140.º do Código do Registo Civil torna público o processo preliminar de casamento na parte da declaração com os elementos das «alíneas a), b), c) e g) do n.º 2 do artigo 136.º». O DL 324/2007 imprimiu «a), b), c) e f)» e a Declaração de Retificação 107/2007 corrigiu para «g)». A Lei 39/2025, que proíbe o casamento de menores, revogou depois as alíneas b) e c) do n.º 2 do artigo 136.º (artigo 7.º) sem tocar no artigo 140.º; essas alíneas só diziam respeito a nubentes menores. O artigo 6.º da mesma lei (norma transitória) mantém válidos os casamentos de maiores de 16 e menores de 18 anos realizados até à sua entrada em vigor, que até à maioridade de ambos os cônjuges continuam a reger-se pelas normas alteradas ou revogadas, pelo que as alíneas b) e c) ainda se aplicam a esses casos. A lista mistura assim elementos vivos (a e g) com dois revogados por outro ato, com aplicação residual. Duas leituras plausíveis: remissão parcialmente sem objeto que deveria ter sido ajustada; ou lista que continua a funcionar, incluindo para os casamentos abrangidos pelo artigo 6.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2025-913223399"
+ ]
+}

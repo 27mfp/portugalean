@@ -1,0 +1,18 @@
+{
+ "finding": "F-a54e690be2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 3, do Decreto-Lei n.º 260/2009, na redação da Lei n.º 5/2014, remetia para a «alínea c) do número anterior», isto é, a caução do n.º 2, alínea c). A Lei n.º 13/2023 (artigo 9.º) aditou um novo n.º 3 (estrutura organizativa, só com as alíneas a) e b)) e renumerou o antigo n.º 3 como n.º 4, sem atualizar a remissão. O «número anterior» passou a ser o novo n.º 3, que não tem alínea c). O destino pretendido é o n.º 2, alínea c), e não há cláusula de atualização de remissões. A Declaração de Retificação n.º 13/2023 não toca no artigo 9.º nem no Decreto-Lei n.º 260/2009. Não abri as alterações das Leis n.º 146/2015 e 28/2016.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2009-490469",
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-2014-572582",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2023-213650804"
+ ]
+}

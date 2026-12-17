@@ -1,0 +1,20 @@
+{
+ "finding": "F-97d818a355",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 8 do artigo 7.º do DL 158/2009 (SNC) manda aplicar à dispensa de consolidação das entidades do setor não lucrativo «o disposto nos n.os 2 a 6». O n.º 8 foi escrito pelo DL 98/2015 (artigo 2.º), que no mesmo artigo 7.º imprimiu o n.º 2 como «(Revogado.)» (a regra dos dois exercícios consecutivos do texto original) e substituiu o n.º 1 pela dispensa dos pequenos grupos. O mesmo ato que revogou o n.º 2 manteve a remissão ao intervalo. Os n.os 3 a 6 continuam em vigor, pelo que a confirmação respeita ao n.º 2; os DL 73/2023 e DL 126-B/2025 não alteram o artigo 7.º e o DL 98/2015 só produz efeitos para períodos iniciados a partir de 2016-01-01, sem norma que mantenha o n.º 2 revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2009-492428",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2015-67356342",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-a-2011-647296",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2023-220219336",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2025-964514221",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/67-b-2009-239469"
+ ]
+}

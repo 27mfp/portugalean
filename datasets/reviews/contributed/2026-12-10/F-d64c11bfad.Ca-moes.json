@@ -1,0 +1,16 @@
+{
+ "finding": "F-d64c11bfad",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º-A do Decreto-Lei n.º 73/2024, aditado pelo artigo 3.º do Decreto-Lei n.º 195-A/2026, tem a expressão «Para efeitos do número anterior» no n.º 2, que remete para o n.º 1 (acompanhamento periódico da implementação do Passe Ferroviário Verde), e esse n.º 1 existe. O programa atribuiu a expressão ao n.º 1, onde não consta, por causa de marcação HTML misturada no texto da consolidação. A publicação do aditamento tem o texto correto e o Decreto-Lei n.º 73/2024 original não tem artigo 5.º-A. Não encontrei declaração de retificação do Decreto-Lei n.º 195-A/2026 (pesquisa no portal) nem alterações posteriores a este artigo, que é novo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-a-2026-1174266087",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2024-891541243"
+ ]
+}

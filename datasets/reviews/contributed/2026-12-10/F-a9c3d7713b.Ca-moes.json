@@ -1,0 +1,16 @@
+{
+ "finding": "F-a9c3d7713b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 4 do artigo 11.º do DL 99/2001 (integração das escolas de enfermagem e de tecnologia da saúde) diz que o património das escolas «a que se referem os artigos 2.º e 3.º» passa a integrar o dos institutos politécnicos e da universidade em que são integradas. O DL 175/2004, artigo 13.º, n.º 2, revogou os artigos 2.º, 4.º e 5.º e o n.º 1 do artigo 6.º do DL 99/2001, mas manteve o artigo 3.º, e o seu artigo 12.º regula de novo o património das escolas «a que se refere o artigo 3.º» (n.º 1, com identificação por despacho até 2004-12-31). O artigo 11.º não foi alterado. Duas leituras plausíveis: remissão com um elemento sem objeto (artigo 2.º, que criava os institutos politécnicos da saúde), ou norma de 2001 já esgotada quanto ao artigo 2.º e substituída pelo regime do DL 175/2004 quanto ao artigo 3.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2001-344966",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2004-505637"
+ ]
+}

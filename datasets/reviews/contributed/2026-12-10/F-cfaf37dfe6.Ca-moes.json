@@ -1,0 +1,19 @@
+{
+ "finding": "F-cfaf37dfe6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º do Decreto-Lei n.º 56/2006 é uma norma remissiva: manda ler como feitas à nova repartição dos resultados as referências às normas anteriores, entre elas a alínea c) do n.º 1, «N.º 1 do artigo 5.º do Decreto-Lei n.º 412/93». Esse n.º 1 existe na publicação original (percentagens de distribuição dos resultados líquidos). O Decreto-Lei n.º 225/98 alterou apenas os artigos 1.º e 3.º do Decreto-Lei n.º 412/93. O Decreto-Lei n.º 153/2009 (artigo 1.º, e republicação em anexo) deu ao artigo 5.º uma redação sem números, que remete para o Decreto-Lei n.º 56/2006; o Decreto-Lei n.º 200/2009 só mexeu no artigo 3.º. A remissão de 2006 nomeia de propósito a norma que a nova repartição substituiu, pelo que não está quebrada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2006-667323",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1993-540249",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-1998-424698",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2009-491910",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2009-488827"
+ ]
+}

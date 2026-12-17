@@ -1,0 +1,16 @@
+{
+ "finding": "F-bae53b959c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 4, dos estatutos da PORTLINE e da TRANSINSULAR (anexos ao DL 336/84, com texto igual nas duas sociedades) permite que as ações a que um acionista renuncie sejam subscritas pelos restantes «sem prejuízo do estabelecido no n.º 2 do artigo 5.º», que obrigava a manter pelo menos 51 % do capital em mãos públicas. O DL 111/90 revogou o artigo 2.º do DL 336/84 (artigo 1.º) e, no artigo 2.º, o n.º 2 do artigo 5.º e o artigo 8.º dos estatutos de ambas as sociedades. O artigo 8.º continha a mesma ressalva e foi revogado, mas o n.º 4 do artigo 7.º não foi tocado e continua a remeter para o n.º 2 revogado. O DL 111/90 não tem norma transitória nem de remissão. A consolidação não regista outra alteração posterior, e não procurei declaração de retificação do DL 111/90.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1984-400198",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-1990-333153"
+ ]
+}

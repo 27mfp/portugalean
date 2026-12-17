@@ -1,0 +1,18 @@
+{
+  "finding": "F-163315254b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 2.º do Regulamento do Concurso Local do curso de Estudos Musicais Aplicados da ESEC (Portaria n.º 58/2020): o ingresso dos estudantes dos regimes especiais de acesso realiza-se «nos termos do n.º 2 do artigo 6.º do Decreto-Lei n.º 393-A/99, de 2 de outubro, alterado pelo Decreto-Lei n.º 272/2009». A frase está impressa no texto aberto da portaria, que no artigo 3.º diz que as alterações ao regulamento nele se incorporam, ou seja, é regulamento permanente e não de um só ano. O artigo 31.º, alínea b), do Decreto-Lei n.º 64-A/2023 (aberto) revoga o Decreto-Lei n.º 393-A/99; o artigo 33.º (transitória) só trata do mandato da Comissão Nacional de Acesso e o artigo 34.º do número de provas e da fórmula de classificação. Não encontrei cláusula que reencaminhe as remissões, nem regra que mantenha o artigo 6.º. O n.º 2 do artigo 6.º do Decreto-Lei n.º 393-A/99 (aberto) trata do concurso local e dos requisitos especiais; o Decreto-Lei n.º 272/2009 (aberto), que a portaria também cita, alterou o regime dos estudantes dos regimes especiais e remete para o Decreto-Lei n.º 393-A/99. Não abri o novo regime dos concursos especiais, e não pude verificar na consolidação alterações da portaria posteriores a 2023, pelo que a leitura vale para o texto de 2020.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/58-2020-129790951",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-a-1999-159114",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957"
+  ]
+}

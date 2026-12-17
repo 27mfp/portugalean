@@ -1,0 +1,15 @@
+{
+  "finding": "F-db79ed5ce9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 7.º, n.º 6, alínea d), da Lei n.º 104/2009 manda identificar a percentagem das receitas obtidas nos termos das «alíneas d) a h) do n.º 3 do artigo 9.º». O artigo 9.º, n.º 3, enumera as receitas da Comissão apenas nas alíneas a) a g); não há alínea h). O texto da publicação original é o mesmo, e a consolidação não indica alterações a estes dois artigos. O intervalo teria de terminar em g), mas a alínea h) citada não existe. As Leis n.º 121/2015, 2/2023 e 53/2026 constam da consolidação mas não as abri.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/104-2009-489757"
+  ]
+}

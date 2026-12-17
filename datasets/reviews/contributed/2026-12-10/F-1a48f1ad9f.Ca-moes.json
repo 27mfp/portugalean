@@ -1,0 +1,18 @@
+{
+  "finding": "F-1a48f1ad9f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 1.º da Portaria n.º 294-A/2020, que «estabelece uma suspensão temporária e limitada da aplicação das normas previstas nos n.os 3 a 6 do artigo 7.º da Portaria n.º 128/2009, de 30 de janeiro, na sua redação atual» (Contrato Emprego-Inserção). A frase está impressa no texto aberto. O artigo 19.º da Portaria n.º 118/2025/1 (aberta) revoga a Portaria n.º 128/2009 e o artigo 20.º só ressalva as candidaturas anteriores, sem remissão. Mas a Portaria n.º 294-A/2020 é uma medida excecional da pandemia, cujo artigo 3.º limita os efeitos a 9 de dezembro de 2020 a 30 de junho de 2021: esgotou-se muito antes da revogação da portaria suspensa, e a remissão descreve o regime do seu tempo. Não procurei retificações. A Portaria n.º 164/2011 (aberta), artigo 2.º, já tinha revogado o n.º 5 do artigo 7.º da Portaria n.º 128/2009, pelo que a suspensão de 2020 dos «n.os 3 a 6» abrangia, quanto ao n.º 5, uma norma que deixara de existir; não altera o sentido da leitura, porque a medida é temporária.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/294-a-2020-151658532",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/128-2009-601747",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/118-2025-911089451",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/164-2011-276811"
+  ]
+}

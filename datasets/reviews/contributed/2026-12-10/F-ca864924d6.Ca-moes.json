@@ -1,17 +1,19 @@
 {
   "finding": "F-ca864924d6",
   "snapshot": "2026-12-10",
-  "verdict": "rejected",
-  "note": "Esta leitura incide sobre o artigo 319.º, alínea i), da Lei do Orçamento do Estado para 2021, que inclui na lista de taxas ambientais atualizadas automaticamente pelo índice de preços o «artigo 33.º do Decreto-Lei n.º 38/2013». A norma é uma regra de um só ano: atualiza as taxas «por aplicação do índice de preços no consumidor» do ano anterior, para 2021, e o ano económico a que respeita está esgotado. A lista já tinha uma referência sem objeto à data da lei: o artigo 47.º, alínea a), do Decreto-Lei n.º 12/2020 (aberto), de abril de 2020, revogou o Decreto-Lei n.º 38/2013, e o artigo 46.º, n.º 1, só manteve até 31 de dezembro de 2020 outras disposições, não o artigo 33.º; a taxa passou para o artigo 44.º, que tem atualização automática própria no n.º 4. Por ser regra orçamental de vigência anual, e não regime duradouro, a remissão descreve o regime do seu tempo. O artigo 33.º do Decreto-Lei n.º 38/2013 (aberto) é o das taxas do regime CELE, pelo que a remissão correspondia.",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 319.º, alínea i), da Lei do Orçamento do Estado para 2021, que inclui na lista de taxas ambientais atualizadas automaticamente pelo índice de preços o «artigo 33.º do Decreto-Lei n.º 38/2013». O artigo 47.º, alínea a), do Decreto-Lei n.º 12/2020 já tinha revogado o Decreto-Lei n.º 38/2013 e o artigo 46.º, n.º 1, não ressalvou o artigo 33.º. O artigo 44.º passou a regular as taxas, com atualização própria no n.º 4, sem redirecionar a citação. As atualizações do artigo 179.º da Lei n.º 82/2023 e do artigo 218.º da Lei n.º 73-A/2025 continuam a usar a lista do artigo 319.º da Lei n.º 75-B/2020, incluindo a remissão sem objeto.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042"
   ]
 }

@@ -1,18 +1,21 @@
 {
   "finding": "F-89ad90d3c7",
   "snapshot": "2026-12-10",
-  "verdict": "confirmed",
-  "note": "Esta leitura incide sobre o artigo 2.º, alínea af), do Regulamento do Sistema Tarifário dos Portos do Continente, anexo ao Decreto-Lei n.º 273/2000 e na redação do Decreto-Lei n.º 129/2010 (aberto), que define «Autoridade de controlo de circulação de pessoas nas fronteiras» (o SEF) «para efeitos do disposto no artigo 1.º e nas alíneas a) a d) do n.º 1 do artigo 2.º do Decreto-Lei n.º 252/2000». O Decreto-Lei n.º 252/2000 foi revogado pelo artigo 14.º, alínea b), da Lei n.º 73/2021 (aberta, em vigor 60 dias após a publicação), que não tem cláusula de remissões nem norma transitória para esse decreto-lei. A consolidação do DRE (consultada sem a incluir nas fontes) mostra que o artigo 2.º, n.º 1, do Decreto-Lei n.º 252/2000, na versão anterior à revogação, tinha as alíneas a) a d) com as atribuições do SEF de vigilância e controlo da circulação de pessoas, pelo que a letra correspondia antes da revogação. O artigo 1.º do Decreto-Lei n.º 273/2000 (aberto) aprova o regulamento em anexo, e o artigo 1.º do Decreto-Lei n.º 129/2010 altera o artigo 2.º desse regulamento, imprimindo a alínea af) com esta remissão. No texto aberto do Decreto-Lei n.º 252/2000, o artigo 2.º, ponto 1), tem as alíneas a) a d) com as atribuições do SEF no plano interno, o que corresponde à remissão. Não verifiquei alterações posteriores ao regulamento tarifário.",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 2.º, alínea af), do Regulamento do Sistema Tarifário dos Portos do Continente, anexo ao Decreto-Lei n.º 273/2000 e na redação do Decreto-Lei n.º 129/2010 (aberto), que define «Autoridade de controlo de circulação de pessoas nas fronteiras» (o SEF) «para efeitos do disposto no artigo 1.º e nas alíneas a) a d) do n.º 1 do artigo 2.º do Decreto-Lei n.º 252/2000». O Decreto-Lei n.º 252/2000 foi revogado pelo artigo 14.º, alínea b), da Lei n.º 73/2021 na sequência das alterações pelas Leis n.os 89/2021 e 11/2022. O artigo 14.º-A ligou os efeitos à entrada em vigor do Decreto-Lei n.º 41/2023, em 29 de outubro de 2023. No texto original, as alíneas a) a d) abrangiam as competências do SEF no plano interno. O artigo 45.º do Decreto-Lei n.º 41/2023 encaminha as referências ao SEF para as entidades sucessoras segundo as competências. A alínea af) identifica o SEF e pode assim continuar a designar a autoridade competente, mas a cláusula não identifica os artigos que substituem as disposições concretas invocadas na definição.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2010-306898",
     "https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808",
     "https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2000-541806",
-    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964"
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964",
+    "https://diariodarepublica.pt/dr/detalhe/lei/89-2021-175983727",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2022-183079160",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448"
   ]
 }

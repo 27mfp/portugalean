@@ -1,12 +1,12 @@
 {
   "finding": "F-cb2b79ceff",
   "snapshot": "2026-12-10",
-  "verdict": "confirmed",
-  "note": "Esta leitura incide sobre o artigo 1.º do regulamento do concurso de acesso à categoria de conselheiro de embaixada, anexo à Portaria n.º 157-A/2015 (que alterou e republicou o regulamento aprovado pela Portaria n.º 147/2014), na redação da Portaria n.º 65/2018: o concurso a que se refere o «artigo 18.º do Decreto-Lei n.º 40-A/98». A frase está impressa no texto aberto da Portaria n.º 65/2018, de março de 2018. O artigo 102.º do Decreto-Lei n.º 21/2025 (aberto) revoga o Decreto-Lei n.º 40-A/98, cujo artigo 18.º (aberto, texto original) era o do acesso a conselheiro de embaixada por concurso; o artigo 20.º do novo decreto-lei regula esse acesso e manda aprovar por portaria um novo regulamento (n.º 5). No texto aberto não encontrei cláusula de remissões nem norma transitória que mantenha em vigor o regulamento anexo à Portaria n.º 157-A/2015. Não verifiquei se já foi publicada a portaria prevista no artigo 20.º, n.º 5.",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 1.º do regulamento do concurso de acesso à categoria de conselheiro de embaixada, anexo à Portaria n.º 157-A/2015 (que alterou e republicou o regulamento aprovado pela Portaria n.º 147/2014), na redação da Portaria n.º 65/2018: o concurso a que se refere o «artigo 18.º do Decreto-Lei n.º 40-A/98». A frase está impressa no texto aberto da Portaria n.º 65/2018, de março de 2018. O artigo 102.º do Decreto-Lei n.º 21/2025 revoga o Decreto-Lei n.º 40-A/98 e o artigo 20.º prevê nova regulamentação do acesso. Contudo, o artigo 99.º, n.º 2, mantém as normas habilitantes e os atos delas decorrentes até à entrada em vigor das novas portarias e despachos. Assim, o artigo 18.º, n.º 7, e o regulamento que habilitou podem subsistir. Não verifiquei se entrou em vigor a portaria substitutiva, de que depende o alcance da revogação.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [

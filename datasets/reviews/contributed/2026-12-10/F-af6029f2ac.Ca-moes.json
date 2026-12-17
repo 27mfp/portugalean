@@ -1,12 +1,12 @@
 {
  "finding": "F-af6029f2ac",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O artigo 16.º, § 1.º, do Regulamento de licenças para instalações eléctricas (Decreto-Lei n.º 26852, de 1936) refere a planta a que se refere a «alínea a) do artigo anterior», isto é, do artigo 15.º. Na versão de 1936 o artigo 15.º tinha alíneas a) (planta geral), b) (plantas parcelares) e seguintes, mas o artigo 1.º do Decreto-Lei n.º 446/76 deu ao artigo 15.º nova redação, sem alíneas (n.º 1 sobre o requerimento e o projeto, n.º 2 a remeter a pormenorização dos documentos para portaria). O Decreto-Lei n.º 446/76 reescreveu também o artigo 16.º, mas o § 1.º manteve o texto de 1936, e o decreto-lei não tem cláusula de remissões. A remissão visa uma alínea que já não existe. Li o decreto-lei de 1936, a sua declaração de retificação (que não toca nos artigos 15.º, 16.º e 77.º) e o Decreto-Lei n.º 446/76; não abri os outros diplomas que alteraram o Regulamento.",
+ "verdict": "rejected",
+ "note": "O § 1.º do artigo 16.º do Regulamento de Licenças para Instalações Eléctricas de 1936 remetia para a alínea a) do artigo anterior. O Decreto-Lei n.º 446/76, artigo 1.º e anexo, substituiu a redação dos dois artigos. O artigo 15.º deixou de ter alíneas e o artigo 16.º passou a ter três números, seguidos imediatamente pelo artigo 17.º. O § 1.º antigo que a consolidação da DRE mostra depois do n.º 3 já não consta do texto publicado. É um erro de consolidação.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [

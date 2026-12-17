@@ -3,6 +3,7 @@
 import gzip
 import json
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -107,6 +108,160 @@ class Progress(unittest.TestCase):
     def test_the_readme_has_the_marks(self):
         readme = (paths.ROOT / "README.md").read_text(encoding="utf-8")
         self.assertEqual([readme.count(mark) for mark in make_site.PROGRESS_MARKS], [1, 1])
+
+
+@unittest.skipUnless(shutil.which("node"), "node is not installed")
+class Board(unittest.TestCase):
+    def run_board(self, checks: str, fragment: str = "", setup: str = ""):
+        # Exercise the shipped handlers with a small board independent of the current snapshot.
+        script = r"""
+        const assert = require('node:assert/strict');
+        const REVIEW = '', fields = {};
+        const summary = {focus() { document.activeElement = this; }};
+        const document = {
+          getElementById: id => fields[id] ??= {
+            value: id === 'state' ? 'open' : '', open: id === 'cited',
+            addEventListener(type, fn) { this['on' + type] = fn; },
+            insertAdjacentHTML(where, html) { this.innerHTML += html; },
+            querySelector: selector => selector === 'summary' ? summary : null,
+          }
+        };
+        const instruments = [['Lei n.º 7/2009', 'Código do Trabalho', '', 0],
+                             ['Lei n.º 67/98', 'Lei da Protecção de Dados Pessoais', '', 1]];
+        const candidate = (i, s, t) => ({i, s, t, k: 0, c: '', q: '', w: '', r: []});
+        const candidates = [candidate('F-local', 0, -1), candidate('F-other', 1, 0),
+          ...Array.from({length: 31}, (_, i) => candidate('F-row-' + i, 0, 1))];
+        candidates[1].r = [['ai', 'confirmed', '']];
+        candidates[1].k = 1;
+        const window = {CANDIDATES: {instruments, candidates}};
+        const input = (id, value) => { get(id).value = value; get(id).oninput(); };
+        const choose = value => get('acts').onchange({target: {value, matches: () => false}});
+        const cards = () => [...get('list').innerHTML.matchAll(/<code>([^<]+)<\/code>/g)].map(m => m[1]);
+        """
+        script += setup + f"const location = {{hash: {json.dumps(fragment)}}};\n" + make_site.BOARD_JS + checks
+        result = subprocess.run(["node", "-"], input=script, capture_output=True, encoding="utf-8")
+        self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_internal_and_external_references_share_the_same_target(self):
+        self.run_board("""
+        choose('0');
+        assert.deepEqual(cards(), ['F-local']);
+        input('state', '');
+        assert.deepEqual(cards(), ['F-local', 'F-other']);
+        input('scope', 'other');
+        assert.deepEqual(cards(), ['F-other']);
+        input('search', 'F-row-');
+        assert.deepEqual(cards(), []);
+        assert.equal(get('chosen').textContent, 'Lei n.º 7/2009 (0)');
+        assert.ok(get('retained').innerHTML.includes('value="0" checked'));
+        input('search', '');
+        assert.deepEqual(cards(), ['F-other']);
+        """)
+
+    def test_counts_follow_other_filters_but_not_the_selected_act(self):
+        self.run_board("""
+        const totals = () => [...get('options').innerHTML.matchAll(/<b>([0-9]+)</g)].map(m => Number(m[1]));
+        choose('0');
+        input('state', '');
+        assert.deepEqual(totals(), [31, 2]);
+        input('kind', '0');
+        assert.deepEqual(totals(), [31, 1]);
+        get('dead').checked = true;
+        get('dead').oninput();
+        assert.deepEqual(totals(), [1]);
+        assert.deepEqual(cards(), ['F-local']);
+        """)
+
+    def test_act_search_narrows_choices_and_selection_resets_pagination(self):
+        self.run_board(r"""
+        get('more').onclick();
+        assert.equal(cards().length, 32);
+        input('act-search', 'codigo TRABALHO');
+        assert.match(get('options').innerHTML, /7\/2009/);
+        assert.doesNotMatch(get('options').innerHTML, /67\/98/);
+        assert.equal(cards().length, 32);
+        input('act-search', '67/98');
+        assert.match(get('options').innerHTML, /67\/98/);
+        choose('1');
+        assert.equal(cards().length, 30);
+        assert.equal(get('more').hidden, false);
+        get('more').onclick();
+        assert.equal(cards().at(-1), 'F-row-30');
+        assert.equal(get('more').hidden, true);
+        choose('');
+        assert.equal(cards()[0], 'F-local');
+        """)
+
+    def test_search_accepts_portuguese_variants_without_rewriting_the_title(self):
+        self.run_board("""
+        for (const term of ['Lei nº 67/98', 'Lei n.º 67/98', 'Proteção de dados', 'proteccao de dados']) {
+          input('act-search', term);
+          assert.ok(get('options').innerHTML.includes('Lei da Protecção de Dados Pessoais'), term);
+        }
+        choose('1');
+        input('act-search', 'trabalho');
+        assert.ok(get('retained').innerHTML.includes('value="1" checked'));
+        assert.ok(get('retained').innerHTML.includes('Seleção atual'));
+        assert.ok(!get('options').innerHTML.includes('67/98'));
+        assert.equal(cards()[0], 'F-row-0');
+        choose('0');
+        assert.equal(get('retained').innerHTML, '');
+        assert.deepEqual(cards(), ['F-local']);
+        """)
+
+    def test_exact_act_number_precedes_more_frequent_partial_matches(self):
+        self.run_board("""
+        input('act-search', '7/2009');
+        const html = get('options').innerHTML;
+        assert.ok(html.includes('value="0"') && html.indexOf('value="0"') < html.indexOf('value="1"'));
+        """, setup="instruments[1][0] = 'Decreto-Lei n.º 317/2009';")
+
+    def test_clear_act_keeps_the_other_filters(self):
+        self.run_board("""
+        input('scope', 'other');
+        input('act-search', '7/2009');
+        choose('0');
+        assert.equal(get('clear-act').hidden, false);
+        get('clear-act').onclick();
+        assert.equal(get('clear-act').hidden, true);
+        assert.equal(get('act-search').value, '');
+        assert.equal(get('all-acts').checked, true);
+        assert.equal(document.activeElement, summary);
+        assert.equal(cards()[0], 'F-row-0');
+        """)
+
+    def test_equal_counts_use_natural_act_order(self):
+        self.run_board("""
+        candidates.splice(3);
+        candidates.reverse();
+        input('state', 'open');
+        const html = get('options').innerHTML;
+        assert.ok(html.includes('7/2009') && html.indexOf('7/2009') < html.indexOf('67/98'));
+        """)
+
+    def test_escape_preserves_selection(self):
+        self.run_board("""
+        choose('0');
+        get('cited').onkeydown({key: 'Escape'});
+        assert.equal(get('cited').open, false);
+        assert.equal(document.activeElement, summary);
+        assert.deepEqual(cards(), ['F-local']);
+        """)
+
+    def test_keyboard_selection_reveals_the_row_or_just_the_radio_if_too_tall(self):
+        self.run_board("""
+        let revealed;
+        const row = {offsetHeight: 171, parentElement: {clientHeight: 256}, scrollIntoView() { revealed = this; }};
+        const target = {value: '0', matches: () => true, closest: () => row, scrollIntoView() { revealed = this; }};
+        get('acts').onchange({target});
+        assert.equal(revealed, row);
+        row.offsetHeight = 420;
+        get('acts').onchange({target});
+        assert.equal(revealed, target);
+        """)
+
+    def test_direct_link_includes_a_reviewed_candidate(self):
+        self.run_board("assert.deepEqual(cards(), ['F-other']);", "#F-other")
 
 
 class Site(unittest.TestCase):

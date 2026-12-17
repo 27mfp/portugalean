@@ -1,0 +1,17 @@
+{
+  "finding": "F-449ad40903",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 9.º da orgânica da Direção-Geral da Administração da Justiça (decreto-lei de 2012), que condiciona o acesso físico aos setores de informática de acordo, entre outros, com o «n.º 2 do artigo 11.º do Decreto-Lei n.º 62/99». O decreto-lei de agosto de 2015 sobre a identificação criminal revoga o Decreto-Lei n.º 62/99 por inteiro (artigo 38.º, alínea b)), com entrada em vigor cinco dias após a publicação segundo a consolidação oficial, regula a segurança da informação no seu próprio articulado e não tem cláusula que equipare as remissões ao diploma revogado; a norma citante não foi alterada (a versão consolidada oficial mostra o artigo 9.º sem alterações). Não abri retificações do decreto-lei de 2015 nem atos posteriores.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2012-179285",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1999-152525",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697"
+  ]
+}

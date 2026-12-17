@@ -1,0 +1,20 @@
+{
+ "finding": "F-4538a5750e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 30.º, n.º 2, do Regulamento Interno do Hospital de Sobral Cid (Portaria 261/95) remete as competências do diretor de serviço para os «n.os 2 e 3 do artigo 29.º do citado decreto-lei». O n.º 1 do mesmo artigo cita o DL 73/90, cujo artigo 29.º trata dos graus da carreira médica e tem só dois números; os n.os 2 e 3 do artigo 29.º do Decreto Regulamentar 3/88, que a portaria executa, são as competências do diretor de serviço hospitalar, pelo que a leitura corrigida seria o Decreto Regulamentar 3/88 (provável lapso de redação da portaria, não erro de resolução). Duas leituras: remissão literal para o DL 73/90, artigo 29.º; ou remissão para o Decreto Regulamentar 3/88, que não resulta do texto. Quanto à subsistência do regulamento: o artigo 5.º da Portaria 1580/2007 extingue expressamente o Hospital Psiquiátrico de Sobral Cid como pessoa coletiva, sucedendo-lhe o Centro Hospitalar Psiquiátrico de Coimbra, que devia aprovar regulamento interno em 120 dias (artigo 2.º); o n.º 2 do artigo 3.º mantém as comissões de serviço dos titulares de cargos de direção e chefia até à homologação desse regulamento. O DL 30/2011 (artigos 1.º, n.º 1, alínea b), e 2.º) extinguiu depois o Centro Hospitalar Psiquiátrico de Coimbra por fusão no Centro Hospitalar e Universitário de Coimbra, e o artigo 8.º manda elaborar regulamentos internos novos. Nenhum destes atos revoga expressamente a Portaria 261/95: que o regulamento do hospital extinto caducou é provável, mas é inferência minha e não está escrito. Li a Portaria 261/95 (artigos 29.º a 32.º), o DL 73/90 (artigo 29.º), o Decreto Regulamentar 3/88 (artigo 29.º), a Portaria 1580/2007 e o DL 30/2011 (artigos 1.º, 2.º, 7.º e 8.º); não verifiquei retificações nem revogação posterior do Decreto Regulamentar 3/88.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-1995-174131",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-1988-138480",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1580-2007-628819",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2011-278890"
+ ]
+}

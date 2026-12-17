@@ -1,0 +1,19 @@
+{
+ "finding": "F-368ffb8a29",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O ponto 1.º, n.º 2, da Portaria 405/2006 (extensão de contratos coletivos do comércio e serviços nos concelhos de Alenquer, Amadora, Arruda dos Vinhos, Loures, Odivelas, Oeiras, Mafra, Sintra e Vila Franca de Xira) só estende as retribuições do anexo III inferiores à retribuição mínima «de acordo com o artigo 209.º da Lei n.º 35/2004, de 29 de Julho». A Declaração de Rectificação 29/2006 corrige este n.º 2 (a redução relacionada com o trabalhador passa a «retribuição relacionada com o trabalhador») e mantém a remissão para o artigo 209.º. A Lei 7/2009, artigo 12.º, n.º 1, alínea b), revogou a Lei 35/2004, e o artigo 209.º não consta da lista de artigos com revogação diferida do n.º 6 (revogado desde 17 de fevereiro de 2009), sem cláusula que remeta para o novo Código. A Portaria 969/2010 estendeu as alterações de 2010 dos mesmos contratos coletivos (as mesmas associações de empregadores e os sindicatos CESP e FETESE), nos mesmos nove concelhos, com tabelas atualizadas com efeitos desde 1 de janeiro de 2009, e o seu artigo 2.º, n.º 3, reformula a mesma regra citando o artigo 275.º do Código do Trabalho. A sobreposição não é total: o artigo 1.º, n.º 1, alínea a), da Portaria 969/2010 exclui, quanto aos empregadores não filiados nas associações outorgantes, o comércio de carnes, os serviços pessoais de penteado e estética e as lavandarias e tinturarias, ao passo que a Portaria 405/2006 excluía só carnes e serviços de penteado e estética; as lavandarias e tinturarias não filiadas ficaram assim fora da extensão de 2010 e só podem ter sido abrangidas pela de 2006. A Portaria 969/2010 não tem cláusula de revogação nem declara substituir a de 2006, e só a Portaria 969/2010 não prova que as tabelas de 2005 e o n.º 2 de 2006 deixaram de se aplicar a todos os destinatários. Duas leituras plausíveis: remissão a artigo revogado, num n.º 2 já sem objeto porque as tabelas de 2005 foram substituídas pelas de 2009-2010 e a regra atual está no artigo 2.º, n.º 3, da Portaria 969/2010; ou remissão ainda viva para quem só a extensão de 2006 abrange (lavandarias e tinturarias não filiadas e situações anteriores a 2009). Li a Portaria 405/2006, a Declaração de Rectificação 29/2006, a Lei 35/2004 (artigo 209.º), a Lei 7/2009 (artigo 12.º) e a Portaria 969/2010; não verifiquei extensões posteriores a 2010, a eventual revogação da Portaria 405/2006 nem o conteúdo das convenções.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/405-2006-661571",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/29-2006-353756",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/969-2010-342124"
+ ]
+}

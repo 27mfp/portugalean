@@ -1,0 +1,18 @@
+{
+  "finding": "F-1d082e87ad",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 237.º, n.º 1, do Código dos Valores Mobiliários, que mandava aplicar, com as devidas adaptações, o disposto no «artigo 145.º» quando o pedido de admissão à negociação era feito em bolsa portuguesa e em bolsa de outro Estado membro. O decreto-lei de março de 2006 revoga o artigo 237.º do código (artigo 12.º, alínea a), em vigor 15 dias após a publicação, artigo 13.º, n.º 1), e o decreto-lei de outubro de 2007 imprime o artigo 237.º como «(Revogado.)», sem o reintroduzir. A norma citante já não está em vigor; a revogação posterior do artigo 145.º pela Lei n.º 99-A/2021 (que revoga os artigos 145.º a 148.º) é irrelevante para esta leitura. Não abri retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+    "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "finding": "F-6eecb41447",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 14.º, n.º 8, da Portaria n.º 102/2015 (sobre-equipamento de centros eletroprodutores eólicos) diz que o parâmetro «μ», referido na alínea d) do n.º 3 do mesmo artigo, tem o valor de 1 %. No texto extraído da página do Diário da República o n.º 3 só mostra «(ver documento original)», porque a expressão e a lista de parâmetros que a acompanha estão no PDF oficial anexo (Diário da República, 1.ª série, n.º 67, de 7 de abril de 2015, páginas 1760 a 1767). Nesse PDF, a lista dos parâmetros do n.º 3 define μ como o coeficiente de perda elétrica interna do centro eletroprodutor, entre 0 % e 2 %, e o n.º 8 repete que μ é o parâmetro da alínea d); o parâmetro α aparece na alínea e) do mesmo n.º 3. A alínea d) existe e é a que o n.º 8 refere, pelo que a ausência na análise vem de o texto da lista não constar do texto extraído. Li o texto da portaria no Diário da República e, no PDF, os excertos que o motor de busca da própria plataforma devolve; não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773"
+  ]
+}

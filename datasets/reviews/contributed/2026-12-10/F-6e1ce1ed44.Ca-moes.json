@@ -1,0 +1,19 @@
+{
+  "finding": "F-6e1ce1ed44",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 3.º, alínea n), do decreto-lei de 2010 sobre a gestão de resíduos das indústrias extrativas, que define «operador» como o responsável, nos termos do «artigo 5.º do Decreto-Lei n.º 178/2006», pela gestão de resíduos de extração. O artigo 5.º do Decreto-Lei n.º 178/2006, na redação do decreto-lei de 2011 (aberto), é o princípio da responsabilidade pela gestão: cabe ao produtor inicial dos resíduos (n.º 1), com recaída no detentor quando o produtor não é determinável (n.º 3), o que o decreto-lei de 2010 aplica ao operador. O artigo 17.º, alínea a), do decreto-lei de dezembro de 2020 que aprova o regime geral da gestão de resíduos revoga o Decreto-Lei n.º 178/2006, com efeitos a 1 de julho de 2021 (artigo 19.º); a declaração de retificação de 2021 corrigiu essa alínea, que passou a manter em vigor, até 31 de dezembro de 2021, apenas o n.º 2 do artigo 5.º (a regra dos resíduos urbanos, assegurada pelos municípios) e o artigo 58.º, a par do artigo 78.º sem prazo; essa exceção não respeita à responsabilidade pela gestão de resíduos de extração que o decreto-lei de 2010 invoca (n.os 1 e 3 do artigo 5.º) e caducou antes do estado atual. O artigo 16.º («Referências legais») manda considerar feitas ao novo decreto-lei e à legislação complementar as remissões legais para os diplomas revogados, pelo que a remissão tem destino expresso e não está sem objeto. No anexo I desse decreto-lei, o artigo 9.º («Responsabilidade pela gestão») repete, nos n.os 1, 3, 5 e 6, a mesma regra, de modo que a leitura de destino é o artigo 9.º do novo regime; o n.º 2 do artigo 5.º, exceção dos resíduos urbanos, não é o que o decreto-lei de 2010 invoca.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2010-617112",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684"
+  ]
+}

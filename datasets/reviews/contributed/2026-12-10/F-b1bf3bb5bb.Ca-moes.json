@@ -1,0 +1,17 @@
+{
+ "finding": "F-b1bf3bb5bb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 56.º, n.º 1, do DL 519-F2/79 (redação do DL 256/95, artigo 1.º) regula o direito do substituto à participação emolumentar «nos termos dos nos 1 e 2 do artigo 26.º», o artigo que previa a substituição de conservadores e notários. O artigo 48.º, alínea a), do DL 115/2018 revoga os artigos 23.º a 33.º do DL 519-F2/79, incluindo o artigo 26.º, mas não o artigo 56.º. O artigo 10.º do DL 115/2018 regula agora a substituição do conservador de registos (por conservador do mesmo serviço, de outro serviço ou, excecionalmente, por oficial de registos especialista), sem falar em participação emolumentar, e não tem cláusula que mande ler a remissão do artigo 56.º como feita a ele nem reescreve o artigo 56.º. A consolidação indica o artigo 26.º com estado revogado e o artigo 56.º em vigor com o texto de 1995. Li o DL 519-F2/79 (artigos 26.º, 34.º, 56.º), o DL 256/95 (que escreve o texto citado) e o DL 115/2018 (artigos 10.º, 43.º, 48.º e 49.º); a regra de entrada em vigor do DL 115/2018 é a geral (26 de dezembro de 2018, confirmada pela consolidação); não verifiquei retificações nem se o artigo 56.º continua a ser aplicado a casos pendentes.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/256-1995-575724",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+ ]
+}

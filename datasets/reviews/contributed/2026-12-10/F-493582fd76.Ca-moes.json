@@ -1,0 +1,18 @@
+{
+ "finding": "F-493582fd76",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º, n.º 3, da Portaria n.º 145/2016 (ações de formação do PDR 2020) aplica uma taxa fixa de 3 % das despesas diretas com pessoal «de acordo com o previsto na subalínea ii) da alínea e) do n.º 2 do artigo 7.º do Decreto-Lei n.º 159/2014». Na versão publicada do decreto-lei a alínea e) tinha duas subalíneas e a ii) era a taxa fixa de até 15 % dos custos diretos com pessoal. O artigo 3.º do Decreto-Lei n.º 127/2019 deu ao artigo 7.º nova redação em que a alínea e) é apenas «Taxa fixa», sem subalíneas, e o artigo 5.º, alínea b), revogou a alínea b) e os n.os 5 a 10. A Portaria n.º 236/2019 (26 de julho de 2019) alterou o artigo 12.º e republicou a Portaria n.º 145/2016 com a remissão intacta, mas foi anterior ao Decreto-Lei n.º 127/2019 (29 de agosto). O artigo 4.º, n.º 1, deste só mantém o texto antigo para candidaturas já apresentadas e ainda não decididas, quando mais favorável ao beneficiário, o que não repara a remissão para as candidaturas novas. Li o artigo 12.º na Portaria n.º 145/2016 e na Portaria n.º 236/2019 e o Decreto-Lei n.º 127/2019; não pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/145-2016-74454615",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/236-2019-123513822",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151"
+ ]
+}

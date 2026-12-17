@@ -1,0 +1,19 @@
+{
+  "finding": "F-846df253f8",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 3.º, alínea v), do decreto-lei de 2010 sobre a gestão de resíduos das indústrias extrativas, que define «resíduos» pela «alínea u) do artigo 3.º do Decreto-Lei n.º 178/2006». No texto original desse decreto-lei (aberto) a alínea u) é «Resíduo», a letra citada em 2010; o decreto-lei de 2011 (aberto) reordenou as definições e passou a definição de resíduos para a alínea ee), ficando a alínea u) como «Ponto de retoma», sem que o decreto-lei de 2010 tenha sido atualizado. O artigo 17.º, alínea a), do decreto-lei de dezembro de 2020 que aprova o regime geral da gestão de resíduos revoga o Decreto-Lei n.º 178/2006, com efeitos a 1 de julho de 2021 (artigo 19.º), mantendo o n.º 2 do artigo 5.º e o artigo 58.º até 31 de dezembro de 2021 (redação da declaração de retificação de 2021, aberta) e o artigo 78.º. O artigo 16.º («Referências legais») manda considerar feitas ao novo decreto-lei as remissões para os diplomas revogados, mas não indica a que artigo ou alínea corresponde cada uma. No anexo I, a alínea u) do artigo 3.º, n.º 1, é «Prevenção», e a definição de «Resíduos» está na alínea aa), com o mesmo teor. Chegar a aa) exige ler «u)» como a letra de 2006, isto é, corrigir o desalinhamento de 2011, o que uma cláusula geral de referências não faz; ler «u)» pela letra em vigor em 2021 dá «Ponto de retoma», que não é o conceito pretendido. Duas leituras plausíveis: remissão com destino em aa), ou remissão sem destino fixo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2010-617112",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-d-2020-150908012",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2011-670034",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2021-154820684"
+  ]
+}

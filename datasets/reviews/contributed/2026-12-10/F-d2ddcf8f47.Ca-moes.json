@@ -1,0 +1,16 @@
+{
+ "finding": "F-d2ddcf8f47",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A alínea e) do artigo 12.º dos estatutos da Academia das Ciências de Lisboa (DL 5/78), que manda propor o número de sócios de cada secção «nos termos do artigo 18.º», só existe no texto original de 1978; aí a alínea f) é «Convocar as sessões da classe». O artigo 1.º do DL 179/96 reescreve o artigo 12.º, deixando a alínea e) como «[Actual alínea f).]» e a alínea f) como «[Actual alínea g).]», isto é, suprime a antiga alínea e) e renumera as seguintes; o artigo 4.º do mesmo decreto-lei revoga o artigo 18.º. A frase citada foi, portanto, retirada do artigo 12.º pelo mesmo ato que revogou o artigo 18.º, e a ocorrência atual na consolidação é um resíduo da publicação original, não texto em vigor. Li o DL 5/78 (artigos 12.º e 18.º) e o DL 179/96 (artigos 1.º e 4.º); não verifiquei retificações nem alterações posteriores dos estatutos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1978-448080",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1996-214974"
+ ]
+}

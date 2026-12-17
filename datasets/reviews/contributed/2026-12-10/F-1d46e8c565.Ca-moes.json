@@ -1,0 +1,17 @@
+{
+ "finding": "F-1d46e8c565",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º-A do DL 75/2012 (aditado pelo DL 15/2015) pune como contraordenação a indexação do preço do contrato «em função das variações verificadas na aplicação do mecanismo previsto no artigo anterior» (a tarifa transitória do artigo 4.º). O DL 15/2022 (artigo 305.º, alínea i)) revogou todo o DL 75/2012, incluindo o artigo 4.º-A, que é o artigo citante: a remissão já não está em nenhuma norma em vigor.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

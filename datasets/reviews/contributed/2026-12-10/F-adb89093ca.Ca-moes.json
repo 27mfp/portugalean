@@ -1,0 +1,18 @@
+{
+ "finding": "F-adb89093ca",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A remissão para o artigo 56.º-H do Estatuto dos Benefícios Fiscais usa a numeração anterior à renumeração feita pelo Decreto-Lei n.º 108/2008. O artigo 3.º, n.º 3, deste decreto-lei manda ler as remissões para o Estatuto na redação anterior como feitas para as disposições correspondentes da nova redação, pelo que a remissão não fica sem destino. A Lei n.º 64-A/2008 e a Declaração de Retificação n.º 2/2008 foram verificadas e não alteram o artigo 80.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2008-248569"
+ ]
+}

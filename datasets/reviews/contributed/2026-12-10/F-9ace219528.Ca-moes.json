@@ -1,0 +1,18 @@
+{
+ "finding": "F-9ace219528",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, n.º 6, alínea c), do Decreto-Lei n.º 44/2005, na redação do Decreto-Lei n.º 102-B/2020, remete para a «alínea c) do n.º 1 do artigo 171.º-A do Código da Estrada». Esse artigo, escrito no mesmo diploma, tem corpo único e apenas as alíneas a) e b): não tem n.º 1 nem alínea c). Verifiquei o Decreto-Lei n.º 44/2005 e a Lei n.º 116/2015. A consolidação do Código da Estrada confirma o texto; as alterações indicadas ao artigo são a Lei n.º 116/2015 e o Decreto-Lei n.º 102-B/2020, e não encontrei retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-b-2020-150757538",
+  "https://diariodarepublica.pt/dr/detalhe/lei/72-2013-499526",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2005-608743",
+  "https://diariodarepublica.pt/dr/detalhe/lei/116-2015-70133808"
+ ]
+}

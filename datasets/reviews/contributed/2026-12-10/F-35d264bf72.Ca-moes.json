@@ -1,0 +1,16 @@
+{
+ "finding": "F-35d264bf72",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O Decreto-Lei n.º 101-F/2020 revoga o artigo 20.º da Lei n.º 15/97 (artigo 15.º, alínea a)) e, no mesmo diploma, reescreve o artigo 37.º (artigo 2.º), mantendo no n.º 2 a violação do «artigo 20.º» como contraordenação grave; a republicação do anexo VIII reproduz a mesma lista. A remissão aponta para artigo que já não existe e nenhuma alteração posterior corrige a frase. Verifiquei a Lei n.º 15/97 e o Decreto-Lei n.º 101-F/2020.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-1997-352173",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-7ab507dbc5",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea b) do n.º 1 do artigo 10.º do Regime Jurídico da Arbitragem em Matéria Tributária (Decreto-Lei n.º 10/2011), que fixa o prazo de 30 dias contado da notificação dos atos previstos nas «alíneas b) e c) do artigo 2.º». A alínea c) do n.º 1 do artigo 2.º foi revogada pela Lei n.º 64-B/2011 (artigo 161.º), que ao mesmo tempo reescreveu a alínea b) do mesmo número, que continua em vigor. A Lei n.º 7/2021 voltou a mexer no artigo 10.º mas só no n.º 4, imprimindo o n.º 1 como «[...]», o que assinala texto inalterado. A remissão aponta para um par de alíneas em que só uma foi revogada, e a norma continua a cumprir a sua função quanto à alínea b). Pode ler-se como remissão parcialmente quebrada ou como remissão ainda útil. O texto não permite escolher.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2011-280904",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"
+  ]
+}

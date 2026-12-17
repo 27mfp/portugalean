@@ -1,0 +1,16 @@
+{
+  "finding": "F-d231407dd4",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 156.º do Regulamento das Condições Técnicas e de Segurança dos Recintos de Espectáculos e Divertimentos Públicos (Decreto Regulamentar n.º 34/95), que manda alojar os órgãos de potência nos locais «previstos no artigo 119.º». O Decreto-Lei n.º 220/2008 revogou quase todo o Regulamento (artigo 36.º, alínea f)) mas manteve em vigor os artigos 154.º a 157.º, entre outros, e não manteve o artigo 119.º, que tratava da situação e isolamento de locais e casas de máquinas. O artigo 34.º do novo decreto-lei só mantém a legislação anterior para projetos já requeridos e não há norma de remissão. O artigo 156.º continua em vigor e cita um artigo revogado. Não encontrei, nos atos abertos, alteração posterior, retificação ou norma transitória que mantenha a remissão; não pesquisei retificações fora desses atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/34-1995-634904",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866"
+  ]
+}

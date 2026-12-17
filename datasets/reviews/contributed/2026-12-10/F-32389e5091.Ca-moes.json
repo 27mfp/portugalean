@@ -1,0 +1,18 @@
+{
+ "finding": "F-32389e5091",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A lista do artigo 1.º, n.º 2, inclui o artigo 2.º-B do Código do IRS, revogado pela Lei n.º 12/2022 (artigo 329.º, n.º 1, alínea b)), que o substituiu pelo artigo 12.º-B. A ressalva do n.º 2 desse artigo só protege o Código do IRC, e o regime transitório de quem optara pelo 2.º-B passa para o 12.º-B. A Portaria n.º 33/2024 é posterior e mantém a remissão; a Portaria n.º 289/2025 substitui apenas as instruções de preenchimento. Verifiquei os três diplomas e a Lei n.º 2/2020, que aditou o artigo 2.º-B: a sua disposição transitória só delimita a aplicação inicial, não mantém o artigo após a revogação. Não encontrei alteração posterior ao artigo 1.º, n.º 2, da Portaria n.º 33/2024.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/33-2024-839799721",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/289-2025-933746510",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

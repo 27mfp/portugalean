@@ -1,0 +1,16 @@
+{
+  "finding": "F-ed74cde654",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 56.º do Decreto Legislativo Regional n.º 27/2005/A, que pune o responsável pela segurança de um estabelecimento de ensino que não execute as obrigações dos «artigos 25.º a 47.º do presente diploma». O Decreto Legislativo Regional n.º 6/2015/A revogou os artigos 26.º a 30.º e 42.º a 47.º (artigo 35.º); os artigos 25.º e 31.º a 41.º, que ficam dentro do intervalo, continuam em vigor, sem norma de transição nem de remissão. A citação cobre um intervalo em que só parte dos artigos foi revogada, e a norma continua a poder aplicar-se aos que restam. Pode ler-se como remissão parcialmente quebrada ou como remissão ainda útil. O texto não permite escolher.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2005-584639",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011"
+  ]
+}

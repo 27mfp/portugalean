@@ -1,0 +1,17 @@
+{
+ "finding": "F-9b27106553",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A Portaria n.º 39/2021, artigo 3.º, n.º 3, remete para a «alínea c) do n.º 5 do artigo 10.º da Portaria n.º 246-A/2016», na sua redação original o acesso permanente da AT aos depósitos. A Portaria n.º 453-A/2023 aditou dois números ao início do artigo 10.º e renumerou os anteriores («Anterior n.º 5» passa a n.º 6), sem cláusula que ajuste remissões de outros diplomas. O n.º 5 atual não tem alíneas. A Portaria n.º 39/2021 não foi alterada depois; a retificação de 2021 respeita ao artigo 10.º dessa portaria. Verifiquei a Portaria n.º 246-A/2016 e a Portaria n.º 453-A/2023.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/39-2021-158052099",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/246-a-2016-75300912",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/453-a-2023-835712400"
+ ]
+}

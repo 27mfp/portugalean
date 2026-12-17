@@ -1,0 +1,17 @@
+{
+  "finding": "F-1808b80908",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 27.º, n.º 1, do Decreto-Lei n.º 272/2009, que manda aplicar aos praticantes desportivos de alto rendimento o regime especial de acesso ao ensino superior «a que se refere a alínea f) do artigo 3.º do Decreto-Lei n.º 393-A/99». No Decreto-Lei n.º 393-A/99 essa alínea f) abrangia os atletas com estatuto de alta competição. O Decreto-Lei n.º 64-A/2023 revogou todo o Decreto-Lei n.º 393-A/99 (artigo 31.º, alínea b)), sem norma que redirecione as remissões feitas para ele. O mesmo decreto-lei regula os novos regimes especiais no seu próprio capítulo II: o artigo 3.º, alínea f), aplica-os aos praticantes desportivos de alto rendimento, e o artigo 11.º, n.º 1, remete para o registo previsto no artigo 4.º do Decreto-Lei n.º 272/2009, e o n.º 3 cita o artigo 27.º, n.º 1, desse decreto-lei como em vigor. O anexo I do Decreto-Lei n.º 64-A/2023 republica apenas o regime geral de acesso e não contém estas normas. Pode ler-se a remissão como deixada sem objeto pela revogação, ou como cumprida pelo regime que a substituiu na mesma alínea, e o texto não decide. Não encontrei alteração posterior do artigo 27.º do Decreto-Lei n.º 272/2009 nos atos abertos; uma pesquisa pública não revelou retificação do Decreto-Lei n.º 64-A/2023 nem alteração dos seus artigos 3.º e 11.º, mas não abri esses resultados.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-a-1999-159114",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-a-2023-216512899"
+  ]
+}

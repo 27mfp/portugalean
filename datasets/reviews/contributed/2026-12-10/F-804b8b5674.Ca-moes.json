@@ -1,0 +1,18 @@
+{
+ "finding": "F-804b8b5674",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 2, da Lei 9/2016 afasta a redução do n.º 2 do artigo 28.º do DL 220/2006. A Lei 9/2016 é um regime «especial e transitório» (artigo 1.º) que na redação original cessava a vigência em 1 de janeiro de 2019 (artigo 10.º); a Lei 75-B/2020 (artigo 434.º) adiou a cessação para 1 de janeiro de 2022, e não identifiquei extensão posterior nos textos que verifiquei. Quanto ao destino: a Lei 114/2017 (29 de dezembro de 2017) já tinha revogado os n.os 2 e 3 do artigo 28.º, enquanto a Lei 9/2016 ainda vigorava; é uma revogação anterior e distinta das revogações de 2026 dos outros dois casos da mesma lei. Hoje a lei citante caducou, pelo que a remissão não deixa norma em vigor a apontar para o vazio.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2016-74007246",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202"
+ ]
+}

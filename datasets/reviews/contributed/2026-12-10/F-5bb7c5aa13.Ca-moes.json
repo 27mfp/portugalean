@@ -1,0 +1,17 @@
+{
+ "finding": "F-5bb7c5aa13",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 9.º, n.º 1, do DL 226-A/2007 manda realizar o registo das utilizações dos recursos hídricos pelo SNITURH «em conformidade com o disposto no artigo 73.º da Lei n.º 58/2005». O DL 130/2012 (artigo 3.º) revogou o artigo 73.º da Lei da Água; o artigo 9.º do DL 226-A/2007 não foi alterado, não há cláusula de remissões (o artigo 4.º, n.º 2, só trata da republicação) nem regra transitória. O artigo 87.º, que o mesmo ato reescreveu (sistema nacional de informação de recursos hídricos, com módulo de «utilizações dos recursos hídricos»), é um sucessor menos direto: o artigo 73.º original dizia que o SNITURH «deve incluir o registo e caracterização sumária de todas as autorizações, licenças e concessões de utilização», e o artigo 87.º original não referia o SNITURH. Consultei o DL 226-A/2007, o DL 130/2012 e a Lei 58/2005 e não encontrei ato posterior que altere a remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2012-178512",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2005-469068"
+ ]
+}

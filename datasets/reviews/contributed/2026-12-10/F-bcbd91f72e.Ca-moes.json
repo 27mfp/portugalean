@@ -1,0 +1,20 @@
+{
+ "finding": "F-bcbd91f72e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A Lei n.º 2/98, artigo 12.º, n.º 2, manda pagar aos assessores subsídio «igual ao que se refere no n.º 2 do artigo 29.º da Lei n.º 21/85». Em 1998 esse número fixava o subsídio de compensação de habitação (texto original; a Lei n.º 143/99 acrescentou-lhe a equiparação a ajudas de custo e alterou a remissão do artigo 8.º, n.º 3, para n.º 2). A Lei n.º 67/2019, em vigor desde 1 de janeiro de 2020, passou a matéria para o artigo 26.º-A, n.º 2, e anexo I-A do Estatuto, e o artigo 29.º trata agora de acumulação e substituição, sem n.º 2. Não encontrei cláusula de remissões na Lei n.º 67/2019. Não encontrei revogação do artigo 12.º da Lei n.º 2/98: a Lei n.º 62/2013 não o revoga expressamente (verificação limitada a este diploma e à consolidação) e a Declaração de Retificação n.º 5/98 só corrige o n.º 3. A remissão aponta para número que já não existe, com destino único no artigo 26.º-A, n.º 2.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-1998-224853",
+  "https://diariodarepublica.pt/dr/detalhe/lei/21-1985-393601",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737",
+  "https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-1998-210981"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-6b8176b663",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 80.º da Lei n.º 67-A/2007 remete para os artigos 56.º-C a 56.º-H do Estatuto dos Benefícios Fiscais na numeração então em vigor (a própria Lei n.º 67-A/2007 altera os artigos 56.º-C e 56.º-D). O Decreto-Lei n.º 108/2008, no artigo 3.º, n.º 3, determina que todas as remissões para o Estatuto na redação anterior se consideram feitas para as disposições correspondentes da nova redação. Não é, portanto, remissão partida. Verifiquei a Lei n.º 64-A/2008 e a Declaração de Retificação n.º 2/2008: não tocam neste artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2008-248569"
+ ]
+}

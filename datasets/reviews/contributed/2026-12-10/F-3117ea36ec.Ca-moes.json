@@ -1,0 +1,18 @@
+{
+ "finding": "F-3117ea36ec",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º do Decreto-Lei n.º 10/2024 remete para os «n.os 8 e seguintes do artigo 123.º» do Decreto-Lei n.º 80/2015, números que o próprio Decreto-Lei n.º 10/2024 escreveu. O Decreto-Lei n.º 117/2024 revoga os n.os 5 a 10 desse artigo 123.º (artigo 3.º) e imprime-os como «(Revogado.)» no seu artigo 2.º, com entrada em vigor 30 dias após a publicação e efeitos a 31 de dezembro de 2024. A Lei n.º 53-A/2025, que reescreve esse artigo 2.º, reproduz os n.os 5 a 10 como «[...]», isto é, mantém-nos revogados, e não altera o artigo 3.º nem o Decreto-Lei n.º 10/2024. Os novos n.os 11 e 12 aplicam-se às alterações em geral, não ao regime de compatibilidade habitacional. O artigo 3.º-A, aditado pela Lei n.º 53-A/2025, faz vigorar o Decreto-Lei n.º 117/2024 por quatro anos; mesmo que os números reaparecessem depois, não estão em vigor à data do snapshot. A remissão aponta para números revogados. Verifiquei os três diplomas e o Decreto-Lei n.º 80/2015.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2024-901535572",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-a-2025-914316314",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743"
+ ]
+}

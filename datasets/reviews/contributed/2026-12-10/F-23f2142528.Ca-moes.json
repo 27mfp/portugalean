@@ -1,0 +1,17 @@
+{
+ "finding": "F-23f2142528",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º-A, n.º 1, do DL 75/2012 afasta, «em derrogação do disposto nos n.os 5 e 6 do artigo anterior», a proibição de indexar o preço de contratos de fornecimento. Tanto o artigo 4.º-A como o artigo 4.º fazem parte do DL 75/2012, revogado por inteiro pelo DL 15/2022 (artigo 305.º, alínea i)); o artigo citante já não existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

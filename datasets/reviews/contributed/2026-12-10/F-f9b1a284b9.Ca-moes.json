@@ -1,0 +1,16 @@
+{
+  "finding": "F-f9b1a284b9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 56.º do Decreto Legislativo Regional n.º 27/2005/A, que pune como contraordenação a violação do n.º 1 do artigo 21.º e do «n.º 4 do artigo 26.º do presente diploma». O Decreto Legislativo Regional n.º 6/2015/A revogou os artigos 26.º a 30.º e 42.º a 47.º do Decreto Legislativo Regional n.º 27/2005/A (artigo 35.º), incluindo o artigo 26.º, sem norma de transição nem de remissão. O artigo 56.º continua em vigor com o texto de 2005, e o novo regime tem um regime sancionatório próprio no seu artigo 26.º, que não substitui expressamente este. A citação aponta para um número revogado. Não encontrei, nos atos abertos, alteração posterior, retificação ou norma transitória que mantenha a remissão; não pesquisei retificações fora desses atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2005-584639",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-66674011"
+  ]
+}

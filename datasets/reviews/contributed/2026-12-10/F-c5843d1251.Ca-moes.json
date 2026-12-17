@@ -1,0 +1,16 @@
+{
+  "finding": "F-c5843d1251",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea g) do n.º 1 do artigo 64.º do Decreto-Lei n.º 236/98 (normas de descarga), que manda aplicar as condições do capítulo IV quando o meio recetor estiver classificado como águas balneares «nos termos do artigo 52.º». O Decreto-Lei n.º 135/2009 revogou o capítulo IV e o anexo XV do Decreto-Lei n.º 236/98 (artigo 24.º, alínea a)), incluindo o artigo 52.º (verificação de conformidade das águas balneares), sem norma de transição para este caso nem de remissão para o novo regime. O artigo 64.º continua em vigor com o texto de 1998, e a citação aponta para um artigo e um capítulo revogados. Não encontrei, nos atos abertos, alteração posterior, retificação ou norma transitória que mantenha a remissão; não pesquisei retificações fora desses atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1998-430457",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253"
+  ]
+}

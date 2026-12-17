@@ -1,0 +1,17 @@
+{
+ "finding": "F-2447293bd6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O «artigo anterior» continua a ser o artigo 38.º (contraordenações). O artigo 38.º-A, aditado pela Lei n.º 46/2013, foi revogado pelo Decreto-Lei n.º 9/2021 (artigo 181.º, alínea xx)), o mesmo diploma que, no artigo 106.º, reproduz o n.º 1 do artigo 39.º com «artigo anterior». Com a revogação do 38.º-A, o artigo anterior ao 39.º é de novo o 38.º, que prevê as contraordenações. Verifiquei a Lei n.º 46/2013 e o Decreto-Lei n.º 9/2021; não encontrei alteração posterior.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

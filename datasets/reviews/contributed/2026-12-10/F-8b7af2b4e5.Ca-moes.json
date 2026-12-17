@@ -1,0 +1,16 @@
+{
+  "finding": "F-8b7af2b4e5",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 62.º do Regime Jurídico das Infrações Fiscais Aduaneiras (Decreto-Lei n.º 376-A/89), que manda satisfazer os encargos «previstos no artigo 68.º» antes de distribuir o produto da venda. O artigo 68.º tratava dos encargos de transporte, guarda e conservação das mercadorias apreendidas. A Lei n.º 15/2001 (RGIT) revogou o diploma, mas manteve em vigor as normas do seu capítulo IV, onde está o artigo 62.º, enquanto não houver legislação especial (artigo 2.º, alínea a)). O artigo 68.º está no capítulo V e ficou revogado, sem norma de transição nem de remissão para este caso. A norma citante continua em vigor com o texto de 1989, e a citação aponta para um artigo revogado. Não encontrei, nos atos abertos, alteração posterior, retificação ou norma transitória que mantenha a remissão; não pesquisei retificações fora desses atos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/376-a-1989-302294",
+    "https://diariodarepublica.pt/dr/detalhe/lei/15-2001-322110"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-077f224c48",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A Lei 107/2019 revoga o n.º 4 do artigo 146.º do Código de Processo do Trabalho. O n.º 3 do artigo 146.º diz «com salvaguarda do disposto no artigo 134.º e no número seguinte»; o n.º 4, que é esse número seguinte, vem impresso no mesmo ato como «(Revogado.)». Não encontrei norma transitória nem remissão que corrija o n.º 3, nem retificação ou alteração posterior ao artigo 146.º nos textos que verifiquei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902"
+ ]
+}

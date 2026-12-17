@@ -1,0 +1,16 @@
+{
+ "finding": "F-62569ec158",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 52.º, n.º 2, do Estatuto das Pensões de Sobrevivência (DL 142/73) diz que os prazos para requerer a revisão das resoluções «são os referidos no n.º 1 do artigo 55.º», isto é, os prazos do recurso ao Ministro das Finanças, que eram os do recurso contencioso para o STA. O DL 214/83 (artigo 6.º) revogou os artigos 55.º a 58.º sem norma transitória nem remissões e só alterou os artigos 51.º, 54.º, 59.º e 60.º, pelo que o artigo 52.º ficou a apontar para o preceito revogado. O novo artigo 54.º-A (recurso hierárquico necessário) não fixa prazos, por isso não é um sucessor do n.º 1 do artigo 55.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1973-236477",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

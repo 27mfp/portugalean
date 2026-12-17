@@ -1,0 +1,17 @@
+{
+ "finding": "F-23c4f92e1a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 1.º, n.º 2, da Portaria n.º 8-B/2007 determina que as referências a artigos constantes da portaria respeitam ao Decreto-Lei n.º 220/2006. Os «n.os 4 e 5 do artigo 10.º» são, portanto, os do Decreto-Lei n.º 220/2006 (cessação por acordo e limites por triénio), que existem; o artigo 10.º da própria portaria tem um único corpo, sem números. A revogação deste artigo 10.º pela Portaria n.º 394/2026/1 (efeitos a 31 de dezembro de 2026) não atinge a remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/8-b-2007-236922",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/394-2026-1162304245"
+ ]
+}

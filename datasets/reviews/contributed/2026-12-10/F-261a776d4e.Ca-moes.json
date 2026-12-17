@@ -1,0 +1,18 @@
+{
+ "finding": "F-261a776d4e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 4.º, n.º 3, do DL 275/93 («as entidades referidas nas alíneas f) e g) do n.º 1 devem ter uma situação líquida correspondente a 25 % do ativo total líquido») foi reimpresso pelo DL 37/2011. O artigo 6.º, alínea a), do mesmo ato revoga a alínea f) do n.º 1, mas a republicação em anexo ainda imprime a alínea f) e a alínea g). Como o intervalo mistura uma alínea revogada pela norma revogatória com uma que subsiste e a própria republicação mantém a alínea f), há duas leituras plausíveis. Li os dois atos posteriores: o DL 245/2015 só altera os artigos 16.º, 54.º, 58.º e 59.º e adita o 53.º-B, e o DL 9/2021 (artigo 27.º) altera os artigos 54.º, 55.º e 59.º; nenhum toca no artigo 4.º nem revoga ou reescreve a alínea f) do n.º 1, pelo que a incoerência do DL 37/2011 não foi corrigida nesses atos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2011-279446",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2015-70748598",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

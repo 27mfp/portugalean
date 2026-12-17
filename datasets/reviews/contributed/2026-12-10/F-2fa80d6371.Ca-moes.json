@@ -1,0 +1,16 @@
+{
+ "finding": "F-2fa80d6371",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 74.º, n.º 2, do Estatuto das Pensões de Sobrevivência (DL 142/73) diz que as taxas dos «n.º 3 do artigo 50.º, n.º 3 do artigo 55.º e n.º 2 do artigo 58.º» podem ser revistas por portaria do Ministro das Finanças. O artigo 58.º, n.º 2, fixava as custas do recurso gracioso («entre 200$00 e 2000$00»). O DL 214/83 (artigo 6.º) revogou os artigos 55.º a 58.º sem norma transitória nem remissões, e substituiu o recurso ao Ministro das Finanças pelo recurso hierárquico necessário para o conselho de administração (artigo 54.º-A); não alterou o artigo 74.º. A remissão para o n.º 2 do artigo 58.º aponta para preceito revogado, embora a referência ao n.º 3 do artigo 50.º se mantenha viva.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1973-236477",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

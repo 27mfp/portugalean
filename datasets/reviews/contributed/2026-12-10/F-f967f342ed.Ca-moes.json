@@ -1,0 +1,18 @@
+{
+ "finding": "F-f967f342ed",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º da Lei 9/2016 reduz os prazos de garantia dos «n.os 1 e 2 do artigo 22.º» do DL 220/2006. A Lei 9/2016 é um regime «especial e transitório» (artigo 1.º) que na redação original cessava a vigência em 1 de janeiro de 2019 (artigo 10.º); a Lei 75-B/2020 (artigo 434.º) adiou a cessação para 1 de janeiro de 2022, e não identifiquei extensão posterior nos textos que verifiquei. O DL 166/2026 revoga os n.os 2, 3 e 4 do artigo 22.º (artigo 62.º, alínea j)), mas só produz efeitos a 31 de dezembro de 2026 (artigo 63.º), depois do retrato de 10 de dezembro de 2026; à data do retrato o destino ainda estava em vigor. A razão decisiva é, por isso, a caducidade da lei citante em 2022, e não essa revogação futura.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-2016-74007246",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202"
+ ]
+}

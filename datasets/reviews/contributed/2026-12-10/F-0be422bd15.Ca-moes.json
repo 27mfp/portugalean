@@ -1,0 +1,16 @@
+{
+ "finding": "F-0be422bd15",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º do DL 78/2020 deu nova redação ao artigo 24.º do DL 194/2006 e escreveu o n.º 2 por extenso, mandando os laboratórios cumprir «o estipulado no n.º 2 do artigo 17.º»; o artigo 28.º, n.º 2, do mesmo ato revoga os artigos 16.º a 18.º (o 17.º aparece como «(Revogado.)» na republicação do anexo VIII). O ato aditou o artigo 17.º-A, cujo n.º 2 trata de amostragem e testagem, mas ler a remissão como feita a esse artigo seria corrigir o texto e não lê-lo: o mesmo ato que revogou o destino reimprimiu a remissão com o número 17.º. Nenhuma cláusula do DL 78/2020 mantém ou redireciona a remissão do artigo 24.º, n.º 2, para o artigo 17.º, nem prolonga a vigência deste: o artigo 25.º (norma transitória) só trata do artigo 3.º, n.º 3, do DL 14/2016 e das inspeções e anexo II do DL 86/2010; o artigo 27.º (referências legais) só substitui designações de serviços; o artigo 30.º trata da entrada em vigor e dos efeitos. Não encontrei outra regra transitória ou cláusula de remissões que se aplique a esta referência; consultei o DL 194/2006 e o DL 78/2020, que o altera, e não encontrei ato posterior que mude o artigo 24.º ou o 17.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2006-541592",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960"
+ ]
+}

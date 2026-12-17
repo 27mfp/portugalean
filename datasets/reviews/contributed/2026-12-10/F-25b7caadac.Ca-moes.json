@@ -1,0 +1,16 @@
+{
+ "finding": "F-25b7caadac",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 35.º, n.º 1, alínea a), da Lei de Imprensa pune a inobservância do «artigo 16.º». A Lei n.º 78/2015 revogou o artigo 16.º (artigo 20.º, alínea c)), passou o dever de divulgação para o seu próprio regime com contraordenações próprias (artigo 17.º) e alterou da Lei de Imprensa só o artigo 15.º, deixando o artigo 35.º como estava. A remissão aponta para artigo revogado sem remissão de substituição. Verifiquei a Lei n.º 2/99 e a Lei n.º 78/2015; a consolidação não regista outra alteração ao artigo 35.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-1999-196218",
+  "https://diariodarepublica.pt/dr/detalhe/lei/78-2015-69889523"
+ ]
+}

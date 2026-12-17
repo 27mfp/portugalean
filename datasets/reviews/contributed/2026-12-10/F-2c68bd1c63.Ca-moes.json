@@ -1,0 +1,17 @@
+{
+ "finding": "F-2c68bd1c63",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação da DRE. A Lei n.º 3/2014 imprimiu no artigo 96.º, n.º 1, da Lei n.º 102/2009 as «atividades previstas no artigo 98.º», embora o seu artigo 6.º revogue o artigo 98.º e passe o conteúdo para o artigo 73.º-B. A Declaração de Retificação n.º 20/2014 corrige o n.º 1 do artigo 96.º na republicação anexa («artigo 73.º-B»). O texto retificado remete para artigo que existe; a consolidação ainda imprime «artigo 98.º».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/102-2009-490009",
+  "https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2014-571613"
+ ]
+}

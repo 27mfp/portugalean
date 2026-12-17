@@ -1,0 +1,16 @@
+{
+ "finding": "F-c984c055dc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 6.º, n.º 1, da Lei n.º 49/2013 manda documentar a dedução do artigo 3.º, não concede uma dedução nova. O n.º 3 deste artigo reportava-a ao período iniciado em 2013 e o n.º 6 permitia usar o remanescente nos cinco períodos seguintes. A revogação pelo artigo 386.º, alínea c), da Lei n.º 2/2020 não torna errada a identificação do benefício a documentar.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2013-497799",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

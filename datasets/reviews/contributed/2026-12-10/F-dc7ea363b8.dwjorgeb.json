@@ -1,0 +1,18 @@
+{
+ "finding": "F-dc7ea363b8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No artigo 7.º do anexo I ao Decreto-Lei n.º 30/2019, o segundo termo da remissão sobre preços aponta para o artigo 6.º, n.º 4, da Lei n.º 36/2018. O artigo 36.º, alínea c), do Decreto-Lei n.º 148/2026 revogou esse limite para não bolseiros. O artigo 35.º salvaguarda bolsas, não o limite, e a revogação parcial pelo Decreto-Lei n.º 60/2023 só atingiu linhas do anexo II do diploma de 2019.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2019-120272925",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2018-115764791",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2026-1149265697",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2023-216055960"
+ ]
+}

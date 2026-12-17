@@ -1,0 +1,18 @@
+{
+ "finding": "F-572e8efc2a",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 33.º, n.º 2, do regulamento da Portaria n.º 60-C/2015 abrangia as alíneas b) e d) do artigo 30.º, n.º 1. A Portaria n.º 159/2019 revoga b) no artigo 4.º, alínea k), e no artigo 2.º deixa a abertura do n.º 2 em reticências, mas na republicação do artigo 6.º imprime apenas d). A Portaria n.º 130/2021 volta a usar reticências. A remissão só subsiste se prevalecer a continuidade do texto alterado sobre a correção na republicação.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/60-c-2015-66646042",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-2021-165797128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/445-a-2023-808130617"
+ ]
+}

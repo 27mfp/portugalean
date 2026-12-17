@@ -1,0 +1,16 @@
+{
+ "finding": "F-aac2d7bfa1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º do Decreto-Lei n.º 57/2008 sujeita o titular de um código de conduta ilegal, entre outras disposições, ao artigo 15.º sobre responsabilidade civil. Os artigos 14.º e 15.º do Decreto-Lei n.º 109-G/2021 revogaram esse artigo com efeitos a 28 de maio de 2022, sem alterar a enumeração do artigo 18.º nem redirecionar a remissão.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207"
+ ]
+}

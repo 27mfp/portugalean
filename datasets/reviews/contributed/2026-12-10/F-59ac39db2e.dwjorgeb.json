@@ -1,0 +1,20 @@
+{
+ "finding": "F-59ac39db2e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 1.º, n.º 1, alínea b), do Decreto-Lei n.º 35-B/2016 aplica a correção cambial aos abonos do artigo 61.º, n.º 1, do Decreto-Lei n.º 40-A/98. O Decreto-Lei n.º 21/2025 revogou este diploma no artigo 102.º e regula os abonos no artigo 73.º. Contudo, o artigo 99.º, n.º 2, mantém as normas habilitantes e respetivos atos até à nova regulamentação. Como o antigo n.º 1 também habilitava a fixação por despacho, a remissão pode ter alcance transitório.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-b-2016-74843538",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2023-212665075",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2026-1203684887",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-a-1998-399178",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2023-222547757",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2025-911303063"
+ ]
+}

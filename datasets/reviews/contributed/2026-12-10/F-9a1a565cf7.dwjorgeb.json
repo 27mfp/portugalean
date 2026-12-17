@@ -1,0 +1,19 @@
+{
+ "finding": "F-9a1a565cf7",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 6.º, n.º 2, da Portaria n.º 3-A/2014 remete a divulgação anual pela APA para o artigo 17.º, n.º 3, alíneas a) e b), do Decreto-Lei n.º 38/2013. A alínea b) vem do artigo 20.º do Decreto-Lei n.º 42-A/2016; o Decreto-Lei n.º 10/2019 alterou a). O artigo 47.º, alínea a), do Decreto-Lei n.º 12/2020 revogou o diploma de 2013, mas o artigo 46.º, n.º 5, mantém as portarias até à sua substituição. A repartição reaparece no artigo 23.º, n.º 3, pelo que a remissão pode ainda cumprir a sua função.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444"
+ ]
+}

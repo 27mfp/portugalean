@@ -1,0 +1,16 @@
+{
+ "finding": "F-76d000ab19",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º, n.º 1, do Despacho Normativo n.º 61-A/95 indica um n.º 1 inexistente: as alíneas e) e g) pertencem diretamente ao artigo 2.º. Mas o artigo 1.º, n.º 2, do Despacho Normativo n.º 63/99 fixou em 30 de novembro de 1999 o termo da receção de candidaturas ao SIMIT. A regra de apresentação já esgotou a sua função.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/61-a-1995-392853",
+  "https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1999-642740"
+ ]
+}

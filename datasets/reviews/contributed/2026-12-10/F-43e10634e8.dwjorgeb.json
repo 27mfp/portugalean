@@ -1,0 +1,18 @@
+{
+ "finding": "F-43e10634e8",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º, n.º 5, da Portaria n.º 150/2016, no original e na republicação pela Portaria n.º 139/2019, dispensa certos candidatos da condição da alínea g) do número anterior. O n.º 4 regula a prova e não tem alíneas; a autonomia financeira está no n.º 1, alínea g). As Portarias n.os 244/2023 e 234/2025/1 não alteraram o artigo 6.º. O critério ainda releva no controlo e eventual devolução de apoios recebidos (artigos 27.º e 28.º, n.º 3).",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/150-2016-74539106",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/244-2023-216323582",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479"
+ ]
+}

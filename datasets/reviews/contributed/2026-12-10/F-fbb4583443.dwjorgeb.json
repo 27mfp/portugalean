@@ -1,0 +1,15 @@
+{
+ "finding": "F-fbb4583443",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O Decreto-Lei n.º 101-F/2020, tanto na alteração da Lei n.º 15/97 como na republicação do anexo VIII, inclui no artigo 37.º, n.º 2, a violação dos n.os 2 e 4 do artigo 36.º-C. O artigo sobre inspeções termina no n.º 3, relativo aos registos e ao relatório anual da DGRM. Não há n.º 4.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706"
+ ]
+}

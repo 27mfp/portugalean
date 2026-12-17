@@ -1,0 +1,16 @@
+{
+ "finding": "F-67c39abfb6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º, n.º 5, do Decreto-Lei n.º 483-D/88 conservou a referência à alínea c) do n.º 5 do artigo 1.º quando o Decreto-Lei n.º 179/91 deslocou a lista de projetos para o n.º 4. A exceção ao limite do incentivo respeitava ao SINPEDIP, criado pelo artigo 1.º, n.º 1, para o programa de cinco anos instituído pelo artigo 1.º do Regulamento (CEE) n.º 2053/88. Esse programa terminou em 1992.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/483-d-1988-274274",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950"
+ ]
+}

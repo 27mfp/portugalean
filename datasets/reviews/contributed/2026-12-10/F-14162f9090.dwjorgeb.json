@@ -1,0 +1,17 @@
+{
+ "finding": "F-14162f9090",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Em 10 de dezembro de 2026 a remissão do artigo 4.º, n.º 1, do Decreto Legislativo Regional n.º 11/2020/M ainda tinha objeto: a alínea k) do artigo 2.º do Decreto-Lei n.º 54/2018, republicado pela Lei n.º 116/2019, definia programa educativo individual. A consolidação antecipa a nova lista, que termina em j): pelo artigo 8.º do Decreto-Lei n.º 208/2026, embora já em vigor, a alteração só produz efeitos em 1 de janeiro de 2027.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181",
+  "https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2026-1190370815"
+ ]
+}

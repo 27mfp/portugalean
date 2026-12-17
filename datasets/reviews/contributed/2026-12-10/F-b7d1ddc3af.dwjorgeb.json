@@ -1,0 +1,19 @@
+{
+ "finding": "F-b7d1ddc3af",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º, n.º 4, da Portaria n.º 295-A/2018 remete o cálculo da produção comercializada para o artigo 10.º da Portaria n.º 169/2015, revogada pelo artigo 35.º, alínea a), da Portaria n.º 298/2019. O artigo 2.º de cada uma das Portarias n.os 166/2023 e 189/2024/1 limita a execução a 31 de dezembro de 2025, sem novos programas nem prorrogações. Mesmo os prazos ordinários dos artigos 33.º, n.º 1, e 36.º, n.º 1, para os últimos pedidos e pagamentos terminaram em 15 de fevereiro e 15 de outubro de 2026, respetivamente.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/295-a-2018-116877128",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/169-2015-67401244",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/166-2023-214618955",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/189-2024-877330564"
+ ]
+}

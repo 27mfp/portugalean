@@ -1,0 +1,16 @@
+{
+ "finding": "F-62bd597258",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 27.º, n.º 1, da Lei n.º 5/2015 atribui à ASAE os processos das alíneas a) a h) do artigo 26.º, n.º 1. Os artigos 9.º e 181.º, alínea f), do Decreto-Lei n.º 9/2021 deslocaram a infração da antiga alínea h) para c) e revogaram d) a i), sem atualizar o artigo 27.º. A regra da lei mais favorável do artigo 182.º, n.º 1, vale para processos pendentes, não reconstitui a alínea h) para os novos.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-2015-66195398",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-dad0f8f4ca",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 44.º, n.º 3, do Regulamento da Nacionalidade Portuguesa, republicado pelo Decreto-Lei n.º 26/2022, concede gratuitidade também no caso do artigo 6.º, n.º 5, da Lei n.º 37/81. O artigo 5.º da Lei Orgânica n.º 1/2026 revogou esse número, mas o artigo 7.º, n.º 2, mantém a redação anterior para procedimentos administrativos pendentes. A remissão pode ainda servir esses processos. A Retificação n.º 17/2026/1 incide no n.º 11.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2022-180657814",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2024-854130977",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2026-1123539996",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/17-2026-1123539997"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-a2ece9fb0c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 9.º, n.º 4, alínea c), do regulamento anexo à Portaria n.º 114/2020 exigia prova da inscrição dos tripulantes prevista inicialmente no artigo 6.º, n.º 1, alínea c). Com a Portaria n.º 204-A/2020 e a Retificação n.º 40/2020, a lista passou para o n.º 2 sem ajuste da remissão. Mas o artigo 1.º da portaria aprovou o regime apenas para 2020; as alterações às candidaturas pelas Portarias n.os 258/2020 e 286-A/2020 não criaram um regime permanente.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/114-2020-133459193",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2020-145440391",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/258-2020-147096352",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/286-a-2020-151064804"
+ ]
+}

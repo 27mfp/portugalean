@@ -1,0 +1,20 @@
+{
+ "finding": "F-b96e70381d",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 27.º, n.º 3, da Portaria n.º 134/2015 já remetia para os n.os 4 e 5 do artigo 7.º do Decreto-Lei n.º 159/2014, como nas republicações pelas Portarias n.os 15-C/2018 e 227/2019. O artigo 5.º, alínea b), do Decreto-Lei n.º 127/2019 revogou o n.º 5, mas o artigo 4.º, n.º 1, só aplica as alterações às candidaturas pendentes se mais favoráveis. A regra antiga pode ainda relevar para operações anteriores. O artigo 2.º, alínea a), da Portaria n.º 234/2025/1 eliminou apenas o prazo especial do artigo 35.º, n.º 13, para o último pedido de pagamento.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/134-2015-67232588",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/15-c-2018-114515398",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/227-2019-123328902",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2014-58605739",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/234-2025-919314479"
+ ]
+}

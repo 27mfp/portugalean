@@ -1,0 +1,15 @@
+{
+ "finding": "F-0fe730c786",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 64.º, n.º 2, do Regulamento anexo ao Decreto-Lei n.º 323-D/2000 manda aplicar à guarda de objetos pessoais os n.os 7 e 8 do artigo 52.º. Este só tem dois números e trata da colaboração policial. É no artigo 53.º, n.os 8 e 9, que se prevê o auto de entrega dos bens.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-d-2000-315335"
+ ]
+}

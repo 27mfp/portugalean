@@ -1,0 +1,16 @@
+{
+ "finding": "F-be1c18bab8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. A remissão para o artigo 140.º da Lei n.º 13/91 encontra-se no artigo 12.º, n.º 1, do anexo A ao Decreto Regulamentar Regional n.º 7/2018/M. O artigo 32.º do Decreto Regulamentar Regional n.º 6/2020/M revogou expressamente todo esse anexo, incluindo a disposição sobre a autoridade tributária regional.",
+ "reviewer": {
+  "github": "dwjorgeb",
+  "kind": "ai_agent",
+  "model": "gpt-6.3-astra-900k"
+ },
+ "date": "2026-12-16",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2020-128114253"
+ ]
+}

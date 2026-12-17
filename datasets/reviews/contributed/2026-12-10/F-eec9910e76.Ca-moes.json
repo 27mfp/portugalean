@@ -1,0 +1,15 @@
+{
+ "finding": "F-eec9910e76",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Todos os números e artigos da frase são do Regulamento (UE) n.º 305/2011, definido no artigo 1.º como «Regulamento»: «n.º 7 do artigo 11.º, n.º 7 do artigo 13.º, n.º 4 do artigo 14.º e capítulo viii do Regulamento». O programa leu mal a frase; o artigo 13.º do decreto-lei é outro.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2013-500018"
+ ]
+}

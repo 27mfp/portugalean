@@ -1,0 +1,18 @@
+{
+ "finding": "F-d69b68e08a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 38.º-A, aditado pelo Decreto-Lei n.º 125/2023, remete para o «n.º 5 do artigo anterior», mas o artigo 38.º, na redação da mesma lei, só tem os n.os 1 a 4. O n.º 4, apoios ao alojamento no ensino secundário, é o que o artigo 38.º-A concretiza. As Declarações de Retificação n.º 10/2019 e n.º 11/2024 não tocam nestes artigos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2023-835674290",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2024-852857951",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2019-121403441"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-d7208f30f0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 8.º, n.º 7, do DL 201/2003 (conservado sem alteração de texto pelo art. 7.º do DL 226/2008) fala na «quantia referida no número anterior», isto é, o n.º 6. O mesmo art. 7.º do DL 226/2008 reescreveu o art. 8.º: a quantia do certificado passou para o n.º 5, o n.º 6 ficou «(Revogado.)» e o n.º 7 foi mantido («7 - ...»); o art. 21.º, al. c), confirma a revogação dos n.os 6 e 8. A remissão aponta assim para um número revogado, embora o destino pretendido seja evidentemente o n.º 5. Não há cláusula de remissão nem nova redação do n.º 7 em ato posterior lido (a consolidação lista só os DL 53/2004, 226/2008 e Lei 60-A/2005); não se encontrou declaração de retificação do DL 226/2008 nem da consolidação (que não liga nenhuma).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2003-511826",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815"
+ ]
+}

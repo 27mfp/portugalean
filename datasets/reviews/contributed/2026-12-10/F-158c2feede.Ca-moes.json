@@ -1,0 +1,20 @@
+{
+  "finding": "F-158c2feede",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 6.º, n.º 5, do DL n.º 111/2012 (PPP) alarga para três anos os prazos de caducidade dos «n.os 1 e 2 do artigo 21.º» do DL n.º 69/2000; este achado é o n.º 2 (caducidade da deliberação sobre o âmbito do EIA). Leitura 1 (defeito): o DL n.º 151-B/2013, art. 51.º, revogou o DL n.º 69/2000 sem cláusula de remissões localizada, o art. 3.º do DL n.º 170/2019 tinha reescrito o n.º 5 para citar o art. 23.º, n.º 1, do DL n.º 151-B/2013, mas a RAR n.º 16/2020 (lida na íntegra) fez cessar esse decreto-lei, e o registo consolidado mostra o n.º 5 repristinado com a citação antiga. Leitura 2 (remissão ainda útil): o art. 50.º do DL n.º 151-B/2013, na redação do DL n.º 47/2014, afasta o novo regime dos procedimentos em curso e aplica as regras de caducidade do art. 23.º aos projetos com DIA já emitida, pelo que a citação pode visar projetos ainda sujeitos ao regime antigo; e a RAR não diz expressamente que repristina o n.º 5 reescrito. O texto não permite escolher. Não foi encontrada retificação do DL n.º 151-B/2013 (pesquisa dirigida; o DL n.º 47/2014 corrige lapsos do mesmo diploma mas não altera o art. 51.º); a pesquisa não é exaustiva.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2012-177863",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2000-281589",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-b-2013-513863",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686",
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-50c3280146",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 94.º, n.º 1, do Código das Expropriações (Lei n.º 168/99, anexo) trata as expropriações dos «n.os 1 e 5 do art. 48.º do DL n.º 794/76»; este achado é o n.º 5 (obras não concluídas). O DL n.º 794/76 foi revogado pelo art. 83.º, al. b), da Lei n.º 31/2014. A Lei n.º 31/2014 não altera o Código nem tem cláusula de remissões; o art. 34.º cria um regime geral de expropriação sem apontar para este artigo. O DL n.º 160/2026 só altera o art. 14.º do Código (registo consolidado).",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/168-1999-569885",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-4d768d54c7",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 365.º interpreta as alíneas a) a d) do n.º 7 do artigo 10.º do Código do IRS, na redação que o artigo 364.º da mesma lei lhes deu em 2021. O programa resolveu a referência para o artigo 10.º do Código do IRS e, no texto atual, o n.º 7 tem as alíneas a) a c), sem alínea d). A norma refere de propósito a redação histórica de 2021, por isso não é referência quebrada. A Declaração de Retificação n.º 6/2021 não toca nesta norma.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2021-158238384"
+  ]
+}

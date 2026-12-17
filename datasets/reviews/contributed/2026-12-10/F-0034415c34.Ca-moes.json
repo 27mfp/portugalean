@@ -1,0 +1,17 @@
+{
+ "finding": "F-0034415c34",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 44.º, n.º 3, remete para as «alíneas a), b) e c) do número anterior», mas o n.º 2 não tem alíneas. Os elementos a), b) e c) do registo estão no n.º 1. As Declarações de Rectificação n.º 23-F/99 e n.º 1-A/2000 não tocam neste artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-8b31e0fd75",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 1, remete para as «alíneas a) a c) do n.º 1 do artigo 13.º», mas o artigo 13.º não tem números: as condições a) a f) estão no corpo do artigo. Não encontrei retificação nem alteração posterior deste artigo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2000-540864"
+ ]
+}

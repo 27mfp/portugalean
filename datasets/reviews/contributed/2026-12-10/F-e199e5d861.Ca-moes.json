@@ -1,0 +1,18 @@
+{
+  "finding": "F-e199e5d861",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 1.º, n.º 2, da Portaria n.º 193/2021 começa por «Sem prejuízo do disposto no artigo anterior», mas o artigo 1.º é o primeiro. A republicação anexa à Portaria n.º 53-A/2022 mantém o texto e a Portaria n.º 451-A/2023 altera só o artigo 3.º. A Portaria n.º 234-A/2025, terceira alteração, altera só o artigo 3.º e o anexo; não toca no artigo 1.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/193-2021-171362456",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/53-a-2022-178050263",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/451-a-2023-835663443",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/234-a-2025-919561891"
+  ]
+}

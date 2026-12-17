@@ -1,0 +1,19 @@
+{
+  "finding": "F-a79159e84e",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O art. 8.º, n.º 5, al. b), do DL n.º 224/2006 (docentes incapacitados) condiciona a reclassificação ao acordo do interessado quando o serviço fique em local excluído pelos critérios dos «n.os 4 a 6 do art. 4.º da Lei n.º 53/2006»; este achado é o n.º 4. Esses números (acordo dispensado na transferência) foram revogados com os arts. 3.º a 10.º pela Lei n.º 64-A/2008, art. 32.º, n.º 4. O art. 48.º da Lei n.º 80/2013 manda considerar feitas à nova lei as referências à Lei n.º 53/2006 (e à «mobilidade especial» à «requalificação»). A Lei n.º 53/2006 foi revogada pelo art. 45.º dessa lei.  Há duas leituras: a redireção geral da Lei n.º 80/2013 pode abranger a remissão, mas os critérios já não existiam em 2013. A redação do n.º 5 foi lida no art. 2.º do DL n.º 124/2008, que a imprimiu em 2008; não foi pesquisada retificação. ",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2006-546068",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2008-456536"
+  ]
+}

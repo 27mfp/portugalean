@@ -1,0 +1,18 @@
+{
+ "finding": "F-3d5fa44a7b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 11.º, n.º 1, do DL 310/82 (versão do DL 266-D/2012) remete para os regimes dos arts. 9.º e 10.º. A remissão para o art. 10.º (regime de trabalho nos períodos de formação, internatos) é avaliada à parte da do art. 9.º: o art. 10.º foi revogado pelo art. 33.º, al. a), do DL 128/92, que não contém cláusula de redirecionamento nem substitui expressamente a referência do art. 11.º, e nem o DL 266-D/2012 (que só revogou o n.º 5 do art. 11.º) nem outro ato lido reescreveu o n.º 1. O DL 128/92 regula por si a remuneração dos internos (art. 18.º), mas não diz que as tabelas do art. 11.º lhes deixam de se aplicar, pelo que não há leitura concorrente específica para o art. 10.º. O art. 9.º continuar vivo não repara a remissão para o art. 10.º. Confirmado quanto ao art. 10.º; não se verificaram declarações de retificação (a consolidação do DL 310/82 não as liga) nem o estado do art. 9.º face ao DL 73/90.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-d-2012-632430",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425"
+ ]
+}

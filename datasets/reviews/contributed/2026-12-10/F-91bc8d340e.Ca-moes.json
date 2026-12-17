@@ -1,0 +1,16 @@
+{
+ "finding": "F-91bc8d340e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 41.º, n.º 2, do DL 310/82 é norma transitória de 1982 sobre o prazo de 1 ano do art. 33.º, n.º 1, e este foi revogado pelo art. 33.º, al. a), do DL 128/92. O preceito transitório esgotou-se há décadas, pelo que a remissão não é defeito de um texto ativo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258"
+ ]
+}

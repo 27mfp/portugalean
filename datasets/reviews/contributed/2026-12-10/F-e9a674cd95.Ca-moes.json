@@ -1,0 +1,16 @@
+{
+ "finding": "F-e9a674cd95",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 21.º, n.º 1, refere as medidas «previstas no número anterior», mas é o primeiro número do artigo. As medidas de recuperação e de integração estão no artigo 20.º. A Declaração de Retificação n.º 46/2012 corrige só o artigo 55.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/51-2012-174840",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/46-2012-176295"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-46fbc60ef7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 11.º, n.º 3, do DL 201/2003 manda juntar comprovativo do pagamento da quantia dos «n.os 6 e 7 do artigo 8.º»; o DL 226/2008 (art. 7.º) alterou o art. 11.º sem tocar no n.º 3 («3 - ...»), mas reescreveu o art. 8.º: a quantia passou para o n.º 5, o n.º 6 foi revogado (art. 21.º, al. c)) e o n.º 7 manteve-se. A remissão ao n.º 6 é avaliada em separado da do n.º 7: o n.º 7 vive, mas não repara a referência a um número revogado, e o destino pretendido (n.º 5, quantia) é evidente. Não há cláusula de remissão; não se encontrou retificação do DL 226/2008 e a consolidação do DL 201/2003 não liga nenhuma.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2003-511826",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815"
+ ]
+}

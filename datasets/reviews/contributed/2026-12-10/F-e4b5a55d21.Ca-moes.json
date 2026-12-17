@@ -1,0 +1,15 @@
+{
+ "finding": "F-e4b5a55d21",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 24.º, n.º 1, refere o contrato «referido no número anterior», mas é o primeiro número do artigo. O contrato é o do artigo 23.º, n.º 2. O texto consolidado não regista alterações nem retificações dos artigos 23.º e 24.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/854-1994-604457"
+ ]
+}

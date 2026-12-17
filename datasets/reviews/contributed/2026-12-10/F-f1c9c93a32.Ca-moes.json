@@ -1,0 +1,19 @@
+{
+ "finding": "F-f1c9c93a32",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "DL 127/2013, art. 22.º (versão consolidada; texto igual ao publicado em 2013): remete para o «n.º 3 do artigo anterior», isto é, o art. 21.º, n.º 3 (caducidade da licença quando o operador não presta informações no processo de renovação). O art. 36.º, al. e), do DL 11/2023 revogou o art. 21.º inteiro, com efeito desde 2023-02-11, e o preâmbulo explica que a renovação da licença ambiental foi eliminada. O art. 22.º não foi alterado pelo DL 11/2023 (art. 15.º) nem pelo DL 89/2025 (art. 2.º), e as retificações DR 45-A/2013 e DR 39/2025 lidas não lhe tocam. Não há cláusula de remissão para o art. 21.º e o art. 95.º do DL 11/2023 não é relevante. N.º 2, alínea e), do art. 22.º: a referência ao art. 21.º, n.º 3 ficou sem destino e o texto não indica outra norma; não há segunda leitura plausível.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2013-499546",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2025-928506355",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2025-935918856",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/45-a-2013-169457"
+ ]
+}

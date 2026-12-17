@@ -1,0 +1,18 @@
+{
+  "finding": "F-ebeb2797f9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 32.º, n.º 1, da Lei n.º 147/2015 autoriza a ASF a tratar dados sensíveis «nos termos do n.º 1 do artigo 7.º da Lei n.º 67/98», que existia. A Lei n.º 58/2019, art. 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o art. 62.º, n.º 1, só mantém normas de legislação especial. O art. 67.º, n.º 3, da Lei n.º 59/2019 só redireciona remissões sobre tratamentos para fins penais ou de segurança pública. A ASF trata aqui dados para supervisão, não para fins penais. O registo consolidado não indica alteração do artigo; retificações não foram pesquisadas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-a0a466a1ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 16.º, n.º 5, da Lei 37/2003 (redação da Lei 49/2005) atribui a propina de doutor aos órgãos das als. a) e c) do art. 17.º, revogado pelo art. 182.º, n.º 1, al. d), da Lei 62/2007, sem cláusula de redirecionamento nem regime transitório. A Lei 68/2017 e a Lei 32/2026 não repõem o artigo; a identificação dos órgãos (senados e órgão diretivo) só se obtém pelo texto revogado. Não se encontraram alterações posteriores que reponham o art. 17.º nem declarações de retificação relevantes (a consolidação da Lei 37/2003 não liga nenhuma).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-ef13071d33",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea a) do artigo 1.º da Portaria n.º 102-A/2021: o «novo incentivo à normalização» é o previsto «no artigo 5.º do Decreto-Lei n.º 23-A/2021, de 24 de março». A frase está impressa no texto aberto da portaria; o artigo 5.º está revogado pelo artigo 2.º do Decreto-Lei n.º 66-A/2022 com a revogação do diploma. O Decreto-Lei n.º 66-A/2022 (artigo 2.º, em vigor a 1 de outubro de 2022) considera revogados, entre muitos outros, o Decreto-Lei n.º 46-A/2020 (alínea ll)) e o Decreto-Lei n.º 23-A/2021 (alínea www)), e o artigo 5.º, n.º 2, só mantém os efeitos futuros de factos ocorridos durante a vigência desses atos; não há norma de redirecionamento. A portaria regulamenta apoios de resposta à pandemia que acabaram com esses diplomas, pelo que a remissão descreve o regime do seu tempo. Não verifiquei se a própria portaria foi revogada nem procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-a-2021-163332280",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-a-2020-139209038",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-a-2021-160149401",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}

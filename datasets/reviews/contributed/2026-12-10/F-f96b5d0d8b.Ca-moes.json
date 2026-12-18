@@ -1,0 +1,16 @@
+{
+ "finding": "F-f96b5d0d8b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º, n.º 3, do Regulamento de Uniformes da AT, tal como publicado na Portaria n.º 274/2022, manda distribuir as peças «previstas na alínea i) do n.º 1 do artigo 7.º e nas alíneas b), e), f), e h) do n.º 1 do artigo 8.º do presente Regulamento». O artigo 8.º, na versão publicada em 2022, não tem números: é um proémio seguido das alíneas a) a ...; o «n.º 1» não existe, embora as alíneas b), e), f) e h) do artigo 8.º existam (peças e equipamentos de proteção e segurança) e identifiquem o destino. A Portaria n.º 351/2024/1 alterou o artigo 8.º e republicou o Regulamento, mantendo o artigo 2.º, n.º 3, com a mesma remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/274-2022-203338119",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/351-2024-901014290"
+ ]
+}

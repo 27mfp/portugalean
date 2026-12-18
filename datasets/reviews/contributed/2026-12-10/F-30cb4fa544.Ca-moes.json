@@ -1,0 +1,17 @@
+{
+ "finding": "F-30cb4fa544",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 53.º, n.º 1, al. c), do Orçamento da Região Autónoma da Madeira para 2022 (DLR 28-A/2021/M) mantém em vigor o «suplemento de residência atribuído nos termos previstos na alínea a) do artigo 18.º do Decreto-Lei n.º 48.405, de 29 de maio de 1968» aos trabalhadores da Autoridade Tributária em mobilidade na Autoridade Tributária e Assuntos Fiscais da Madeira. O art. 18.º do DL 48405/68 foi revogado pelo art. 50.º, al. a), do DL 132/2019, que entrou em vigor em 1 de janeiro de 2020 (art. 51.º, n.º 1), dois anos antes do orçamento. Por isso a norma citada já não existia quando o orçamento foi aprovado. Mas o art. 44.º do DL 132/2019 extingue os subsídios de residência e, no n.º 2, mantém a sua perceção «nos exatos termos em que os vêm auferindo até que cessem os pressupostos que determinaram a sua atribuição» para quem os recebia à data da entrada em vigor. O art. 53.º, n.º 1, do orçamento regional tem a forma de manutenção de suplementos existentes («Mantêm-se em vigor todos os suplementos remuneratórios existentes»), o que se pode ler como remissão para a norma revogada quanto ao seu conteúdo, protegida pela regra transitória do art. 44.º, n.º 2, ou como remissão defeituosa. O art. 47.º do DL 132/2019 só redireciona remissões para carreiras extintas, não para o art. 18.º. Duas leituras plausíveis; fica incerto. Li o DLR 28-A/2021/M (art. 53.º), o DL 48405/68 (art. 18.º, texto publicado) e o DL 132/2019 (arts. 44.º, 45.º, 47.º, 50.º e 51.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-2021-176800365",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704"
+ ]
+}

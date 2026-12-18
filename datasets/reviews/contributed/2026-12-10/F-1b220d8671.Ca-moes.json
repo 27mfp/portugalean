@@ -1,0 +1,17 @@
+{
+  "finding": "F-1b220d8671",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea a) do n.º 1 do artigo 43.º do Orçamento da Região Autónoma da Madeira para 2018 (Decreto Legislativo Regional n.º 2/2018/M): durante 2018 ficam sujeitas a parecer prévio as nomeações para cargos de direção em serviços «que ainda não foram objeto de reestruturação, nos termos do n.º 1 do artigo 12.º do Decreto Regulamentar Regional n.º 2/2015/M [...] e do n.º 2 do artigo 12.º do Decreto Regulamentar Regional n.º 13/2017/M». A frase está impressa no texto aberto do orçamento. O artigo 12.º, n.º 1, do diploma de 2015 impõe à Presidência e às secretarias regionais as reestruturações orgânicas decorrentes desse diploma; o artigo 12.º, n.º 2, do diploma de 2017 impõe o mesmo quanto ao diploma de 2017. O diploma de 2017 revogou o de 2015 (artigo 18.º), com efeitos a 20 de outubro de 2017 (artigo 19.º). Pelo texto, as duas remissões vêm lado a lado e identificam dois ciclos de reestruturação, o de 2015 e o de 2017, para delimitar os serviços ainda não reestruturados; o orçamento usa-as para descrever esse conjunto e não para aplicar o diploma de 2015, sem que daqui se retire qual foi a intenção de quem redigiu. Por isso a remissão ao diploma revogado lê-se como descritiva de um ciclo passado, e não como remissão para norma que se aplicasse em 2018. A leitura contrária, de uma remissão para norma já revogada, não é afastada pelo texto, mas a presença da norma de 2017 no mesmo passo pesa para a descrição. A consolidação do DRE, que consultei sem a incluir nas fontes, não regista alteração do artigo 43.º. Não encontrei declaração de retificação do orçamento nem do Decreto Regulamentar Regional n.º 13/2017/M entre as consultadas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2018-114484244",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2015-67191204"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-afa1c354f9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 114.º, n.º 2, da Lei Eleitoral para a Assembleia Legislativa dos Açores, na republicação em anexo à Lei Orgânica n.º 5/2006, remete para o «n.º 3 do artigo 92.º» (adiamento da votação), e não para o artigo 90.º, que a consolidação da DRE mostra com o número desatualizado. O artigo 90.º publicado (ordem de votação) só tem dois números, o que explica a deteção, mas a remissão publicada tem a numeração certa. A consolidação não regista alteração posterior do artigo 114.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392"
+ ]
+}

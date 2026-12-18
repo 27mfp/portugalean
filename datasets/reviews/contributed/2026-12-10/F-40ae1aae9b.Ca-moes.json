@@ -1,0 +1,19 @@
+{
+  "finding": "F-40ae1aae9b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 17.º, n.º 1, do Decreto n.º 4/2021 (regulamentação do estado de emergência, em vigor desde 15 de março de 2021) admite o exercício de atividades de serviços essenciais do anexo II, «sem prejuízo do disposto no artigo 22.º». O Decreto n.º 5/2021 só prorrogou o decreto e alterou os artigos 5.º e 12.º, a Declaração de Retificação n.º 9-B/2021 corrige só o artigo 5.º e o artigo 54.º do Decreto n.º 6/2021 revogou o Decreto n.º 4/2021 (e o n.º 5/2021) com efeitos desde 5 de abril de 2021, ressalvada a segunda parte do artigo 5.º. O Decreto n.º 7/2021 (artigo 45.º) repristinou, só para os municípios de Moura, Odemira, Portimão e Rio Maior e no período de vigência do estado de emergência renovado pelo Decreto do Presidente da República n.º 41-A/2021 (o Decreto n.º 7/2021 entrou em vigor às 00:00 h de 19 de abril de 2021, artigo 54.º; não abri o decreto presidencial nem indico a data de termo), os artigos 3.º, 4.º, 16.º, 17.º, 20.º, 24.º, 35.º, 41.º, 42.º e 50.º do Decreto n.º 4/2021. O artigo 22.º não foi repristinado. Tanto o artigo 17.º como o artigo 22.º pertencem a um regime de emergência já revogado; a repristinação do artigo 17.º foi limitada a quatro municípios e não incluiu o artigo 22.º, pelo que não há remissão em vigor a avaliar. Verifiquei os Decretos n.º 4/2021, n.º 5/2021, n.º 6/2021 e n.º 7/2021 e a Declaração de Retificação n.º 9-B/2021.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto/4-2021-159432418",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-b-2021-160149403",
+    "https://diariodarepublica.pt/dr/detalhe/decreto/5-2021-160422311",
+    "https://diariodarepublica.pt/dr/detalhe/decreto/6-2021-160801889",
+    "https://diariodarepublica.pt/dr/detalhe/decreto/7-2021-161663896"
+  ]
+}

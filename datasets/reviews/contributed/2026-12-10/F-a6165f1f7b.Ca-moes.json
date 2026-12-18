@@ -1,0 +1,17 @@
+{
+ "finding": "F-a6165f1f7b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º, n.º 1, alínea j), do DL 42-A/2016 (receitas do Fundo Ambiental, na redação do DL 114/2021) refere «o produto das penalidades previstas no n.º 3 do artigo 14.º, bem como o produto proveniente das coimas previstas no artigo 15.º, nos termos da alínea b) do n.º 2 do artigo 17.º, todos do Decreto-Lei n.º 71/2008, de 15 de abril». Os artigos 14.º, 15.º e 17.º citados são do DL 71/2008, de 15 de abril (Sistema de Gestão dos Consumos Intensivos de Energia, que abri): o artigo 14.º («Penalidades») tem, no texto de 2008, um n.º 3 que faz reverter os montantes cobrados para o Fundo de Eficiência Energética; o artigo 15.º trata das contra-ordenações e o artigo 17.º do destino das coimas. O artigo 31.º, n.º 1, alínea b), do DL 122/2024 revoga o artigo 14.º do DL 42-A/2016 (artigo de outro diploma) e não toca no DL 71/2008, pelo que a remissão não aponta para o artigo revogado. Li o DL 114/2021 (alínea j), o DL 122/2024 (artigos 28.º e 31.º) e o DL 71/2008 (texto publicado, artigos 14.º a 17.º); não verifiquei alterações posteriores ao artigo 14.º do DL 71/2008 nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2024-901661921",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2008-249821"
+ ]
+}

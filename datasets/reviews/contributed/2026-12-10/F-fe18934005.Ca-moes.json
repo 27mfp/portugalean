@@ -1,0 +1,17 @@
+{
+ "finding": "F-fe18934005",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 175.º-B, n.º 4, do Código do Direito de Autor (aditado pelo DL 47/2023) afasta, para os prestadores de serviços de partilha de conteúdos em linha que pratiquem atos de comunicação ao público, «as limitações de responsabilidade dos prestadores intermediários de serviços em linha previstas no artigo 16.º do Decreto-Lei n.º 7/2004, de 7 de janeiro, na sua redação atual». O artigo 35.º, alínea a), da Lei 12-A/2026 (publicada em 15 de abril de 2026) revoga os artigos 12.º a 19.º do DL 7/2004, incluindo o artigo 16.º. No mesmo ato, o artigo 32.º reescreve o artigo 11.º do DL 7/2004, que passa a sujeitar a responsabilidade dos prestadores ao regime comum «com as especificações constantes do Regulamento (UE) 2022/2065», pelo que as limitações passaram para o Regulamento dos Serviços Digitais. A lei não reescreve o artigo 175.º-B do Código do Direito de Autor nem tem cláusula de remissões. O Regulamento (UE) 2022/2065 aplica-se diretamente, mas a lei não diz que a remissão do artigo 175.º-B passe a ser lida como feita a ele e não tem cláusula de remissões; o artigo 175.º-B continua a citar um artigo revogado. Abri o DL 7/2004, de 7 de janeiro (transposição da Diretiva 2000/31/CE, comércio eletrónico), cujo artigo 16.º («Armazenagem principal») limita a responsabilidade do prestador intermediário do serviço de armazenagem em servidor, a limitação a que o artigo 175.º-B se refere. Li o DL 47/2023 (artigo 175.º-B) e a Lei 12-A/2026 (artigos 1.º, 32.º, 33.º e 35.º); o texto publicado não tem artigo próprio de entrada em vigor, pelo que se aplica a regra geral das leis sem data (quinto dia após a publicação de 15 de abril de 2026, anterior ao snapshot); não li o Regulamento (UE) 2022/2065 nem verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2026-1086140524",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2004-240775"
+ ]
+}

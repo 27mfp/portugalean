@@ -1,0 +1,17 @@
+{
+ "finding": "F-afc2fb3a93",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 374.º do Código Administrativo (DL 31095/1940, texto original de 1940) diz que «A inspecção do Ministério das Finanças exerce-se pela forma prescrita no artigo 670.º». O artigo 670.º está na parte III («Das finanças locais») e foi revogado pela Lei 1/79, de 2 de janeiro, artigo 27.º, alínea a), que revoga essa parte III com exceção dos artigos 689.º e 691.º, em vigor na data da publicação (artigo 30.º, n.º 1). A lei não tem cláusula de remissões nem diz que o artigo 374.º passa a ler-se como feito a outra norma. O sucessor histórico da regra é a tutela inspetiva: o artigo 91.º, n.º 2, da Lei 79/77 (superintendida pelos Ministérios da Administração Interna e das Finanças) e, depois, o artigo 21.º, n.º 1, da Lei 1/79 (inspeção da legalidade da gestão financeira das autarquias pela Inspecção-Geral de Finanças). Não afirmo que o artigo 21.º da Lei 1/79 continue em vigor (não li as leis de finanças locais posteriores); é apenas o regime que substituiu o artigo 670.º, sem remissão. As duas cláusulas gerais de revogação (artigo 114.º, n.º 3, da Lei 79/77 e artigo 27.º da Lei 1/79, «toda a legislação … que contrarie») só atingem normas contrárias: o artigo 374.º não contraria a tutela inspetiva, apenas remete para um artigo revogado, e por isso não se pode concluir que esteja revogado tacitamente. A existência de sucessor sem remissão não torna a remissão válida. O artigo 114.º, n.º 1, da Lei 79/77 revogou expressamente os artigos 372.º, 373.º e 375.º a 387.º do Código mas não o 374.º, e a consolidação do Diário da República (última consolidação de 14 de junho de 2021) mantém o artigo 374.º em vigor, com o texto original e sem nota de revogação, e marca o 373.º, o 375.º e o 670.º como revogados. Não encontrei ato publicado que revogue ou reescreva o artigo 374.º. Li o Código Administrativo (artigos 374.º e 670.º), a Lei 79/77 (artigos 91.º e 114.º) e a Lei 1/79 (artigos 21.º, 27.º e 30.º); não verifiquei diplomas posteriores sobre tutela e finanças locais nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+  "https://diariodarepublica.pt/dr/detalhe/lei/1-1979-476532",
+  "https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277"
+ ]
+}

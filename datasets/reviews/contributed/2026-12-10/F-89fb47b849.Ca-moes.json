@@ -1,0 +1,17 @@
+{
+  "finding": "F-89fb47b849",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 18.º, n.º 2, do decreto-lei de 1983 sobre o ensino da música, dança, teatro e cinema, que permite alterar por portaria as provas previstas no «n.º 1 do artigo 25.º» do Decreto-Lei n.º 185/81 (estatuto da carreira docente do ensino superior politécnico). O decreto-lei de 2009 revoga os artigos 25.º a 29.º desse estatuto (artigo 16.º) e republica-o, entrando em vigor no dia seguinte ao da publicação; o decreto-lei de 1983 não foi alterado por ele e não há norma que equipare a remissão a outra. Não abri alterações posteriores ao decreto-lei de 1983 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1983-452686",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1981-578678",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490"
+  ]
+}

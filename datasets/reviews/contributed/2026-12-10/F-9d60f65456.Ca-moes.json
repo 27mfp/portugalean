@@ -1,0 +1,19 @@
+{
+  "finding": "F-9d60f65456",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 10.º do decreto-lei de 2006 sobre a higiene dos géneros alimentícios, que, depois da Declaração de Retificação n.º 49/2006, publicada em 11 de agosto de 2006 (assinada em 9 de agosto), manda aplicar às infrações do setor vitivinícola «o processo de contra-ordenação previsto nos artigos 20.º a 22.º» do Decreto-Lei n.º 213/2004. O decreto-lei de janeiro de 2021 (em vigor 180 dias depois da publicação) revoga os artigos 21.º e 22.º do de 2004 (artigo 181.º, alínea cc)), mas só reescreve o artigo 20.º, que se mantém, com um novo n.º 6 sobre o produto das coimas, e submete as contraordenações ao regime das contraordenações económicas (artigo 4.º do de 2004); altera os artigos 6.º e 9.º do de 2006 e revoga o seu artigo 9.º, n.º 2, mas não toca no artigo 10.º, e o seu artigo 182.º manda aplicar aos processos pendentes o regime mais favorável. O decreto-lei de 2008 que alterou o de 2006 só mexe nos artigos 4.º e 11.º-A. Duas leituras plausíveis: remissão parcialmente quebrada (artigos 21.º e 22.º revogados sem equiparação), ou remissão ainda útil ao artigo 20.º e ao regime geral que o substituiu. Não abri outras alterações posteriores nem retificações a 2021.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2006-346743",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/49-2006-538471",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2004-479876",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2008-439843",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+  ]
+}

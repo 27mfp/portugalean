@@ -1,0 +1,20 @@
+{
+ "finding": "F-b19327cec6",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 3.º do Decreto-Lei n.º 312/84 fala nas disciplinas «não previstas nos protocolos referidos no artigo 1.º do presente diploma». O artigo 1.º foi revogado pelo artigo 15.º, n.º 1, alínea a), do Decreto-Lei n.º 206/2004, que regula os protocolos de colaboração entre universidades e unidades de saúde no seu artigo 3.º e, no artigo 11.º, n.os 2 e 3, continua a aplicar o Decreto-Lei n.º 312/84 ao pessoal. Não há cláusula de remissões. Pode ler-se como remissão para norma revogada ou como remissão para os protocolos do novo regime; o texto não decide. Verifiquei os Decretos-Leis n.º 312/84, n.º 294/85, n.º 246/89, n.º 311/94, n.º 188/2003 e n.º 206/2004.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1989-618876",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1994-571600",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2004-480522"
+ ]
+}

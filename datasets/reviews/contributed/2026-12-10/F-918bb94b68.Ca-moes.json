@@ -1,0 +1,16 @@
+{
+  "finding": "F-918bb94b68",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 177.º da lei de 2008 sobre a organização dos tribunais judiciais, norma transitória segundo a qual, até à aprovação da portaria do n.º 2 do artigo 92.º, o presidente do tribunal de comarca é nomeado entre juízes com 10 anos de serviço. A lei de 2013 (artigo 187.º, alínea a)) revoga os artigos 1.º a 159.º da lei de 2008, entre os quais o artigo 92.º, mas não os artigos 160.º e seguintes, onde está o artigo 177.º, e não contém cláusula de equiparação de remissões. Trata-se de norma transitória ligada ao regime de 2008, que a lei de 2013 substituiu: esgotou a sua função com o regime que visava, pelo que a remissão não é uma referência quebrada por lapso. Não abri a regulamentação posterior nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251",
+    "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514"
+  ]
+}

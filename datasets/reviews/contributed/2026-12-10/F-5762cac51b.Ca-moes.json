@@ -1,0 +1,16 @@
+{
+ "finding": "F-5762cac51b",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 8.º, n.º 1, da Lei 53/2015 (sociedades de profissionais) exige sócios profissionais e admite sócios não profissionais, «observado o disposto nos n.os 2 e 3 do artigo seguinte». O artigo 7.º, alínea b), da Lei 12/2023 revogou o n.º 2 do artigo 9.º (a maioria do capital com direito de voto pertence aos sócios profissionais) e o artigo 55.º; o n.º 3 do artigo 9.º (gerente ou administrador estabelecido em território nacional) continua em vigor. A remissão mistura um número revogado e um em vigor, e a Lei 12/2023 só reescreve o artigo 7.º da Lei 53/2015, não o artigo 8.º. A Lei 12/2023 produz efeitos 90 dias após a publicação de 28 de março de 2023 e entrou em vigor 30 dias depois, antes do snapshot. Duas leituras plausíveis: remissão defeituosa quanto ao n.º 2, ou remissão que se aplica ainda ao n.º 3. Li a Lei 53/2015 (artigos 8.º e 9.º) e a Lei 12/2023 (artigos 4.º, 7.º a 9.º); não verifiquei outras alterações nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2015-67458279",
+  "https://diariodarepublica.pt/dr/detalhe/lei/12-2023-211059785"
+ ]
+}

@@ -186,25 +186,31 @@ class Pipeline(unittest.TestCase):
         corpus = Corpus(conn)
         article = corpus.prov[f"{CC}#b1/art-1775"]
 
-        def last(*parts):
-            ctx = ArticleContext(corpus, dict(article, text="\n".join(parts)))
+        def last(*parts, intro=""):
+            ctx = ArticleContext(corpus, dict(article, text=intro + "\n".join(parts)))
             first, second = ctx.units
             first.start = first.end = second.start = 0
             second.end = len(ctx.text)
-            start = 0
+            start = len(intro)
             for part in parts:
                 end = start + len(part)
                 second.children.append(Unit(second.id + "/al-" + part[0], "alinea", part[0], start, end, second, []))
                 start = end + 1
-            return [(t.status, t.target_id) for t, _ in resolve_citation(ctx, len(ctx.citations) - 1)]
+            return [(t.status, t.target_id) for i, citation in enumerate(ctx.citations)
+                    if citation.start >= second.children[-1].start for t, _ in resolve_citation(ctx, i)]
 
         lead = "a) Com as competências previstas nas alíneas a) a c) do número precedente;"
         tail = "b) Com as competências previstas nas alíneas d) e e) do mesmo preceito."
         expected = [(M.RESOLVED, article["id"] + "/n-1/al-" + letter) for letter in "de"]
         self.assertEqual(last(lead, tail), expected)
-        self.assertEqual(last(lead.replace("número precedente", "n.º 1"),
-                              "b) Alínea c) do mesmo número;", "c" + tail[1:]), expected)
-        for owner in ("n.º 2", "n.º 1 do artigo anterior", "n.os 1 e 2", "n.º 1 do mesmo preceito"):
+        for same in ("mesmo número", "mesmo  número", "MESMO\nNÚMERO"):
+            with self.subTest(same=same):
+                self.assertEqual(last(lead.replace("número precedente", "n.º 1"),
+                                      f"b) Alínea c) do {same};", "c" + tail[1:]), expected)
+        shared = "b) Na alínea d) e na alínea e) do n.º 3 do mesmo preceito."
+        self.assertEqual(last(lead, shared), [(M.AMBIGUOUS, None)] * 2)
+        self.assertEqual(last(lead, tail, intro="2 - Sem prejuízo do artigo 5.º:\n"), [(M.AMBIGUOUS, None)] * 2)
+        for owner in ("n.º 2", "n.º 1 do artigo anterior", "n.os 1 e 2", "n.º 1 do mesmo preceito", "n.º 1 e seguintes"):
             with self.subTest(owner=owner):
                 self.assertEqual(last(lead.replace("número precedente", owner), tail), [(M.AMBIGUOUS, None)] * 2)
         self.assertEqual(last(lead.replace("a) a c)", "x) a z)"), tail), [(M.AMBIGUOUS, None)] * 2)

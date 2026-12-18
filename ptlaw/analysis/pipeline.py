@@ -784,10 +784,14 @@ class ArticleContext:
             return False
         if not citation.alinea or citation.numero or citation.sub or not citation.alinea.items:
             return False
-        parent = unit.parent
-        if not self.article["structure_ok"] or self.article["id"] in self.corpus.repeating or parent not in self.units:
+        # A following número can govern the whole list ("alínea d) e na
+        # alínea e) do n.º 3"). Its owner takes precedence over a sibling.
+        if citation.shares_head_with_next or self.article_cited_before(citation, unit, wide=True):
             return False
-        position = self.units.index(parent)
+        parent = unit.parent
+        if not self.article["structure_ok"] or self.article["id"] in self.corpus.repeating:
+            return False
+        position = next((i for i, u in enumerate(self.units) if u is parent), None)
         if not position or self.foreign_instrument_in_article(citation.start):
             return False
         previous = self.units[position - 1]
@@ -809,9 +813,9 @@ class ArticleContext:
             num = prior.numero
             if prior.same_provision or not prior.alinea.items or any(i.value not in letters for i in prior.alinea.items):
                 return False
-            if not num or num.plural:
+            if not num or num.plural or num.open_ended:
                 return False
-            if num.which == "anafora" and self.text[num.start:num.end].casefold() == "mesmo número":
+            if num.which == "anafora" and self.text[num.start:num.end].casefold().split() == ["mesmo", "número"]:
                 continue
             return num.which == "anterior" or (len(num.items) == 1 and num.items[0].value == previous.designation)
         return False
@@ -1247,6 +1251,7 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
             # "Não obstante o disposto no n.º 1 ... da obrigação referida na sua alínea b)":
             # the alínea belongs to whatever "sua" stands for.
             raise _Stop(M.AMBIGUOUS, "possessive form ('sua alínea'): refers to a provision named earlier", ref_type="relative")
+        # Even "número anterior" loses its local anchor in "número anterior do mesmo preceito".
         if not anchored or citation.same_provision:
             if ctx.article_cited_before(citation, unit) is not None:
                 raise _Stop(M.AMBIGUOUS, "no article named; another article is cited earlier in the sentence", ref_type="relative")

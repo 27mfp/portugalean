@@ -134,13 +134,18 @@ _REGISTER_ENTRY = re.compile(r"\b(?:descrit|inscrit|registad)[oa]s?\b[^;]{0,400}
 _MATRIZ_ENTRY = re.compile(r"\bmatriz\s+predial\b[^;]{0,120}\bsob\s+o\s+artigo\s+$", re.IGNORECASE)
 _ORDINAL_NUMBER = re.compile(r"\d+\.[ºo°]")
 _SUFFIXED_ARTICLE = re.compile(rf"\d{{1,4}}{_ORD}{_SUFFIX}")
+_SAME_PROVISION = re.compile(r"(?:\s*,\s*|\s+)(?:(?:amb[oa]s|tod[oa]s)\s+)?do\s+mesmo\s+preceito\b", re.IGNORECASE)
+# Portaria 57/2015, art. 4.º: "n.os 2, 3 e 3-A do mesmo preceito".
+# Only this explicit owner distinguishes 3-A here from the start of an act number.
+_QUALIFIED_NUM = r"\d{1,3}(?:-[A-Za-z])?"
 # DRE places the space inside the superscript (Decreto-Lei n.º 108/2026, annex,
 # art. 6.º), after it or in a second tag (Lei n.º 41/2024, annex, art. 7.º).
 # Match the abbreviation in place so offsets still refer to the original text.
 _NUM = re.compile(
     r"(?<![A-Za-zÀ-ÿ])(?:(?P<head>n\.\s?[ºo°]s?|números?)\s+"
     r"|(?P<sup>n\.\s?<sup>\s*[ºo°]s\s*</sup>(?:\s*<sup>\s+</sup>)?)\s*)"
-    rf"(?P<list>{_NUMVAL}(?:{_LIST_SEP}{_NUMVAL})*)(?P<open>\s+e\s+seguintes)?",
+    rf"(?:(?P<qualified>{_QUALIFIED_NUM}(?:{_LIST_SEP}{_QUALIFIED_NUM})*)(?={_SAME_PROVISION.pattern})|"
+    rf"(?P<list>{_NUMVAL}(?:{_LIST_SEP}{_NUMVAL})*))(?P<open>\s+e\s+seguintes)?",
     re.IGNORECASE,
 )
 # Numbers of a table or annex, or a list ending in "13.º e os anexos iv e v
@@ -438,6 +443,10 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
             continue
         if match["sup"] and _OTHER_NUMBERING.match(text, match.end()):
             continue
+        if match["qualified"]:
+            items = _items(match["qualified"], match.start("qualified"), _QUALIFIED_NUM, str.upper)
+            found.append(Token("numero", match.start(), match.end(), items))
+            continue
         plural = match["sup"] is not None or match["head"].lower().endswith("s")
         listing = match.group("list")
         if not plural and not _LIST_THEN_OF.match(text, match.end("list")):
@@ -634,7 +643,6 @@ _OWNER = (
     r"(?i:regimes?|lei|decreto|diploma|código|estatutos?|regulamento|tratado|convenção|acordo|anexo|protocolo|diretiva|directiva|"
     r"portaria|despacho|carta|pacto|contrato|convenções)\b|[A-Z]{2,}\b)"
 )
-_SAME_PROVISION = re.compile(r"\s+do\s+mesmo\s+preceito\b", re.IGNORECASE)
 _TAIL = re.compile(rf"\s+(?:(?i:amb[oa]s|tod[oa]s)\s+)?(?i:d[oa]s?)\s+(?P<what>(?:{_OWNER}|[A-ZÀ-Ý][\wÀ-ÿ-]+)[^,;.:()«»\n<]{{0,70}})")
 # After a comma the owner of an article may still follow: "artigo 53.º, n.º 1, da Lei Postal"
 # (Portaria n.º 216/2024/1, art. 3.º), "artigo 82.º-A, da LPCJP", "e no artigo 386.º, ambos do CCP"
@@ -669,10 +677,10 @@ class Citation:
     inst: Token | None = None
     order: str = "ascending"  # or "descending": artigo 2.º, n.º 1, alínea a)
     shares_head_with_next: bool = False  # coordinated with a following chain that names more
-    same_provision: bool = False  # "do mesmo preceito", possibly shared by a list
     coordinated_with_next: bool = False  # joined to the next chain by "e", "ou", ","
     tail: str = ""  # "do regime jurídico ...": what the article belongs to, when not recognised
     tokens: list[Token] = field(default_factory=list)
+    same_provision: bool = False  # "do mesmo preceito", possibly shared by a list
 
     def lowest(self) -> str:
         for level in ("sub", "alinea", "numero", "artigo"):

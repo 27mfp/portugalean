@@ -1130,7 +1130,7 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
             # "Não obstante o disposto no n.º 1 ... da obrigação referida na sua alínea b)":
             # the alínea belongs to whatever "sua" stands for.
             raise _Stop(M.AMBIGUOUS, "possessive form ('sua alínea'): refers to a provision named earlier", ref_type="relative")
-        if not anchored:
+        if not anchored or citation.same_provision:
             if ctx.article_cited_before(citation, unit) is not None:
                 raise _Stop(M.AMBIGUOUS, "no article named; another article is cited earlier in the sentence", ref_type="relative")
             # DLR 13/2010/A, art. 2.º b): "Dos n.os 3 e 4 do mesmo preceito"

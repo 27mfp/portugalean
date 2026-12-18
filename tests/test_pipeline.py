@@ -163,6 +163,18 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(statuses("No n.º 2 do presente artigo e no n.º 3 do mesmo preceito."),
                          [M.RESOLVED, M.AMBIGUOUS])
 
+        for text in (
+            "No n.º 2 e no n.º 3, ambos do mesmo preceito.",
+            "Nas alíneas a) e b), ambas do mesmo preceito legal.",
+            "Nos n.os 2 e 3, todos do mesmo preceito.",
+            "Nos n.os 2 e 3, do mesmo preceito.",
+            "No n.º 2 e no número anterior do mesmo preceito.",
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(statuses(text), [M.AMBIGUOUS] * 2)
+        self.assertEqual(statuses("No n.º 99. No n.º 3 do mesmo preceito."), [M.TARGET_MISSING, M.AMBIGUOUS])
+        self.assertEqual(statuses("No n.º 2 do mesmo preceito e no n.º 3."), [M.AMBIGUOUS, M.RESOLVED_REVOKED])
+
     def test_numeros_kept_in_force_by_another_provision(self):
         # DL 54/2024, art. 27.º, using the fixture's live n.º 2 and repealed n.º 3.
         conn = self.ws.db()

@@ -1,0 +1,17 @@
+{
+ "finding": "F-29c3a78972",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 8.º-A, n.º 1, do DL 138-A/2010 (aditado pelo art. 3.º do DL 172/2014) pune falsas declarações sobre os critérios de elegibilidade «previstos nos n.os 2 e 3 do artigo 2.º». O art. 305.º, al. h), do DL 15/2022 revogou o DL 138-A/2010 sem ressalva, mas o art. 306.º mantém em vigor a regulamentação dos decretos-leis revogados «bem como as respetivas disposições sancionatórias», em tudo o que não contrarie o novo decreto-lei, até à sua atualização; e a consolidação do DRE marca revogados todos os artigos do DL 138-A/2010 exceto o art. 8.º-A. O DL 15/2022 reproduz a elegibilidade nos n.os 2 e 3 do art. 196.º e, no n.º 8, remete a sanção das falsas declarações para o regime sancionatório do setor elétrico, sem cláusula que redirecione as remissões do art. 8.º-A. Duas leituras plausíveis: o art. 8.º-A subsiste pelo art. 306.º e cita normas revogadas (equivalentes no art. 196.º); ou o art. 8.º-A contraria o n.º 8 do art. 196.º, não é mantido e caiu com o diploma. Aqui visa-se o n.º 3 do art. 2.º (clientes com rendimento anual abaixo do limite máximo), hoje art. 196.º, n.os 3 e 4 (critério de rendimento no n.º 3, limite no n.º 4).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2014-58895505",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+ ]
+}

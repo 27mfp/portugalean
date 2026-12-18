@@ -1,0 +1,17 @@
+{
+  "finding": "F-3b1d70fac0",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 68.º, n.º 5 do Decreto-Lei n.º 84/2019 (execução do Orçamento do Estado para 2019) refere os contratos de execução «previstos no artigo 12.º do Decreto-Lei n.º 144/2008, de 28 de julho, na sua redação atual». O artigo 70.º, alínea d) do Decreto-Lei n.º 21/2019 revoga o Decreto-Lei n.º 144/2008, mas o artigo 71.º, n.º 1 diz que a revogação «não prejudica a manutenção dos contratos de execução» entre o Ministério da Educação e os municípios até à plena produção de efeitos, e o n.º 2 faz-os caducar quando os municípios assumirem as novas competências. O Decreto-Lei n.º 84/2019 foi publicado depois (28 de junho de 2019) e é um ato de execução orçamental com efeitos até ao decreto-lei de execução de 2020 (artigo 210.º). Duas leituras plausíveis: remissão para norma revogada, ou remissão para contratos mantidos pelo artigo 71.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848"
+  ]
+}

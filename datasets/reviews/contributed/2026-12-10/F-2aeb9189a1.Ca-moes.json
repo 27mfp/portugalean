@@ -1,0 +1,16 @@
+{
+ "finding": "F-2aeb9189a1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º do anexo à Portaria n.º 311/2002 fala no valor «fixado no número anterior», mas é um artigo de parágrafo único; a taxa de estabelecimento está no artigo 2.º (n.os 1 e 2). A Portaria n.º 299/2011 só altera o artigo 7.º do anexo. Não encontrei retificação. O artigo 2.º tem seis números, por isso o destino é o artigo 2.º e não um número em particular.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/311-2002-262646",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/299-2011-146203"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "finding": "F-704bb75177",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 13.º, n.º 3 da Portaria n.º 299/2016 (concurso do Corpo da Guarda Prisional) manda fazer a publicação integral «nos termos do n.º 3 do artigo 19.º da Portaria n.º 83-A/2009, de 22 de janeiro». Esta leitura incide sobre o n.º 3 do artigo 19.º (conteúdo da publicação integral). Abri a Portaria n.º 145-A/2011: o artigo 1.º altera o artigo 19.º (n.º 3, alíneas d) e o)) e o anexo republica a Portaria n.º 83-A/2009, pelo que o n.º 3 citado é o da versão republicada; o artigo 2.º dessa portaria limitava as alterações a procedimentos publicitados depois da sua entrada em vigor. O artigo 49.º da Portaria n.º 125-A/2019 revoga a Portaria n.º 83-A/2009 sem remissão; o artigo 48.º só aplica o novo texto aos procedimentos publicitados depois de 1 de maio de 2019, deixando o regime antigo apenas para os anteriores, de modo que para qualquer concurso posterior o número citado já não existe. A exclusão das carreiras com regulamentação própria (artigo 1.º, n.º 2) não faz renascer a portaria revogada. A Portaria n.º 125-A/2019 foi depois revogada pelo artigo 44.º da Portaria n.º 233/2022 (aberta): o artigo 43.º aplica esta aos procedimentos publicitados após a sua entrada em vigor, exclui também as carreiras com regulamentação própria (artigo 1.º, n.º 2, alínea a)) e não tem cláusula de remissão; não abri a Portaria n.º 12-A/2021, que alterou e republicou a Portaria n.º 125-A/2019. Segue o entendimento já confirmado em F-7f0415a01a e F-84bf52becb (outra citação da mesma Portaria n.º 299/2016). A Portaria n.º 299/2016 não foi alterada nesse artigo (consolidação de 2016-11-29). O artigo 3.º, n.º 2 da Lei n.º 25/2017 não se aplica a esta citação: respeita só ao n.º 3 do artigo 41.º da lei de aprovação da LTFP.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/299-2016-105276964",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720"
+  ]
+}

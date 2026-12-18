@@ -1,0 +1,16 @@
+{
+ "finding": "F-82ada55ab4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 4.º da Portaria n.º 766-C/2007 refere as vagas «a que se refere o número anterior», mas é um artigo de parágrafo único; o artigo 3.º (pares estabelecimento/curso do concurso local) é o destino evidente. O lapso está no texto publicado. Não é citação de lei de outro tempo, por isso a regra dos atos de uma só ocasião não se aplica: é erro interno, como em F-c4a72e3194 e F-9f6e0548d1. A Declaração de Rectificação n.º 75/2007 corrige só linhas do anexo I.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/766-c-2007-151328",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/75-2007-640640"
+ ]
+}

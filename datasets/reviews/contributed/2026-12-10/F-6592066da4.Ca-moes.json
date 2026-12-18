@@ -1,0 +1,21 @@
+{
+ "finding": "F-6592066da4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 138.º-AT, n.º 1, do RGICSF (aditado pela Lei 23-A/2022) manda a decisão do Banco de Portugal avaliar os elementos dos «n.os 2 a 4 do artigo anterior» (art. 138.º-AS). O art. 3.º do DL 14/2025 revogou apenas os n.os 3 e 4 do art. 138.º-AS; o n.º 2 continua em vigor (o art. 2.º do mesmo decreto-lei e outros artigos remetem para ele) e o art. 138.º-AT não foi alterado. A remissão é um intervalo que inclui uma norma viva, o que deixa duas leituras plausíveis: remissão parcialmente vazia, restrita ao n.º 2, ou remissão defeituosa que o legislador deixou por atualizar. Não há cláusula de remissão no DL 14/2025. A DR 3/2026 (da Lei 73/2025) trata de outro artigo do RGICSF (138.º-AH) e não altera o resultado. As DR 4/2023 e 6-A/2023 (da Lei 23-A/2022, que aditou o art. 138.º-AT) e a DR 4-E/97 (do DL 232/96) foram lidas: nenhuma retifica o art. 138.º-AT nem os n.os 2 a 4 do art. 138.º-AS.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1992-448953",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2025-911089429",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2026-1017369015",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-1997-261287",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823"
+ ]
+}

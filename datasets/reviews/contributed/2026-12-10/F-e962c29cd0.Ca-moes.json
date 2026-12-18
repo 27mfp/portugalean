@@ -1,0 +1,15 @@
+{
+ "finding": "F-e962c29cd0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 47.º-A, n.º 4, do Estatuto da Ordem dos Advogados refere os membros «referidos nas alíneas a) e b) do número anterior», mas o n.º 3 não tem alíneas: as alíneas a) e b) são as do n.º 2. A Lei n.º 6/2024, que aditou o artigo, imprime o mesmo texto. Não encontrei retificação da Lei n.º 6/2024; as Leis n.º 23/2020 e 79/2021 são anteriores.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/6-2024-837135326"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-75b29e8289",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 2.º, n.º 2 do anexo à Lei n.º 61/2014 (regime especial dos ativos por impostos diferidos) diz que a adesão das caixas económicas «implica a adoção prévia da forma de sociedade anónima, não se aplicando o disposto no artigo 4.º do Decreto-Lei n.º 136/79, de 18 de maio». O artigo 9.º do Decreto-Lei n.º 190/2015 revoga o Decreto-Lei n.º 136/79 sem remissão; os artigos 6.º a 8.º são transitórios para as caixas existentes e não mantêm o artigo 4.º do Decreto-Lei n.º 136/79. O artigo 2.º da Lei n.º 61/2014 não foi alterado depois (consolidação de 2014-08-26); não vi retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/61-2014-56351552",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1979-382614",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306"
+  ]
+}

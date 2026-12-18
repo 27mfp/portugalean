@@ -1,0 +1,21 @@
+{
+ "finding": "F-79dc68ede9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria 275-B/2011, no texto dado pelo art. 3.º da Portaria 278-B/2014, remete para o «n.º 2 do artigo 2.º do Decreto-Lei n.º 138-A/2010» para identificar quem tem direito ao apoio social extraordinário ao consumidor de energia (ASECE). O ASECE foi criado pelo DL 102/2011, cujo art. 5.º, n.º 3, habilita a portaria; o art. 215.º, n.º 1, al. l), da Lei 7-A/2016 revogou o DL 102/2011 (art. 201.º, n.º 2: só se financiam em 2016 os apoios atribuídos até à revogação). O ASECE deixou assim de existir em 2016, seis anos antes de o DL 15/2022 revogar o DL 138-A/2010. O art. 306.º do DL 15/2022 só mantém a regulamentação «relativa aos decretos-leis revogados nos termos do artigo anterior»; esta portaria regulamenta o DL 102/2011, revogado antes, e não está abrangida, ao contrário da Portaria 178-B/2016 (tarifa social, matéria dos arts. 196.º a 202.º do DL 15/2022). Regime esgotado, não defeito atual. Não se encontrou revogação expressa da portaria (a consolidação só indica a Portaria 278-B/2014), o que é limite desta leitura. Leitura do n.º 6 do art. 2.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-b-2011-149199",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-b-2014-66006093",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2011-671201",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/178-b-2016-74848641",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880"
+ ]
+}

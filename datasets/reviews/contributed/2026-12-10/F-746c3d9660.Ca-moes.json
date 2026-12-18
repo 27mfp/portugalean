@@ -1,0 +1,20 @@
+{
+  "finding": "F-746c3d9660",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O n.º 3 do artigo 41.º da Lei n.º 35/2014 (artigo da lei de aprovação da LTFP) tem esta redação desde o artigo 3.º da Lei n.º 25/2017 e manda aplicar, por despacho, «n.os 1 a 3 do artigo 40.º da Portaria n.º 83-A/2009, de 22 de janeiro», alterada e republicada pela Portaria n.º 145-A/2011, no que se refere à reserva de recrutamento por 18 meses. Esta leitura incide sobre o n.º 1 do artigo 40.º (constituição da reserva de recrutamento interna quando há mais aprovados do que postos). Abri a Portaria n.º 145-A/2011: o artigo 1.º não altera o artigo 40.º e o anexo republica-o com o mesmo texto de 2009; o artigo 2.º dessa portaria já limitava as alterações a procedimentos publicitados depois da sua entrada em vigor. A Portaria n.º 125-A/2019 revoga a Portaria n.º 83-A/2009 no artigo 49.º, sem cláusula de remissão para o novo regime; o artigo 48.º só aplica o novo texto aos procedimentos publicitados depois de 1 de maio de 2019, o que deixa o regime antigo apenas para procedimentos anteriores a essa data. Para qualquer procedimento posterior, o número citado já não existe, e o n.º 3 do artigo 41.º é um poder de despacho que se exerce em procedimentos futuros. Segue o entendimento já confirmado nas leituras F-7f0415a01a e F-f7be0c5e83 sobre o mesmo artigo 48.º. A Portaria n.º 125-A/2019 (no texto original que abri) previa a reserva de recrutamento interna de 18 meses no artigo 30.º, n.os 3 a 5, mas foi por sua vez revogada pelo artigo 44.º da Portaria n.º 233/2022, que abri: o artigo 43.º, n.º 1 aplica-a aos procedimentos publicitados depois da sua entrada em vigor (primeiro dia do mês seguinte à publicação, de 9 de setembro de 2022), o n.º 2 mantém a Portaria n.º 125-A/2019 só para ofertas de colocação do recrutamento centralizado abertas antes, e não encontrei cláusula de remissão. A reserva interna de 18 meses consta hoje do artigo 25.º, n.os 5 e 6 da Portaria n.º 233/2022; o n.º 3 do artigo 41.º não foi alterado para citar nenhuma delas. Não abri a Portaria n.º 12-A/2021, que alterou e republicou a Portaria n.º 125-A/2019 (não encontrei a sua página no DRE), pelo que não verifiquei a numeração da versão republicada. Âmbito quanto à Lei n.º 25/2017: o artigo 3.º, n.º 2 aplica o n.º 3 do artigo 41.º aos procedimentos para carreiras não revistas já abertos em 2017, alguns dos quais podem ser anteriores a 1 de maio de 2019 e ficar ainda sob a Portaria n.º 83-A/2009; a leitura incide sobre o n.º 3 como regra para despachos futuros e não resolve esses procedimentos antigos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2014-25676932",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/83-a-2009-624401",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/233-2022-200860990"
+  ]
+}

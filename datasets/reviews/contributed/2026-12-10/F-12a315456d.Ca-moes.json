@@ -1,0 +1,17 @@
+{
+ "finding": "F-12a315456d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 14, começa «Nos prazos previstos na alínea anterior», mas o n.º 13 não tem alíneas: é o n.º 13 que fixa os cinco (ou três) anos de manutenção do investimento. As Portarias n.º 63/2022 e n.º 85/2024 alteram os artigos 2.º, 9.º, 11.º, 21.º e o anexo II, não o artigo 16.º. Não encontrei retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/262-2021-174783529",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/63-2022-178394357",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/85-2024-854529503"
+ ]
+}

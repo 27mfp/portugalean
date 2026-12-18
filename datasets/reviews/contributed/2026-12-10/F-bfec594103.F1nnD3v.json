@@ -1,0 +1,16 @@
+{
+ "finding": "F-bfec594103",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Estatuto das Pensões de Sobrevivência (Decreto-Lei n.º 142/73), artigo 74.º, n.º 2: permite rever por portaria as taxas mencionadas no n.º 3 do artigo 50.º, no n.º 3 do artigo 55.º e no n.º 2 do artigo 58.º. O Decreto-Lei n.º 214/83, artigo 6.º, revogou expressamente os artigos 55.º a 58.º, sem norma transitória, e não ajustou o artigo 74.º. Das três taxas citadas só subsiste a do artigo 50.º, n.º 3; as outras duas remissões ficaram sem objeto.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-1973-236477",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809"
+ ]
+}

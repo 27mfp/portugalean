@@ -1,0 +1,17 @@
+{
+ "finding": "F-e57366d9cf",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE. Na republicação do Estatuto dos Militares das Forças Armadas anexa ao Decreto-Lei n.º 197-A/2003, o artigo 160.º, alínea b), remete para a «alínea b) do n.º 1 do artigo 148.º», que existe e corresponde à matéria; a página do ato e o PDF do Diário da República coincidem. O texto consolidado mostra «artigo 149.º». Além disso, o Decreto-Lei n.º 90/2015, artigo 23.º, alínea a), revogou o Decreto-Lei n.º 236/99 com ressalvas que não incluem o artigo 160.º do Estatuto, mas o DRE continua a apresentá-lo como vigente. A corrigir no DRE: o número do artigo citado e o estado do artigo 160.º.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2015-67348942",
+  "https://files.diariodarepublica.pt/1s/2003/08/200a02/00140073.pdf"
+ ]
+}

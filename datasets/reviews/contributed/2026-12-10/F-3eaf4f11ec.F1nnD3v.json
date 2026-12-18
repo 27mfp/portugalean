@@ -1,0 +1,16 @@
+{
+ "finding": "F-3eaf4f11ec",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Erro da consolidação do DRE: a norma que cita também está revogada. O Decreto-Lei n.º 153/2014, artigo 47.º, alínea b), revogou o Decreto-Lei n.º 34/2011, e o artigo 45.º, n.º 7, só mantém em vigor o n.º 4 do artigo 14.º. O n.º 1 do artigo 14.º, onde está a remissão para o n.º 5 do artigo 10.º, caiu portanto com o resto do diploma, mas o texto consolidado apresenta todo o artigo 14.º como vigente. Os n.os 1 e 2 do artigo 45.º conservam ainda os regimes remuneratórios das unidades já existentes. A corrigir no DRE: o estado do artigo 14.º, de que só subsiste o n.º 4.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2014-58406974",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2013-258540"
+ ]
+}

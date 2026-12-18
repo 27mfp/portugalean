@@ -1,0 +1,16 @@
+{
+ "finding": "F-61e244550e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Disposição transitória que já cumpriu a sua função. O Decreto-Lei n.º 218/99, artigo 13.º, só dizia a partir de quando se aplicava o artigo 9.º: aos créditos por cuidados prestados a vítimas de acidentes ocorridos desde a entrada em vigor do diploma, em 1999. A Lei n.º 64-B/2011, artigo 192.º, n.º 2, revogou os artigos 7.º e 9.º a 12.º. Sem o artigo 9.º, a regra sobre o início da sua aplicação não tem mais nada a reger e não remete ninguém para um regime em falta.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1999-309009",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769"
+ ]
+}

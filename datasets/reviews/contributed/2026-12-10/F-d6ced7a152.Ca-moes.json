@@ -1,0 +1,17 @@
+{
+ "finding": "F-d6ced7a152",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 53.º, n.º 2, do Código do Registo Civil (redação do DL 273/2001) manda lavrar por transcrição os assentos a que se refere o «n.º 1 do artigo 33.º». O DL 324/2007 revoga os artigos 18.º a 38.º do Código (artigo 33.º impresso como «Suprimento das omissões não reclamadas (Revogado.)») e, no texto republicado, reimprime o n.º 2 do artigo 53.º com a mesma remissão para o n.º 1 do artigo 33.º. Mesmo ato revoga e reimprime; não encontrei norma transitória ou de remissões que a corrija nos preceitos que li. A Declaração de Retificação 107/2007 corrige os artigos 43.º e 140.º do Código, o n.º 3 do artigo 103.º da republicação e o artigo 13.º do DL 324/2007, entre outros, e não toca nos artigos 33.º ou 53.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/107-2007-628488"
+ ]
+}

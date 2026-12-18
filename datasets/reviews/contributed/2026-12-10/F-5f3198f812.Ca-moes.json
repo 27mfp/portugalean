@@ -1,0 +1,16 @@
+{
+ "finding": "F-5f3198f812",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 1, alínea c), do DL 125/97 pune a infração ao «n.º 1 do artigo 10.º» (assistência técnica da entidade exploradora). A Lei 15/2015, artigo 63.º, alínea b), revoga os artigos 10.º e 17.º do DL 125/97 e não altera o artigo 14.º. A Lei 15/2015 fixa funções de exploração técnica e assistência técnica das entidades de distribuição e tem o seu próprio regime de contraordenações, mas não diz que as remissões do artigo 14.º se leem para esse regime, nem dá novo destino à remissão sancionatória; a leitura de que o dever passou para o regime novo é um argumento de regime sucessor, que o texto não confirma. O artigo 14.º continua, assim, a sancionar a violação de um dever de um artigo revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1997-400399",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2015-66528824"
+ ]
+}

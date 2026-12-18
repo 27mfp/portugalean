@@ -1,0 +1,19 @@
+{
+ "finding": "F-41f770573f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 67.º, n.º 1, alínea a), do DL 519-F2/79 inclui nos encargos dos serviços a «Aquisição e encadernação dos livros, incluindo o previsto no artigo 30.º do Código do Registo Civil». A frase é de 1979 e a Lei 53-A/2006 (artigo 155.º) reescreveu o corpo do n.º 1 mas imprimiu a alínea a) como «...», pelo que não a reimprimiu; não encontrei revogação posterior da alínea nem do artigo 67.º. O artigo 30.º citado era o do Código do Registo Civil então em vigor (DL 51/78), «Livro Diário dos postos». O DL 131/95 revogou esse Código e extinguiu os postos do registo civil (artigos 2.º e 4.º), sem cláusula que transfira as remissões para o novo Código nem revogação do artigo 67.º. O programa atribuiu a remissão ao artigo 30.º do Código de 1995 («Legalização dos livros reformados», revogado pelo DL 324/2007); essa atribuição não é a pretendida, o artigo de 1995 não é o livro de que a alínea fala. Mas a remissão fica obsoleta de qualquer modo: o artigo 30.º do Código de 1978 foi revogado com o Código e nenhum artigo vigente lhe corresponde, pelo que a alínea a) continua a mandar incluir nos encargos um livro previsto em artigo que já não existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-1978-456873"
+ ]
+}

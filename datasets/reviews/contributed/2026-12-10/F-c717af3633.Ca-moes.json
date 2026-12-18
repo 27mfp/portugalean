@@ -1,0 +1,18 @@
+{
+  "finding": "F-c717af3633",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 3.º do Despacho n.º 2384-A/2015, na redação do artigo 7.º da Portaria n.º 197/2017, segundo o qual a experiência de ensino de inglês «pode ter sido adquirida» nos Açores «ao abrigo do artigo 6.º» do Decreto Legislativo Regional n.º 21/2010/A. O Decreto Legislativo Regional n.º 16/2019/A revogou o n.º 21/2010/A (artigo 23.º), sem norma de remissão. Mas a norma da portaria, escrita em 2017 com o diploma regional ainda em vigor, descreve no passado onde se pode ter obtido a experiência exigida para a qualificação, num regime transitório de qualificação para o grupo de recrutamento 120. A remissão identifica o regime sob o qual a experiência foi ganha, e a revogação posterior não a torna incorreta nem pede correção. No texto original do Decreto Legislativo Regional n.º 21/2010/A, que abri, o artigo 6.º trata das línguas estrangeiras e da língua estrangeira no 1.º ciclo como área curricular de enriquecimento. No texto original do Despacho n.º 2384-A/2015, que também abri, o artigo 3.º só admite experiência obtida na Oferta Complementar ou nas Atividades de Enriquecimento do Currículo; o n.º 4 vem da alteração de 2017.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/197-2017-107549823",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2010-335211",
+    "https://diariodarepublica.pt/dr/detalhe/despacho/2384-a-2015-66679744"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-73ab88cbbf",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º, n.º 4, do regulamento anexo à Portaria n.º 205/2013 (Programa de Ocupação de Tempos Livres) fala do «seguro de acidentes pessoais previsto na alínea a) do n.º 5 do artigo 15.º». O n.º 5 do artigo 15.º trata do pagamento das bolsas e não tem alíneas; o seguro está na alínea a) do n.º 6 (e o artigo 15.º, n.º 6, a), remete por sua vez para o n.º 5 do artigo 8.º). A remissão está errada desde a publicação original e a Portaria n.º 325/2013 (primeira alteração) só reescreve o artigo 16.º, sem tocar nos artigos 8.º e 15.º. Não abri outros atos posteriores. O destino é único: n.º 6, alínea a).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/205-2013-496885",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-2013-505002"
+ ]
+}

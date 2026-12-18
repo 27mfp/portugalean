@@ -1,0 +1,20 @@
+{
+  "finding": "F-5b47b15c4b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea c) do n.º 8 do artigo 10.º do Código do IMT, na redação da Lei n.º 64-A/2008, que abrange as isenções «estabelecidas nos termos do n.º 2 do artigo 12.º da Lei n.º 2/2007». A Lei n.º 73/2013 revogou toda a Lei n.º 2/2007 (artigo 91.º, com efeitos desde 1 de janeiro de 2014). O artigo 88.º só mantém em vigor o anexo da Lei n.º 2/2007 (índice de desenvolvimento social) até ao decreto-lei previsto, o que não abrange o artigo 12.º, e não encontrei nos artigos 87.º a 92.º uma cláusula de remissão. As leis posteriores que imprimem o n.º 8 como «8 - ...» (Lei n.º 55-A/2010, Lei n.º 82-B/2014 e Lei n.º 7-A/2016, que abri) apenas assinalam que o texto não mudou. A citação aponta para um artigo revogado. A consolidação da Lei n.º 2/2007 não mostra outro ato sobre o artigo 12.º além da revogação pela Lei n.º 73/2013. Não encontrei retificações nem alterações posteriores relevantes a esses dois artigos. No texto da Lei n.º 2/2007, que abri, o n.º 2 do artigo 12.º permite à assembleia municipal conceder isenções; o artigo 16.º, n.º 2, da Lei n.º 73/2013 tem poder semelhante, mas nenhuma norma manda ler a remissão do Código como feita para ele.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2013-499528",
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2007-522789",
+    "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
+  ]
+}

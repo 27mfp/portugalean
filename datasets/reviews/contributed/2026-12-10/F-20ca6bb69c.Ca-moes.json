@@ -1,0 +1,15 @@
+{
+ "finding": "F-20ca6bb69c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 96.º, n.º 2, do DL 519-F2/79 é uma regra de entrada em vigor de 1979/80: os artigos 89.º e 90.º (transição de pessoal em lista nominativa) entram imediatamente em vigor e o novo regime remuneratório só começa com a publicação das listas dos «citados artigos 89.º e 90.º». É um regime esgotado, de efeito único, que descreve o que aconteceu em 1980; a revogação posterior dos artigos 89.º e 90.º (versão de 2018 segundo os dados) não deixa a remissão a apontar para norma por cumprir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050"
+ ]
+}

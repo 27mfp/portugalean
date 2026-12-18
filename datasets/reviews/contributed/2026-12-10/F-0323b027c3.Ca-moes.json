@@ -1,0 +1,18 @@
+{
+ "finding": "F-0323b027c3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A remissão para o «artigo 13.º» do RGICSF não está partida: o artigo 22.º do DL 157/2014 (Remissões) manda ler as remissões feitas noutros diplomas para artigos do RGICSF como feitas para as disposições correspondentes da nova redação, e a definição de «relação de domínio» passou em 2014 para o artigo 2.º-A, alínea v), do RGICSF. A Lei n.º 23-A/2015 deslocou-a para a alínea ff) e na republicação anexa à Lei n.º 23-A/2022 consta da alínea mm) («Relação de controlo» ou «relação de domínio»). O artigo 13.º foi revogado por esse mesmo ato, mas a remissão tem destino identificável.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612"
+ ]
+}

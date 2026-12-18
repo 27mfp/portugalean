@@ -1,0 +1,16 @@
+{
+ "finding": "F-f02c898b60",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 14.º, n.º 1, alínea b), do DL 125/97 pune a infração aos «n.os 3, 4 e 5 do artigo 12.º». O DL 97/2017 revoga os artigos 12.º e 13.º, mas «sem prejuízo do disposto no artigo 33.º», e o artigo 34.º, n.º 1, mantém em uso os modelos antigos de termo de responsabilidade até haver novos na plataforma eletrónica. O texto não diz o que o proviso conserva do artigo 12.º nem por quanto tempo, e o artigo 14.º ficou como estava; fica incerto se a coima ainda tem alguma norma a sancionar.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1997-400399",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2017-107987278"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-e67066890c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 4.º, n.º 3, alínea b), do DL 141/2009 exclui as instalações desportivas dos empreendimentos turísticos, «excepto as que são citadas nas alíneas a), e) e g) do n.º 2 do artigo 15.º» do DL 39/2008. Nesse n.º 2 listavam-se, na redação original, os equipamentos de animação autónomos (a) campos de golfe, e) hipódromos e centros equestres, g) autódromos e kartódromos). O DL 15/2014 revogou o n.º 2 do artigo 15.º e republicou o artigo com «2 - [Revogado]», sem lista substituta nem norma transitória que eu tenha encontrado; o DL 141/2009, na versão publicada, mantém a remissão. Não verifiquei alterações posteriores nem retificações do DL 141/2009 que mudem a remissão; as versões posteriores que li não a corrigem.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248"
+ ]
+}

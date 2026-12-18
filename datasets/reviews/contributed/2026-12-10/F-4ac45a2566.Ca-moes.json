@@ -1,0 +1,18 @@
+{
+  "finding": "F-4ac45a2566",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 9 do artigo 22.º do Estatuto do Gestor Público (Decreto-Lei n.º 71/2007), que ressalva o artigo 11.º da Lei n.º 64/93. O Decreto-Lei n.º 8/2012 alterou o artigo 22.º mas deixou o n.º 9 intacto (imprime «9 - ...») e a sua republicação, de 2012, é anterior à revogação. A Lei n.º 52/2019 revogou toda a Lei n.º 64/93 (artigo 24.º, n.º 1, alínea b)). O n.º 2 do mesmo artigo só mantém em vigor a Lei n.º 64/93 para os titulares de cargos de governo próprio das Regiões Autónomas, o que não abrange os gestores públicos, e não há cláusula geral de remissão para a nova lei. A norma citante continua em vigor, pelo que a referência aponta para um artigo que já não existe. No texto original da Lei n.º 64/93, que abri, o artigo 11.º regula a declaração depositada na Procuradoria-Geral da República pelos titulares de altos cargos públicos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2012-544415",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407"
+  ]
+}

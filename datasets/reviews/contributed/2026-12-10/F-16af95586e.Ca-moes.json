@@ -1,0 +1,17 @@
+{
+  "finding": "F-16af95586e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 38.º dos Estatutos do SESARAM, aditado pelo Decreto Legislativo Regional n.º 8/2020/M, que se aplica aos trabalhadores «referidos no artigo 40.º» do Decreto Legislativo Regional n.º 9/2003/M e no artigo 33.º do Decreto Legislativo Regional n.º 12/2012/M. O Decreto Legislativo Regional n.º 12/2012/M revogou o n.º 9/2003/M (artigo 2.º), mas o legislador de 2020 escreveu a norma já depois dessa revogação e nomeia as duas fontes em cadeia (a de 2003, republicada em 2008, e a de 2012, ainda em vigor, cujo artigo 33.º trata do pessoal em regime de direito público). A menção serve para identificar, historicamente, o grupo de trabalhadores que veio do regime de 2003 e se manteve no de 2012, e não para aplicar o artigo revogado. Não há defeito a corrigir. No texto original do Decreto Legislativo Regional n.º 9/2003/M, que abri, o artigo 40.º trata da transição para o Serviço Regional de Saúde do pessoal do Centro Hospitalar do Funchal e do Centro Regional de Saúde, o grupo que o artigo 38.º identifica.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2020-137703606",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2012-178530",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2003-545187"
+  ]
+}

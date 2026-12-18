@@ -1,0 +1,18 @@
+{
+ "finding": "F-91e18cd85d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 2, do Decreto-Lei n.º 121/2010 (apadrinhamento civil) refere «a alínea a) do n.º 3 do artigo 2.º da Lei n.º 113/2009» (crimes constantes do certificado de registo criminal). Na Lei n.º 113/2009 original era isso mesmo, mas a Lei n.º 103/2015 (artigo 5.º) inseriu um novo n.º 2 no artigo 2.º e as condenações por crimes passaram à alínea a) do n.º 4; o n.º 3 é agora o requerimento do certificado, sem alíneas. A Lei n.º 103/2015 não tem cláusula de atualização de remissões e a Lei n.º 2/2016 só revogou o n.º 4 do artigo 3.º do Decreto-Lei n.º 121/2010, sem reimprimir o n.º 2. O destino atual é a alínea a) do n.º 4.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2010-307663",
+  "https://diariodarepublica.pt/dr/detalhe/lei/113-2009-490258",
+  "https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2016-73740375"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "finding": "F-fc21fbaf12",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º, alínea f), do Decreto Regulamentar n.º 10/2009 define «Cartografia topográfica» pela «alínea a) do n.º 3 do artigo 1.º do Decreto-Lei n.º 193/95». Quando o regulamento foi publicado, o Decreto-Lei n.º 202/2007 tinha dado ao artigo 1.º, n.º 3, as alíneas a) «Cartografia topográfica», b) «Cartografia temática de base topográfica» e c) «Cartografia hidrográfica», pelo que a remissão estava certa. O Decreto-Lei n.º 141/2014 revogou o Decreto Regulamentar n.º 10/2009 (artigo 5.º, n.º 2), só o mantendo para os procedimentos já iniciados à data da sua entrada em vigor, e reescreveu o n.º 3 (a alínea a) passou a «Cartografia de base»); o Decreto-Lei n.º 130/2019 reescreveu-o de novo. A remissão faz, assim, parte de um regulamento revogado e continua a designar as alíneas do texto de 2007 para os procedimentos antigos. A Declaração de Retificação n.º 54/2009 não toca no artigo 2.º, e o texto original do Decreto-Lei n.º 193/95 só tinha os n.os 1 e 2 no artigo 1.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2009-494186",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/54-2009-492752",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-1995-484653",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702"
+ ]
+}

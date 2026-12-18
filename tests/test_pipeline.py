@@ -138,6 +138,26 @@ class Pipeline(unittest.TestCase):
         updated = self.ws.reference("b1/art-2195/al-b", "n.º 2 do artigo 2192.º")
         self.assertEqual((updated["status"], updated["target_id"]), (M.RESOLVED, f"{CC}#b1/art-2192/n-2"))
 
+    def test_same_provision_does_not_default_to_the_citing_article(self):
+        # DLR 13/2010/A, art. 2.º, also republished by DLR 17/2019/A.
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+
+        def statuses(text):
+            article = dict(corpus.prov[f"{CC}#b1/art-2192"], text=text)
+            ctx = ArticleContext(corpus, article)
+            return [t.status for t, _ in resolve_citation(ctx, 0)]
+
+        # Alínea a) names article 6 of the POTRAA rules, outside b)'s sentence.
+        text = "b) Dos n.os 3 e 4 do mesmo preceito, para todo o território da Região Autónoma dos Açores."
+        self.assertEqual(statuses(text), [M.AMBIGUOUS, M.AMBIGUOUS])
+        # Even a coincidental local match (live or repealed) cannot establish the antecedent.
+        self.assertEqual(statuses("Nos n.os 2 e 3 do mesmo preceito."), [M.AMBIGUOUS, M.AMBIGUOUS])
+        self.assertEqual(statuses("Na alínea b) do mesmo preceito."), [M.AMBIGUOUS])
+        self.assertEqual(statuses("Nos n.os 2 e 3."), [M.RESOLVED, M.RESOLVED_REVOKED])
+        self.assertEqual(statuses("No n.º 2, ao abrigo do mesmo preceito."), [M.RESOLVED])
+
     def test_numeros_kept_in_force_by_another_provision(self):
         # DL 54/2024, art. 27.º, using the fixture's live n.º 2 and repealed n.º 3.
         conn = self.ws.db()

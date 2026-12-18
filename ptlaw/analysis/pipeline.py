@@ -46,6 +46,7 @@ _TABLE = re.compile(r"\b(?:tabelas?|anexos?|quadros?|listas?|mapas?|colunas?)\b"
 # "n.º 1 da base xiii da concessão" (DL 394-A/98, annex III, art. 10.º)
 # and "n.º 4 das bases XI" (DL 94/2015, art. 25.º) use the bases' own numbering.
 _OF_BASE = re.compile(r"\s+(?:da\s+base|das\s+bases)\s+[ivxlcdm]+\b", re.IGNORECASE)
+_SAME_PROVISION = re.compile(r"\s+do\s+mesmo\s+preceito\b", re.IGNORECASE)
 # "nos termos fixados no despacho a que se refere o n.º 2 da presente portaria" (Portaria
 # n.º 4/2019, art. 5.º-A); "na alínea d) do n.º 2.º desta portaria": older portarias number their
 # provisions 1.º, 2.º with no "artigo", and the wording survives in acts that have articles.
@@ -1133,6 +1134,10 @@ def _resolve(ctx: ArticleContext, index: int, citation: Citation, unit: Unit | N
         if not anchored:
             if ctx.article_cited_before(citation, unit) is not None:
                 raise _Stop(M.AMBIGUOUS, "no article named; another article is cited earlier in the sentence", ref_type="relative")
+            # DLR 13/2010/A, art. 2.º b): "Dos n.os 3 e 4 do mesmo preceito"
+            # looks back to a), even if the citing article has matching numbers.
+            if _SAME_PROVISION.match(ctx.text, citation.end):
+                raise _Stop(M.AMBIGUOUS, "'do mesmo preceito' refers to a provision named earlier", ref_type="relative")
             later = None if citation.shares_head_with_next else ctx.article_of_a_later_member(index)
             if later is not None:
                 raise _Stop(M.AMBIGUOUS, f"no article named; '{ctx.text[later.start : later.end]}', later in the same enumeration, names one", ref_type="relative")

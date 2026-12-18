@@ -1,0 +1,17 @@
+{
+ "finding": "F-96aee3a3c9",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo único da Portaria 1117/2009 aprova, «para efeitos de aplicação das medidas de incentivo à recuperação acelerada das regiões que sofrem de problemas de interioridade, definidas no artigo 43.º do Estatuto dos Benefícios Fiscais», as áreas beneficiárias do mapa anexo, ao abrigo do artigo 6.º, n.º 2, do DL 55/2008. O artigo 146.º, n.º 1, da Lei 64-B/2011 (Orçamento do Estado para 2012) revoga o artigo 43.º do EBF, sem norma transitória para o artigo 43.º (o n.º 3 só ressalva os artigos 25.º e 26.º) e sem cláusula de remissões. A portaria é um ato de execução única que delimita as áreas de um regime fiscal que deixou de existir; o regime atual de benefícios para territórios do interior foi aditado ao EBF como artigo 41.º-B pelo artigo 225.º da Lei 42/2016, com delimitação das áreas por nova portaria (n.º 4), pelo que o mapa de 2009 não tem aplicação a ele. A consolidação do EBF mostra o artigo 43.º com texto de 2008 e a nota de revogação pela Lei 64-B/2011. Li a Portaria 1117/2009, a Lei 64-B/2011 (artigo 146.º) e a Lei 42/2016 (artigo 225.º); não verifiquei se a portaria foi revogada nem retificações, e a conclusão de que o mapa de 2009 ficou sem uso é inferência minha.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1117-2009-491215",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-e22462a696",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 43.º, n.º 4, do Regulamento Interno do Hospital de Egas Moniz (Portaria 592/95) permite, «nos termos do n.º 2 do artigo 32.º do Decreto-Lei n.º 73/90, de 6 de Março», o exercício da clínica privada nas instalações do hospital pelos médicos dos centros de responsabilidade. O artigo 36.º, alínea a), do DL 177/2009 revoga o DL 73/90 (só mantém partes dos artigos 24.º e 31.º, não o artigo 32.º), em vigor em 9 de agosto de 2009. O mesmo DL 177/2009, no artigo 35.º, n.º 3, dispõe que, «em matéria de incompatibilidades, impedimentos e exercício de medicina liberal», se aplica aos médicos da carreira médica o disposto nos artigos 25.º e seguintes da Lei 12-A/2008, e o n.º 4 salvaguarda situações constituídas durante 24 meses. Não há cláusula geral de remissões, mas esta norma regula especificamente a mesma matéria e pode ler-se como o novo regime a que o artigo 43.º, n.º 4, se reporta. Duas leituras plausíveis: remissão a artigo revogado, ou remissão lida como feita ao regime de medicina liberal da Lei 12-A/2008. A consolidação mantém o artigo 43.º em vigor. Li a Portaria 592/95 (artigo 43.º), o DL 73/90 (artigo 32.º) e o DL 177/2009 (artigos 35.º e 36.º); a Declaração de Retificação 109/95 da portaria e o estado atual do Hospital de Egas Moniz não foram verificados.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/592-1995-517404",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010"
+ ]
+}

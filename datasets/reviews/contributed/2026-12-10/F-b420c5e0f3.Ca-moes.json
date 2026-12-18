@@ -1,0 +1,19 @@
+{
+ "finding": "F-b420c5e0f3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 1.º, n.º 2, da Portaria 108-A/2015 (aditado pelo artigo 3.º da Portaria 359/2015, em vigor no dia seguinte ao da publicação de 14 de outubro de 2015) define o mecanismo do fator de agravamento da tarifa transitória de venda de eletricidade, «previsto no n.º 3 do artigo 4.º do Decreto-Lei n.º 75/2012». O artigo 305.º, alínea i), do DL 15/2022 revoga o DL 75/2012 (em vigor no dia seguinte ao da publicação de 14 de janeiro de 2022), sem cláusula de remissões. O artigo 306.º do mesmo decreto-lei mantém em vigor a regulamentação relativa aos decretos-leis revogados «em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização», e o artigo 289.º aplica aos clientes que não mudem de comercializador uma tarifa transitória «sem qualquer fator de agravamento» para os clientes em BTN. O artigo 2.º do Decreto-Lei n.º 69/2025 prorrogou o prazo do artigo 289.º para 31 de dezembro de 2027 em ambos os escalões de BTN. A dúvida é se a norma regulamentar que cita o diploma revogado subsiste ao abrigo do artigo 306.º ou se a exclusão do agravamento pelo artigo 289.º, n.º 2, a torna incompatível com o novo regime.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/108-a-2015-66990206",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/359-2015-70686129",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2012-553927",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2025-915820784"
+ ]
+}

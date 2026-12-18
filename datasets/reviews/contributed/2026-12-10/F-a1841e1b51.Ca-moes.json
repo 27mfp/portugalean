@@ -1,0 +1,17 @@
+{
+  "finding": "F-a1841e1b51",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 626.º do Código Administrativo (redação do artigo 9.º do Decreto-Lei n.º 30/70) manda aplicar aos contratos dos serviços especiais o disposto nos §§ 1.º e 2.º do artigo 469.º. O artigo 469.º foi revogado pelo artigo 65.º, alínea d), do Decreto-Lei n.º 247/87, sem cláusula de remissões e sem tocar no artigo 626.º. O mesmo decreto-lei não deixa a remissão com objeto para provimentos futuros: o artigo 43.º converte em nomeação o pessoal contratado dos quadros; o artigo 44.º cria um regime próprio de contrato a prazo para o pessoal fora dos quadros, sem mandar ler o artigo 626.º como feito para ele; e o artigo 50.º, n.º 2, apenas não prejudica os contratos já celebrados ao abrigo de regimes contratuais diferentes, o que preserva contratos existentes e não novos provimentos nos termos do artigo 469.º. A remissão visa assim um artigo revogado. Li o Código Administrativo e o Decreto-Lei n.º 247/87; não pesquisei declarações de retificação nem leis posteriores que possam ter revogado tacitamente o artigo 626.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-1970-227236"
+  ]
+}

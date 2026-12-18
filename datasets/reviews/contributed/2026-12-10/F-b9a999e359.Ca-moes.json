@@ -1,0 +1,16 @@
+{
+  "finding": "F-b9a999e359",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 244.º, n.º 1, do Regulamento Geral das Capitanias (decreto-lei de 1972), que remete para as licenças dos «n.os 1), 2), 5), 7), 8), 11), 12), 17), 18), 19), 20) e 24) da alínea ss) do n.º 1 do artigo 10.º»; esta leitura trata o n.º 18) dessa lista. O decreto-lei de 2002 sobre o sistema da autoridade marítima revoga os artigos 10.º e 11.º do regulamento (artigo 23.º, n.º 1, em vigor 30 dias após a publicação, artigo 24.º) e dá aos capitães de portos competências próprias, incluindo a concessão de licenças, mas não altera o artigo 244.º nem tem cláusula de equiparação de remissões. O seu artigo 23.º, n.º 2, mantém em vigor, até à entrada em vigor da regulamentação nele prevista, as disposições legais correspondentes que não o contrariem. Duas leituras plausíveis: remissão para artigo revogado, ou remissão que subsiste como regime transitório até à regulamentação. Não verifiquei se essa regulamentação já entrou em vigor nem abri retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+  ]
+}

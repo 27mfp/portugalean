@@ -1,0 +1,16 @@
+{
+  "finding": "F-c97428f55c",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 5.º, alínea e), da portaria de 2010 que criou a Comissão de Acompanhamento da Iniciativa Novas Oportunidades, que extingue, com a criação da nova comissão, a comissão de acompanhamento criada pelo «artigo 22.º» da portaria de dezembro de 2008. É uma norma de extinção de efeito único, esgotada com a criação da comissão em 2010; a revogação posterior da portaria de 2008 pela portaria de fevereiro de 2022 (artigo 25.º, alínea a), em vigor no primeiro dia útil seguinte à publicação) não a torna uma remissão quebrada, porque o órgão já tinha sido extinto. Não abri a portaria de 2008 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/73-2010-617111",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/70-2022-178532525"
+  ]
+}

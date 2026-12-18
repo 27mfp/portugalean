@@ -1,0 +1,18 @@
+{
+  "finding": "F-1a1bc85163",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 5, do decreto-lei de 1999 que aprovou a orgânica da Direção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, segundo o qual um subdiretor-geral pode exercer as funções do «artigo 11.º» do mesmo diploma. O decreto-lei de março de 2007 revoga o de 1999 por inteiro, exceto os n.os 1 e 2 do artigo 22.º (artigo 12.º, alínea a)), com entrada em vigor no primeiro dia do mês seguinte (artigo 13.º), pelo que o artigo 5.º já não está em vigor; o artigo 11.º tinha sido revogado antes, pelo decreto-lei de novembro de 2002 (artigo 18.º). A norma citante está revogada, não há remissão viva a avaliar. A declaração de retificação de maio de 2007 ao decreto-lei de 2007 (assinada em 23 de maio de 2007) corrige apenas a alínea a) do n.º 2 do artigo 2.º, a alínea b) do n.º 3 do artigo 6.º e a epígrafe do anexo, não tocando nos artigos 12.º e 13.º em que se funda esta leitura.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-1999-570293",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2007-638570"
+  ]
+}

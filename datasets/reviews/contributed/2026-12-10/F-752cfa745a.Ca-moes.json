@@ -1,0 +1,20 @@
+{
+ "finding": "F-752cfa745a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 6.º do Decreto-Lei n.º 384-B/99 afasta o «regime previsto no n.º 8 do artigo 7.º do Decreto-Lei n.º 140/99» nas áreas sob jurisdição portuária. No texto de 1999 o artigo 7.º do Decreto-Lei n.º 140/99 tinha esse n.º 8, mas o Decreto-Lei n.º 49/2005 reescreveu o artigo 7.º (regime das ZEC, três números) e o seu artigo 5.º revogou só os artigos 2.º, n.º 2, 4.º e 5.º do Decreto-Lei n.º 384-B/99, deixando o artigo 6.º, que é regra permanente para as áreas portuárias nas ZPE. A Declaração de Rectificação n.º 10-AH/99 corrige só o preâmbulo do Decreto-Lei n.º 140/99; o Decreto-Lei n.º 156-A/2013 altera os artigos 11.º, 15.º e 15.º-A e anexos e a Lei n.º 18/2026 os artigos 22.º e 23.º, sem tocar no artigo 7.º. A consolidação do Decreto-Lei n.º 384-B/99 não liga nenhuma retificação e uma pesquisa na web não a encontrou.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/384-b-1999-154987",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-ah-1999-692259",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-a-2013-536213",
+  "https://diariodarepublica.pt/dr/detalhe/lei/18-2026-1103945165"
+ ]
+}

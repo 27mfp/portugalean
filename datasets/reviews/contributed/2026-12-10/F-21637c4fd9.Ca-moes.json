@@ -1,0 +1,17 @@
+{
+ "finding": "F-21637c4fd9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 1, do Decreto-Lei n.º 114/2014 refere as «entidades referidas no número anterior», mas o n.º 1 é o primeiro número do artigo e não tem número anterior. As entidades gestoras estão no artigo 2.º, n.os 1 e 2, ambos sobre as obrigações de faturação detalhada, pelo que o destino é o artigo anterior. A Lei n.º 41/2018 só alterou o anexo I e o Decreto-Lei n.º 69/2023 revogou o artigo 4.º e o anexo I; nenhum toca no artigo 3.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2014-55021015",
+  "https://diariodarepublica.pt/dr/detalhe/lei/41-2018-115940706",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

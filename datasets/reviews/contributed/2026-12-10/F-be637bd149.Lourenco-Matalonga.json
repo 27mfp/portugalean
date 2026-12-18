@@ -1,0 +1,17 @@
+{
+ "finding": "F-be637bd149",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 4/2021/M, artigo 31.º, n.º 5 refers to \"alínea b) do n.º 1\", but n.º 1 of artigo 31.º has no alíneas; the alíneas a) and b) on who stands in for whom are in n.º 2 (n.º 4 has the same slip with \"alínea a) do n.º 1\"). The wording is identical in the act as published and in the republication in Decreto Legislativo Regional n.º 28/2022/M, which amends other articles and has no redirect clause. Decreto Legislativo Regional n.º 2/2025/M (artigo 100.º) later amends only artigos 35.º and 39.º. Nothing keeps the reference to n.º 1 working, so the cited alínea is missing.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2021-159087823",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-2022-205493449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2025-923290710"
+ ]
+}

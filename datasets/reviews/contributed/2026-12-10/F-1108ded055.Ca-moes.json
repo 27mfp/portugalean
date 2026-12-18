@@ -1,0 +1,16 @@
+{
+ "finding": "F-1108ded055",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 1, alínea b), do regime anexo à Lei n.º 27/2002 manda elaborar planos e contratos-programa «de acordo com o princípio contido na alínea d) do artigo 5.º». O Decreto-Lei n.º 18/2017 revoga o artigo 2.º e o anexo à Lei n.º 27/2002 «com exceção dos artigos 10.º e 13.º» (artigo 39.º, alínea a), em vigor desde 15 de fevereiro de 2017): o artigo 10.º continua em vigor, mas o artigo 5.º do anexo, com a alínea d), desapareceu. O novo decreto-lei não tem cláusula de remissões nem designa o seu artigo sobre financiamento como sucessor. O artigo 10.º não foi alterado depois. A remissão aponta para alínea revogada. Verifiquei a Lei n.º 27/2002 e o Decreto-Lei n.º 18/2017; não encontrei declaração de retificação do Decreto-Lei n.º 18/2017.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234"
+ ]
+}

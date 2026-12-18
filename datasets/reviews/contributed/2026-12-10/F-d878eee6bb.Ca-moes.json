@@ -1,0 +1,17 @@
+{
+  "finding": "F-d878eee6bb",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 1, da Portaria n.º 272/2013 (registo das entidades de material e equipamento de segurança na PSP), que remete para «o n.º 2 do artigo 12.º» da lei de 2013 que aprovou o regime da segurança privada. A Lei n.º 46/2019 revogou os artigos 12.º e 13.º dessa lei (artigo 5.º) e aditou o artigo 4.º-A, «Registo prévio», que passou a prever o mesmo registo; a Portaria n.º 105/2015 alterou os artigos 6.º, 8.º e 9.º da Portaria n.º 272/2013, sem alterar o artigo 1.º e nenhuma norma redireciona as remissões ao artigo 12.º. A norma transitória (artigo 4.º) não trata do registo das entidades.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/272-2013-499241",
+    "https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/105-2015-66970719"
+  ]
+}

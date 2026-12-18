@@ -1,0 +1,17 @@
+{
+ "finding": "F-5f42179d19",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 27.º da Portaria 362/2024/1 diz que a tabela que liga as intervenções, os objetivos específicos e os indicadores de resultados, «estabelecidos, respetivamente, no artigo 6.º e no anexo i do Regulamento (UE) 2021/2115», consta do anexo VI da portaria. O «artigo 6.º» é do regulamento europeu, nomeado na mesma frase e no preâmbulo como quadro legislativo do PEPAC, e não da portaria: o programa resolveu a remissão para o próprio ato (o seu art. 6.º, «Requisitos mínimos») por engano. Âmbito distinto dos dois atos: o art. 6.º da Portaria 362/2024/1 foi de facto revogado, com o anexo II, pelo art. 7.º da Portaria 482-B/2025/1 (em vigor no dia seguinte ao da publicação de 2025-12-31), e é esse o alvo que o programa registou; mas o art. 27.º não o cita, só o art. 6.º do Regulamento (UE) 2021/2115, que não é ato do Diário da República e não foi aberto. A Portaria 482-B/2025/1 não altera o art. 27.º. Não há defeito. A Declaração de Retificação 9-A/2026/1, aberta, corrige só os anexos II e IV da Portaria 482-B/2025/1 (quadros de montantes) e não toca nos arts. 5.º, 7.º ou 10.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2026-1065236040"
+ ]
+}

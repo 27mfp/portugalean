@@ -1,0 +1,18 @@
+{
+  "finding": "F-1a2a8de939",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre a alínea d) do n.º 7 do artigo 78.º do Código do IVA: a regularização a favor do sujeito passivo pode ter lugar «nos termos previstos no Sistema de Recuperação de Empresas por Via Extrajudicial (SIREVE), após celebração do acordo previsto no artigo 12.º do Decreto-Lei n.º 178/2012, de 3 de agosto». A frase foi escrita pelo artigo 195.º da Lei n.º 66-B/2012; a Lei n.º 82-B/2014 (artigo 194.º) reimprime o artigo 78.º com «d) ...», sem a alterar. A Lei n.º 8/2018 revoga o Decreto-Lei n.º 178/2012 (artigo 36.º, n.º 1), «sem prejuízo» de o artigo 35.º, n.º 3, deixar concluir ao abrigo do regime antigo os procedimentos SIREVE em curso sem acordo; o artigo 36.º, n.º 2, alínea c), revoga a alínea d) do n.º 4 do artigo 78.º-A do Código do IVA, mas não a alínea d) do n.º 7 do artigo 78.º, e o artigo 35.º, n.º 4, só aplica a regra do artigo 78.º-A aos acordos celebrados nesses procedimentos antigos. Não há norma que reencaminhe a remissão para o RERE. A salvaguarda abrange apenas procedimentos já em curso em março de 2018; para qualquer outro, a remissão aponta para o artigo 12.º revogado. O Decreto-Lei n.º 178/2012 foi aberto: o artigo 12.º («Celebração do acordo») existia na redação publicada. A consolidação do DRE do Código do IVA, que consultei sem a incluir nas fontes, regista a última alteração do artigo 78.º em 2014 (Lei n.º 82-B/2014) e mantém as palavras citadas na alínea d) do n.º 7. Não procurei retificações da Lei n.º 8/2018.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+    "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+    "https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2012-179028"
+  ]
+}

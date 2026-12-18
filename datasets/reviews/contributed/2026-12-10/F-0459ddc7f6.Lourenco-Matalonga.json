@@ -1,0 +1,17 @@
+{
+ "finding": "F-0459ddc7f6",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 15/2020, artigo 2.º, n.º 1, as published (artigo 4.º was corrected by Declaração de Retificação n.º 5/2020, not artigo 2.º), fixes the fees 'previstas no n.º 1 do artigo 68.º do Decreto-Lei n.º 172/2006'. Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), repeals Decreto-Lei n.º 172/2006 as a whole and has no clause redirecting references. Its artigo 306.º, however, keeps the regulation relating to the repealed decrees in force 'em tudo o que não contrarie o disposto no presente decreto-lei, até à respetiva atualização', and its artigo 275.º, n.º 1, repeats the old rule that fees are set by portaria. So the portaria is kept alive on purpose and the reference may still be doing its job, but no text says that the citation now reads as artigo 275.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2020-129090034"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-7deb32d996",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 1 do artigo 66.º-S do DL 270/2003 (aditado pelo DL 27/2011) manda os certificados da entidade responsável pela manutenção (ERM) dos vagões confirmar o cumprimento dos requisitos «do n.º 3 do artigo anterior», o n.º 3 do artigo 66.º-R. O artigo 26.º do DL 85/2020 revoga os artigos 63.º-A a 66.º-R, em vigor em 14 de outubro de 2020 com efeitos a partir de 31 de outubro (artigos 27.º e 28.º), mas não toca no artigo 66.º-S, que continua em vigor na consolidação; não há cláusula de remissões. O regime sucessor está no artigo 14.º do DL 85/2020: o n.º 7 prevê a certificação das ERM de vagões por organismo acreditado, com certificado ERM, o n.º 10 dá-lhe validade em toda a União e o artigo 15.º trata das derrogações, sem remeter o artigo 66.º-S para eles. A norma transitória do artigo 25.º respeita a outra matéria: o n.º 2 mantém válidos até ao termo os reconhecimentos nacionais anteriores e o n.º 3 manda submeter depois as ERM ao processo de acreditação do artigo 14.º; não mantém o n.º 3 do artigo 66.º-R para os certificados do artigo 66.º-S, e não apurei até quando duram os reconhecimentos. Li o DL 270/2003 (consolidação dos artigos 66.º-R e 66.º-S), o DL 27/2011 (artigos 66.º-R e 66.º-S) e o DL 85/2020 (artigos 14.º, 15.º e 25.º a 28.º); não verifiquei retificações nem outras alterações ao artigo 66.º-S.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2003-466832",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2011-279843",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-6af181b20d",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 2, do decreto-lei de 1999 sobre a distribuição do produto das coimas rodoviárias, que remete para as «alíneas b) a d) do número anterior». O decreto-lei de 2011 sobre a transferência de competências dos governos civis (artigo 11.º) reescreve o artigo 1.º: dá nova redação à alínea c), revoga a alínea d) (governos civis) e o n.º 4, e imprime os n.os 2 e 3 como «...», isto é, mantidos sem alteração. O mesmo ato que revogou a alínea d) tocou o artigo citante e deixou a remissão para «b) a d)». Não há norma que equipare a alínea d) a outra; entrou em vigor no dia seguinte à publicação. Não encontrei retificação publicada nem abri atos posteriores.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/369-1999-569892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221"
+  ]
+}

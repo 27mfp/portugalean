@@ -1,0 +1,16 @@
+{
+ "finding": "F-47fa480a1f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 121.º-H, n.º 3, da Lei 23/2007 (igualdade de tratamento dos titulares de «cartão azul UE») limita a igualdade quando o titular de cartão de outro Estado-Membro se desloque a Portugal «nos termos do artigo 121.º-K». A Lei 53/2023 revogou o art. 121.º-K (art. 9.º, al. a), em vigor desde 2023-10-29), aditou no mesmo ato o art. 121.º-M (mobilidade de longo prazo), e imprime o art. 121.º-H com «3 - [...]» e um n.º 6 que cita o art. 121.º-M. Duas leituras: a remissão do n.º 3 aponta para um artigo revogado; ou o regime de deslocação que o art. 121.º-K continha passou para o art. 121.º-M, que o repete em termos próximos. Não há cláusula de remissão. Por isso uncertain. Li a Lei 29/2012 (onde as palavras foram escritas) e a Lei 53/2023; a consolidação da DRE liga ao art. 121.º-H apenas estas duas alterações e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291",
+  "https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276"
+ ]
+}

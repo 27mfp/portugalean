@@ -1,0 +1,20 @@
+{
+ "finding": "F-9cb86591fa",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 12.º-A do Decreto-Lei n.º 312/84 (aditado pelo Decreto-Lei n.º 294/85) refere as disciplinas «não previstas nos protocolos referidos no artigo 1.º do Decreto-Lei n.º 312/84». O artigo 1.º (protocolos entre faculdades de medicina e instituições de saúde) foi revogado pelo artigo 15.º, n.º 1, alínea a), do Decreto-Lei n.º 206/2004, que passou a regular os protocolos de colaboração no seu artigo 3.º e, no artigo 11.º, n.os 2 e 3, manda aplicar o resto do Decreto-Lei n.º 312/84. Não há cláusula de remissões. Lê-se a remissão como dirigida a norma revogada, ou, dada a continuidade explícita do regime, como dirigida aos protocolos do artigo 3.º do Decreto-Lei n.º 206/2004; o texto não decide. Verifiquei os Decretos-Leis n.º 312/84, n.º 294/85 e n.º 206/2004 e os restantes que alteram o Decreto-Lei n.º 312/84.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1989-618876",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/311-1994-571600",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2004-480522"
+ ]
+}

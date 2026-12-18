@@ -1,0 +1,15 @@
+{
+ "finding": "F-a91d43a52c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º-B, n.º 1, alínea g), do Regime Jurídico da Titularização de Créditos, aditado pelo Decreto-Lei n.º 144/2019 (artigo 10.º), exige informação sobre as políticas de remuneração «previstas no artigo 18.º-B». O mesmo decreto-lei adita apenas os artigos 17.º-A a 17.º-I e 22.º-A a 22.º-C ao regime e altera os artigos 15.º, 17.º, 19.º, 21.º, 22.º e outros; não existe artigo 18.º-B, e o artigo 18.º trata dos atos de administração dos fundos. O artigo equivalente do regime dos OIC remete para o artigo 71.º-O, mas nada diz que seja este o destino aqui. A remissão foi escrita assim no ato que criou o artigo; a DRE só lista o Decreto-Lei n.º 144/2019 para o artigo 17.º-B e não lista retificações do diploma além da n.º 21-B/2002.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020"
+ ]
+}

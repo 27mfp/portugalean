@@ -1,0 +1,19 @@
+{
+  "finding": "F-efdc1463c8",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 29.º, n.º 1, alínea h), da Lei n.º 34/2009 (acesso a dados do sistema judicial), que dá acesso aos juízes presidentes dos tribunais de comarca «nos termos e para os efeitos previstos no n.º 9 do artigo 88.º da Lei n.º 52/2008». A Lei n.º 62/2013 revogou os artigos 1.º a 159.º da Lei n.º 52/2008 (artigo 187.º), e a sua entrada em vigor coincide com a do decreto-lei que aprova o regime de organização e funcionamento dos tribunais judiciais (artigo 188.º, n.º 1); esse decreto-lei é o Decreto-Lei n.º 49/2014, que entrou em vigor em 1 de setembro de 2014 (artigo 118.º), muito antes de 10 de dezembro de 2026. Nenhum dos dois diplomas redireciona as remissões à lei antiga (o artigo 117.º do decreto-lei só trata dos distritos judiciais), e o artigo 5.º da Lei n.º 30/2017 alterou os artigos 22.º e 37.º da Lei n.º 34/2009, sem alterar o artigo 29.º. A competência equivalente consta agora do artigo 94.º da lei nova, que o artigo 29.º não cita. Não abri as alterações posteriores ao decreto-lei, incluindo as de 2016 e 2019 que uma pesquisa pública indicou, nem encontrei retificação a esse decreto-lei na mesma pesquisa.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/34-2009-492407",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251",
+    "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2014-571615",
+    "https://diariodarepublica.pt/dr/detalhe/lei/30-2017-107094725"
+  ]
+}

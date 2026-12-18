@@ -1,0 +1,18 @@
+{
+  "finding": "F-272e48622e",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 31.º, n.º 4 da Lei n.º 81/2014 (arrendamento apoiado), com a redação do artigo 2.º da Lei n.º 32/2016, dá a qualquer pessoa o direito de correção dos registos «nos termos do artigo 11.º da Lei n.º 67/98, de 26 de outubro». O artigo 66.º, n.º 1 da Lei n.º 58/2019 revoga a Lei n.º 67/98 sem cláusula de remissão (não encontrei nenhuma), e o artigo 62.º, n.º 1 só mantém normas de legislação especial. O contexto não é de tratamento de dados para fins penais ou de segurança pública. Não vi alteração posterior ao artigo 31.º na consolidação (2016-08-24); não vi retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/81-2014-65949853",
+    "https://diariodarepublica.pt/dr/detalhe/lei/32-2016-75194221",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-2580ffb4c2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 3.º, alínea b) do Decreto-Lei n.º 57/2016 (contratação de doutorados), que conta entre as instituições do SCTN «as outras instituições públicas de investigação a que se refere o artigo 4.º do Decreto-Lei n.º 125/99». O artigo 48.º, alínea a) do Decreto-Lei n.º 63/2019 revoga o Decreto-Lei n.º 125/99, e nos artigos 47.º a 49.º não há cláusula de remissão nem norma transitória. A Lei n.º 57/2017 (aberta) alterou os artigos 5.º, 6.º, 8.º, 10.º, 15.º e 23.º, não o 3.º. Leitura coincidente com a de F-66d8d4840b sobre a alínea c) do mesmo artigo. A consolidação do DRE não liga retificações ao artigo citado, e não encontrei retificação do ato revogatório entre as declarações que consultei.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2016-75216371",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-2017-107709503",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-1999-534998"
+  ]
+}

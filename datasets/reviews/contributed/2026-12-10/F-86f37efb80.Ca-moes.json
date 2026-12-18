@@ -1,0 +1,17 @@
+{
+  "finding": "F-86f37efb80",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 3, do Decreto-Lei n.º 10-A/2020, na redação do Decreto-Lei n.º 10-E/2020, que aplica «as medidas excecionais previstas no artigo 2.º» (regime excecional de contratação pública) às entidades adjudicantes do Código dos Contratos Públicos. O Decreto-Lei n.º 66-A/2022 revogou o artigo 2.º do Decreto-Lei n.º 10-A/2020 (artigo 2.º, n.º 1, alínea a)) no âmbito da cessação de vigência de medidas «excecionais e temporárias» da pandemia, e o seu artigo 5.º só preserva os efeitos de factos ocorridos durante a vigência. A norma citante é uma regra de âmbito de medidas temporárias de resposta à pandemia, já sem objeto, e não um defeito de remissão no ordenamento em vigor. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-e-2020-130603009",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286"
+  ]
+}

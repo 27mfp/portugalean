@@ -1,0 +1,16 @@
+{
+ "finding": "F-7af0087444",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A alínea a) do n.º 2 do artigo 27.º do DL 287/2003 manda liquidar o imposto do selo, nos prédios urbanos, «com base no valor da avaliação prevista no n.º 1 do artigo 15.º do presente diploma», o regime transitório da avaliação aquando da primeira transmissão depois da entrada em vigor do CIMI. O artigo 9.º da Lei 60-A/2011 revoga os n.os 1 a 3 e 6 a 8 do artigo 15.º, mas o artigo 10.º, n.º 3, só dá efeitos à revogação a partir de 1 de janeiro de 2012 e o n.º 4 manda continuar a aplicar esses números aos prédios urbanos inscritos na matriz objeto de transmissão onerosa ou gratuita até 31 de dezembro de 2011. O artigo 27.º não foi alterado por esse ato. Duas leituras plausíveis: remissão para número revogado, sem cláusula de remissões; ou remissão que se mantém aplicável às transmissões até 2011 por norma transitória expressa. Li o DL 287/2003 (artigos 15.º e 27.º) e a Lei 60-A/2011 (artigos 5.º, 9.º e 10.º); não verifiquei retificações nem outras alterações ao artigo 27.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325",
+  "https://diariodarepublica.pt/dr/detalhe/lei/60-a-2011-304719"
+ ]
+}

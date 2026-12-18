@@ -1,0 +1,18 @@
+{
+ "finding": "F-719767341a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 142/2015, artigo 2.º, n.º 1, as published: 'os processos de caça às espécies cinegéticas referidas no número anterior'. It is the first número of its article; the species are listed in artigo 1.º, so the words are a slip for 'artigo anterior'. The slip is real, but the portaria is the hunting calendar for 'as épocas venatórias 2015-2016, 2016-2017 e 2017-2018' and nothing more; Portarias n.os 277-A/2016, 274/2017 and 333-A/2017 only add or change artigo 3.º-A. It did its work and is spent. Two readers differed (rejected, uncertain); settled as rejected, as a slip in a spent regulation was in F-164cc9a49d.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/142-2015-67250271",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/333-a-2017-114145455",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2016-75584777",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/274-2017-108155298"
+ ]
+}

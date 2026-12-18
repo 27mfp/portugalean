@@ -7,8 +7,8 @@ What the results do not show, and what a reader should check before relying on t
 - **The consolidated text has no legal value.** Decreto-Lei n.º 83/2016, art. 2.º, describes
   it as "texto consolidado, sem valor legal". It is an editorial product of INCM. An error
   in the consolidation appears here as an error in the law. The acts as published were read
-  for the 34 candidates of the nine codes and for twelve samples, 902 in all, of the whole
-  corpus; for the other candidates the evidence was gathered and nobody has read it.
+  for the 34 candidates of the nine codes and, by AI agents, for every candidate of the whole
+  corpus, thirteen samples of 952 in all among them; no person has read the whole-corpus evidence.
 - **DRE has no documented API.** The pipeline uses the internal endpoints of the website
   (docs/research.md, Part 2). They can change without notice; the client then stops with an
   error instead of ingesting something else.
@@ -39,7 +39,7 @@ What the results do not show, and what a reader should check before relying on t
 ## Coverage
 
 - **Nine instruments** out of the 6,120 consolidated diplomas DRE lists. 341 references name
-  something outside them (235 named instruments, 88 numbered acts, 18 EU acts); they are
+  something outside them (234 named instruments, 88 numbered acts, 19 EU acts); they are
   reported as external or missing source data. Whether those targets exist is unknown.
 - **The catalog has 6,065 headers** for the 6,120 diplomas DRE lists; the others have no
   consolidated text there. A numbered act outside the nine codes is matched to a consolidated
@@ -60,14 +60,20 @@ What the results do not show, and what a reader should check before relying on t
 
 ## The reference parser and resolver
 
-- **Recall is unmeasured.** A citation the grammar does not recognise at all is not counted
-  anywhere. The 40-reference sample measures whether resolved references are right, not how
-  many references were missed. A bare label in a later group requires an explicit plural
-  head and its own parent. References to chapters, sections and annexes remain unresolved.
+- **Overall recall is unmeasured.** The source checks cover the citations in CIRC 75.º-A
+  and look for printed article numbers and range ends in the nine codes. They can catch
+  an omitted number even when the remaining references all pass the Lean check. They
+  cannot count every citation that the grammar missed. A bare label in a later group
+  requires an explicit plural head and its own parent. References to chapters, sections
+  and annexes remain unresolved.
 - **2,138 references are `unsupported`**: 1,566 sit inside quoted amending text and 572 are
   open sets or plural relative forms. They are not analysed.
-- **811 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
+- **809 are `ambiguous`.** The policy prefers this to a wrong answer; some of them hide real
   defects.
+- **Long article labels can be ambiguous.** The snapshot indexes article suffixes of up
+  to three letters. A failed lookup for a longer label cannot establish a missing article.
+  An isolated word after a dash can resemble a suffix. In that case the resolver can leave
+  a genuine reference to the shorter number unresolved.
 - **A reference that resolves is not thereby correct.** A citation of artigo 12.º where
   artigo 13.º was meant passes. Structural analysis cannot see that.
 - **Lists are judged item by item.** In `n.os 3, 4, 6 e 10 do artigo 72.º` only n.º 10 is
@@ -96,17 +102,17 @@ What the results do not show, and what a reader should check before relying on t
 `make full` runs the same pipeline on the 6,068 consolidated diplomas. What applies to the
 nine codes applies there, and more:
 
-- **Most of it was not read, and none of it by a lawyer.** Of 2,496 candidates, 34 have the
-  project's review and 1,900 a contributed reading by an AI agent. Of those, 1,051 were chosen,
+- **None of it was read by a lawyer.** Of 2,496 candidates, 34 have the
+  project's review and 2,462 a contributed reading by an AI agent. Of those, 1,563 were chosen,
   not drawn, and 36 were drawn by two contributors, each by a hash of their own, from what was
   still unread: neither is a measure of the rate on the board. Twice, 200 were drawn
   from the board as it stood (PROGRESS.md): of the first 200, 89 were confirmed, 31
   uncertain and 80 rejected; of the second, 70, 32 and 98. Between two candidates in five and
-  one in two were false alarms, and the rules written since remove 62 of those 178. Nine more
+  one in two were false alarms, and the rules written since remove 62 of those 178. Ten more
   samples, of 50 each and 52 in the ninth, read by contributors' agents from what was then
-  unread, had 27, 23, 32, 27, 23, 20, 20, 23 and 22 confirmed, 4, 4, 4, 6, 6, 5, 10, 8 and 11
-  uncertain, and 19, 23, 14, 17, 21, 27, 20, 19 and 17 rejected. Among the sample readings on the
-  board, 149 of 254 missing targets are confirmed, 149 of 364 repealed targets and 103 of 195 targets in an act with no
+  unread, had 27, 23, 32, 27, 23, 20, 20, 23, 22 and 22 confirmed, 4, 4, 4, 6, 6, 5, 10, 8, 11
+  and 13 uncertain, and 19, 23, 14, 17, 21, 27, 20, 19, 17 and 15 rejected. Among the sample readings on the
+  board, 159 of 269 missing targets are confirmed, 156 of 386 repealed targets and 108 of 208 targets in an act with no
   article in force. A confirmed
   reading says that the acts as published show what the program says, not that a lawyer
   would call it a defect.

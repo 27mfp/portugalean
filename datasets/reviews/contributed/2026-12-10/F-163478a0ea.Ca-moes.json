@@ -1,0 +1,18 @@
+{
+ "finding": "F-163478a0ea",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 3.º, n.º 1, al. h), do DL 79/2013 (restrição de substâncias perigosas em equipamentos elétricos e eletrónicos) define «dispositivo médico implantável ativo» como o dispositivo «na aceção da alínea v) do artigo 3.º do Decreto-Lei n.º 145/2009». O DL 29/2024, art. 53.º, revogou o DL 145/2009 na íntegra «sem prejuízo do disposto no artigo anterior»; o art. 52.º só mantém, a título transitório, os arts. 9.º, 10.º, 11.º (n.os 1, 2, 3 e 5) e 41.º, n.º 1, al. b), o capítulo XIII e outras normas de publicidade e os arts. 66.º a 68.º, e não o art. 3.º. O DL 29/2024 não tem cláusula que mande ler remissões para o novo diploma, e o DL 59/2019, art. 5.º, que alterou o art. 3.º do DL 79/2013, deixou a al. h) como [...], antes da revogação. O DL 79/2013 não foi alterado depois neste ponto, segundo a consolidação. Não há norma transitória nem redirecionamento: confirmo. Li o DL 79/2013 (art. 3.º), o DL 59/2019 (art. 5.º), o DL 145/2009 e o DL 29/2024 (arts. 52.º a 54.º e pesquisa de normas de remissão).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2013-496704",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+ ]
+}

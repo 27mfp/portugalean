@@ -1,0 +1,17 @@
+{
+  "finding": "F-e1c1ba20c8",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 8.º, n.º 3 do Decreto-Lei n.º 81/2009 (unidades de saúde pública), que fixa rácios para a equipa referida «no n.º 2 do artigo 12.º do Decreto-Lei n.º 28/2008» (equipa da USP, composta por médicos, enfermeiros e técnicos de saúde ambiental). O artigo 105.º, alínea c) do Decreto-Lei n.º 52/2022 revoga o Decreto-Lei n.º 28/2008, com efeitos desde a entrada em vigor da Lei do Orçamento do Estado para 2023 (artigo 106.º, n.º 2); o novo artigo 12.º trata dos serviços de saúde pública em termos gerais e remete a organização para «diploma próprio»; não encontrei cláusula de remissão, mas o artigo 103.º, n.º 2 mantém «os diplomas atualmente em vigor em tudo o que não contrarie» o decreto-lei até serem aprovadas as alterações necessárias. Duas leituras plausíveis: citação sem destino desde 2023, ou mantida em transição. A consolidação do DRE não liga retificações ao artigo 8.º; não procurei retificações do Decreto-Lei n.º 52/2022.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2008-247675",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881"
+  ]
+}

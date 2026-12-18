@@ -2,11 +2,11 @@
   "finding": "F-56806ee269",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "Esta leitura incide sobre o artigo 7.º da Portaria n.º 214/2019 (Programa Regressar), na redação da Portaria n.º 23/2021: os destinatários têm acesso às medidas de emprego, prevendo-se a elegibilidade nas medidas «Incentivo ATIVAR.PT e Estágios ATIVAR.PT», nos termos do n.º 5 do artigo 6.º da Portaria n.º 207/2020 e da «alínea n) do n.º 1 do artigo 3.º da Portaria n.º 206/2020, de 27 de agosto». A frase está impressa no texto aberto da Portaria n.º 23/2021, que reescreveu o artigo em janeiro de 2021. O artigo 33.º da Portaria n.º 221/2024/1 (aberta) revoga a Portaria n.º 206/2020; o artigo 34.º, n.º 1, só mantém o regime das candidaturas já apresentadas, e a medida que a sucede (+Talento) inclui os emigrantes entre os elegíveis (artigo 2.º, alínea g)), sem norma que diga que a remissão passa a ser lida para ela. A Portaria n.º 214/2019 não foi alterada depois (consolidação do DRE consultada sem a incluir nas fontes). A Portaria n.º 122-A/2021 (aberta) reimprimiu o artigo 3.º da Portaria n.º 206/2020 com a alínea n) inalterada («n) ...») e o seu artigo 4.º, n.º 1, dá às alterações da Portaria n.º 206/2020 efeitos desde a entrada em vigor desta (2020), o que não mantém a portaria depois da revogação de 2024; o n.º 3 do artigo 4.º respeita só à Portaria n.º 207/2020. O n.º 5 do artigo 6.º da Portaria n.º 207/2020 (aberta) prevê o mesmo «outro público específico» e não foi objeto desta leitura. Não procurei retificações.",
+  "note": "Esta leitura incide sobre o artigo 7.º da Portaria n.º 214/2019 (Programa Regressar), na redação da Portaria n.º 23/2021: os destinatários têm acesso às medidas de emprego, prevendo-se a elegibilidade nas medidas «Incentivo ATIVAR.PT e Estágios ATIVAR.PT», nos termos do n.º 5 do artigo 6.º da Portaria n.º 207/2020 e da «alínea n) do n.º 1 do artigo 3.º da Portaria n.º 206/2020, de 27 de agosto». A frase está impressa no texto aberto da Portaria n.º 23/2021, que reescreveu o artigo em janeiro de 2021. O artigo 33.º da Portaria n.º 221/2024/1 (aberta) revoga a Portaria n.º 206/2020; o artigo 34.º, n.º 1, só mantém o regime das candidaturas já apresentadas, e a medida que a sucede (+Talento) inclui os emigrantes entre os elegíveis (artigo 2.º, alínea g)), sem norma que diga que a remissão passa a ser lida para ela. A Portaria n.º 114/2023 alterou e republicou a Portaria n.º 214/2019 e a Portaria n.º 333/2025/1 voltou a alterá-la, ambas sem modificar o artigo 7.º. A Portaria n.º 122-A/2021 (aberta) reimprimiu o artigo 3.º da Portaria n.º 206/2020 com a alínea n) inalterada («n) ...») e o seu artigo 4.º, n.º 1, dá às alterações da Portaria n.º 206/2020 efeitos desde a entrada em vigor desta (2020), o que não mantém a portaria depois da revogação de 2024; o n.º 3 do artigo 4.º respeita só à Portaria n.º 207/2020. O n.º 5 do artigo 6.º da Portaria n.º 207/2020 (aberta) prevê o mesmo «outro público específico» e não foi objeto desta leitura. Não procurei retificações.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [
@@ -15,6 +15,8 @@
     "https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624",
     "https://diariodarepublica.pt/dr/detalhe/portaria/221-2024-888585891",
     "https://diariodarepublica.pt/dr/detalhe/portaria/122-a-2021-164955365",
-    "https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625"
+    "https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/333-2025-938398658"
   ]
 }

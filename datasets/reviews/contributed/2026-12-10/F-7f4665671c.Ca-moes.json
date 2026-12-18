@@ -1,0 +1,16 @@
+{
+ "finding": "F-7f4665671c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º-B, n.º 2, aditado pela Portaria n.º 306/2021, remete para a subalínea ii) da alínea b) do n.º 4 do artigo 4.º. Na redação da mesma portaria, a subalínea ii) sobre disciplinas agregadoras está na alínea c), que o artigo 12.º-C, n.º 2, cita. O texto consolidado não regista retificação nem alteração posterior do artigo 12.º-B.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/306-2021-176075692",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/181-2019-122541299"
+ ]
+}

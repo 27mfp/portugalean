@@ -549,7 +549,7 @@
    "id": "pt/lei/2/2014",
    "namespace": "PtLaw.Data.Circ",
    "provisions": 1809,
-   "references": 1118,
+   "references": 1120,
    "sources": 773,
    "theorems": [
     "tree_wf",

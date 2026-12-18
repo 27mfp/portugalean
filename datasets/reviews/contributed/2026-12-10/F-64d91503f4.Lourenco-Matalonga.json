@@ -1,0 +1,18 @@
+{
+ "finding": "F-64d91503f4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Regulamento Geral das Capitanias (Decreto-Lei n.º 265/72), artigo 167.º, n.º 1, cites 'alínea ee) do n.º 1 do artigo 10.º'. Decreto-Lei n.º 44/2002, artigo 23.º, n.º 1, repeals 'os artigos 1.º, n.º 2, 7.º, 10.º e 11.º do Decreto-Lei n.º 265/72' by name. Its n.º 2 adds: 'Até à entrada em vigor da regulamentação prevista no presente diploma, mantêm-se em vigor todas as disposições legais correspondentes, desde que não contrariem o disposto no presente diploma.' Whether that regulation was made was not checked, so a transitional rule may still keep the old provision applicable. Two readers differed (confirmed, uncertain).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-1986-220091",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303"
+ ]
+}

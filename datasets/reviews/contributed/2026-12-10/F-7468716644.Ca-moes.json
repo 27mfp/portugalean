@@ -1,0 +1,16 @@
+{
+ "finding": "F-7468716644",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 37.º, n.º 1, começa por «Do disposto no número anterior», mas é o primeiro número do artigo. A Declaração de Retificação n.º 63/2012 só altera o artigo 4.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2012-175545",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/63-2012-191995"
+ ]
+}

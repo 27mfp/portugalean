@@ -1,0 +1,22 @@
+{
+ "finding": "F-8e940fcd8c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 15 do artigo 33.º do Estatuto dos Benefícios Fiscais (EBF, DL 215/89) dispensa «as entidades referidas nas alíneas g) e h) do n.º 1» da comprovação da qualidade de não residente; as palavras constam do texto dado pelo DL 108/2008. O artigo 146.º, n.º 1, da Lei 64-B/2011 revoga os n.os 1, 2 e 3 do artigo 33.º, e o artigo que reproduz o artigo 33.º no mesmo ato mantém o n.º 15 como «15 - ...», sem rever a remissão. O artigo 146.º, n.º 2, previa a prorrogação para efeitos do artigo 36.º, n.º 9. Há ainda uma prorrogação expressa dos n.os 4 a 20 do artigo 33.º para efeitos do artigo 36.º-A, n.º 13. O artigo 2.º, n.º 2, da Lei n.º 21/2021 fixou o termo em 31 de dezembro de 2027, o artigo 308.º da Lei n.º 82/2023 passou-o para 2028 e o artigo 74.º da Lei n.º 73-A/2025 para 2033. O n.º 15 continua, portanto, a aplicar-se nesse âmbito. Nenhuma destas prorrogações repõe as alíneas g) e h) do n.º 1 nem corrige a remissão para elas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-1989-620928",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-2015-67647961",
+  "https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2023-835864042",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-f066930f75",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 39.º, n.º 2, do DL 310/82 (carreira de clínica geral; redação de 1982) permite que os médicos de um concelho reclassificado concorram a outros «sem observância do período previsto no n.º 1 do artigo 33.º», que garante a estabilidade de trabalho dos médicos das carreiras (só podem concorrer a vagas na mesma carreira após um ano no lugar). O artigo 33.º, alínea a), do DL 128/92 (em vigor em 9 de julho de 1992) revoga «os artigos 10.º, 12.º e 33.º do Decreto-Lei n.º 310/82, de 3 de Agosto, relativos aos internatos médicos»; a consolidação marca o artigo 33.º como revogado e o artigo 39.º em vigor. O próprio DL 128/92 (artigo 12.º, n.º 6) ainda fala da garantia de estabilidade do artigo 33.º do DL 310/82, e o n.º 1 do artigo 33.º trata da estabilidade na carreira, não de internatos. Duas leituras plausíveis: remissão a artigo (n.º 1 incluído) revogado pelo DL 128/92; ou revogação limitada à matéria dos internatos, ficando o n.º 1 (estabilidade nas carreiras) em vigor e a remissão válida. Não há cláusula de remissões. Li o DL 310/82 (artigos 33.º e 39.º), o DL 128/92 (artigos 12.º e 33.º) e o DL 73/90 (artigos 59.º e 60.º); não verifiquei se a carreira de clínica geral do DL 310/82 foi substituída pelo DL 73/90 (e este revogado pelo DL 177/2009), pelo que não concluo que o artigo 39.º esteja esgotado, nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-1982-397295",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-1992-288258",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425"
+ ]
+}

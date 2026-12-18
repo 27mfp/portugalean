@@ -1,0 +1,18 @@
+{
+ "finding": "F-ea335a04bf",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 101.º, n.º 3, da LPCJP, na redação da Lei n.º 142/2015, remete para a «alínea a) do n.º 1 do artigo 130.º da Lei n.º 62/2013» (secções de competência genérica: causas não atribuídas a outra secção). A Lei n.º 40-A/2016 reescreveu o artigo 130.º da LOSJ (juízos locais), cujo n.º 1 já não tem alíneas e passou a ter essa competência residual; o artigo 8.º da mesma lei diz que as referências à estrutura judiciária anterior se consideram reportadas às designações correspondentes. Duas leituras plausíveis: remissão para a competência residual agora no n.º 1, ou remissão desatualizada. Alterações posteriores (Lei n.º 19/2019) verificadas: não alteram este ponto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2013-499514",
+  "https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2019-119847701"
+ ]
+}

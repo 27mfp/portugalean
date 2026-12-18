@@ -1,0 +1,18 @@
+{
+ "finding": "F-b06a9dec39",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 41.º do DL 102/2010 manda fazer a afetação do produto das coimas «nos termos do artigo 72.º da Lei n.º 50/2006, alterada pela Lei n.º 89/2009». O artigo 4.º da Lei 89/2009 revogou o artigo 72.º da Lei 50/2006 («Actualização das coimas», no texto publicado que abri), e a republicação mostra «Artigo 72.º (Revogado pela Lei n.º 89/2009)». O artigo 1.º da Lei 89/2009 publicou o novo regime do destino das coimas sob o número 72.º, mas a Declaração de Rectificação 70/2009 corrige essa numeração para artigo 73.º. O DL 102/2010 é posterior à retificação e não tem cláusula de remissões. As duas leituras descrevem um defeito: lida à letra, a remissão aponta a um artigo revogado; lida pela matéria, devia dizer artigo 73.º, número que o DL 102/2010 não usa. Li o DL 102/2010, a Lei 89/2009, a Declaração de Rectificação 70/2009 e o texto publicado da Lei 50/2006; não abri alterações posteriores à Lei 50/2006 nem ao artigo 41.º do DL 102/2010.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2010-342123",
+  "https://diariodarepublica.pt/dr/detalhe/lei/89-2009-488489",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/70-2009-490965",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2006-540820"
+ ]
+}

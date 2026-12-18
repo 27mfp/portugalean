@@ -1,0 +1,16 @@
+{
+ "finding": "F-0165510d66",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 26.º, n.º 7, da Portaria 362/2024/1 prevê que «o incumprimento dos requisitos mínimos previstos no artigo 6.º determina a redução do montante do apoio, nos termos a fixar em diploma próprio». A Portaria 482-B/2025/1, art. 7.º, revogou o art. 6.º (requisitos mínimos de fertilizantes e fitofarmacêuticos) e o anexo II, com efeitos desde 1 de janeiro de 2026 (art. 10.º, n.º 1), e, no art. 5.º, deu nova redação ao art. 26.º da mesma portaria, alterando o n.º 2 e imprimindo o n.º 7 como [...], com o art. 26.º a produzir efeitos desde 1 de janeiro de 2025 (art. 10.º, n.º 2, al. d)). Ou seja, o mesmo ato repetiu a regra de redução sem a ajustar à revogação do artigo que ela cita. Ao contrário de uma derrogação limitada a um ano, o n.º 7 é uma regra permanente; não há norma transitória que mantenha o art. 6.º nem cláusula de remissão. Confirmo. Li a Portaria 362/2024/1 (arts. 6.º e 26.º) e a Portaria 482-B/2025/1 (arts. 5.º, 7.º e 10.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/362-2024-901536094",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591"
+ ]
+}

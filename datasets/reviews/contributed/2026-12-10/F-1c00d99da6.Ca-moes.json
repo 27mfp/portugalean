@@ -1,0 +1,17 @@
+{
+ "finding": "F-1c00d99da6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Leitura errada do programa: no artigo 377.º-D, n.º 1, do CVM, «artigos 12.º e 15.º» não são artigos do CVM; a frase diz «nos artigos 12.º e 15.º e na alínea f) do n.º 1 do artigo 20.º do Decreto-Lei n.º 357-C/2007», e esses artigos existem (artigo 12.º «Comunicação à CMVM» e 15.º «Divulgação de participações»). Além disso, o artigo 377.º-D foi aditado pelo DL 171/2026 e só produz efeitos a partir de 10 de janeiro de 2030. A revogação do artigo 12.º do próprio CVM pela Lei 28/2017 é a origem da confusão do programa; não toca nos artigos 12.º e 15.º do DL 357-C/2007.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2026-1161839915",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-c-2007-241224",
+  "https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723"
+ ]
+}

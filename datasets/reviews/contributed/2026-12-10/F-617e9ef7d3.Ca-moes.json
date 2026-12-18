@@ -1,0 +1,18 @@
+{
+ "finding": "F-617e9ef7d3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º da Portaria n.º 277-A/2010 começa «Para efeito do disposto no número anterior», mas o artigo 4.º, anterior, é de parágrafo único (tipologia) e a mesma frase termina com «nos termos do artigo anterior». A Declaração de Rectificação n.º 22/2010 só mexe no anexo; a Declaração n.º 28/2023 retifica a Portaria n.º 346-A/2023, que altera o artigo 4.º, e não o artigo 5.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/277-a-2010-552030",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-2010-334275",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/28-2023-230006492",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/346-a-2023-224139028"
+ ]
+}

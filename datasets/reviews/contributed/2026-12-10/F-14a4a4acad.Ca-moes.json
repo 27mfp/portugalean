@@ -1,0 +1,16 @@
+{
+ "finding": "F-14a4a4acad",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 14.º-A, n.º 9, do DL 306/2007 (DL 152/2017) remete o prazo do PCQA para o art. 14.º. O art. 54.º, al. a), do DL 69/2023 revoga o DL 306/2007, mas o art. 55.º, n.º 2, adia para 01/01/2028 a revogação do art. 14.º-A, sem adiar a do art. 14.º; não há cláusula de redirecionamento. A norma transitória mantém a avaliação do risco do art. 14.º-A nos PCQA de 2023 a 2028, o que permite ler o adiamento como preservando o procedimento referido, ou a remissão como apontando para artigo revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-a9fa58c3f5",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 46.º do Decreto-Lei n.º 102/2001 (orgânica da Direcção-Geral da Administração da Justiça): o acesso aos ficheiros de identificação criminal é condicionado «de acordo com o disposto [...] no n.º 2 do artigo 11.º do Decreto-Lei n.º 62/99, de 2 de Março», em termos a fixar por despacho. A frase está impressa no texto aberto, e o Decreto-Lei n.º 62/99 foi revogado pelo artigo 38.º, alínea b), do Decreto-Lei n.º 171/2015 (efeitos a 30 de agosto de 2015), sem cláusula de remissão. Mas o próprio artigo 46.º já não vigora: o artigo 10.º do Decreto-Lei n.º 124/2007 (aberto) revogou o Decreto-Lei n.º 102/2001, com exceção dos artigos 34.º, 35.º, 36.º, 41.º, 47.º e 48.º, e o artigo 10.º, n.º 2, do Decreto-Lei n.º 165/2012 (aberto), que revoga o Decreto-Lei n.º 124/2007, só mantém em vigor os artigos 34.º, 35.º, 36.º, 41.º e 47.º do Decreto-Lei n.º 102/2001. O artigo 46.º não consta de nenhuma das duas listas; a mesma regra (acesso condicionado nos termos do n.º 2 do artigo 11.º do Decreto-Lei n.º 62/99) foi reescrita no artigo 9.º do Decreto-Lei n.º 165/2012, que é outra disposição e não é o achado. A consolidação do DRE, que consultei sem a incluir nas fontes, continua a mostrar o diploma de 2001 como vigente, o que não altera o texto das normas revogatórias abertas. A norma citante foi revogada em 2007 e a remissão no artigo 46.º não é defeito de uma norma em vigor. Não procurei retificações dos diplomas abertos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2001-345147",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1999-152525",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2007-521001",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2012-179285"
+  ]
+}

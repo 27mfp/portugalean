@@ -1,0 +1,16 @@
+{
+ "finding": "F-cade7e7a1d",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 220/2006, artigo 80.º, n.º 5, refers to the compensation 'nos termos estabelecidos nos n.os 1 e 2' of the same article. Decreto-Lei n.º 166/2026, artigo 62.º, al. j), repeals n.º 2 of artigo 80.º, and artigo 49.º prints n.º 5 unchanged ('[...]'), so the cross-reference was not adjusted. Against a confirmation: artigo 63.º gives the repeal effect only from 31 December 2026, n.º 1 of artigo 80.º remains in force, and artigo 61.º, n.º 2, guarantees continuity of the social unemployment subsidies until the end of the granting period, so the rule in the repealed n.º 2 (subsequent social unemployment subsidy) still applies to ongoing cases.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2006-546202"
+ ]
+}

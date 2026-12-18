@@ -1,0 +1,20 @@
+{
+  "finding": "F-6a6b1c1222",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 132.º, n.º 6, do estatuto do aluno aprovado em 2007 para os Açores, que exclui do transporte escolar certas opções «salvo nos casos previstos no artigo 10.º». O decreto legislativo regional de 2011 revoga o de 2007 mas mantém em vigor os artigos 91.º a 137.º do anexo, entre os quais o 132.º, enquanto não houver diploma sobre transporte escolar (artigo 2.º, n.º 2), e o de 2013 repete essa ressalva; o artigo 10.º do anexo de 2007 (opções do ensino secundário e profissional) não está entre os mantidos e o novo estatuto de 2011 dá outro conteúdo ao seu artigo 10.º (antecipação da matrícula). Não há norma que equipare a remissão. Os mesmos atos que revogaram o artigo 10.º mantiveram o artigo citante. A versão consolidada oficial do estatuto (última consolidação em 17 de fevereiro de 2023) mantém o artigo 132.º sem marca de revogação e dá o artigo 10.º como revogado pelo decreto de 2011. Abri três atos regionais posteriores: o de 2025 sobre o sistema de ação social (não refere o estatuto nem os artigos 91.º a 137.º), o de 2023 sobre as unidades orgânicas do sistema educativo (revoga só o regime de 2005) e o orçamento para 2026 (só regula a gratuitidade dos manuais escolares); nenhum substitui os artigos 91.º a 137.º. Limite: não procurei no Jornal Oficial da Região nem em atos posteriores a fevereiro de 2023 além destes, nem verifiquei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2007-636050",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2011-146204",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2013-499059",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2025-907097150",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2023-213761240",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2025-993031450"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "finding": "F-fbb2ecdc08",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 1, alínea b) da Portaria n.º 97/2015, que diz alterar a Portaria n.º 27/2014 (a qual aprova a data prevista «no n.º 1 do artigo 6.º do Decreto-Lei n.º 104/2010»). O artigo 305.º, alínea g) do Decreto-Lei n.º 15/2022 revoga o Decreto-Lei n.º 104/2010, mas a citação não é uma remissão viva: é a cláusula de objeto de uma portaria que já cumpriu o seu efeito. A Portaria n.º 27/2014 (artigo 2.º) fixou a data em 31 de dezembro de 2014; o artigo 3.º da Portaria n.º 97/2015 passou-a para 31 de dezembro de 2017; o artigo 2.º da Portaria n.º 364-A/2017 deu nova redação ao artigo 2.º da Portaria n.º 27/2014 e fixou 31 de dezembro de 2020; e o artigo 5.º da Portaria n.º 83/2020 voltou a alterá-lo, para 31 de dezembro de 2021 (MT) e 31 de dezembro de 2022 (BTE). A data posta pela Portaria n.º 97/2015 foi, portanto, substituída em 2017, e a eventual obrigação de fornecimento que continuou até 2022 consta do artigo 2.º da Portaria n.º 27/2014 na redação de 2020, não do artigo citado. As outras datas da Portaria n.º 97/2015 (gás natural e BTN, artigos 4.º e 5.º) não são objeto desta citação. Não verifiquei se o artigo 306.º do Decreto-Lei n.º 15/2022, que mantém a regulamentação, torna ainda aplicável essa data de 2022; essa questão respeita à Portaria n.º 27/2014 e não altera esta leitura. A consolidação do DRE não liga retificações ao artigo 1.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/97-2015-66868374",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/27-2014-570703",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/364-a-2017-114301391",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/83-2020-130954976",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2010-342644",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2015-66379753",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "finding": "F-69f0f670a9",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 17.º, n.º 1, refere os procedimentos «no número anterior», mas é o primeiro número do artigo. Os procedimentos de concertação estão no artigo 16.º: deveria dizer artigo anterior. O texto consolidado não regista alterações ao artigo 17.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2015-66727183"
+ ]
+}

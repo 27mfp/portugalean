@@ -1,0 +1,16 @@
+{
+ "finding": "F-16952b39eb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 21.º, n.º 1, do DL 423/83 (utilidade turística) faz cessar automaticamente os benefícios fiscais da utilidade turística relativamente a qualquer elemento do empreendimento subtraído à exploração unitária, «incluindo os prédios e fracções autónomas a que se refere o n.º 1 do artigo 20.º». O artigo 319.º da Lei 71/2018 (Orçamento do Estado para 2019, em vigor em 1 de janeiro de 2019) revoga o artigo 20.º do DL 423/83, sem norma transitória nem cláusula de remissões e sem tocar no artigo 21.º, que a consolidação mantém em vigor com o texto de 1983. O artigo 21.º continua a ter sentido para os outros benefícios da utilidade turística, e, quanto às aquisições isentas ao abrigo do artigo 20.º antes de 2019, a regra de cessação e de liquidação de sisa e selo (n.º 3) pode continuar a aplicar-se a situações constituídas antes da revogação. Duas leituras plausíveis: remissão a artigo revogado, ou remissão com aplicação às aquisições isentas durante a vigência do artigo 20.º. Li o DL 423/83 (artigos 20.º e 21.º) e a Lei 71/2018 (artigo 319.º); não verifiquei retificações da Lei 71/2018 nem se subsistem aquisições isentas com benefício por cessar.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/423-1983-442949",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583"
+ ]
+}

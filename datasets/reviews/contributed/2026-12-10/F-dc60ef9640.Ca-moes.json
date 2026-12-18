@@ -1,0 +1,17 @@
+{
+ "finding": "F-dc60ef9640",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 187.º da Lei 2/2020 (Orçamento do Estado para 2020) é uma autorização legislativa ao Governo para rever o regime das autorizações de residência para investimento, e a alínea a) do n.º 2 descreve o sentido da autorização por remissão para as «subalíneas iii) e iv) da alínea d) do n.º 1 do artigo 3.º da Lei n.º 23/2007». A autorização tem a duração do ano económico de 2020 (n.º 4), pelo que a norma citante caducou há muito. A Lei 56/2023 revogou as subalíneas i), iii) e iv) da alínea d) (norma revogatória, alínea d)), com regras transitórias nos artigos 42.º e 43.º sobre renovações e pedidos pendentes, mas essas regras visam os pedidos e as autorizações, não a autorização legislativa de 2020. A remissão pertence a uma norma de vigência anual esgotada, não é um defeito atual. Abri a Lei 23/2007 no texto de 2007, anterior às subalíneas da alínea d) do n.º 1 do artigo 3.º; a conclusão assenta na Lei 2/2020 e na Lei 56/2023.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2007-635814"
+ ]
+}

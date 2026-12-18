@@ -1,0 +1,16 @@
+{
+ "finding": "F-40c5c73ddc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 16.º do DL 35/2012 (orgânica da ACSS) é uma disposição transitória que fixa que o disposto na alínea f) do n.º 2 do artigo 3.º, em matéria de prestação centralizada de atividades comuns, «produz efeitos a partir de 1 de janeiro de 2013». O DL 61/2022 (artigo 16.º, alínea c)) revogou essa alínea f), mas a norma citante só marca o início de efeitos de 2013, momento que há muito passou: é uma disposição de aplicação no tempo que esgotou o seu objeto, não uma remissão que ainda produza efeito. O DL 61/2022 não contém cláusula de remissões.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2012-543026",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2022-201414019"
+ ]
+}

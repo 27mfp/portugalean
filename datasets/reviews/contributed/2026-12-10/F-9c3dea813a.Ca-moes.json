@@ -1,0 +1,18 @@
+{
+ "finding": "F-9c3dea813a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 28.º, n.º 1, do DL 220/2006 (subsídio de desemprego), na redação do DL 64/2012, calcula o montante diário em 65 % da remuneração de referência «sem prejuízo do disposto no número seguinte», que então previa a redução de 10 % após 180 dias. O DL 53-A/2017 reescreveu o n.º 2 (redução apenas acima do IAS) e aditou o n.º 3, sem tocar no n.º 1. O art. 122.º, n.º 1, da Lei 114/2017 (Orçamento do Estado para 2018, em vigor desde 2018-01-01) revogou os n.os 2 e 3 do art. 28.º e eliminou a redução, aplicando-se às prestações em curso, sem alterar o n.º 1 nem remeter para outro preceito. O n.º 1 continua a remeter para um número revogado. A Declaração de Retificação 23/2012 corrige o art. 12.º, n.º 3, do DL 220/2006 e não o art. 28.º. Li o DL 64/2012, o DL 53-A/2017 e a Lei 114/2017. A norma transitória do DL 53-A/2017 (art. 3.º) só manda aplicar a nova redação do art. 28.º às prestações em curso e não preserva o n.º 2 revogado; a Lei 114/2017 (art. 122.º, n.º 2) aplica a eliminação da redução também às prestações em curso.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-a-2017-107114288",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2012-552031"
+ ]
+}

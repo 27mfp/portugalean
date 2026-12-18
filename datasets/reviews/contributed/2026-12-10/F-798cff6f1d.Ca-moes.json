@@ -1,0 +1,17 @@
+{
+  "finding": "F-798cff6f1d",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 5.º da Portaria n.º 71/2016, que afasta, para as candidaturas agrupadas, o limite mínimo de área previsto na subalínea iii) da alínea b) do n.º 1 do artigo 6.º da Portaria n.º 357/2013 (candidaturas agrupadas de três ou mais viticultores). A Portaria n.º 71/2016 é um regime excecional e de uma só vez: abre um período extra de candidaturas, para a campanha de 2016-2017, às parcelas de vinha afetadas pelas intempéries de 12 a 15 de fevereiro de 2016 (artigo 1.º). A Portaria n.º 320/2016 revogou a Portaria n.º 357/2013 (artigo 21.º) em dezembro de 2016, mas só se aplica às candidaturas submetidas depois da sua entrada em vigor (artigo 22.º), pelo que as candidaturas daquela campanha continuam regidas pela redação citada. Não há defeito atual a corrigir num regime de uma campanha já encerrada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/71-2016-74032152",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/357-2013-484140",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772"
+  ]
+}

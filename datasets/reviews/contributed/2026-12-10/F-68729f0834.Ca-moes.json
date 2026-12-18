@@ -1,0 +1,19 @@
+{
+ "finding": "F-68729f0834",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 8, do Regulamento do Serviço de Receptáculos Postais manda aplicar «para além do disposto na alínea g) do número anterior» aos receptáculos de edifícios unifamiliares. A alínea g) do n.º 7 foi dada pelo Decreto Regulamentar n.º 21/98 (dimensões e dispositivos de segurança desses receptáculos) e o n.º 7 foi revogado pelo Decreto-Lei n.º 10/2024 (artigo 24.º, alínea j)), que manteve o n.º 8 sem lhe alterar a remissão e sem cláusula de remissões nem diploma que fixe de novo as características. O Decreto-Lei n.º 108/2026, que altera o Decreto-Lei n.º 10/2024, não toca no regulamento, e a Declaração de Retificação n.º 22-E/98 só publica o anexo do Decreto Regulamentar n.º 21/98. «Número anterior» e a alínea g) apontam assim para norma revogada. Verifiquei os Decretos Regulamentares n.º 8/90 e n.º 21/98, os Decretos-Leis n.º 10/2024 e n.º 108/2026 e a declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/8-1990-332060",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/21-1998-567694",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-e-1998-169009",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421"
+ ]
+}

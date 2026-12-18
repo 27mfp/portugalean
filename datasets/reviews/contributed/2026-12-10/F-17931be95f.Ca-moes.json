@@ -1,0 +1,18 @@
+{
+ "finding": "F-17931be95f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 14.º do DL 44/2002 (autoridade marítima) diz que a verificação prevista na alínea h) do n.º 2 do artigo 13.º equivale à declaração da autoridade marítima «prevista no artigo 145.º do Decreto-Lei n.º 265/72» e no DL 325/73. O DL 370/2007 revogou o artigo 145.º e o DL 325/73 (artigo 22.º, n.º 1), e o n.º 2 do mesmo artigo só mantém vigentes outros artigos do DL 265/72 (139.º, 140.º, 144.º, 151.º a 153.º), não o 145.º. O artigo 145.º do DL 265/72 definia o «desembaraço da autoridade marítima» e o DL 325/73 exigia-o para a saída dos portos e fixava-lhe validade de 24 horas. O DL 370/2007 substituiu esse regime pelos atos de acesso e saída dos portos (visita de entrada, despacho de largada), e o preâmbulo fala em reestruturar o «regime jurídico do despacho de largada»; não encontrei no DL 370/2007 norma que declare o despacho de largada equivalente ao desembaraço. Duas leituras plausíveis: remissão a norma revogada, que deveria ser lida ou corrigida para o novo regime do DL 370/2007; ou equiparação que perdeu o objeto por a declaração ter sido substituída, sem remissão a corrigir. Os textos lidos não dizem se o DL 370/2007 pretendeu que a verificação do DL 44/2002 passasse a equivaler ao despacho de largada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/370-2007-629451",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/325-1973-421242"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-476b1603e3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 6.º, n.º 5, da Portaria 305/2022 ressalva «o disposto no número anterior», o n.º 4. O art. 2.º da Portaria 158/2024/1 (em vigor desde 2024-06-07) deu ao art. 6.º a redação «4 - (Revogado.) 5 - Sem prejuízo do disposto no número anterior, …»: o mesmo ato revogou o n.º 4 (que, na redação da Portaria 426/2023, afastava as comparticipações complementares da Portaria 198/2022) e escreveu o n.º 5 com a remissão para ele. Não há cláusula de remissão nem regra transitória na Portaria 158/2024/1 (só o art. 3.º, entrada em vigor). A leitura alternativa (n.º 3) não é imposta pelo texto, que fala em «número anterior»; é lapso do próprio ato, como o literal dos precedentes de remissões deixadas por um ato modificativo. Na redação anterior (Portaria 426/2023) o n.º 5 remetia para «o n.º 3» e o n.º 4 estava em vigor; foi a Portaria 158/2024/1 que passou a escrever «número anterior» ao mesmo tempo que revogou o n.º 4, o que mostra a remissão a um número revogado como resultado do próprio ato, e não de uma leitura herdada; a consolidação não liga retificações e não encontrei retificação da Portaria 158/2024/1.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/305-2022-205109990",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/158-2024-868097437",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/426-2023-229857702"
+ ]
+}

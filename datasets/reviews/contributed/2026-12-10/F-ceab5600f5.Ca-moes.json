@@ -1,0 +1,18 @@
+{
+ "finding": "F-ceab5600f5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 34.º, n.º 3, do DL 519-F2/79 (redação do DL 300/93, artigo 1.º) manda aplicar ao provimento dos lugares de conservador auxiliar da Conservatória dos Registos Centrais «o disposto no n.º 1 do artigo 30.º do presente diploma». O artigo 48.º, alínea a), do DL 115/2018 revoga os artigos 21.º, 23.º a 33.º e outros do DL 519-F2/79, incluindo todo o artigo 30.º, sem revogar o artigo 34.º. O DL 92/90 (artigo 64.º) só revogara os n.os 2 e 3 do artigo 30.º, deixando o n.º 1. O DL 115/2018 cria carreiras especiais de conservador e de oficial de registos, com procedimentos concursais próprios (artigos 15.º e 28.º) e normas de transição (artigos 39.º a 45.º), mas não menciona a Conservatória dos Registos Centrais nem conservador auxiliar, não reescreve o artigo 34.º e não tem cláusula que mande ler a remissão para o artigo 30.º como feita a esse regime; sem remissão expressa, a existência de regime sucessor não basta para ler a referência de outro modo. A consolidação indica o artigo 30.º com estado revogado e o artigo 34.º em vigor com o texto de 1993. Li o DL 519-F2/79 (artigos 26.º, 30.º, 34.º, 56.º), o DL 92/90 (artigo 64.º), o DL 300/93 (que escreve o n.º 3 citado) e o DL 115/2018 (artigos 10.º, 39.º a 45.º, 48.º e 49.º); o DL 115/2018 não tem artigo de entrada em vigor, aplicando-se a regra geral (cinco dias após a publicação de 21 de dezembro de 2018, 26 de dezembro, o que a consolidação confirma); não verifiquei retificações do DL 115/2018.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/519-f2-1979-157050",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1993-633943",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164"
+ ]
+}

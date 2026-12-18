@@ -1,0 +1,16 @@
+{
+ "finding": "F-163089595e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 29.º, n.º 1, alínea e), subalínea xi), do Decreto-Lei n.º 82/2022 pune a falta de cooperação dos distribuidores com as entidades de fiscalização «em violação do disposto na alínea j) do artigo 10.º». O artigo 10.º (obrigações dos distribuidores) só tem as alíneas a) a h), e o dever de cooperar com as entidades de fiscalização está na alínea h). A remissão é um lapso de letra com destino identificável. A Declaração de Retificação n.º 5/2023 corrige outras subalíneas (alínea d) do mesmo número) e não esta; não foi encontrada alteração posterior do artigo 29.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2022-204379872",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2023-206846995"
+ ]
+}

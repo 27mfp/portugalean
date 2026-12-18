@@ -1,0 +1,17 @@
+{
+ "finding": "F-4652915a59",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 272/2013, artigo 4.º, n.º 2, dispensa de requisitos as entidades sujeitas noutro Estado a «regime idêntico ao previsto no n.º 3 do artigo 12.º da Lei n.º 34/2013». A Lei n.º 46/2019, artigo 5.º, revogou expressamente os artigos 12.º e 13.º da Lei n.º 34/2013. A matéria do registo prévio passou para o novo artigo 4.º-A, aditado pela mesma lei, mas não há cláusula que converta as remissões antigas e a norma transitória (artigo 4.º) não trata delas. A Portaria n.º 105/2015, anterior à revogação, só altera os artigos 6.º, 8.º e 9.º da Portaria n.º 272/2013.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/272-2013-499241",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/105-2015-66970719"
+ ]
+}

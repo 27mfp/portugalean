@@ -1,0 +1,17 @@
+{
+  "finding": "F-1af63b389b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea a) do n.º 1 do artigo 52.º do Orçamento da Região Autónoma da Madeira para 2022 (Decreto Legislativo Regional n.º 28-A/2021/M), que sujeita a parecer prévio, «durante o ano de 2022», certas nomeações previstas nos diplomas orgânicos ainda não reestruturados nos termos do n.º 2 do artigo 14.º do Decreto Regulamentar Regional n.º 8-A/2019/M (prazo de 60 dias para propor as reestruturações orgânicas). O Decreto Regulamentar Regional n.º 9/2021/M revogou o n.º 8-A/2019/M (artigo 21.º, n.º 1) e o seu artigo 15.º só redireciona as referências aos departamentos do Governo Regional, não a este artigo. A norma é uma medida de equilíbrio orçamental feita para um único ano, que já se esgotou, e a remissão descreve a situação orgânica herdada do diploma anterior. Não há referência a corrigir num orçamento de vigência anual.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/28-a-2021-176800365",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-a-2019-126318034",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2021-170322931"
+  ]
+}

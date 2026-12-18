@@ -1,0 +1,16 @@
+{
+ "finding": "F-8d4d78ea51",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "A alínea a) do n.º 3 do artigo 95.º-A do DL 176/2006, aditado pelo DL 112/2019, manda comunicar qualquer modificação às condições «da dispensa da autorização a que se refere o n.º 2 do artigo 95.º». O n.º 2 do artigo 95.º foi revogado pelo DL 20/2013 (artigo 6.º) e o próprio DL 112/2019, que o imprime como «2 - [...]», não o repõe. A dispensa dos titulares de autorização de introdução no mercado que o artigo 95.º-A regula é a do n.º 3 do artigo 95.º, aditado pelo mesmo DL 112/2019, e é essa a remissão que o n.º 1 do artigo 95.º-A usa («requisitos do n.º 3 do artigo 95.º»). A remissão da alínea a) do n.º 3 é, por isso, um lapso do mesmo diploma, que identifica a dispensa no número errado. Li o DL 112/2019 e o DL 20/2013; o DL 112/2019 não tem norma de remissões ou transitória sobre isto. Não encontrei alteração posterior do artigo 95.º-A nem retificação do DL 112/2019, mas a pesquisa foi externa e limitada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706"
+ ]
+}

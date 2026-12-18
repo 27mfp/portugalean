@@ -1,0 +1,16 @@
+{
+  "finding": "F-7d08b11f29",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 39.º-B, n.º 1, alínea f), da Lei n.º 39/2009, que pune a permissão de acesso às áreas dos grupos organizados de adeptos «em violação do disposto no n.º 4 do artigo 16.º». O artigo 4.º da Lei n.º 40/2023 revogou os n.os 1, 4 e 5 do artigo 16.º, e a republicação em anexo imprime o n.º 4 do artigo 16.º como «(Revogado.)» e reproduz a alínea f) do artigo 39.º-B com a mesma remissão, na redação em que o n.º 2 do artigo 16.º passou a tratar a reserva de áreas. Foi, por isso, o mesmo ato a revogar o n.º 4 e a manter a remissão, sem norma que a redirecione nem disposição transitória sobre ela (o artigo 6.º só adia efeitos de outros preceitos). Não abri alterações posteriores à Lei n.º 40/2023 nem retificações; o texto de 2009 da Lei n.º 39/2009, que também abri, tem outra redação do artigo 16.º e não serviu para a conclusão.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/40-2023-217571940",
+    "https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-5067311f0c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 11.º do DL 152/2005, na redação do DL 35/2008 (que imprime o artigo 11.º por inteiro), manda aplicar à fiscalização, ao processamento e à aplicação das coimas «os artigos 7.º e 9.º do Decreto-Lei n.º 119/2002, de 20 de Abril, respectivamente». O DL 85/2014 (artigo 22.º) revogou o DL 119/2002, salvo os artigos 5.º, 5.º-A e 7.º-A, pelo que os artigos 7.º (fiscalização) e 9.º (processamento e aplicação das coimas) citados já não existem; no mesmo artigo revogou o artigo 9.º e as alíneas a), g), h), i) e j) do n.º 1 do artigo 11.º do DL 152/2005, mas deixou o n.º 4 intacto, e as restantes alíneas do n.º 1 continuam a ser contraordenações. A revogação de alíneas do artigo 8.º do DL 119/2002 consta do artigo 14.º do DL 152/2005, reimpresso pelo DL 35/2008. O artigo 4.º deste último revogou o n.º 5 do artigo 9.º do DL 152/2005. O DL 85/2014 contém regime próprio de fiscalização (artigo 15.º) e de instrução, decisão e coimas (artigos 16.º a 19.º), mas nenhuma disposição o declara aplicável às remissões do n.º 4 sobrevivente; sem cláusula de remissão nem regime transitório, a remissão fica a apontar para normas revogadas. Alterações e retificações posteriores verificadas: a consolidação do DL 152/2005 lista como atos modificativos o DL 35/2008, o DL 85/2014 e o DL 145/2017 e nenhuma declaração de retificação; o DL 145/2017 não foi aberto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2005-248263",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2002-288443",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2014-25345968",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445"
+ ]
+}

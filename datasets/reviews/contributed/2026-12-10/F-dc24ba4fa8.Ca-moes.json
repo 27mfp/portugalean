@@ -1,0 +1,17 @@
+{
+ "finding": "F-dc24ba4fa8",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 20.º da Lei n.º 40/2012 foi revogado pelo artigo 181.º, alínea d), do Decreto-Lei n.º 9/2021, que também refez o artigo 19.º (agora só com alíneas a) a c) no n.º 1, remetendo para o RJCE). A consolidação da DRE ainda mostra o artigo 20.º; a remissão para a alínea e) do n.º 1 do artigo anterior já não existe no direito em vigor.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/40-2012-174781",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/lei/106-2019-124500720"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-b6654ee969",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 92.º, n.º 2, alínea g), do Código do IRC (escrita pelo artigo 3.º do DL 162/2014) exclui do limite mínimo de 90 % de imposto «o regime de remuneração convencional do capital social previsto no artigo 41.º-A do Estatuto dos Benefícios Fiscais». O artigo 281.º, alínea c), da Lei 24-D/2022 revoga o artigo 41.º-A do EBF com efeitos em 1 de janeiro de 2023, mas o artigo 252.º, n.º 2, da mesma lei manda continuar a aplicar o artigo 41.º-A, na redação anterior, às entradas realizadas até à entrada em vigor da lei, relativamente às importâncias aplicadas até essa data. Depois disso, a Lei 20/2023 (em vigor em 18 de maio de 2023) alterou o artigo 92.º do Código do IRC, revogou só a alínea f) do n.º 2 (artigo 13.º, alínea b)) e deixou a alínea g), e o seu artigo 12.º, n.º 2, ainda menciona o «anterior artigo 41.º-A». Nenhuma das leis tem cláusula de remissões. Duas leituras plausíveis: remissão a artigo revogado, ou remissão ainda aplicável ao benefício do artigo 41.º-A mantido para as entradas anteriores a 2023. Li o DL 162/2014 (artigos 3.º e 4.º), a Lei 24-D/2022 (artigos 252.º e 281.º) e a Lei 20/2023 (artigos 12.º a 14.º); a consolidação indica o artigo 41.º-A revogado; a duração do benefício mantido e retificações do DL 162/2014 e das leis não foram verificadas por mim (a ronda 18 registou que a Declaração de Retificação 49/2014 não menciona o artigo 92.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2014-58683382",
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192",
+  "https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-0705072387",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A consolidação de DRE mostra o art. 15.º, n.º 5, da Lei 37/2007 como «A proibição referida na alínea c) do número anterior», o que aponta para o n.º 4, hoje «(Revogado.)». Esta redação vem da Lei 109/2015, art. 2.º, em que o n.º 2 do art. 15.º dizia «alínea c) do número anterior» e o n.º 1 tinha a alínea c) (venda a menores). A Lei 63/2017, art. 2.º, inseriu novos números e imprimiu «5 - (Anterior n.º 2.)», sem repetir o texto; mas a republicação anexa à mesma lei (art. 6.º), publicada em DR, imprime o n.º 5 como «A proibição referida na alínea c) do n.º 1 deve constar de aviso impresso…», com o n.º 4 «(Revogado.)». Ou seja, o texto publicado em vigor já remete para o n.º 1, não para o n.º 4. Os atos posteriores que li alteram outros artigos da Lei 37/2007: o DL 9/2021 os arts. 25.º, 26.º e 28.º e a Lei 5/2024 os arts. 1.º, 2.º, 10.º-A, 11.º-B e 11.º-C. A remissão para um número revogado resulta de erro da consolidação, não do texto publicado: rejeito. Li a Lei 109/2015 (art. 15.º), a Lei 63/2017 (art. 2.º, art. 6.º e anexo), a Lei 5/2024 (a alteração à Lei 37/2007) e o DL 9/2021 (a alteração à Lei 37/2007).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078",
+  "https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893",
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-2024-836604894",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2007-636938"
+ ]
+}

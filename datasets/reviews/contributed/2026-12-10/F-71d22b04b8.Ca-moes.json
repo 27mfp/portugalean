@@ -1,0 +1,17 @@
+{
+  "finding": "F-71d22b04b8",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 12.º, n.º 4, da Lei n.º 103/2009 (apadrinhamento civil), segundo o qual à recusa de habilitação dos padrinhos «é aplicável o disposto no artigo 7.º do Decreto-Lei n.º 185/93». O artigo 7.º do Decreto-Lei n.º 185/93 (estudo da pretensão e decisão do organismo de segurança social) pertence ao capítulo III, revogado pelo artigo 9.º, alínea b), da Lei n.º 143/2015, que aprovou o novo regime do processo de adoção sem norma que redirecione as remissões feitas para o artigo 7.º. O artigo 10.º, n.º 2, da mesma lei só afasta a aplicação da lei nova aos processos judiciais de adoção pendentes e não toca no artigo 12.º da Lei n.º 103/2009, que não foi alterado. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737",
+    "https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-1993-282517"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-ef99232747",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 7.º do regime anexo à Resolução do Conselho de Ministros n.º 55-A/2020, que remete para as exceções previstas no artigo 13.º-B do decreto-lei de março de 2020 sobre medidas excecionais COVID-19. A resolução declarou a situação de contingência e alerta até às 23:59 h de 14 de agosto de 2020, prazo prorrogado até às 23:59 h de 31 de agosto de 2020 pela Resolução do Conselho de Ministros n.º 63-A/2020, pelo que é uma medida temporária já esgotada; a revogação desse artigo 13.º-B pelo Decreto-Lei n.º 26-A/2023 (que fez cessar o uso obrigatório de máscaras) não cria um defeito numa norma que há muito deixou de produzir efeitos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-a-2023-211928286",
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/63-a-2020-140346324"
+  ]
+}

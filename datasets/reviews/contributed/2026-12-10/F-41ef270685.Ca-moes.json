@@ -1,0 +1,19 @@
+{
+ "finding": "F-41ef270685",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 27.º, n.º 1, da Portaria 278/2013 (custas do inventário em consequência de separação, divórcio, declaração de nulidade ou anulação de casamento) determina a responsabilidade pelas custas «para efeitos do disposto no artigo 80.º da Lei n.º 23/2013», que fixava a responsabilidade por metades entre os cônjuges. A Lei 117/2019 mantém o regime que contém o artigo 80.º para os inventários pendentes nos cartórios notariais (artigo 11.º, n.º 2), e o artigo 8.º não toca no artigo 80.º. A Lei 117/2019 (em vigor em 1 de janeiro de 2020) revoga no artigo 10.º o regime do processo de inventário anexo à Lei 23/2013, «sem prejuízo» do artigo 11.º, e o novo regime do inventário notarial, anexo à mesma lei, manda praticar os atos por meios eletrónicos «nos termos da Portaria n.º 278/2013, de 26 de agosto, na sua redação atual», pelo que a portaria continua em vigor. Duas leituras plausíveis: remissão a norma revogada, ou remissão que continua a valer para os inventários pendentes. Li a Portaria 278/2013 (artigo 27.º), a Portaria 46/2015, que altera outros artigos da portaria mas não o artigo 27.º, a Portaria 78/2018 (só altera o artigo 6.º da Portaria 46/2015, regime transitório de apoio judiciário), a Lei 23/2013 e a Lei 117/2019 (artigos 8.º a 11.º e anexo); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2013-499512",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/46-2015-66567261",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/78-2018-114880293"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-1d68520c89",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 8.º, n.º 1, do regime do seguro de créditos com garantia do Estado (DL 183/88) manda constar do contrato, além do Código Comercial e do n.º 1 do art. 178.º do DL 94-B/98, o que dispõe o «artigo 13.º do Decreto-Lei n.º 176/95». Estas remissões foram escritas pelo DL 214/99, art. 2.º (o texto original de 1988 não as tinha). O art. 13.º do DL 176/95 (cláusulas comuns das condições gerais dos seguros «Não vida») foi revogado pelo art. 6.º, n.º 2, al. e), do DL 72/2008 (revoga os arts. 1.º a 5.º e 8.º a 25.º do DL 176/95), com entrada em vigor em 1 de janeiro de 2009 (art. 7.º). O DL 72/2008 revoga na mesma alínea d) os arts. 176.º a 193.º do DL 94-B/98, incluindo o art. 178.º também citado. O DL 72/2008 não tem norma transitória nem cláusula de remissão que mande ler as remissões para o novo regime do contrato de seguro, e não encontrei alteração posterior ao art. 8.º do DL 183/88. Confirmo. Li o DL 183/88, o DL 214/99, o DL 176/95 e o DL 72/2008 (arts. 6.º e 7.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-1988-374430",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1999-309002",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-1995-484984",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-b-1998-474478"
+ ]
+}

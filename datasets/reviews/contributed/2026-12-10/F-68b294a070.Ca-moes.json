@@ -1,0 +1,16 @@
+{
+ "finding": "F-68b294a070",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 4 do artigo 13.º da Portaria 100/2024/1 (unidades de radiologia) manda substituir, em 30 dias, o diretor clínico ou, «no caso previsto no número anterior, do diretor de serviço». A Portaria 332/2025/1 (artigo 2.º), em vigor desde 7 de outubro de 2025, reescreveu os n.os 1 e 2 do artigo 13.º, passando o diretor de serviço (médico da especialidade) a constar do n.º 2, revogou o n.º 3 («3 - [Revogado.]») e reimprimiu o n.º 4 como «4 - [...]», isto é, sem o alterar. O «número anterior» do n.º 4 é por isso um número revogado pelo mesmo diploma que o deixou intacto, e o caso do diretor de serviço está agora no n.º 2. A portaria não tem norma de remissões nem transitória sobre isto. Não encontrei retificação da Portaria 332/2025/1 (pesquisa externa, sem resultado, que não é prova) nem alteração posterior do artigo 13.º, que não procurei no diário oficial.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/100-2024-855215459",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/332-2025-938108827"
+ ]
+}

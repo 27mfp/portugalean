@@ -1,0 +1,17 @@
+{
+ "finding": "F-454332b221",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 7 do artigo 2.º do DL 147/2017 (tarifa social da água) diz que os critérios do seu n.º 3 «acompanham e são automaticamente atualizados» com os dos «n.os 3 e seguintes do artigo 2.º do Decreto-Lei n.º 138-A/2010». O texto original do DL 138-A/2010 só tinha os n.os 1 e 2 no artigo 2.º; os n.os 3 e seguintes foram aditados por alterações posteriores (consolidação: DL 172/2014, Lei 7-A/2016, DL 100/2020). O DL 15/2022 revogou o DL 138-A/2010 (artigo 305.º, alínea h)) e o seu artigo 306.º só mantém em vigor a regulamentação dos decretos-leis revogados, não outros decretos-leis. Não há cláusula de remissão. No entanto, o próprio DL 15/2022 reproduz os critérios de vulnerabilidade económica no artigo 196.º (incluindo o limiar de rendimento anual do n.º 4), pelo que a remissão pode ler-se como dirigida a esses critérios atuais, ou como remissão sem objeto, por o n.º 3 do artigo 2.º revogado já não existir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2017-114303791",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-a-2010-666880"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-c632fef4e1",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 31.º, n.º 2, do DL n.º 150/2015 admite recusar informação nos termos do art. 11.º da Lei n.º 19/2006, revogada pelo art. 47.º da Lei n.º 26/2016, sem cláusula sobre remissões. O «designadamente» não dá outro destino à citação. O DL n.º 121/2026 não altera o art. 31.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2015-69951097",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2026-1135578393",
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2006-346741",
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807"
+  ]
+}

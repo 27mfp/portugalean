@@ -20,9 +20,8 @@ jobs:
         run: |
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
-      # No network to DRE and no dataset needed: the tests run on datasets/fixtures,
-      # and the Lean check builds the generated data committed under verification/.
-      - name: Tests (parsers, pipeline on the fixture, Lean kernel on the fixture)
+      # The tests use fixtures and the committed snapshot. No DRE connection is needed.
+      - name: Tests (parsers, snapshot citations, pipeline and Lean kernel on the fixture)
         run: python -m unittest discover -s tests -t . -v
       - name: Lean build, source guard and axiom audit of the committed data
         run: python scripts/check_lean.py
@@ -43,6 +42,8 @@ jobs:
                       row = json.loads(line)
                       schema.check(row, "finding", where=row["id"])
           PY
+      - name: Recount the published report from the committed snapshot
+        run: python scripts/check_counts.py
 
   windows-tests:
     runs-on: windows-latest
@@ -59,5 +60,5 @@ jobs:
           ./elan-init.ps1 -NoPrompt 1 -DefaultToolchain none
           & "$env:USERPROFILE\.elan\bin\elan.exe" --version
           "$env:USERPROFILE\.elan\bin" | Out-File -FilePath $env:GITHUB_PATH -Append -Encoding utf8
-      - name: Tests (parsers, pipeline on the fixture, Lean kernel on the fixture)
+      - name: Tests (parsers, snapshot citations, pipeline and Lean kernel on the fixture)
         run: python -m unittest discover -s tests -t . -v

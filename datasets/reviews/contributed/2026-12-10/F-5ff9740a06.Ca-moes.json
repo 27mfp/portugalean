@@ -1,0 +1,17 @@
+{
+ "finding": "F-5ff9740a06",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 36.º, n.º 2, do Decreto-Lei n.º 23/2014 sanciona a violação dos «n.os 3, 7 a 9 e 12 a 14 do artigo 29.º». O artigo 29.º, na redação do Decreto-Lei n.º 90/2019, termina no n.º 13 (a infração do n.º 13, a apreensão dos videogramas, é a última disposição); não existe n.º 14. A mesma redação do n.º 2 foi reproduzida no artigo 3.º do Decreto-Lei n.º 65/2026, que alterou o artigo 36.º sem corrigir o intervalo. Verifiquei os dois diplomas alteradores; não encontrei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2014-572446",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2026-1066993459"
+ ]
+}

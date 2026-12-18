@@ -1,0 +1,18 @@
+{
+ "finding": "F-b2dcb2b4f3",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 2/2005 (Regime Jurídico das Sociedades Anónimas Europeias), anexo, artigo 14.º, n.º 2, applies 'com as necessárias adaptações o disposto nos n.os 4 a 7 do artigo 296.º da Lei n.º 35/2004, de 29 de Julho' (guarantee on temporary closure of an enterprise). Lei n.º 7/2009, artigo 12.º, n.º 1, alínea b), repeals Lei n.º 35/2004 as a whole; artigo 296.º is not among the provisions whose repeal is deferred by artigo 12.º, n.º 6, and Lei n.º 7/2009 has no clause redirecting references to the repealed Lei n.º 35/2004. The new Código do Trabalho has an equivalent in artigo 312.º (caução), but nothing links the citation to it, and Decreto-Lei n.º 76-A/2006 left the número unchanged ('2 - ...').",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-faa5165153",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 18.º, n.º 2, do DL 28-A/96 (estruturas e serviços da Presidência da República) prevê que o pessoal «a que se refere o artigo anterior», com exceção do Serviço de Apoio Médico, exerce funções em regime de exclusividade. O art. 17.º (aplicação à Presidência dos arts. 9.º e 10.º do DL 322/88, com competência do chefe da Casa Civil) foi revogado pelo art. 6.º do DL 135/2025 (em vigor desde 2025-12-25, com efeitos a 2026-03-09), que não alterou o art. 18.º. Duas leituras: remissão a artigo revogado; ou, como o art. 17.º não define pessoal e o art. 18.º, n.º 1, enumera o pessoal por artigos, a expressão «artigo anterior» já era imprecisa na origem e visa o pessoal do n.º 1 (falta de relação entre as normas). O texto de 1996 não permite escolher. Por isso uncertain. Li o DL 28-A/96 (arts. 17.º e 18.º) e o DL 135/2025 (arts. 6.º e 7.º); não li o DL 322/88.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-a-1996-314395",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2025-992627247"
+ ]
+}

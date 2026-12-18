@@ -1,0 +1,16 @@
+{
+  "finding": "F-4aadd05c03",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 13.º, n.º 3, do Decreto-Lei n.º 139/2004 manda contabilizar o serviço de assistência a 25% para os limites «previstos no artigo 15.º». O Decreto-Lei n.º 25/2022 revoga o Decreto-Lei n.º 139/2004 (artigo 33.º, alínea b)) mas mantém os artigos 10.º, 11.º, 13.º e 18.º e os quadros n.os 3 a 5 apenas para as operações do artigo 2.º, n.º 2, e revoga o artigo 15.º (voos de posicionamento). O artigo 13.º, em vigor para essas operações, remete assim para um artigo revogado, mas os limites a que se refere (quadro n.º 5, mantido) subsistem; podem ler-se a remissão como defeito ou como remissão aos limites ainda aplicáveis, e o texto não decide. Já no texto original de 2004 a remissão estava desajustada: o artigo 15.º trata da deslocação do tripulante como passageiro, e os limites semanais, mensais, trimestrais e anuais estão no artigo 16.º, que remete para o quadro n.º 5. O artigo 16.º também foi revogado pelo Decreto-Lei n.º 25/2022, mas o quadro n.º 5 foi mantido, o que sustenta a leitura de que a remissão atinge ainda hoje esses limites. O artigo 30.º, n.º 1, do Decreto-Lei n.º 25/2022 mantém em vigor até ao fim do prazo de validade as normas operacionais excecionais aprovadas pela ANAC ao abrigo do artigo 8.º do Decreto-Lei n.º 139/2004, «em conjugação com o regime constante do referido decreto-lei», o que mantém viva parte do regime antigo ao lado do novo. Verifiquei os Decretos-Leis n.º 139/2004 e n.º 25/2022.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2004-277850",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2022-180474163"
+  ]
+}

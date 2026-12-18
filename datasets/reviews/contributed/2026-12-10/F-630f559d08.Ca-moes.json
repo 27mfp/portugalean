@@ -2,11 +2,11 @@
  "finding": "F-630f559d08",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "O artigo 35.º, n.º 1, alínea b), do Decreto-Lei n.º 363/78 (funcionários afetos às informações fiscais) diz que os esclarecimentos «previstos no número anterior» são gratuitos e anónimos. O artigo 35.º só tem o n.º 1, em alíneas, e não há número anterior; os esclarecimentos verbais e telefónicos estão previstos na alínea a), e a alínea e) usa a expressão «alínea anterior». A remissão cita assim uma unidade inexistente, embora o destinatário provável seja a alínea a). Os Decretos-Leis n.º 6/88, n.º 408/93 (que não revoga o artigo 35.º) e n.º 132/2019 (só revoga o artigo 32.º) e a Lei n.º 50/2005 não alteram este artigo. Verifiquei esses diplomas e o Decreto-Lei n.º 363/78.",
+ "note": "O artigo 35.º, n.º 1, alínea b), do Decreto-Lei n.º 363/78 (funcionários afetos às informações fiscais) diz que os esclarecimentos «previstos no número anterior» são gratuitos e anónimos. O artigo 35.º tem os n.os 1 a 5, mas a citação está na alínea b) do n.º 1 e não há número anterior; os esclarecimentos verbais e telefónicos estão previstos na alínea a), e a alínea e) usa a expressão «alínea anterior». A remissão cita assim uma unidade inexistente, embora o destinatário provável seja a alínea a). Os Decretos-Leis n.º 6/88, n.º 408/93 (que não revoga o artigo 35.º) e n.º 132/2019 (só revoga o artigo 32.º) e a Lei n.º 50/2005 não alteram este artigo. Verifiquei esses diplomas e o Decreto-Lei n.º 363/78.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [

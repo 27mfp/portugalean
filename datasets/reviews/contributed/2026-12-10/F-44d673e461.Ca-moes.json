@@ -1,0 +1,16 @@
+{
+ "finding": "F-44d673e461",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º, n.º 1, alínea b), do DL 336/89 dispõe que aos agrupamentos de produção agrícola «não se aplica o disposto no artigo 8.º» (regalias e isenções das SAG por remissão para o artigo 13.º do DL 513-J/79). A Lei 2/2020 (Orçamento do Estado para 2020), artigo 386.º, alínea d), revogou o artigo 8.º do DL 336/89, com entrada em vigor no dia seguinte ao da publicação (artigo 430.º), e não alterou o artigo 12.º. A lei não tem regra transitória nem cláusula de remissões para este caso, e só há uma leitura: a exceção continua a apontar para artigo revogado. Consultei o DL 336/89 na versão publicada e a Lei 2/2020; não verifiquei alterações posteriores ao artigo 12.º nem retificações da Lei 2/2020.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1989-548383",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

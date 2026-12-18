@@ -1,0 +1,15 @@
+{
+ "finding": "F-cd88fc0a0f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Lei Orgânica n.º 1/2001, artigo 204.º, n.º 4 punishes whoever accepts to be proposed on two or more lists \"com violação do disposto no n.º 7 do artigo 16.º\". Artigo 16.º as published has only n.os 1 to 6, and n.º 6 (\"Ninguém pode ser candidato simultaneamente em listas apresentadas por diferentes partidos, coligações ou grupos de cidadãos\") is evidently what was meant. None of the later amending acts read (Leis Orgânicas n.os 3/2010, 1/2011, 2/2017, 3/2018) touches artigo 16.º or artigo 204.º, and there is no redirect or transitional clause. The cited n.º 7 therefore does not exist in the published text.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039"
+ ]
+}

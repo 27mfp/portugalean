@@ -1,0 +1,19 @@
+{
+ "finding": "F-e0121dd482",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A consolidação do artigo 46.º, n.º 4, do Código dos Regimes Contributivos conserva «do número anterior», da Lei n.º 55-A/2010, artigo 69.º, n.º 2. A Declaração de Retificação n.º 11/2014 (p. 1625) substituiu as reticências do n.º 4 no artigo 171.º da Lei n.º 83-C/2013 por texto que remete expressamente para as «alíneas p), q), v) e z) do n.º 2». A alínea v) do n.º 2 trata da compensação por cessação do contrato por acordo. O artigo 175.º da Lei n.º 82-B/2014 alterou o n.º 3 e imprimiu «4 - ...», sem repor a redação de 2010. A consolidação omitiu a retificação.",
+ "reviewer": {
+  "github": "manel1874",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2014-572633",
+  "https://files.diariodarepublica.pt/1s/2014/02/03800/0162501625.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527"
+ ]
+}

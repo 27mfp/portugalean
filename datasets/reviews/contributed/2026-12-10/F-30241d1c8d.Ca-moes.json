@@ -1,0 +1,21 @@
+{
+  "finding": "F-30241d1c8d",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 42.º da Lei n.º 53-A/2006 (Orçamento do Estado para 2007) afasta a aplicação do artigo 1.º do Decreto-Lei n.º 125/2005 às pessoas com acesso à pensão por velhice sem a penalização prevista «no artigo 38.º-A do Decreto-Lei n.º 9/99», e só vale «até à entrada em vigor do novo regime jurídico da protecção social na velhice». O Decreto-Lei n.º 9/99 não tem esse artigo no seu articulado: o seu artigo 2.º adita os artigos 38.º-A e 38.º-B ao Decreto-Lei n.º 329/93 (pensão antecipada por velhice, com factor de redução), e a lei orçamental designa o artigo pelo diploma que o aditou, o que o torna identificável (o Decreto-Lei n.º 187/2007, artigo 104.º, refere o mesmo «factor de redução previsto no artigo 38.º-A do Decreto-Lei n.º 329/93»). O novo regime, o Decreto-Lei n.º 187/2007 (de 10 de maio), entrou em vigor no 1.º dia útil do mês seguinte à publicação (artigo 115.º), isto é, em junho de 2007, e o seu artigo 113.º revogou o Decreto-Lei n.º 329/93 (com as alterações do Decreto-Lei n.º 9/99) e os artigos 1.º e 2.º do Decreto-Lei n.º 125/2005. A regra do artigo 42.º ficou assim esgotada em 2007, e a remissão apontava para norma existente. As Declarações de Retificação n.º 7-D/99 (só o preâmbulo do Decreto-Lei n.º 9/99) e n.º 13/2007 (outros artigos da lei orçamental) não alteram isto. Verifiquei a Lei n.º 53-A/2006, os Decretos-Leis n.º 9/99, n.º 125/2005, n.º 329/93 (texto original, sem o artigo 38.º-A) e n.º 187/2007 e as duas declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-1999-489988",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-d-1999-188700",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-2007-518011",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2005-240378",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/329-1993-653127",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669"
+  ]
+}

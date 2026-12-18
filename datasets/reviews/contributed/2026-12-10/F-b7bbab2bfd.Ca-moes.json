@@ -1,0 +1,19 @@
+{
+ "finding": "F-b7bbab2bfd",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º, n.º 1, da Portaria 207-A/2017 (elegibilidade para a ajuda do artigo 1.º, n.º 2) considera elegível o álcool bruto obtido pela destilação de bagaço, borras e vinho «entregues para a destilação referida no n.º 1 do artigo 4.º». O artigo 9.º da Portaria 134/2023 revogou o n.º 1 do artigo 1.º e os artigos 2.º a 8.º da Portaria 207-A/2017, incluindo o artigo 4.º, com efeitos desde 1 de agosto de 2023; o artigo 10.º não foi revogado nem reescrito. A mesma Portaria 134/2023 reescreve a obrigação de eliminação por destilação no seu próprio artigo 4.º, n.º 1, e a Portaria 236/2023 (efeitos desde 1 de agosto de 2023) estabelece, no âmbito do PEPAC, o apoio à destilação de subprodutos com a mesma regra de elegibilidade do álcool bruto (título alcoométrico não inferior a 92 % vol). Nenhuma cláusula faz a ligação entre o artigo 10.º e o novo regime. A ajuda do artigo 1.º, n.º 2, está esgotada, o que se infere da substituição pelo PEPAC e não apenas do artigo 21.º, n.º 1 (que aplicava a portaria à campanha 2017-2018). A portaria continuou a ser aplicada depois: a Portaria 82-A/2020 (30 de março de 2020) altera os artigos 13.º e 14.º e dá prioridade ao álcool hospitalar na campanha 2019-2020, e a Portaria 71/2021 (26 de março de 2021) altera os artigos 12.º, 14.º e 15.º para a campanha 2020-2021; nenhuma toca nos artigos 4.º e 10.º. O pedido de ajuda de cada campanha (que começa em 1 de agosto) faz-se até 15 de julho do ano seguinte (artigo 14.º, n.º 3, na redação de 2021). A partir de 1 de agosto de 2023 a Portaria 134/2023 revoga os artigos 2.º a 8.º e a Portaria 236/2023 regula o apoio no PEPAC, com a sua própria regra de elegibilidade; por isso não há campanha posterior a que o artigo 10.º se aplique. Li as Portarias 207-A/2017 (artigos 4.º, 10.º e 20.º), 134/2023 e 236/2023; abri as Portarias 82-A/2020 e 71/2021 (que alteraram a de 2017); o prazo de 15 de julho resulta do texto de 2021 e a conclusão de que o regime terminou com a substituição pelo PEPAC é inferência minha; não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2017-107677706",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/134-2023-213069633",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/236-2023-216253494",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/82-a-2020-130893396",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/71-2021-160316761"
+ ]
+}

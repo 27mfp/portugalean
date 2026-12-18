@@ -1,0 +1,17 @@
+{
+  "finding": "F-7ddb88f8c8",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 9.º, n.º 1, da Deliberação n.º 1276/2024 (inspeções ADR nos centros de categoria B), que manda constituir pedido de alteração do âmbito de acreditação «nos termos do n.º 5 do artigo 15.º da Lei n.º 11/2011». O Decreto-Lei n.º 132/2026 revogou os artigos 2.º a 17.º da Lei n.º 11/2011 (artigo 47.º), em vigor 90 dias após a publicação, isto é, no início de outubro de 2026, sem norma que redirecione as remissões feitas a esses artigos. A regra passou a constar do artigo 25.º, n.º 4, do novo decreto-lei, mas a deliberação não foi alterada e o decreto-lei só prevê, no artigo 45.º, um prazo transitório de dois anos para as entidades gestoras cumprirem os novos requisitos. A norma transitória da própria Lei n.º 11/2011 só manda ler como feitas a ela as remissões ao decreto-lei de 1999 que revogou, e não toca nesta remissão. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/deliberacao/1276-2024-889280174",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-602cf225ca",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 2, do Decreto-Lei n.º 116/97, na redação do Decreto-Lei n.º 101-F/2020 (artigo 9.º), pune a violação dos «n.os 1, 2 e 5 do artigo 9.º-A». O Decreto-Lei n.º 116/97 não tem artigo 9.º-A (o artigo 9.º é a regulamentação por portaria; o artigo 10.º do decreto-lei de 2020 só lhe adita um anexo). O artigo 9.º-A que o Decreto-Lei n.º 101-F/2020 criou (artigo 3.º) é da lei do contrato de trabalho a bordo das embarcações de pesca (Lei n.º 15/97), e na versão publicada e na consolidada da DRE tem só os n.os 1 e 2 (aptidão do tripulante). Em nenhuma das duas leituras existe n.º 5 do artigo 9.º-A, e nada posterior altera a referência. Confirmado: a remissão aponta para um número que nunca existiu.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-1997-385205",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-f-2020-150570706",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-1997-352173"
+ ]
+}

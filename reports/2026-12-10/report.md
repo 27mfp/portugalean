@@ -13,10 +13,10 @@ Source: Diário da República Eletrónico (diariodarepublica.pt), Legislação C
 | Provisions (articles, números, alíneas, subalíneas, containers) | 28,467 |
 | Articles | 6,065 |
 | References extracted | 12,813 |
-| Resolved to a provision in force | 9,402 |
+| Resolved to a provision in force | 9,404 |
 | Resolved to a repealed provision | 26 |
 | Target does not exist | 8 |
-| Ambiguous | 811 |
+| Ambiguous | 809 |
 | Unresolved (other instruments, EU law, unsupported patterns) | 2,480 |
 | Historical (the citing article is itself repealed, the clause amends or repeals what it cites, or it cites a wording in time) | 86 |
 | Defect candidates | 34 |
@@ -30,7 +30,7 @@ Findings by classification:
 | Classification | Count |
 |---|---:|
 | unsupported pattern | 2,138 |
-| ambiguous reference | 811 |
+| ambiguous reference | 809 |
 | external reference | 253 |
 | missing source data | 89 |
 | valid historical reference | 86 |
@@ -42,7 +42,7 @@ Findings by classification:
 | Instrument | Articles | Provisions | References | Resolved | Encoded in Lean |
 |---|---:|---:|---:|---:|---:|
 | [Código Civil - CC](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1966-34509075) | 2,405 | 6,945 | 1,181 | 987 | 6,455 |
-| [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634) | 186 | 1,855 | 1,931 | 1,082 | 1,809 |
+| [Código do Imposto sobre o Rendimento das Pessoas Coletivas - CIRC](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-64205634) | 186 | 1,855 | 1,931 | 1,084 | 1,809 |
 | [Código do IRS - Imposto sobre o Rendimento das Pessoas Singulares - CIRS](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2014-70048167) | 215 | 1,749 | 1,973 | 1,113 | 1,716 |
 | [Código do IVA - Código do Imposto sobre o Valor Acrescentado](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34500675) | 167 | 1,471 | 1,698 | 894 | 1,423 |
 | [Código Penal - CP](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/1995-34437675) | 445 | 2,281 | 1,012 | 880 | 2,178 |
@@ -510,7 +510,7 @@ Data anomalies in the source (not defects of the law):
 
 Circular references: 90 pairs of articles cite each other and the largest strongly connected component of the article graph has 92 articles. Mutual citation is ordinary drafting; these are measurements, not defects.
 
-References affected by amendments: 1,558 resolved references point at an article whose current wording is newer than the citing article's. Most are harmless; they are the place to look for citations that still resolve but no longer mean what they did.
+References affected by amendments: 1,560 resolved references point at an article whose current wording is newer than the citing article's. Most are harmless; they are the place to look for citations that still resolve but no longer mean what they did.
 
 Repeals already published: 0 resolved references point at a provision that is in force on 2026-12-10 and whose repeal takes effect later. They are right today and will cite a repealed provision from that day on.
 

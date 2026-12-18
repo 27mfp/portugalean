@@ -1,0 +1,17 @@
+{
+ "finding": "F-073fc9a390",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 66.º, n.º 1, al. i), do DL 145/2009 manda aplicar aos dispositivos para diagnóstico in vitro «o artigo 70.º, relativo aos estabelecimentos» em funcionamento «à data da entrada em vigor do presente decreto-lei» (a Declaração de Retificação 60-A/2009 corrigiu a remissão de «69.º» para «70.º»). O art. 70.º é uma norma transitória que dava 180 dias, a partir da entrada em vigor do decreto-lei, para os responsáveis iniciarem a notificação. O DL 29/2024, art. 53.º, revogou o DL 145/2009 «sem prejuízo do disposto no artigo anterior», e o art. 52.º, n.º 6, mantém em vigor os arts. 66.º, 67.º e 68.º até à publicação do ato que execute o Regulamento (UE) 2017/746, sem manter o art. 70.º. A alínea i) continua em vigor, mas só remete para um prazo de arranque de 2010, que há muito se esgotou: a remissão cumpriu a sua função e não é uma remissão partida que provoque efeitos hoje. Rejeito. Li o DL 145/2009 (arts. 66.º e 70.º), a Declaração de Retificação 60-A/2009 (ponto 12) e o DL 29/2024 (arts. 52.º a 54.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-d59ce938ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º do DL 52/2006 deu nova redação ao artigo 5.º do DL 408/91 (obrigações de caixa) e escreveu o n.º 1 por extenso, mandando publicar prospeto «antes da realização das operações referidas no artigo 4.º»; o artigo 12.º do mesmo decreto-lei, alínea b), revogou o artigo 4.º do DL 408/91 («Autorizações»: a emissão e a oferta pública de subscrição de obrigações de caixa não dependem de autorização). A Declaração de Rectificação 21/2006 corrige o artigo 13.º, n.º 2, do decreto-lei para «os artigos 6.º e 7.º» entrarem em vigor em 31 de dezembro de 2008, pelo que o artigo 5.º reescrito produz efeitos nessa data e a revogação do artigo 4.º já vigorava desde 15 dias após a publicação; o ato que revogou o alvo reimprimiu a remissão sem a ajustar. O novo artigo 3.º trata das ofertas públicas de distribuição de obrigações de caixa, mas ler a remissão como feita a ele seria corrigir o texto e não lê-lo; não há cláusula de remissões nem regra transitória. Li o DL 52/2006, a Declaração de Rectificação 21/2006 e o texto publicado do DL 408/91; não verifiquei alterações posteriores ao artigo 5.º do DL 408/91.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2006-672141",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1991-288874"
+ ]
+}

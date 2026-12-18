@@ -1,0 +1,17 @@
+{
+ "finding": "F-3369ed7275",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 26.º, n.º 1, alínea d), do Decreto Legislativo Regional n.º 9/99/A, na redação do DLR n.º 10/2003/A, pune a violação das «alíneas a), b) e g) do n.º 3 [...] do artigo 18.º». O artigo 18.º, n.º 3, tem as alíneas a) a e) na versão de 1999 e a alínea f) (sonar) aditada em 2003; nunca teve alínea g). O DLR n.º 10/2003/A imprimiu a referência assim e o DLR n.º 13/2004/A não toca nos artigos 18.º ou 26.º. A remissão aponta para uma alínea que não existe (a provável intenção é a alínea f), mas o texto não o diz).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-1999-150515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2003-217369",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2004-209653"
+ ]
+}

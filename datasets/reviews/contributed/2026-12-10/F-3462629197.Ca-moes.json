@@ -1,0 +1,20 @@
+{
+ "finding": "F-3462629197",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 20.º, n.º 3, da Portaria 209/2011 (SIADAP 3 adaptado à carreira médica) manda que as percentagens máximas de diferenciação beneficiem «dos aumentos previstos na alínea a) do artigo 27.º da Lei n.º 66-B/2007». A Lei 66-B/2012, art. 49.º, n.º 3, revogou o art. 27.º na íntegra a partir de 2013, mas o n.º 6 do mesmo artigo diz que as alterações «não prejudicam os sistemas SIADAP adaptados, com exceção dos que disponham de ciclos avaliativos anuais, os quais passam a bienais»; a Portaria 209/2011, art. 6.º, n.º 1, prevê avaliação «de carácter anual», pelo que a ressalva de 2012 não a protege sem reservas. O DL 12/2024, art. 6.º, n.º 6, voltou a manter os sistemas adaptados «até à sua revisão», sob pena de caducidade, prazo que o DL 9/2026, art. 2.º, fixou em 30 de junho de 2026. A Portaria 130-B/2026 (efeitos a 1 de janeiro de 2026) é essa revisão: alterou os arts. 7.º, 11.º, 14.º, 15.º e 17.º e aditou o art. 15.º-A, e deixou o art. 20.º, n.º 3, e o art. 6.º como estavam. Duas leituras plausíveis: a remissão ficou sem objeto desde 2013 e a revisão de 2026 deixou-a por corrigir; ou a portaria adaptada manteve-se como sistema próprio, com a remissão a ser lida segundo a lei que adaptou, e a revisão de 2026 validou o texto restante. Incerto. Li a Portaria 209/2011 (arts. 6.º e 20.º), a Portaria 130-B/2026, a Lei 66-B/2007, a Lei 66-B/2012 (art. 49.º), o DL 12/2024 (arts. 5.º a 7.º) e o DL 9/2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/209-2011-673415",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/130-b-2026-1078836906",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123"
+ ]
+}

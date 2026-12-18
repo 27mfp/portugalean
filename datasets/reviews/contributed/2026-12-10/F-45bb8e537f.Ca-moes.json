@@ -1,0 +1,19 @@
+{
+ "finding": "F-45bb8e537f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 85.º, n.º 1, da Lei Orgânica n.º 4/2000 (regime do referendo local) refere «a declaração prevista no n.º 2 do artigo 36.º». O artigo 36.º («Incapacidades») não tem números nem trata de declarações. A declaração dos partidos que querem tomar posição sobre as questões é a do n.º 2 do artigo 37.º, que o artigo 38.º chama «declaração prevista no n.º 2 do artigo anterior»; o destino é único. A remissão está assim desde o texto original e o artigo 85.º nunca foi alterado; as Leis Orgânicas n.os 3/2010, 1/2011, 3/2018 (que só reescreveu o artigo 36.º) e 4/2020 não corrigem a remissão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2000-330217",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2020-148214576"
+ ]
+}

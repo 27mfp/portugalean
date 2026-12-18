@@ -1,0 +1,18 @@
+{
+ "finding": "F-934aba5457",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 66.º, n.º 1, al. e), do DL 145/2009 (dispositivos médicos) manda aplicar aos dispositivos para diagnóstico in vitro «o artigo 58.º, relativo aos poderes de fiscalização da autoridade competente». O art. 58.º, tal como publicado, é «Base de dados europeia» (capítulo XIV); os poderes de fiscalização estão no art. 60.º («Autoridade competente e fiscalização»). É um lapso de numeração desde a publicação em 2009, que a Declaração de Retificação 60-A/2009 não corrigiu (o ponto 12 só corrige a alínea i), do art. 69.º para o 70.º). Em qualquer das leituras a alínea é defeituosa: ou remete para o art. 58.º, que não trata de fiscalização, ou, na intenção, para o art. 60.º, que o art. 53.º do DL 29/2024 revogou. O DL 29/2024 revogou o DL 145/2009 (em vigor desde 2024-04-06, com efeitos 90 dias após a publicação, art. 54.º), mas o art. 52.º, n.º 6, mantém os arts. 66.º, 67.º e 68.º até à publicação do ato legislativo que execute o Regulamento (UE) 2017/746; o n.º 5 mantém só o capítulo XIII, as alíneas mm) e nn) do n.º 1 do art. 61.º e o art. 62.º, pelo que o art. 58.º e o art. 60.º não são salvaguardados. A Lei 71/2025, que só executa os regulamentos quanto a investigações clínicas e estudos de desempenho, não revoga nem refere o DL 145/2009, e a pesquisa não encontrou outro ato de execução do Regulamento (UE) 2017/746 até ao snapshot. Ressalva: se aquele ato tivesse sido publicado, o art. 66.º teria caducado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2025-992098941"
+ ]
+}

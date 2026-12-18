@@ -1,0 +1,20 @@
+{
+ "finding": "F-d23886cdf5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º, n.º 6, do DL 37/2018 manda aplicar o «n.º 3 do artigo 20.º» do DL 157/2006, que na redação de 2006 remetia para o artigo 31.º do NRAU. Em 2018 já vigorava a redação da Lei 30/2012, que fixava a renda segundo os critérios das alíneas a) e b) do n.º 2 do artigo 35.º do NRAU. O DL 66/2019 revogou todo o artigo 20.º (artigo 6.º, alínea a)) e o DL 74/2022 manteve o n.º 6 («[...]»). Não há cláusula de remissão. O DL 66/2019 aditou um arrendamento forçado ao RJUE (artigo 108.º-B) com regra própria de renda (não inferior a 80 % do valor mediano das rendas por m² do município), mas é outra relação (município e proprietário que não paga) e outro critério, pelo que não conserva a regra de renda do n.º 3 do artigo 20.º aplicável ao morador que permanece na habitação; a leitura de regime sucessor não se sustenta. A Declaração de Retificação 25/2018 corrige o n.º 3 do artigo 12.º do DL 37/2018, não o n.º 6.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2018-115440317",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2006-538614",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2022-202552707",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2018-115879181",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304"
+ ]
+}

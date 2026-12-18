@@ -1,0 +1,18 @@
+{
+ "finding": "F-c88ac8b8aa",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 1.º, n.º 2, do Decreto-Lei n.º 74/70 manda determinar a verba «atentos os encargos previstos no artigo anterior», mas o artigo 1.º é o primeiro do diploma; os encargos estão no n.º 1 do mesmo artigo. O lapso é de unidade (artigo por número) e o destino reconhece-se. Na versão publicada o artigo 2.º fala em «artigo precedente» para o artigo 1.º, o que confirma que aqui não há artigo anterior. O Decreto-Lei n.º 793/76 só acrescenta uma alínea ao n.º 1 do artigo 1.º, o Decreto-Lei n.º 503/99 (artigo 57.º) revoga as alíneas b) e e) do n.º 1 e o n.º 2 do artigo 4.º, e a Lei n.º 80/2013 (artigo 36.º) acrescenta a alínea f) e reimprime o n.º 2 com «...»: nenhum reescreve o n.º 2 do artigo 1.º. O decreto-lei continua em vigor (alterado em 2013, sem revogação).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-1970-228449",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/793-1976-409291",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/503-1999-643282",
+  "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+ ]
+}

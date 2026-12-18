@@ -2,11 +2,11 @@
   "finding": "F-f48d73747b",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "Esta leitura incide sobre o artigo 20.º do Decreto-Lei n.º 23/2010 (cogeração), na redação do artigo 25.º do Decreto-Lei n.º 68-A/2015: à produção em cogeração aplica-se, com as necessárias adaptações, o disposto nos «artigos 15.º, 18.º, 20.º-A, 20.º-B, 21.º, 23.º, 24.º, 25.º, 26.º, 27.º, 28.º e 30.º do Decreto-Lei n.º 172/2006, de 23 de agosto». A frase está impressa no texto aberto do Decreto-Lei n.º 68-A/2015, de 2015, anterior à revogação; o texto aberto do Decreto-Lei n.º 23/2010 é o original, com outra lista de artigos. O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 172/2006, sem cláusula de remissão, e o artigo 1.º, n.º 2, alínea a), do mesmo decreto-lei exclui a cogeração do seu âmbito, deixando-a no Decreto-Lei n.º 23/2010. O artigo 306.º mantém só a regulamentação dos decretos-leis revogados, o que não é o caso de um decreto-lei como o n.º 23/2010. A consolidação do DRE (consultada sem a incluir nas fontes) mostra o artigo 20.º só alterado pelo Decreto-Lei n.º 68-A/2015. Consultei o Decreto-Lei n.º 172/2006 (aberto), que tem o artigo 15.º (conteúdo da licença de produção). Não verifiquei que artigos do novo regime correspondem a cada um dos citados.",
+  "note": "Esta leitura incide sobre o artigo 20.º do Decreto-Lei n.º 23/2010 (cogeração), na redação do artigo 25.º do Decreto-Lei n.º 68-A/2015: à produção em cogeração aplica-se, com as necessárias adaptações, o disposto nos «artigos 15.º, 18.º, 20.º-A, 20.º-B, 21.º, 23.º, 24.º, 25.º, 26.º, 27.º, 28.º e 30.º do Decreto-Lei n.º 172/2006, de 23 de agosto». A frase está impressa no texto aberto do Decreto-Lei n.º 68-A/2015, de 2015, anterior à revogação; o texto aberto do Decreto-Lei n.º 23/2010 é o original, com outra lista de artigos. O artigo 305.º, alínea d), do Decreto-Lei n.º 15/2022 (aberto) revoga o Decreto-Lei n.º 172/2006, sem cláusula de remissão, e o artigo 2.º, n.º 2, alínea a), do mesmo decreto-lei exclui a cogeração do seu âmbito, deixando-a no Decreto-Lei n.º 23/2010. O artigo 306.º mantém só a regulamentação dos decretos-leis revogados, o que não é o caso de um decreto-lei como o n.º 23/2010. A consolidação do DRE (consultada sem a incluir nas fontes) mostra o artigo 20.º só alterado pelo Decreto-Lei n.º 68-A/2015. Consultei o Decreto-Lei n.º 172/2006 (aberto), que tem o artigo 15.º (conteúdo da licença de produção). Não verifiquei que artigos do novo regime correspondem a cada um dos citados.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [

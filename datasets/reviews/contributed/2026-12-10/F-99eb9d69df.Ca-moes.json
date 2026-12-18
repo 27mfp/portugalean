@@ -1,0 +1,21 @@
+{
+  "finding": "F-99eb9d69df",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 2.º, alínea af) do Regulamento do Sistema Tarifário dos Portos do Continente (anexo ao Decreto-Lei n.º 273/2000), aditada pelo Decreto-Lei n.º 129/2010: define a «autoridade de controlo de circulação de pessoas nas fronteiras» como o SEF «para efeitos do disposto no artigo 1.º e nas alíneas a) a d) do n.º 1 do artigo 2.º do Decreto-Lei n.º 252/2000». O artigo 14.º, alínea b) da Lei n.º 73/2021 revoga o Decreto-Lei n.º 252/2000, que era a orgânica do SEF, e não encontrei na lei cláusula de remissão para as novas entidades. A alínea af) não foi alterada depois de 2010 segundo a consolidação do DRE. Data da revogação: a Lei n.º 11/2022 aditou à Lei n.º 73/2021 o artigo 14.º-A, segundo o qual a lei «produz efeitos na data de entrada em vigor do decreto-lei» que crie a agência referida no artigo 3.º, n.º 1, alínea a); o Decreto-Lei n.º 41/2023 entra em vigor a 29 de outubro de 2023 (artigo 49.º), pelo que a revogação do Decreto-Lei n.º 252/2000 produz efeitos nessa data. Remissões: o artigo 45.º, n.º 1 do Decreto-Lei n.º 41/2023 manda ler as referências ao «SEF» como feitas à AIMA, ao IRN, à GNR, à PSP ou à PJ, consoante as atribuições transferidas; mas troca o nome da entidade e não indica destino para os artigos 1.º e 2.º, n.º 1, alíneas a) a d) do Decreto-Lei n.º 252/2000, e o artigo 48.º desse decreto-lei não revoga nem repõe o Decreto-Lei n.º 252/2000. A Lei n.º 53/2023, também aberta, só altera o artigo 2.º e revoga uma subalínea da Lei n.º 73/2021, sem tocar no artigo 14.º. Mantenho confirmed: a remissão para artigos de um decreto-lei revogado, sem destino indicado; a substituição do termo «SEF» não a repara.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2000-621964",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-2010-306898",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2000-541806",
+    "https://diariodarepublica.pt/dr/detalhe/lei/73-2021-174244808",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2022-183079160",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2023-213881448",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2023-221100276"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-4a70c8e690",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 17.º-B do DL 84/85 (redação do DL 258/97, artigo 2.º) reserva até 10 % da verba para as deslocações aéreas de equipas de futebol «sem prejuízo do disposto no artigo 17.º-D», que reservava até 5 % para as Regiões Autónomas. O DL 317/2002 revogou o artigo 17.º-D (artigo 3.º, alínea b)) e revogou o artigo 17.º-B apenas «na parte prejudicada pelo disposto no presente diploma» (alínea a)), mas a republicação em anexo continua a imprimir o artigo 17.º-B com a mesma remissão para o artigo 17.º-D e o novo artigo 17.º, n.º 3, alíneas c) e d), passa a atribuir diretamente 2,5 % a cada uma das Regiões Autónomas. Há duas leituras plausíveis: lapso do mesmo ato, que reimprimiu a remissão para um artigo que revogou, ou a parte da norma do artigo 17.º-B que remete para o 17.º-D ser precisamente a «parte prejudicada» já revogada. O DL 317/2002 não tem cláusula de remissões.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-1997-658595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2002-404744"
+ ]
+}

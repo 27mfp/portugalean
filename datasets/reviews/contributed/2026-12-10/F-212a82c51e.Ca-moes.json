@@ -1,0 +1,17 @@
+{
+ "finding": "F-212a82c51e",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 7.º do DL 129/98 considera estágio válido, «para efeitos do n.º 1 do artigo 112.º do Regulamento dos Serviços dos Registos e do Notariado» (DR 55/80), o tempo de serviço do pessoal do quadro do GEPMJ classificado de Bom, e acrescenta que o regulamento é «aplicável por força do disposto no artigo 61.º do Decreto-Lei n.º 92/90». O DL 92/90, art. 64.º, al. b), revogou o art. 112.º do regulamento. Mas o art. 61.º do mesmo DL 92/90 (regime transitório) manda aplicar as disposições revogadas enquanto não houver candidatos aprovados para ingresso nas carreiras nos termos desse diploma. O DL 129/98 invoca expressamente esse mecanismo, por isso é plausível que o legislador de 1998 tenha escrito a remissão sabendo que o art. 112.º ainda se aplicava por via do art. 61.º, e também plausível que seja uma remissão para norma já sem vigência. Não apurei se a condição ainda se verificava em 1998. O art. 48.º, al. b), do DL 115/2018 revogou integralmente o DL 92/90 com efeitos desde 1 de janeiro de 2018, sem ressalvar o art. 61.º. A dúvida limita-se ao enquadramento do tempo de serviço à data da norma citante.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-1f53d56e6a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 2.º, n.º 1, da Portaria 314-A/2018, na redação do art. 2.º da Portaria 326-A/2018 (que acrescentou a Eslovénia à lista e manteve a remissão), manda aplicar, «para efeitos do disposto nos n.os 1 e 5 do artigo 10.º do Decreto-Lei n.º 97/2015», os países de referência de 2019 (Espanha, França, Itália e Eslovénia). A portaria diz expressamente que define os países «a considerar em 2019», ao abrigo do art. 10.º, n.º 5, que prevê a definição anual por despacho. O DL 118/2026, art. 61.º, revogou o DL 97/2015, ressalvado o art. 38.º (em vigor desde 2026-07-01, art. 63.º), e o art. 62.º determina que as referências feitas na legislação ao diploma revogado se consideram feitas às correspondentes disposições do novo decreto-lei. Por isso a remissão ao art. 10.º está coberta pela cláusula de referências, e a lista de países é um ato anual de 2019, esgotado. Rejected. Li a Portaria 314-A/2018, a Portaria 326-A/2018, o DL 97/2015 (art. 10.º, na consolidação), o DL 115/2017 e o DL 118/2026 (arts. 61.º a 63.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/314-a-2018-117327595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2017-108113700",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/326-a-2018-117418432"
+ ]
+}

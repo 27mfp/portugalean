@@ -1,0 +1,17 @@
+{
+  "finding": "F-1f92f4093b",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 27.º, n.º 3 do Decreto-Lei n.º 154/2013 (projetos PIN) afasta o regime de suspensão dos «nº 1 e 2 do artigo 117.º do Decreto-Lei n.º 380/99, de 22 de setembro». O artigo 205.º, alínea a) do Decreto-Lei n.º 80/2015 revoga o Decreto-Lei n.º 380/99 por inteiro, «sem prejuízo do disposto no n.º 4 do artigo 199.º». O artigo 199.º, tal como publicado, só tem os n.os 1 e 2 (classificação do solo); a ressalva não tem, por isso, objeto no artigo 199.º, e só o artigo 202.º, n.º 4, mantém disposições do Decreto-Lei n.º 380/99 em vigor, e apenas os artigos 104.º e 113.º (inferência minha sobre o alcance da ressalva; o texto impresso é o que se cita). Nenhuma cláusula mantém ou redireciona o artigo 117.º. O artigo 27.º do Decreto-Lei n.º 154/2013 não foi alterado depois (versão consolidada de 2013-11-05); não vi retificações. O artigo 117.º é o da suspensão de procedimentos durante a elaboração de planos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2013-504978",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743"
+  ]
+}

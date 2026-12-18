@@ -1,0 +1,17 @@
+{
+ "finding": "F-793a3adabb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 13.º, n.º 1, do DL 37/75, na redação do DL 37/92, pune como contraordenação a utilização de reprodutores e as operações de colheita, preparação e conservação de sémen «com inobservância do disposto no artigo 3.º» (autorização da Direção-Geral dos Serviços Pecuários, após aprovação de reprodutores e centros de inseminação). O artigo 19.º, alínea a), do DL 59/2022 revoga o artigo 3.º. O DL 59/2022 (em vigor em 1 de janeiro de 2023) executa o Regulamento (UE) 2016/1012: o artigo 4.º atribui à DGAV o reconhecimento de associações de criadores e centros de produção animal, os artigos 11.º a 14.º criam um regime próprio de contraordenações e o artigo 18.º, n.os 2 e 3, mantém sem novo reconhecimento o que foi reconhecido ao abrigo dos atos revogados. Não tem cláusula geral de remissões nem reescreve o artigo 13.º do DL 37/75. O artigo 18.º, n.os 2 e 3, só dispensa novo reconhecimento e nova aprovação de entidades e programas e não manda ler a remissão como feita ao regime novo; sem cláusula de remissões, a referência fica a um artigo revogado. A existência de regime sucessor não é, por si, remissão. Li o DL 37/75 (texto de 1975), o DL 37/92 (que reescreve os artigos 2.º e 12.º a 16.º) e o DL 59/2022; não encontrei retificação do DL 59/2022 numa pesquisa, o que não prova que não exista.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1975-159360",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-1992-187930",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2022-200907657"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-2a51c03d23",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 23.º, n.º 10, da Lei Eleitoral dos Órgãos das Autarquias Locais (LO 1/2001) dispensa de reconhecimento notarial «as declarações referidas nos n.os 3 e 8». A Lei Orgânica 1/2021, art. 4.º, deu nova redação ao art. 23.º, imprimindo o n.º 8 como «(Revogado.)» e o n.º 10 como «...» (sem alteração), e o seu art. 12.º revoga expressamente o n.º 8 do art. 23.º, em vigor desde o dia seguinte ao da publicação (art. 13.º). O n.º 3 (declaração de candidatura) está em vigor; a parte da remissão que visa o n.º 8 aponta para um número revogado pela mesma lei que manteve o n.º 10. Não há norma transitória nem cláusula que redirecione a remissão. A LO 1/2021 também manteve o n.º 5, al. b), que remete para o mesmo n.º 8, o que confirma que a referência ficou por corrigir. Confirmo. Li a LO 1/2021 (arts. 4.º, 5.º, 12.º e 13.º) e a LO 1/2001 como publicada (art. 23.º, n.º 10).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2021-164590039",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2001-524039"
+ ]
+}

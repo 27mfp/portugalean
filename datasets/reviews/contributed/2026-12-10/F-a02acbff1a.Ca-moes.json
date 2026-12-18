@@ -1,0 +1,19 @@
+{
+  "finding": "F-a02acbff1a",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 109.º-E do Código do Registo Predial, na redação do Decreto-Lei n.º 116/2008: o presidente do IRN e as entidades com acesso devem adotar «as medidas de segurança referidas no n.º 1 do artigo 15.º da Lei n.º 67/98». A frase está impressa no texto aberto do Decreto-Lei n.º 116/2008; a consolidação do DRE, que consultei sem a incluir nas fontes, mantém o artigo na redação de 2008. A Lei n.º 58/2019 revoga a Lei n.º 67/98 no artigo 66.º, n.º 1, sem cláusula que reencaminhe as remissões; o artigo 62.º, n.º 1, só mantém as «normas relativas à proteção de dados pessoais previstas em legislação especial» em tudo o que não contrarie o RGPD, o que não torna aplicável a lei revogada. A Lei n.º 59/2019, artigo 67.º, n.º 3, só reencaminha as referências à Lei n.º 67/98 quando respeitem ao tratamento por autoridades competentes para fins penais, o que não é o caso. A Declaração de Retificação n.º 22/98 corrige apenas o artigo 27.º da Lei n.º 67/98. Não procurei retificações do Decreto-Lei n.º 116/2008.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-1998-210469"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-3de87bb1a1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 128.º, n.º 8, do Decreto-Lei n.º 148/2008, na versão publicada em 2008 e na republicação do anexo II do Decreto-Lei n.º 314/2009, manda registar «os elementos referidos nas alíneas a), b), c) e d) do n.º 4». O n.º 4 do artigo 128.º só remete para os artigos 61.º a 63.º e não tem alíneas; os elementos nome do conteúdo, animal dador, grupo sanguíneo e data de colheita constam das alíneas a) a d) do n.º 5 (rotulagem). A remissão tem um destino identificável noutro número (n.º 5) e é um lapso de unidade que já existia na publicação original. O artigo 2.º do Decreto-Lei n.º 314/2009 só altera a alínea h) do n.º 2 do artigo 128.º (os n.os 3 a 9 aparecem como «...»); a consolidação não regista alteração posterior. O programa assinalou a alínea b) desta enumeração; o defeito é o mesmo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106"
+ ]
+}

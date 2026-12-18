@@ -1,0 +1,20 @@
+{
+  "finding": "F-2cddc97c49",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 5.º, n.º 9 do Decreto-Lei n.º 163/2007 (CEGER) permite integrar quem exerça funções em requisição ou destacamento «nos termos da alínea b) do n.º 8 do artigo 6.º da Lei n.º 53/2006, de 7 de Dezembro». Esta leitura incide sobre o artigo 6.º, n.º 8, alínea b). Abri a Lei n.º 64-A/2008: o artigo 32.º, n.º 4 revoga os artigos 3.º a 10.º da Lei n.º 53/2006 (logo o artigo 6.º), com entrada em vigor em 1 de janeiro de 2009 (artigo 174.º); o artigo 32.º não tem cláusula de remissão e a lei não tem regra sobre referências à requisição e ao destacamento (pesquisa por padrão, não leitura integral). O artigo 45.º da Lei n.º 80/2013 revoga depois o resto da Lei n.º 53/2006 e o artigo 48.º manda considerar as referências à Lei n.º 53/2006 feitas «para a presente lei», sem indicar artigo; a Lei n.º 80/2013 foi revogada pelo artigo 12.º, alínea a) da Lei n.º 25/2017, que só converte o termo «requalificação». O Decreto-Lei n.º 20/2022, artigo 27.º, alterou o artigo 5.º e deixou o n.º 9 como «[...]». Leitura 1 (defeito): o artigo 6.º desapareceu em 2009 sem remissão, e a cláusula geral de 2013 não tem onde aterrar, porque a Lei n.º 80/2013 não usa os termos «requisição» nem «destacamento» (não aparecem no texto) e foi ela própria revogada. Leitura 2 (remissão ainda útil): o artigo 48.º é geral («Todas as referências») e não distingue artigos já revogados, pelo que pode abranger esta citação e levá-la ao regime da Lei n.º 80/2013, ainda que sem norma correspondente; a falta de terminologia igual torna esta leitura frágil, mas o texto não a exclui.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/163-2007-521251",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2022-178264070",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+    "https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720"
+  ]
+}

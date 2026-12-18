@@ -1,0 +1,16 @@
+{
+ "finding": "F-f8bcdb64a0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 3, da Portaria n.º 311/2018 cita as «alíneas c) a e) do n.º 1 do artigo 5.º», mas o artigo 5.º é um corpo único, sem números, com as alíneas a) a e). As alíneas existem; o n.º 1 não. É o caso do F-c4a72e3194. A Portaria n.º 291/2020 imprime o n.º 3 do artigo 7.º com a mesma remissão e não toca no artigo 5.º. Não encontrei retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/311-2018-117222795",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/291-2020-151323165"
+ ]
+}

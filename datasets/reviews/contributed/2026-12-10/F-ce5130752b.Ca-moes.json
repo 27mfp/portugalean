@@ -1,0 +1,16 @@
+{
+  "finding": "F-ce5130752b",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 7.º do decreto-lei de 1998 que aprovou o regime do Registo Nacional de Pessoas Coletivas, segundo o qual o tempo de serviço do pessoal do quadro do GEPMJ conta como estágio válido para o artigo 112.º, n.º 1, do Regulamento dos Serviços dos Registos e do Notariado, aplicável por força do «artigo 61.º» do decreto-lei de março de 1990. O decreto-lei de dezembro de 2018 revoga o decreto-lei de 1990 por inteiro (artigo 48.º, alínea b)), com entrada em vigor no dia 26 de dezembro de 2018 segundo a consolidação oficial e produção de efeitos a 1 de janeiro de 2018 (artigo 49.º), não mantém o artigo 61.º (regime transitório) nem tem cláusula de equiparação; o artigo 7.º do diploma de 1998 continua sem alterações. Duas leituras plausíveis: remissão quebrada para norma revogada, ou norma transitória de 1998, destinada ao pessoal então em serviço, esgotada. Não abri o diploma de 1990 nem retificações do decreto-lei de 2018.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+  ]
+}

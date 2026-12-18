@@ -1,0 +1,18 @@
+{
+ "finding": "F-9b4bcbc23d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 80.º, n.º 4, da Lei n.º 67-A/2007 (Orçamento do Estado para 2008) manda aplicar «os artigos 56.º-C a 56.º-H do Estatuto dos Benefícios Fiscais», isto é, o regime do mecenato na numeração do EBF de 2007. O Decreto-Lei n.º 108/2008 republicou o EBF e renumerou os artigos (o mecenato passou ao capítulo X) e o seu artigo 3.º, n.º 3, determina que todas as remissões para o EBF na redação anterior se consideram feitas para as disposições correspondentes da nova redação. A remissão não está quebrada: o programa procurou os artigos antigos na numeração atual. A Lei n.º 64-A/2008 e a Declaração de Retificação n.º 2/2008 não alteram o artigo 80.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2008-248569"
+ ]
+}

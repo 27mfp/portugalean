@@ -1,0 +1,17 @@
+{
+ "finding": "F-c2e7bc4128",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 93.º, n.º 3, do Código de Processo nos Tribunais Administrativos aparece na consolidação com «alínea b) do número anterior», o que apontaria para o n.º 2, que não tem alíneas. A origem é a Lei n.º 118/2019: o artigo 6.º inseriu um novo n.º 2 e passou o antigo n.º 2 a n.º 3 («Anterior n.º 2»), mas o texto publicado do artigo 93.º no anexo III da lei (republicação do Código, artigo 12.º, n.º 2) diz «A consulta prevista na alínea b) do n.º 1», e a alínea b) do n.º 1 existe (submissão ao Supremo Tribunal Administrativo, prazo de três meses). Na redação do Decreto-Lei n.º 214-G/2015 o texto era «do número anterior», que então era o n.º 1; a republicação de 2019 já a adaptou. A remissão publicada acerta, por isso o candidato resulta de um texto de consolidação e não do ato publicado. Li a Lei n.º 118/2019, o Decreto-Lei n.º 214-G/2015 e o texto original da Lei n.º 15/2002; não abri os atos posteriores que a consolidação indica para outros artigos do Código.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920"
+ ]
+}

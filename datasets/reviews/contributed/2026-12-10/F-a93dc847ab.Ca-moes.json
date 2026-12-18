@@ -1,0 +1,17 @@
+{
+  "finding": "F-a93dc847ab",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 14.º-A, n.º 13, do Decreto-Lei n.º 306/2007 remete para a «dispensa do controlo dos pesticidas prevista no artigo 12.º». O Decreto-Lei n.º 152/2017 deu ao artigo 12.º e ao artigo 14.º-A a redação em que a remissão aparece. O Decreto-Lei n.º 69/2023 revoga todo o Decreto-Lei n.º 306/2007 (artigo 54.º, alínea a)), mas o artigo 55.º, n.º 2, adia para 1 de janeiro de 2028 apenas a revogação do artigo 14.º-A. Este artigo continua assim em vigor à data do snapshot, enquanto o artigo 12.º está revogado desde 2023. A remissão pode ler-se como defeito (destino revogado) ou como remissão que o regime transitório mantém para o conteúdo do artigo 12.º, e o texto não decide. Mantém-se uncertain, como na leitura já registada do artigo 14.º-A (F-14a4a4acad). Verifiquei os Decretos-Leis n.º 306/2007, n.º 152/2017 e n.º 69/2023.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-2007-640931",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2023-220113533"
+  ]
+}

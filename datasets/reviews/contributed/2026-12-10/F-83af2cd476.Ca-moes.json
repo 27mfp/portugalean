@@ -1,0 +1,17 @@
+{
+  "finding": "F-83af2cd476",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 363.º, n.º 2.º, do Código Administrativo (texto de 1940, a que o Decreto-Lei n.º 8/76 só acrescentou o n.º 8.º) declara nulas as deliberações dos corpos administrativos «tomadas tumultuosamente ou com infracção do disposto nos artigos 334.º e 347.º». O artigo 114.º, n.º 1, da Lei n.º 79/77 revogou expressamente os artigos 328.º a 358.º do Código Administrativo, que incluem o 334.º e o 347.º, com entrada em vigor trinta dias após a publicação (artigo 115.º). A lei não tem cláusula de remissões, não nomeia o artigo 363.º e não regula ela própria as deliberações nulas (não encontrei nela esse regime); não verifiquei se leis posteriores (por exemplo, o n.º 3 do artigo 114.º da Lei n.º 79/77 sobre disposições contrárias, ou regimes posteriores de nulidade das deliberações) substituíram o artigo 363.º. A remissão aponta para dois artigos revogados. Li o Código Administrativo e a Lei n.º 79/77; a lista de alterações do artigo 363.º na consolidação não mostra alteração posterior a 1976; não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-1977-277277",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-1976-480947"
+  ]
+}

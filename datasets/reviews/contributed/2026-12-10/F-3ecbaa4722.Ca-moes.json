@@ -1,0 +1,19 @@
+{
+ "finding": "F-3ecbaa4722",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 29.º, n.º 3, do Decreto-Lei n.º 315/2009 (redação da Lei n.º 46/2013) remete para a «alínea e) do n.º 1 do artigo 30.º-A». A Lei n.º 46/2013 publica o artigo 30.º-A com n.º 1, alíneas a) a e) (a e) é a suspensão de permissões administrativas) e n.º 2, pelo que a unidade existe. A consolidação ainda mostra um artigo 30.º-A sem números, com o texto do antigo artigo 40.º, e foi isso que o programa leu. A Lei n.º 110/2015 e os Decretos-Leis n.os 82/2019 e 9/2021 não mencionam o artigo 30.º-A.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605",
+  "https://diariodarepublica.pt/dr/detalhe/lei/110-2015-70114079",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2019-122728684",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "finding": "F-ca29b3ddf5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 10/2011 (RJAT), artigo 26.º, n.º 2, says the taxpayer's appeal ends the suspensive effect of the assessment 'a que se refere o artigo 14.º'. Lei n.º 64-B/2011, artigo 161.º, repeals 'a alínea c) do n.º 1 do artigo 2.º e o artigo 14.º' of the RJAT, with effect from 1 January 2012; its artigo 160.º amends only artigos 2.º, 4.º and 13.º and has no clause on references. The later amending acts (Lei n.º 20/2012, Lei n.º 66-B/2012, Lei n.º 24/2019, Lei n.º 118/2019, Lei n.º 119/2019, Lei n.º 7/2021) touch other artigos and leave artigo 26.º, n.º 2, as printed.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2011-280904",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2021-158368130"
+ ]
+}

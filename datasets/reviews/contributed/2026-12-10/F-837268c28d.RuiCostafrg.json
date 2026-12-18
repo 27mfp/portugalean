@@ -1,0 +1,16 @@
+{
+  "finding": "F-837268c28d",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Erro de remissão histórico, não um defeito em vigor: no anexo da Lei n.º 31/2003, o n.º 4 do artigo 1978.º do Código Civil remete para o número anterior (n.º 3, sem alíneas), mas a alínea a) está no n.º 1. O artigo 2.º da Lei n.º 143/2015 deu nova redação ao n.º 4 e passou a indicar expressamente o n.º 1; não se deve tratar a republicação de 2003 como redação atual.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2003-656109",
+    "https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247"
+  ]
+}

@@ -1,17 +1,18 @@
 {
  "finding": "F-116e0bd204",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "Código Fiscal do Investimento da Madeira, artigo 24.º, n.º 2: 'n.os 5 e 6 do artigo anterior'. A redação é a de 2016, quando o artigo anterior era o 23.º, cujos n.os 5 e 6 tratam dos limites máximos dos auxílios. O Decreto Legislativo Regional n.º 6/2023/M aditou o artigo 23.º-A, que não tem números, não alterou o artigo 24.º (o artigo 2.º do diploma não o inclui) e a republicação anexa imprime a frase sem alteração logo a seguir ao 23.º-A. Tal como publicado, 'artigo anterior' é o 23.º-A e os n.os 5 e 6 citados não existem; a referência histórica ao artigo 23.º é a intenção provável, não o que o texto diz. O Decreto Legislativo Regional n.º 6/2024/M não altera os artigos 23.º-A nem 24.º e o texto consolidado não regista alterações posteriores. Limitação: não procurei retificações fora das que o consolidado regista, que pode omiti-las.",
+ "verdict": "uncertain",
+ "note": "Código Fiscal do Investimento da Madeira, artigo 24.º, n.º 2: 'n.os 5 e 6 do artigo anterior'. A redação é a de 2016, quando o artigo anterior era o 23.º, cujos n.os 5 e 6 tratam dos limites máximos dos auxílios. O Decreto Legislativo Regional n.º 6/2023/M aditou o artigo 23.º-A, que não tem números, não alterou o artigo 24.º (o artigo 2.º do diploma não o inclui) e a republicação anexa imprime a frase sem alteração logo a seguir ao 23.º-A. Tal como publicado, 'artigo anterior' é o 23.º-A e os n.os 5 e 6 citados não existem; a referência histórica ao artigo 23.º é a intenção provável, não o que o texto diz. O Decreto Legislativo Regional n.º 6/2024/M não altera os artigos 23.º-A nem 24.º e o texto consolidado não regista alterações posteriores. Contudo, o artigo 24.º, n.º 2, regula a cumulação do RFAI-RAM com a DLRR-RAM. O Decreto Legislativo Regional n.º 33/2023/M revogou os artigos 27.º a 34.º relativos à DLRR-RAM com efeitos desde 1 de janeiro de 2023 (artigos 4.º e 5.º, n.º 1). O lapso subsiste no texto, mas a regra de cumulação pode ter perdido o objeto. Não apurei se ainda abrange benefícios de períodos anteriores.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-16",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2016-74811912",
   "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2023-206158537",
-  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644"
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2024-873755644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/33-2023-216512881"
  ]
 }

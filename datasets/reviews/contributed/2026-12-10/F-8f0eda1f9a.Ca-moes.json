@@ -1,0 +1,16 @@
+{
+ "finding": "F-8f0eda1f9a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 8, do Estatuto da Vítima (Lei n.º 130/2015, anexo) diz «alíneas a) e c) do número anterior», mas o n.º 7 não tem alíneas: as alíneas a) e c) com decisões (arquivamento, sentença) são do n.º 6. O lapso é de unidade com destino reconhecível. O texto publicado e o consolidado coincidem; a Lei n.º 45/2023, ligada pela DRE, não toca no artigo 11.º. Não é um anexo de republicação superada: é o estatuto aprovado por esta lei.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/130-2015-70186239",
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-2023-219991255"
+ ]
+}

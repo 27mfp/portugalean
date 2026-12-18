@@ -1,0 +1,19 @@
+{
+  "finding": "F-433778600d",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea d) do artigo 2.º da Portaria n.º 332/2012, que dá a «fontes de energia renováveis» o significado da alínea u) do artigo 3.º do Decreto-Lei n.º 29/2006. O Decreto-Lei n.º 15/2022 revogou todo o Decreto-Lei n.º 29/2006 (artigo 305.º, alínea b)) mas define o mesmo conceito no seu artigo 3.º, o que torna plausível a leitura de que a definição corrente é a nova. O artigo 306.º do Decreto-Lei n.º 15/2022 mantém em vigor a regulamentação relativa aos decretos-leis revogados, em tudo o que não contrarie o novo decreto-lei, até à sua atualização, e o diploma não tem cláusula geral de remissão. Pode ler-se que a portaria, mantida, conserva a remissão tal como está, ou que, por se ter perdido o artigo citado, a remissão é uma referência quebrada; o texto não permite escolher. No texto original do Decreto-Lei n.º 29/2006 a alínea u) do artigo 3.º define «média tensão»; é o Decreto-Lei n.º 215-A/2012, que abri, que dá à alínea u) a definição de «fontes de energia renováveis», como a Portaria cita.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/332-2012-192416",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2006-683861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2011-670026",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-a-2012-588860"
+  ]
+}

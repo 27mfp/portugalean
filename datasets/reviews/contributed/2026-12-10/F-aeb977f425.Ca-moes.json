@@ -1,0 +1,17 @@
+{
+ "finding": "F-aeb977f425",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 19.º, n.º 3, do Regulamento anexo à Portaria 207-A/2013 sujeita os veículos já aprovados ao regime anterior aos «requisitos estatuídos nos artigos 10.º e 11.º do presente diploma», para efeitos de identificação. O art. 5.º da Portaria 196-B/2015 revogou os arts. 10.º e 11.º e os anexos III e IV do regulamento, sem cláusula de remissão. Esta leitura trata o art. 10.º (identificação dos veículos a GPL) em separado do outro artigo citado: o art. 3.º da Portaria 196-B/2015 regula a mesma matéria e o seu n.º 3 trata precisamente dos veículos aprovados antes da Portaria 207-A/2013. Duas leituras plausíveis: a remissão do n.º 3 ficou sem destino, ou deve ler-se para o artigo que substituiu o revogado. O texto não permite escolher. Não se encontrou retificação (a consolidação não liga declarações) nem outro ato que reponha os arts. 10.º e 11.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/207-a-2013-682037",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/196-b-2015-67664940",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856"
+ ]
+}

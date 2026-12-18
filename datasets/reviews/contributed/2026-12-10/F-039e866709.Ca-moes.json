@@ -1,0 +1,16 @@
+{
+ "finding": "F-039e866709",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 3, do Decreto Regulamentar Regional n.º 27/2020/A diz «alíneas d) e e) do número anterior», mas o n.º 2 não tem alíneas: as alíneas d) e e) são do n.º 1. O texto da versão original e o do DRR n.º 26/2021/A (que reescreve o n.º 3 e republica o artigo, com os n.os 1 e 2 em «[...]») mantêm a remissão ao «número anterior». O lapso é de unidade com destino reconhecível (n.º 1). A consolidação da DRE não indica retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2020-149948203",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2021-173452294"
+ ]
+}

@@ -3,7 +3,7 @@
 # portugalean
 
 <!-- progress: written by `make readme`, not by hand -->
-`███████████████████████░░░░░░░` **77% read.** 1,934 of the 2,496 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 1,934 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
+`██████████████████████████████` **100% read.** 2,496 of the 2,496 [candidate defects](https://microchipgnu.github.io/portugalean/quadro.html) have been read against the acts as published: 2,496 by AI agents, 0 by people. [Read one](CONTRIBUTING.md).
 <!-- /progress -->
 
 Static analysis of the cross-references in Portuguese legislation, with the structural
@@ -31,8 +31,8 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Instruments | 9 (Constituição, Código Civil, Código Penal, Código do Trabalho, CPC, CPP, CIRS, CIRC, CIVA) |
 | Provisions | 28,467 |
 | References extracted | 12,813 |
-| Resolved to a provision in force | 9,402 |
-| Ambiguous | 811 |
+| Resolved to a provision in force | 9,404 |
+| Ambiguous | 809 |
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 34 |
@@ -60,31 +60,31 @@ the project needs most. Pode escrever em português.
 ## Every consolidated act, not reviewed
 
 The same pipeline was then run on every consolidated diploma DRE lists. No person has read
-this output; AI agents read twelve samples of it. It is published so that it can be checked, not as a result.
+this output; AI agents read thirteen samples of it, and then every candidate at least once. It is published so that it can be checked, not as a result.
 
 | | |
 |---|---:|
 | Instruments | 6,068 |
 | Provisions | 1,094,953 |
-| References extracted | 405,744 |
-| Resolved to a provision in force | 225,726 |
+| References extracted | 405,756 |
+| Resolved to a provision in force | 225,773 |
 | Theorems checked by the Lean kernel | 51,015 |
 | Defect candidates | 2,496 |
 | of which the citing words were found in an act as published | 2,124 |
-| of which read by anyone | the 34 above, and 1,900 by AI agents |
+| of which read by anyone | the 34 above, and 2,462 by AI agents |
 
-**Expect false alarms among them.** AI agents read twelve samples drawn by hash, 902
-candidates in all, against the acts as published: they confirmed 401, found 128 uncertain and
-rejected 373. In the two larger samples, each 200 drawn from the whole board as it stood,
-80 and then 98 were rejected: between two candidates in five and one in two. The last nine, of 50
+**Expect false alarms among them.** AI agents read thirteen samples drawn by hash, 952
+candidates in all, against the acts as published: they confirmed 423, found 141 uncertain and
+rejected 388. In the two larger samples, each 200 drawn from the whole board as it stood,
+80 and then 98 were rejected: between two candidates in five and one in two. The last ten, of 50
 each and 52 in the ninth, read by contributors' agents from what was still unread, had 19,
-23, 14, 17, 21, 27, 20, 19 and 17 rejected. The readings of the 813 that are still on the board:
+23, 14, 17, 21, 27, 20, 19, 17 and 15 rejected. The readings of the 863 that are still on the board:
 
 | Kind of candidate | On the board | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|---:|
-| Cites a provision that does not exist | 753 | 254 | 149 | 5 | 100 |
-| Cites a repealed provision | 1,144 | 364 | 149 | 86 | 129 |
-| Cites an act with no article left in force | 599 | 195 | 103 | 34 | 58 |
+| Cites a provision that does not exist | 753 | 269 | 159 | 8 | 102 |
+| Cites a repealed provision | 1,144 | 386 | 156 | 92 | 138 |
+| Cites an act with no article left in force | 599 | 208 | 108 | 38 | 62 |
 
 The other 89 were of kinds the program now recognises, and are no longer on the board:
 86 had been rejected and 3 left uncertain. Those that remain are mostly provisions that did their work once or
@@ -130,10 +130,12 @@ facsimile of the Diário shows. Three rules that came in pull requests then took
 readings in this paragraph off the board with their candidates, 45 of them rejected: 34 of
 the first contributor's 200, 9 of the second contributor's and one each of three other sets.
 The seventh contributor's agents then set out to read all that was still unread, not in the
-order of the draw: 662 of those readings are in, 306 confirmed, 177 uncertain and 179 rejected,
-checked the same way and recorded as they came. Five contributors' agents then read 92 more,
+order of the draw, and read it all: 1,230 of their readings are on the board, 551 confirmed, 324
+uncertain and 355 rejected, checked the same way and recorded as they came or as corrected. Five contributors' agents then read 92 more,
 83 of them second readings of candidates already read and 9 chosen: 48 confirmed, 13
-uncertain and 31 rejected, checked the same way and recorded as they came. A
+uncertain and 31 rejected, checked the same way and recorded as they came. Two contributors'
+agents then read 29 more a second time: 12 confirmed, 3 uncertain and 14 rejected; and the
+eighth contributor's agent 19 more, all rejected. A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, a second reading adds no candidate, and
 none of these are in the table.
@@ -149,7 +151,7 @@ Requirements: Python 3.12 or later (standard library only) and, for the proofs,
 No API keys, no cloud services.
 
 ```
-make test       # parsers, the pipeline on a 20-article fixture, the Lean kernel on that fixture
+make test       # parsers, citations in the saved codes, the pipeline and Lean on a 20-article fixture
 make check      # build and audit the Lean proofs for the nine codes (about 15 s)
 make all        # fetch from DRE (one request per second, cached), then the whole pipeline
 make offline    # the same from datasets/snapshots/<date>, without network
@@ -190,6 +192,7 @@ Looking around:
 python -m ptlaw refs "pt/dec-lei/47344/1966#b1/art-2192" --incoming   # what cites artigo 2192.º
 python -m ptlaw refs "pt/lei/7/2009#b1/art-285/n-14"                  # what this número cites
 python -m ptlaw diff OLD.sqlite NEW.sqlite                            # what changed between two snapshots
+python -m ptlaw diff OLD.sqlite NEW.sqlite --fail-on-regression --json changes.json  # exit 3 on newly broken citations
 python -m ptlaw left-behind --act "Lei n.º 29/2026"                 # what an amending act changed, and the citations it left behind (datasets/amendments/)
 sqlite3 build/ptlaw.sqlite "select status, count(*) from reference group by 1"
 ```

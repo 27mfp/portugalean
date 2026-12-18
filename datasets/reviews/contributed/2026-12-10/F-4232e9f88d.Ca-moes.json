@@ -1,0 +1,16 @@
+{
+ "finding": "F-4232e9f88d",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 41.º, n.º 2, alínea b), da Lei 34/2013 fixava o capital social mínimo de 250 000 € para os serviços das «alíneas a), b), e) e f) do n.º 1 do artigo 3.º». A Lei 46/2019 revogou a alínea f) do n.º 1 do artigo 3.º (artigo 5.º) e, na republicação em anexo (artigo 6.º), o artigo 41.º, n.º 2, alínea b), já aparece com «alíneas a), b), e e) do n.º 1 do artigo 3.º», sem a alínea f); o artigo 2.º da lei não elenca o artigo 41.º entre os alterados, pelo que a correção só consta da republicação oficial. Na redação oficial atual a remissão já não aponta à alínea revogada, e a leitura que a apresenta como remissão para norma revogada vem da versão de 2013.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/34-2013-261089",
+  "https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202"
+ ]
+}

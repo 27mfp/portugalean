@@ -1,0 +1,18 @@
+{
+ "finding": "F-77a8f5e1a7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 1, do regime anexo à Lei 27/2002 (gestão hospitalar) fixa princípios específicos para «os hospitais abrangidos pelo n.º 1 do artigo 9.º». O DL 18/2017 revogou o artigo 2.º e o anexo da Lei 27/2002 «com exceção dos artigos 10.º e 13.º» (artigo 39.º, alínea a)), com efeitos a 1 de janeiro de 2017 (artigo 40.º): o artigo 9.º do anexo ficou revogado, mas o artigo 10.º foi expressamente mantido com a remissão inalterada. Sem norma de remissão nem regra transitória que mantenha o artigo 9.º, não há hoje texto em vigor a que o n.º 1 do artigo 10.º possa reportar-se: o DL 188/2003, que delimitava o âmbito dos hospitais do setor público administrativo no seu artigo 1.º, foi revogado pelo DL 18/2017 salvo os artigos 20.º a 27.º, 29.º, 35.º e 36.º, e reconstruir esse âmbito pelo contexto seria corrigir o texto e não lê-lo. O regime atual não altera isto: o DL 52/2022 (Estatuto do SNS) revoga o DL 18/2017 no artigo 105.º, alínea d), «sem prejuízo do disposto no artigo anterior» (o artigo 104.º só trata de mandatos e comissões de serviço em curso e de designações futuras), entra em vigor no dia seguinte ao da publicação (artigo 106.º, n.º 1) e não tem cláusula de referências nem menciona a Lei 27/2002 nem o DL 188/2003; a revogação do DL 18/2017 não repõe o artigo 9.º do anexo.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/27-2002-425487",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2017-106434234",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2003-654680"
+ ]
+}

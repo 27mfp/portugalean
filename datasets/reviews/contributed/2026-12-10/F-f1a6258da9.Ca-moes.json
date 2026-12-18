@@ -1,0 +1,17 @@
+{
+  "finding": "F-f1a6258da9",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 3.º, n.º 3, do Decreto Legislativo Regional n.º 19/2011/M (adaptação à Madeira da Lei n.º 11/2011), segundo o qual o disposto não prejudica a classificação do centro numa das categorias previstas «no artigo 13.º da Lei n.º 11/2011». O Decreto-Lei n.º 132/2026 revogou os artigos 2.º a 17.º da Lei n.º 11/2011 (artigo 47.º), em vigor 90 dias após a publicação de 3 de julho de 2026, ou seja, antes de 10 de dezembro de 2026, sem norma que redirecione as remissões; o artigo 45.º só dá às entidades gestoras dois anos para cumprir os novos requisitos e o artigo 44.º remete a execução na Madeira para as entidades regionais. O decreto legislativo regional não foi alterado em consequência. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2011-671454",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2026-1143461618"
+  ]
+}

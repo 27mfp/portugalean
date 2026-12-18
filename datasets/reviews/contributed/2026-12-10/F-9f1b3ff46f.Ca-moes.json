@@ -1,0 +1,18 @@
+{
+ "finding": "F-9f1b3ff46f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 2 do artigo 4.º do DL 8/2017 (sapadores florestais), na redação do DL 44/2020, diz que, «sem prejuízo do disposto no n.º 4 do artigo seguinte», o sapador inicia a atividade após a certificação parcial. O n.º 4 do artigo 5.º (equipas com até dois elementos sem a formação, a obter em um ano) foi revogado pelo DL 10/2025 (artigo 5.º com «4 - (Revogado.)»), que não alterou o artigo 4.º nem tem norma transitória ou de remissões que o mantenha. O DL 58/2023 já tinha reescrito o artigo 4.º e reimpresso o n.º 2 como «[...]», sem o ajustar. A ressalva aponta assim para um número revogado por outro diploma. Pode ler-se também como ressalva que ficou sem efeito útil, mas essa leitura foi ponderada e afastada em casos paralelos (ressalva «sem prejuízo» que remete para número revogado por outro ato, não tocado pelo diploma revogatório), e o novo n.º 8 do artigo 4.º (cinco anos para concluir a formação) não o substitui expressamente. O preâmbulo do DL 10/2025 que li fala de prazos e formação, mas não explica esta revogação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2017-105727475",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2023-215874580",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880"
+ ]
+}

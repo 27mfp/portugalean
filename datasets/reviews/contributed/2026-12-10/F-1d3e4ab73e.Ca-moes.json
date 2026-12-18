@@ -1,0 +1,19 @@
+{
+ "finding": "F-1d3e4ab73e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 1.º, n.º 2, da Portaria n.º 77-A/2015 (modelo de declaração da contribuição extraordinária sobre a indústria farmacêutica) manda apresentar a declaração às entidades não isentas «ao abrigo do n.º 2 do artigo 5.º do mesmo regime», isto é, do regime aprovado pelo artigo 168.º da Lei n.º 82-B/2014. Esse regime tem o seu próprio artigo 5.º (acordo para a sustentabilidade do SNS), cujo n.º 2 diz «Ficam isentas da contribuição as entidades que venham a aderir […] ao acordo»; a remissão aponta para unidade que existe. O resolvedor procurou o n.º 2 no artigo 5.º da própria Lei n.º 82-B/2014 (um artigo de outra matéria), que não é o alvo. A Lei n.º 7-A/2016 (artigo 197.º) só alterou o artigo 10.º do regime, e as Declarações de Retificação n.º 21/2015 (portaria) e n.º 5/2015 (lei) não tocam nestas normas. Verifiquei a Portaria n.º 77-A/2015, a Lei n.º 82-B/2014, a Lei n.º 7-A/2016 e as duas declarações de retificação; não verifiquei a vigência do regime depois de 2016.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/77-a-2015-66762663",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2015-67212741",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/5-2015-66603013",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532"
+ ]
+}

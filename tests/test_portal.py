@@ -100,6 +100,30 @@ class Portal(unittest.TestCase):
         self.assertEqual(portal.fix_label("Artigo 5.º"), "Artigo 5.º")
         self.assertEqual(portal.published("Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12"), "2019-02-12")
 
+    def test_damaged_eurlex_links_keep_the_printed_number_and_later_text(self):
+        # CIRC 95.º, n.º 3, and DL 152/2009, art. 4.º. The number is between
+        # two damaged tags. It has to remain at its original source offsets.
+        first = ('<a href="eurlex.asp?ano=2011&id=311L0096" '
+                 'title="Link para Directiva da Comunidade Europeia!\ufffd2011/96/CE</a>')
+        second = ('<a href="eurlex.asp?ano=2004&id=304R0853" '
+                  'title="Link para Regulamento da Comunidade Europeia!\ufffd853/2004</`\ufffd')
+        text = f'Diretiva n.º {first} e Regulamento (CE) n.º {second}, artigos 5.º e 6.º e <a href="x">882/2004</a>.'
+        expected = "Diretiva n.º 2011/96/CE e Regulamento (CE) n.º 853/2004, artigos 5.º e 6.º e 882/2004."
+        self.assertEqual(portal.plain(text), expected)
+        runs = [(a, b) for kind, a, b in portal.segments(text) if kind == "text"]
+        for label in ("2011/96/CE", "853/2004", "882/2004"):
+            self.assertIn((text.index(label), text.index(label) + len(label)), runs)
+        self.assertEqual("".join(text[a:b] for a, b in runs), expected)
+        rendered = portal.render_text(self.corpus, {"id": "example", "text": text}, "../")
+        self.assertEqual(rendered, f'<p class="">{expected}</p>')
+        self.assertEqual(portal.plain(first.replace("eurlex.asp", "other.asp")), "")
+        # DL 36-A/2011, art. 1.º, has a complete opening tag and a broken close.
+        anchor = ('<a href="eurlex.asp?ano=2009&id=309L0049" '
+                  'title="Link para Directiva da Comunidade Europeia">2009/49/CE</`\ufffd')
+        self.assertEqual(portal.plain(anchor + " e " + first), "2009/49/CE e 2011/96/CE")
+        rendered = portal.render_text(self.corpus, {"id": "example", "text": anchor + " <exemplo>"}, "../")
+        self.assertEqual(rendered, '<p class="">2009/49/CE &lt;exemplo&gt;</p>')
+
     def test_each_article_of_a_list_gets_its_own_link(self):
         # "artigos 1776.º e 1777.º do Código Civil": two numbers, two places in the words.
         pattern = portal.article_number("1777")

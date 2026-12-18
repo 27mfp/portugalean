@@ -1,0 +1,15 @@
+{
+ "finding": "F-51dc47e9e7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, § 1.º, do Decreto-Lei n.º 48405 (1968, carreira da administração fiscal) refere «o curso a que se refere o número anterior». O artigo 5.º não tem números: o curso de preparação para secretário de finanças está no corpo do artigo, e os §§ 2.º e 3.º dizem «o curso a que se refere o corpo deste artigo». O destino é, por isso, único (o corpo do artigo 5.º), embora a unidade esteja mal nomeada. A consolidação não regista alteração do artigo 5.º pelos diplomas posteriores listados (Decretos-Leis n.os 715/75 e 143/77 e n.º 132/2019), que não foram abertos.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48405-1968-271226"
+ ]
+}

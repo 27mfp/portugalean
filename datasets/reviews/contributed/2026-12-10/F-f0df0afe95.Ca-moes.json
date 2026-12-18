@@ -1,0 +1,18 @@
+{
+  "finding": "F-f0df0afe95",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 8.º, n.º 1, da Portaria n.º 98-A/2015, segundo o qual os sujeitos passivos entregam «a declaração a que se refere a alínea c) do artigo 1.º». A Portaria n.º 324/2018 revogou essa alínea c) e o anexo III (artigo 2.º), com efeitos desde 1 de janeiro de 2019, e aprovou a declaração modelo 44 num anexo próprio (artigo 1.º), sem alterar o artigo 8.º, n.º 1, nem dizer que as remissões à alínea c) se leem como feitas à nova aprovação: há um sucessor, mas sem redirecionamento. A Portaria n.º 156/2018 só alterou o artigo 6.º e revogou a alínea b) do artigo 1.º e o anexo II, sem tocar na alínea c) nem no artigo 8.º; a Portaria n.º 414/2015, cujo artigo único só adita um n.º 5 ao artigo 10.º (impresso em papel da declaração modelo 44), também não toca na alínea c) do artigo 1.º nem no artigo 8.º. Não abri outras alterações nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/98-a-2015-66896468",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/324-2018-117384029",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/156-2018-115407035",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/414-2015-72765778"
+  ]
+}

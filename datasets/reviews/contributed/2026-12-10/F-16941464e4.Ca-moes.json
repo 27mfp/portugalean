@@ -1,0 +1,18 @@
+{
+  "finding": "F-16941464e4",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 1.º da orgânica da Direção Regional de Economia e Transportes Terrestres (Decreto Regulamentar Regional n.º 35/2020/M), que a integra na Secretaria Regional de Economia, «a que se refere a alínea b) do n.º 1 do artigo 6.º» do Decreto Regulamentar Regional n.º 9/2019/M. O Decreto Regulamentar Regional n.º 3/2024/M revogou o n.º 9/2019/M (artigo 24.º, n.º 1), mas excetua as normas ligadas às atribuições da energia e dos transportes terrestres, cuja revogação depende da entrada em vigor da orgânica do departamento que as venha a tutelar. O seu artigo 23.º, n.º 3, manda ter por feitas à Direção Regional de Economia as referências à Direção Regional da Economia e Transportes Terrestres. O Decreto Regulamentar Regional n.º 11/2024/M revogou também as normas ressalvadas (artigo 26.º, n.º 2). O artigo 25.º, n.os 1 a 3, encaminha as referências, consoante as atribuições, para a Secretaria Regional de Equipamentos e Infraestruturas e para as direções regionais de Energia ou dos Transportes e da Mobilidade Terrestre. A sucessão está assim regulada mesmo no âmbito da exceção.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/35-2020-134305983",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2024-837135338",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2019-127621147",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2024-848804212"
+  ]
+}

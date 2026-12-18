@@ -1,0 +1,18 @@
+{
+  "finding": "F-8291df3303",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 3.º, n.º 1, alínea e) do Estatuto do Jornalista (Lei n.º 1/99), na redação da Lei n.º 64/2007: incompatibilidade com funções de titular de cargos políticos «identificados nas alíneas a), b), c), e) e g) do n.º 2 do artigo 1.º da Lei n.º 64/93». O artigo 24.º, n.º 1, alínea b) da Lei n.º 52/2019 revoga a Lei n.º 64/93, mas o n.º 2 mantém em vigor, até à eventual alteração dos Estatutos Político-Administrativos das Regiões Autónomas, as disposições da Lei n.º 64/93 aplicáveis aos titulares de cargos referidos na «alínea b) do n.º 2 do artigo 1.º», que é uma das alíneas citadas; as outras alíneas ficam sem destino e não encontrei cláusula de remissão para a Lei n.º 52/2019. Duas leituras plausíveis: remissão parcialmente viva, ou sem destino por inteiro. A consolidação do DRE não liga retificações a estes artigos.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/1-1999-196219",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-1993-632407",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-2019-123610180"
+  ]
+}

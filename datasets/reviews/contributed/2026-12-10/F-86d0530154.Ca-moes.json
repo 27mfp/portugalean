@@ -1,0 +1,17 @@
+{
+ "finding": "F-86d0530154",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 15.º-A, n.º 1, do Decreto-Lei n.º 84/2012, na redação do Decreto-Lei n.º 41/2026 (artigo 10.º), manda aplicar as prerrogativas aos trabalhadores no exercício das funções de fiscalização previstas na «alínea i) do n.º 3 do artigo 3.º-A». O artigo 3.º-A, aditado pelo mesmo decreto-lei (artigo 12.º), tem a alínea i) no n.º 2 (a ação fiscalizadora sobre devedores); o n.º 3 só tem as alíneas a) a c). O destino reconhece-se, o lapso é de unidade e foi escrito no mesmo ato. Na versão do Decreto-Lei n.º 56/2019 a remissão era para a «alínea f) do n.º 3 do artigo 3.º». Ato recente: a consolidação da DRE não lista retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2026-1051282279",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2019-122168904",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2012-553884"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-d26451454b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre a alínea b) do artigo 12.º do Decreto-Lei n.º 70/2011 (SIMPLEGIS): entre os decretos-leis cuja não vigência declara na área do ambiente está o Decreto-Lei n.º 497/74, descrito como o que «determinava que pudesse ser prorrogado, por portaria, o início do prazo consignado no n.º 1 do artigo 19.º do Decreto-Lei n.º 445/74, de 12 de Setembro». A frase está impressa no texto aberto do decreto-lei. Trata-se de uma descrição do conteúdo histórico de um diploma que o artigo 12.º declara fora de vigor, não de uma norma que aplique o artigo 19.º do Decreto-Lei n.º 445/74: o citante não manda aplicar o artigo citado. O Decreto-Lei n.º 445/74 (aberto) tem o artigo 19.º, n.º 1, com o prazo de dez dias para comunicar fogos devolutos, e o Decreto-Lei n.º 148/81 (aberto) diz, no artigo 16.º, n.º 1, que o Decreto-Lei n.º 445/74 deixa de vigorar no continente; o Decreto-Lei n.º 497/74 não foi aberto (só o seu conteúdo descrito pelo citante). Que esse artigo esteja fora de vigor não faz quebrar a frase, que só identifica o decreto-lei declarado não vigente. Não procurei retificações do Decreto-Lei n.º 70/2011.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2011-670001",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1974-473731",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-1981-574334"
+  ]
+}

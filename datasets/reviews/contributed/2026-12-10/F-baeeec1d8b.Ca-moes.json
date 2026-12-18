@@ -1,0 +1,19 @@
+{
+ "finding": "F-baeeec1d8b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 26.º do DL 203/2004 (equivalências de formação) remete para o art. 22.º, n.º 3, do DL 73/90, revogado pelo art. 36.º, al. a), do DL 177/2009. Porém, o art. 36.º, n.º 1, do DL 86/2015 revogou o DL 203/2004, salvo o art. 4.º, n.os 2 e 3, e a matéria remuneratória; o art. 26.º não está ressalvado, pelo que a remissão está num preceito revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2015-67250272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2018-114766032"
+ ]
+}

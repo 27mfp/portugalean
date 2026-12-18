@@ -1,0 +1,17 @@
+{
+  "finding": "F-801e3ee7fe",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 32.º, n.º 1, do regulamento do Fundo Florestal Permanente (portaria de março de 2015), que ressalva o disposto na «alínea g) do artigo 9.º» (decisão de revogar ou modificar apoios do ICNF). A portaria de janeiro de 2018 reescreve o artigo 9.º e imprime a alínea g) como «[Revogada]», com entrada em vigor no dia seguinte e aplicação aos procedimentos em curso; altera os artigos 6.º, 7.º, 9.º, 16.º, 19.º, 20.º e 33.º, mas não o 32.º, e não tem cláusula de equiparação de remissões. A versão consolidada oficial do regulamento (última consolidação em 5 de janeiro de 2018) imprime a alínea g) do artigo 9.º como «[Revogada]» e o artigo 32.º sem alteração. O Decreto-Lei n.º 114/2021 extinguiu o Fundo e revogou o Decreto-Lei n.º 63/2004 (artigo 8.º, n.º 1, alínea a)), com efeitos a 1 de janeiro de 2022. Pelo artigo 7.º, n.os 1 e 4, o Fundo Ambiental sucede nas atribuições, direitos e obrigações e as referências ao Fundo passam a valer para o sucessor. Esta regra não substitui a alínea g). Pode ter-se esgotado a função do regulamento do Fundo extinto ou continuar a aplicar-se o artigo 32.º aos apoios anteriores, caso em que subsiste a remissão sem alvo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/77-2015-66761451",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/10-a-2018-114472714",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2021-175923959"
+  ]
+}

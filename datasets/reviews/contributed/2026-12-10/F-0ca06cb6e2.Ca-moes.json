@@ -1,0 +1,18 @@
+{
+ "finding": "F-0ca06cb6e2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 13.º, n.º 2, do Decreto-Lei n.º 336/89 submete os ACEA ao regime das SAG «com as excepções indicadas nas alíneas a) e b) do artigo anterior». Quando foi publicado, o artigo anterior era o 12.º, cujo n.º 1 tem as exceções dos APA nas alíneas a) a c). O Decreto-Lei n.º 339/90 aditou o artigo 12.º-A entre os dois, sem reimprimir o artigo 13.º nem atualizar remissões, e o 12.º-A não tem alíneas. A remissão ficou assim sem o destino pretendido (artigo 12.º, n.º 1, alíneas a) e b)). O Decreto-Lei n.º 382/93 só altera o artigo 3.º e a Lei n.º 2/2020 só revoga o artigo 8.º; nenhum corrige o artigo 13.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/336-1989-548383",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-1990-565862",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/382-1993-676432",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436"
+ ]
+}

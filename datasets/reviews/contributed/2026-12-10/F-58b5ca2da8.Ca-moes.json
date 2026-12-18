@@ -1,0 +1,17 @@
+{
+  "finding": "F-58b5ca2da8",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 52.º, n.º 1, do regulamento do POPNSACV (Resolução do Conselho de Ministros n.º 11-B/2011): o ICNB deve definir os locais de prática para a elaboração da carta de desporto de natureza «a que se refere o artigo 6.º do Decreto Regulamentar n.º 18/99». A frase está impressa no texto aberto da resolução, de 2011. O artigo 9.º, alínea c), do Decreto-Lei n.º 186/2015 (aberto) revoga o artigo 6.º do Decreto Regulamentar n.º 18/99, sem cláusula de remissões, mas o artigo 8.º, n.º 4, mantém em vigor as cartas de desporto de natureza aprovadas ao abrigo desse artigo até à aprovação dos regulamentos das áreas protegidas. Duas leituras plausíveis: a norma é um dever do seu tempo (prazo de dois anos) e as cartas existentes continuam cobertas (rejeitada); ou a remissão para o artigo revogado ficou sem destino (confirmada). O artigo 6.º do Decreto Regulamentar n.º 18/99 (aberto) é o da carta de desporto de natureza de cada área protegida, aprovada por portaria conjunta, pelo que a remissão correspondia. Não verifiquei se a carta foi publicada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/18-1999-533800"
+  ]
+}

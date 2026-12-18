@@ -1,0 +1,17 @@
+{
+ "finding": "F-b1f284a2c7",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 27.º, n.º 6 (na numeração atual; n.º 4 no texto de 2001), do Regulamento Emolumentar dos Registos e do Notariado (DL 322-A/2001) fixa o emolumento «por cada certificado emitido nos termos do artigo 133.º do Regulamento dos Serviços dos Registos e do Notariado», o certificado de dívida para execução de contas não pagas. O artigo 29.º, alínea b), do DL 201/2015 revoga os artigos 128.º a 136.º e 137.º-A do Decreto Regulamentar 55/80 (RSRN), incluindo o artigo 133.º, em vigor em 1 de novembro de 2015 (artigo 32.º, n.º 1). O mesmo decreto-lei, no artigo 24.º, alterou o artigo 27.º do regulamento emolumentar e deixou o n.º 6 como «[...]», sem o adaptar, e o DL 28/2024 voltou a alterar o artigo 27.º sem o tocar. O artigo 15.º, n.º 4, do DL 201/2015 prevê hoje o certificado para execução, mas nenhuma disposição manda ler a remissão do artigo 27.º, n.º 6, como feita a ele, e o decreto-lei não tem cláusula de remissões. A consolidação mantém o artigo 27.º em vigor com a remissão e indica o artigo 133.º revogado. Li o DL 322-A/2001 (artigo 27.º), o DL 201/2015 (artigos 15.º, 24.º, 29.º e 32.º) e o DL 28/2024 (artigo 4.º); não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-a-2001-330632",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2024-858631717"
+ ]
+}

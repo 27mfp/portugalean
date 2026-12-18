@@ -1,0 +1,16 @@
+{
+ "finding": "F-7803d88002",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 14.º, n.º 1, do DL 220/83 diz que a propriedade, o direito de superfície e as transmissões das casas «e, bem assim, o ónus da inalienabilidade referido no artigo anterior são objecto de inscrição no registo predial». O art. 9.º, n.º 1, al. a), do DL 109/97 revogou o art. 13.º (segundas transmissões, que criava o ónus) e o art. 14.º «na parte em que dispõe quanto ao ónus de inalienabilidade», isto é, as palavras que contêm a remissão. O n.º 2 do mesmo artigo ainda manda ler as remissões para as disposições revogadas como feitas, com as devidas adaptações, para o DL 109/97. Assim as palavras citantes estão revogadas e há cláusula de remissão: não é defeito. A consolidação da DRE só liga os DL 109/97 e 222/84 e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-1983-451825",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-1997-383437"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-eb122a809f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 27.º, n.º 3, da Portaria 278/2013 (custas do inventário em consequência de separação ou divórcio) diz que os números anteriores não prejudicam «o disposto no n.º 2 do artigo 80.º da Lei n.º 23/2013», segundo o qual o outro cônjuge pode assumir a totalidade das custas com direito de regresso. A Lei 117/2019, art. 10.º, revogou o regime jurídico do processo de inventário anexo à Lei 23/2013, «sem prejuízo do disposto no artigo seguinte», e entrou em vigor em 1 de janeiro de 2020 (art. 15.º). O art. 11.º, n.º 2, manda continuar a aplicar esse regime aos inventários que, na data de entrada em vigor, estejam pendentes nos cartórios notariais e aí prossigam, e o n.º 3 adapta-lhe só os arts. 3.º, 26.º-A, 27.º, 35.º e 48.º, não o art. 80.º. A portaria continua a taxar esses mesmos processos e o art. 27.º não foi alterado pela Portaria 46/2015. Para os inventários pendentes nos cartórios notariais a remissão ainda tem objeto; para os inventários iniciados depois de 2020 o art. 80.º da Lei 23/2013 já não existe. Duas leituras plausíveis; fica incerto. Li a Portaria 278/2013 (arts. 27.º a 29.º), a Portaria 46/2015, a Lei 23/2013 (art. 80.º) e a Lei 117/2019 (arts. 10.º, 11.º e 15.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2013-499512",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/46-2015-66567261",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267"
+ ]
+}

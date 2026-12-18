@@ -1,0 +1,18 @@
+{
+  "finding": "F-ddbc95280f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 2.º, n.º 1 do Decreto-Lei n.º 6/84 (empréstimos a municípios para solos), cujo prazo de 3 anos vale para solos cedidos «nos termos do artigo 29.º e do n.º 2 do artigo 5.º do Decreto-Lei n.º 794/76». O artigo 83.º, alínea b) da Lei n.º 31/2014 revoga o Decreto-Lei n.º 794/76 sem cláusula de remissão; o artigo 82.º só trata de planos pendentes e o artigo 29.º da Lei n.º 31/2014 só prevê o direito de preferência em termos gerais. O Decreto-Lei n.º 105/88 (aberto) só acrescenta uma alínea d) ao n.º 3 do artigo 2.º e não toca no n.º 1. A consolidação do DRE não liga retificações ao artigo; a Lei n.º 31/2014 não foi verificada quanto a retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/6-1984-531833",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/794-1976-409292",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-2014-25345938",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-1988-286319"
+  ]
+}

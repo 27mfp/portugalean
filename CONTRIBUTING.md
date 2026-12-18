@@ -6,8 +6,8 @@ programa tem razão. Cada cartão tem um botão «Rever»; pode escrever em port
 
 The program has run over every consolidated act of the Diário da República and listed the
 references it believes point at a provision that does not exist or is repealed. Nine codes
-were checked by hand, and AI agents read twelve samples, 902 in all, of the rest; most of
-the output is still unread. **What the project needs most is readers.** Code comes second.
+were checked by hand, and AI agents have read every candidate of the rest, thirteen samples of
+952 among them; no lawyer has read the output. **What the project needs most is readers.** Code comes second.
 
 | You are | Do this |
 |---|---|

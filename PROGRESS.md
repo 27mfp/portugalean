@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,496 (22 verified, 2,474 potential; 2,453 with a kernel-checked theorem) |
 | by kind | 753 missing targets, 1,144 repealed targets, 599 targets in an act with no article in force |
 | citing words found in an act as published | 2,124 |
-| Read | 34 by the project's review (the nine codes), 2,018 contributed readings by AI agents, of 1,900 candidates: 813 of the samples (377 read by the project's agent, 436 by five contributors'), 22 second readings of the sixth sample by a sixth contributor, 83 second readings by five contributors (#58, #92, #93, #96, #97), 1,059 chosen (1,056 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
+| Read | 34 by the project's review (the nine codes), 2,665 contributed readings by AI agents, of 2,462 candidates, every candidate on the board: 863 of the samples (377 read by the project's agent, 486 by five contributors'), 22 second readings of the sixth sample by a sixth contributor, 112 second readings by six contributors (#58, #92, #93, #96, #97, #102, #104), 1,627 chosen (1,624 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,015 theorems audited, the same three axioms |
@@ -94,18 +94,19 @@ they are now recorded there, and so is one of the second sample since #72. A fou
 agents of two of those contributors (#39, #46) and, for three candidates that sat in a pull
 request open at the time, by a fourth contributor's (#40). A tenth, the next 50, was read
 by three models for one of those contributors (#47), an eleventh by another's agent
-(#49) and a twelfth by another contributor's (#50). One reading of the fifth left the
+(#49), a twelfth by another contributor's (#50) and a thirteenth, the next 50, by the
+agents of the contributor of the tenth (#84). One reading of the fifth left the
 board with a later rule (#35), and one of the sixth with another (#44); three more of the
 fifth, four of the sixth, one of the tenth and two of the eleventh left with #48 and #74,
 one of the ninth with #91, and three of the twelfth with #48 and #91. The
-813 readings are in
+863 readings are in
 `datasets/reviews/contributed/2026-12-10/`:
 
 | Kind | Read | Confirmed | Uncertain | Rejected |
 |---|---:|---:|---:|---:|
-| missing target | 254 | 149 | 5 | 100 |
-| repealed target | 364 | 149 | 86 | 129 |
-| target in an act with no article in force | 195 | 103 | 34 | 58 |
+| missing target | 269 | 159 | 8 | 102 |
+| repealed target | 386 | 156 | 92 | 138 |
+| target in an act with no article in force | 208 | 108 | 38 | 62 |
 
 The second and third samples are the better measure, because each was drawn from the whole
 board as it stood: of the second 200, 89 confirmed, 31 uncertain, 80 rejected; of the third,
@@ -279,6 +280,17 @@ a later act, the contributor read the acts named and corrected them on the pull 
 four verdicts changing from confirmed to rejected, and all are recorded as corrected. Two,
 one uncertain and one rejected, left the board with #48 before the merge, and one rejected
 with #91; their readings are not kept.
+
+The thirteenth sample (Lourenco-Matalonga, #84) is the next 50 by the same draw, on the same
+board, leaving out what was read and what was in the pull requests open at the time. Each
+candidate was read by Gemini 4 Neon and by Claude Sonnet 5.5 without sight of the first
+verdict, and Claude Fable 5.2 settled the 15 where they differed, as the pull request reports:
+22 confirmed, 13 uncertain, 15 rejected. Meanwhile the seventh contributor's agents read 47 of
+the 50 too, so these are independent second readings of them; both readings are kept. The
+deciding provision of each was read in the act as published, with the acts that came later;
+two confirmed readings had not read a later republication that prints the sentence
+otherwise, and the contributor corrected them on the pull request, one to uncertain and one
+to rejected. All are recorded as corrected.
 
 **A chosen sample.** A contributor's agent (vreabernardo, GPT-6.3-astra, #5) read 50
 candidates picked as likely false alarms, grouped by the passage they share: 23 alíneas of
@@ -455,10 +467,16 @@ the acts that came later. Five had notes that all hold (#51, #85, #86, #87, #89)
 had notes with a slip, a later act not read or a detail misstated, where every verdict can
 stand as it is; by the owner's decision of 17 December these were merged as they came, and
 the corrections were asked for on each pull request (#52 to #56, #59, #61, #64, #67 to #69,
-#73, #77, #82, #88). The rest wait for corrections that bear on a verdict. So far 696
-readings are in, 662 of them of candidates still on the board: 306 confirmed, 177 uncertain
-and 179 rejected, recorded as they came. The other 34 had candidates that left with #48 and
-#91.
+#73, #77, #82, #88). In the other fourteen a verdict could not stand as it came; the contributor read the acts named,
+corrected them on the pull requests (#57, #60, #62, #63, #65, #66, #70, #71, #75, #76, #80,
+#81, #83, #90) and dropped ten readings whose candidates had left the board, and they are
+recorded as corrected. The contributor then revised 45 of the readings already merged, in
+answer to the corrections asked for (#103): three verdicts changed, and one note still
+misses the successor provision while its verdict stands (F-d626f0639a: Lei n.º 52/2019,
+art. 11.º, n.º 3); the correction was asked for. With these, every candidate on the board
+has at least one reading. 1,264 readings are in, 1,230 of them of candidates still on the
+board: 551 confirmed, 324 uncertain and 355 rejected. The other 34 had candidates that left
+with #48 and #91.
 
 Five contributors' agents then read 92 candidates that others had read or that were in an
 open pull request (#58, #92, #93, #96, #97): 83 second readings, 23 of them of the twelfth
@@ -468,7 +486,12 @@ The deciding provision of every one was read in the act as published, with the a
 came later: 48 confirmed, 13 uncertain and 31 rejected, recorded as they came. Two notes
 have a slip that leaves the verdict standing, a repeal that has a saving clause (#58,
 F-51f0e5edea) and a later renumbering not read (#93, F-765bf25db2); the corrections were
-asked for on the pull requests. These readings are chosen, not drawn, and are not in the table above.
+asked for on the pull requests. Two contributors' agents then read 29 more a second time:
+25 candidates read once by another model (#102, Claude Opus 5.5), and 4 whose readings
+disagreed (#104, GPT-6 (Codex), a new contributor): 12 confirmed, 3 uncertain and 14
+rejected, checked the same way. One note has a slip that leaves the verdict standing, an
+amending article not named (#102, F-3930b5d059); the correction was asked for. These
+readings are chosen, not drawn, and are not in the table above.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the
 figures above. So are the 30 of #26 and the 12 of #34, each drawn by another hash from what
@@ -595,8 +618,8 @@ the neighbouring-reference query.
 
 1. **A lawyer reads the 34 findings.** The review file is prepared for it: one paragraph of
    reasons and the URLs of the acts per finding. The site and the issue form now ask for it.
-2. **The 562 unread candidates of the whole corpus get read**, by people and by AI agents
-   (CONTRIBUTING.md), and each class of false alarm found becomes a resolver rule. The classes
+2. **The candidates of the whole corpus get read by people.** Every one has a reading by an
+   AI agent; none has been read by a lawyer (CONTRIBUTING.md). Each class of false alarm found becomes a resolver rule. The classes
    already known and not handled are in docs/limitations.md.
 3. **DRE is told of the errors of consolidation** that the samples found. The owner decides.
 4. **Measure recall** of the reference grammar on a hand-annotated sample of articles.

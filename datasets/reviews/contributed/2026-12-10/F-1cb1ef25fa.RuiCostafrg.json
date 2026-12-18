@@ -1,0 +1,18 @@
+{
+  "finding": "F-1cb1ef25fa",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 11.º, n.º 1, do Decreto-Lei n.º 57-A/2024 remete para o artigo 9.º do Decreto-Lei n.º 32-A/2023 no procedimento extraordinário de 2024/2025 (artigo 1.º, n.º 1). Essa disposição existia na publicação de 2023; a revogação posterior do regime pelo artigo 28.º do Decreto-Lei n.º 209/2026 não torna quebrada a remissão para aquele concurso.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2024-887747449",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+  ]
+}

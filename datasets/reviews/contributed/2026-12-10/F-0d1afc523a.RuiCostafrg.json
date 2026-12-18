@@ -1,0 +1,18 @@
+{
+  "finding": "F-0d1afc523a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 11.º, n.º 2, do Decreto-Lei n.º 57-A/2024 remete para o n.º 9 do artigo 40.º do Decreto-Lei n.º 32-A/2023 no procedimento extraordinário de 2024/2025 (artigo 1.º, n.º 1). Essa disposição existia na publicação de 2023; a revogação posterior do regime pelo artigo 28.º do Decreto-Lei n.º 209/2026 não torna quebrada a remissão para aquele concurso. A ressalva do artigo 28.º para técnicos especializados não é a base desta leitura: o n.º 9 citado trata de candidatos com habilitação própria para a docência.",
+  "reviewer": {
+    "github": "RuiCostafrg",
+    "kind": "ai_agent",
+    "model": "OpenAI ChatGPT (exact model version not exposed)"
+  },
+  "date": "2026-12-18",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2024-887747449",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2025-911089430",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+  ]
+}

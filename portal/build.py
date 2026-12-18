@@ -34,10 +34,12 @@ from urllib.parse import quote, urlencode
 # Feature modules (portal/features/) import this module as `build`; run as a script it is
 # __main__, and a second import would make a second, empty copy of SITE and the helpers.
 sys.modules.setdefault("build", sys.modules[__name__])
-import features  # noqa: E402
-
 ROOT = Path(__file__).resolve().parent.parent
 HERE = Path(__file__).resolve().parent
+sys.path.insert(1, str(ROOT))
+import features  # noqa: E402
+from ptlaw.parsers import eurlex  # noqa: E402
+
 REPO = "https://github.com/microchipgnu/portugalean"
 ISSUE_FORM = ROOT / ".github" / "ISSUE_TEMPLATE" / "contest-finding.yml"
 ISSUE_URL = REPO + "/issues/new?template=contest-finding.yml"
@@ -164,7 +166,10 @@ def snippet(text: str, start: int, end: int, before: int = 90, after: int = 70) 
 # codes), links to EUR-Lex (15), one table (CIRS art. 68.º); and some codes (CPC, CIRC)
 # separate units with a bare carriage return. Offsets of units and citations count every
 # character of that text, so it is cut into runs, never rewritten.
-MARKUP = re.compile(r"<table\b.*?</table\s*>|<br\s*/?>|</?div\b[^>]*>|</?a\b[^>]*>|\r\n|\r|\n", re.I | re.S)
+MARKUP = re.compile(
+    rf"{eurlex.LINK.pattern}|<table\b.*?</table\s*>|<br\s*/?>|</?div\b[^>]*>|</?a\b[^>]*>|\r\n|\r|\n",
+    re.I | re.S,
+)
 
 
 def segments(text: str) -> list[tuple[str, int, int]]:
@@ -174,6 +179,13 @@ def segments(text: str) -> list[tuple[str, int, int]]:
     for m in MARKUP.finditer(text):
         if m.start() > pos:
             out.append(("text", pos, m.start()))
+        if m["label"]:
+            # CIRC 95.º, n.º 3. Keep the printed number at its source offsets,
+            # even if the opening tag has no '>' or the closing tag is damaged.
+            a, b = m.span("label")
+            out.extend((("drop", m.start(), a), ("text", a, b), ("drop", b, m.end())))
+            pos = m.end()
+            continue
         token = m.group(0).lower()
         kind = "table" if token.startswith("<table") else "drop" if token.startswith(("<a", "</a")) else "break"
         out.append((kind, m.start(), m.end()))
@@ -189,6 +201,8 @@ CUT_HEAD = re.compile(r'^(?:/?(?:br|a|div|td|tr|th|table)\s*/?|[^<>]*="[^"]*"[^<
 def plain(text: str) -> str:
     """The words of a stretch of DRE text, markup out (previews, snippets, data files). A
     stretch cut out of an article may start or end inside a tag; those halves go too."""
+    if "\ufffd" in text:
+        text = eurlex.LINK.sub(r"\g<label>", text)
     text = re.sub(r"<br\s*/?>|</?(div|tr|p)\b[^>]*>|\r\n?", "\n", text, flags=re.I)
     text = re.sub(r"</t[dh]\s*>", " ", text, flags=re.I)
     text = re.sub(r"<[^>]*>", "", text)

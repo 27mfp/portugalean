@@ -28,7 +28,7 @@ DRE ──fetch──▶ data/raw ──normalize──▶ build/ptlaw.sqlite �
 | Path | What it holds | In Git |
 |---|---|---|
 | `ptlaw/ingestion/` | DRE client, raw cache, normalizer, dataset export and import | yes |
-| `ptlaw/parsers/` | article structure parser, reference grammar | yes |
+| `ptlaw/parsers/` | article structure, reference grammar and EUR-Lex link formats shared with the portal | yes |
 | `ptlaw/analysis/` | resolver, classification, graph queries, cross-check | yes |
 | `ptlaw/verification/leangen.py` | Lean data generator | yes |
 | `ptlaw/reports/` | report builder | yes |
@@ -37,7 +37,7 @@ DRE ──fetch──▶ data/raw ──normalize──▶ build/ptlaw.sqlite �
 | `schemas/` | JSON Schemas of every record | yes |
 | `datasets/manifests/` | per snapshot: hashes, counts, bodies, issues | yes |
 | `datasets/reviews/` | verdicts of the manual cross-check | yes |
-| `datasets/fixtures/` | seventeen real articles, used by the tests | yes |
+| `datasets/fixtures/` | twenty real articles for the end-to-end tests | yes |
 | `datasets/snapshots/` | the normalized dataset with full text, and the catalog of the diplomas DRE lists (4 MB) | yes, see docs/limitations.md |
 | `datasets/crosscheck/` | what the acts as published print for each defect candidate: the evidence behind the verdicts | yes |
 | `reports/<as-of>/` | `report.md`, `report.json`, `findings.jsonl.gz` | yes |

@@ -31,8 +31,8 @@ whether it is right is the most useful thing you can do here: [CONTRIBUTING.md](
 | Instruments | 9 (Constituição, Código Civil, Código Penal, Código do Trabalho, CPC, CPP, CIRS, CIRC, CIVA) |
 | Provisions | 28,467 |
 | References extracted | 12,813 |
-| Resolved to a provision in force | 9,402 |
-| Ambiguous | 811 |
+| Resolved to a provision in force | 9,404 |
+| Ambiguous | 809 |
 | Outside the corpus or not analysed | 2,480 |
 | Historical | 86 |
 | Defect candidates | 34 |
@@ -66,8 +66,8 @@ this output; AI agents read twelve samples of it. It is published so that it can
 |---|---:|
 | Instruments | 6,068 |
 | Provisions | 1,094,953 |
-| References extracted | 405,744 |
-| Resolved to a provision in force | 225,726 |
+| References extracted | 405,756 |
+| Resolved to a provision in force | 225,773 |
 | Theorems checked by the Lean kernel | 51,015 |
 | Defect candidates | 2,496 |
 | of which the citing words were found in an act as published | 2,124 |
@@ -149,7 +149,7 @@ Requirements: Python 3.12 or later (standard library only) and, for the proofs,
 No API keys, no cloud services.
 
 ```
-make test       # parsers, the pipeline on a 20-article fixture, the Lean kernel on that fixture
+make test       # parsers, citations in the saved codes, the pipeline and Lean on a 20-article fixture
 make check      # build and audit the Lean proofs for the nine codes (about 15 s)
 make all        # fetch from DRE (one request per second, cached), then the whole pipeline
 make offline    # the same from datasets/snapshots/<date>, without network

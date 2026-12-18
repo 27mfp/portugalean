@@ -1,0 +1,19 @@
+{
+ "finding": "F-5ccea72f4b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 8.º da Portaria 85-A/2020 (apoios extraordinários ao setor social por causa da COVID-19) permite às instituições recorrer às ações de voluntariado do «artigo 31.º do Decreto-Lei n.º 10-A/2020». O artigo 31.º (voluntariado «nos termos do regime geral», para funções que não possam ser garantidas de outra forma) foi considerado revogado pelo DL 66-A/2022 (artigo 2.º, n.º 1, alínea a)), em vigor desde 1 de outubro de 2022, por caducidade ou revogação. A portaria é um regime de apoios «extraordinários, temporários e transitórios» em razão da situação epidemiológica (artigo 1.º), como a mesma portaria já foi tratada ao rejeitar a remissão do seu artigo 10.º para o DL 10-A/2020. A Portaria 160/2020 só alargou uma medida de comparticipações até 30 de setembro de 2020 e a Portaria 28/2021 alargou até 30 de junho de 2021 as medidas dos artigos 4.º, 5.º, 6.º e 14.º, sem incluir o artigo 8.º, e revogou o artigo 6.º e a Portaria 160/2020. O artigo 8.º dependia do quadro de emergência: com o fim desse regime não tem aplicação própria, e o voluntariado continua a reger-se pelo regime geral. A remissão aponta para artigo revogado, mas a regra é transitória e esgotada, pelo que não há remissão partida a corrigir. Não encontrei declaração formal de caducidade do artigo 8.º; a conclusão assenta na natureza temporária do regime.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/85-a-2020-131122780",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-a-2020-130243053",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-a-2022-201773286",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/160-2020-136675189",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/28-2021-156720778"
+ ]
+}

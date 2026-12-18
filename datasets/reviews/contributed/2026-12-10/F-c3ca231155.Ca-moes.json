@@ -1,0 +1,16 @@
+{
+ "finding": "F-c3ca231155",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 17.º da Lei 108/1991 (Conselho Económico e Social) manda transitar para o quadro do Conselho o pessoal dos organismos «referidos no artigo anterior». O artigo 16.º, que extinguia o Conselho Nacional do Plano, o Conselho de Rendimentos e Preços e o Conselho Permanente de Concertação Social trinta dias após o decreto-lei de execução e a posse do presidente do Conselho, foi revogado pela Lei 81/2017 (artigo 5.º), que não tocou no artigo 17.º. Mas o n.º 2 do artigo 17.º é uma norma transitória de 1991: regulou uma transição única de pessoal dos organismos então extintos, que se esgotou quando esses organismos deixaram de existir, e não pode voltar a aplicar-se. Não há remissão partida a corrigir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+  "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "finding": "F-43789288a0",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 13.º, n.º 1, do Decreto-Lei n.º 21-A/98 (regime das expropriações para o Alqueva), que dispensa a EDIA, na reinstalação da Aldeia da Luz, dos licenciamentos do «artigo 1.º do Decreto-Lei n.º 445/91». É uma dispensa de licenciamento para um projeto concreto, a nova Aldeia da Luz, que descreve o regime do seu tempo e está esgotada. O artigo 129.º, alínea a), do Decreto-Lei n.º 555/99 (aberto) revogou depois o Decreto-Lei n.º 445/91, cujo artigo 1.º (aberto, como alterado pela Lei n.º 29/92, aberta) definia o objeto do licenciamento municipal; o artigo 128.º só mantém os regimes de 1991 para os processos de licenciamento já em curso, e não encontrei cláusula de remissões. Não verifiquei se o artigo 13.º foi alterado depois de 1998.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-a-1998-150915",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/445-1991-321486",
+    "https://diariodarepublica.pt/dr/detalhe/lei/29-1992-235289"
+  ]
+}

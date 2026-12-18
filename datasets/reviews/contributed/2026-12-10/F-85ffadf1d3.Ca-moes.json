@@ -1,0 +1,17 @@
+{
+ "finding": "F-85ffadf1d3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 45.º do DL 145/2009 remete para a notificação à autoridade competente «nos termos do artigo 11.º». O DL 29/2024 revogou o DL 145/2009 (artigo 53.º), mas o artigo 52.º, n.º 2, alínea a), mantém a título transitório, para fabricante e mandatário, os n.os 1, 2, 3 e 5 do artigo 11.º (não o n.º 4), até à operacionalização da EUDAMED (n.º 1), e o n.º 5 mantém o capítulo XIII, onde está o artigo 45.º. A consolidação trata o artigo 11.º como revogado, mas a notificação do n.º 1 continua aplicável por força do artigo 52.º. O DL 118/2025, que alterou o DL 29/2024 mas não o artigo 52.º, não diz o que significa «operacionalização da EUDAMED» nem se um arranque parcial dos módulos basta; os n.os 1 a 3 do artigo 11.º (notificação do fabricante e dos dispositivos) correspondem ao tipo de registo de operadores e dispositivos que a EUDAMED recolhe. Duas leituras plausíveis: remissão a artigo revogado que o DL 29/2024 deveria ter ajustado; ou remissão ainda válida por o artigo 11.º se manter em regime transitório, com a regra de publicidade a esgotar-se com ele. Os textos lidos não permitem afirmar qual prevalece.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2025-945966852"
+ ]
+}

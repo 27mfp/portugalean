@@ -1,0 +1,18 @@
+{
+ "finding": "F-4939c439ec",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 13.º, n.º 1, do regulamento anexo à Portaria n.º 854/94 começa por «A ajuda referida no número anterior», mas o n.º 1 é o primeiro número do artigo e não tem número anterior (a ajuda vem do artigo 12.º, n.º 1 e n.º 2). A Portaria n.º 135/96 só mudou os montantes em ECU do n.º 1; a Portaria n.º 424/98 não toca no artigo 13.º; o Decreto-Lei n.º 38/2014 revogou os artigos 14.º a 20.º do regulamento e deixou o artigo 13.º. Verifiquei as três alterações ao regulamento que as versões consolidadas indicam (Portarias n.os 135/96 e 424/98 e Decreto-Lei n.º 38/2014): nenhuma corrige estas palavras do n.º 1.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/854-1994-604457",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/135-1996-476910",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/424-1998-424110",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2014-571914"
+ ]
+}

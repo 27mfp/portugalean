@@ -1,0 +1,19 @@
+{
+  "finding": "F-4f0893397c",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 8.º, n.º 4, do Decreto-Lei n.º 78/2003 (bolsa de emprego público), na redação do Decreto-Lei n.º 40/2008, que remete para as formalidades de reinício de funções previstas nos «artigos 34.º e 41.º da Lei n.º 53/2006». A frase está impressa no texto aberto do Decreto-Lei n.º 40/2008, de março de 2008, anterior à revogação. A Lei n.º 53/2006 foi revogada pelo artigo 45.º, alínea a), da Lei n.º 80/2013, cujo artigo 48.º manda considerar feitas à nova lei as referências à Lei n.º 53/2006. Duas leituras plausíveis: a cláusula redireciona a remissão para o regime de requalificação, em que o artigo 25.º trata do reinício de funções em serviço (rejeitada); ou os artigos 34.º e 41.º da lei de 2006 não têm correspondência de mesmo número e a remissão ficou sem destino (confirmada). Na Lei n.º 80/2013, os artigos 34.º e 41.º tratam de outras matérias. Os artigos 34.º e 41.º da Lei n.º 53/2006 já tinham sido revogados antes, pelo artigo 32.º, n.º 4, da Lei n.º 64-A/2008 (aberta, em vigor desde 2009-01-01), que no n.º 2 e no n.º 3 troca as referências ao procedimento do artigo 34.º por «procedimento concursal». O texto aberto do Decreto-Lei n.º 78/2003 é o original e não tem o n.º 4 do artigo 8.º, que vem do Decreto-Lei n.º 40/2008. Não verifiquei alterações posteriores ao Decreto-Lei n.º 78/2003.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2003-239798",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747"
+  ]
+}

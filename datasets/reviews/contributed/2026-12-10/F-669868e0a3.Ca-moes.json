@@ -1,0 +1,17 @@
+{
+  "finding": "F-669868e0a3",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 13.º, n.º 1, do regulamento do PROF do Alentejo (Portaria n.º 54/2019): as áreas florestais sensíveis, por perigosidade de incêndio, «a que se refere o artigo 6.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual». A frase está impressa no texto aberto da Portaria n.º 54/2019, de fevereiro de 2019. O artigo 80.º, alínea c), do Decreto-Lei n.º 82/2021 (aberto) revoga o Decreto-Lei n.º 124/2006 com efeitos a partir de 2022, e o artigo 79.º, n.º 8, determina que as referências a «zonas críticas» do decreto revogado se consideram feitas às áreas prioritárias de prevenção e segurança (APPS); o artigo 6.º do Decreto-Lei n.º 124/2006 é, o das zonas críticas. Duas leituras plausíveis: a remissão tem destino pelo artigo 79.º, n.º 8, embora a portaria fale de áreas florestais sensíveis e não de zonas críticas (rejeitada); ou a cláusula não cobre uma remissão para o artigo e a remissão ficou sem destino (confirmada). No texto aberto do Decreto-Lei n.º 124/2006 (original) o artigo 6.º tem a epígrafe «Zonas críticas», identificadas nos planos regionais de ordenamento florestal, o que não coincide com a expressão «áreas florestais sensíveis» da portaria. O próprio regulamento tem o artigo 48.º («Remissões»): quando se verificarem alterações às normas legais citadas, as remissões expressas consideram-se automaticamente remetidas para a nova legislação que resultar delas, o que reforça a leitura de remissão com destino. Não verifiquei se o PROF foi alterado depois de 2019.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/54-2019-119386287",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2006-358491"
+  ]
+}

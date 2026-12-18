@@ -1,0 +1,16 @@
+{
+ "finding": "F-1dc5e4a8a9",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 20.º do regime anexo ao DL 67/2015 faz responder as pessoas coletivas pelos crimes dos «artigos 15.º e 16.º». O artigo 16.º (apostas desportivas fraudulentas) foi revogado pela Lei 14/2024 (artigo 37.º, alínea c)), que não alterou o artigo 20.º e manteve o artigo 15.º (exploração ilícita) em vigor. A Lei 14/2024 criou um crime próprio de «apostas desportivas fraudulentas» (artigo 20.º) e uma norma de responsabilidade penal das pessoas coletivas por todos os crimes nela previstos (artigo 28.º, no texto lido sob o título «Responsabilidade penal das pessoas coletivas e equiparadas»). Duas leituras plausíveis: remissão a artigo revogado que o legislador deveria ter corrigido, mantendo só o artigo 15.º; ou intervalo cuja parte revogada passou a ser coberta pelo regime próprio da Lei 14/2024, sem defeito a corrigir no artigo 20.º. Os textos lidos não decidem qual a intenção.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2015-67098360",
+  "https://diariodarepublica.pt/dr/detalhe/lei/14-2024-837135334"
+ ]
+}

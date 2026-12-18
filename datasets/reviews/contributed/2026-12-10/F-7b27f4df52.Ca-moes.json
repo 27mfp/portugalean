@@ -1,0 +1,16 @@
+{
+ "finding": "F-7b27f4df52",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 1 do artigo 2.º da Portaria 35/2023 define os países de referência «para 2023» (Espanha, França, Itália e Eslovénia), «para efeitos do disposto nos n.os 1 e 5 do artigo 10.º do Decreto-Lei n.º 97/2015». O n.º 5 do artigo 10.º, na versão publicada, previa que os países fossem definidos anualmente por despacho, e hoje consta como revogado na consolidação, em 2026. Mas a portaria vale só para o ano de 2023 (artigos 1.º e 3.º falam de «2023»): o regime esgotou-se em 2023 e não pode voltar a ser aplicado, pelo que não há remissão partida a corrigir. Não identifiquei o ato de 2026 que revogou o n.º 5, que não altera esta conclusão.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/35-2023-206564388",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991"
+ ]
+}

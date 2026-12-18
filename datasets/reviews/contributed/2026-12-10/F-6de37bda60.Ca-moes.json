@@ -1,0 +1,17 @@
+{
+ "finding": "F-6de37bda60",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º do Decreto-Lei n.º 133/2009 manda aplicar as «alíneas d) e j) do n.º 2 do artigo 12.º». O n.º 2 do artigo 12.º nunca teve alíneas (diz que todos os contraentes recebem um exemplar do contrato), tanto na versão de 2009 como na do Decreto-Lei n.º 42-A/2013. As alíneas d) (juros de mora) e j) (reembolso antecipado) estão no n.º 3. A Declaração de Retificação n.º 55/2009 não toca no artigo 3.º nem nesta remissão, e o Decreto-Lei n.º 42-A/2013 só alterou o n.º 2 do artigo 12.º, sem mexer no artigo 3.º. O artigo 3.º não consta como alterado nas versões consolidadas posteriores; não abri esses outros diplomas alteradores.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/55-2009-493054"
+ ]
+}

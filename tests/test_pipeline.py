@@ -176,6 +176,40 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(statuses("No n.º 99. No n.º 3 do mesmo preceito."), [M.TARGET_MISSING, M.AMBIGUOUS])
         self.assertEqual(statuses("No n.º 2 do mesmo preceito e no n.º 3."), [M.AMBIGUOUS, M.RESOLVED_REVOKED])
 
+    def test_same_provision_in_parallel_alineas(self):
+        # DL 252/2000, arts. 34, 35 and 41: sibling alíneas refer to the
+        # previous número, sometimes through an intervening "mesmo número".
+        from ptlaw.analysis.pipeline import Unit
+
+        conn = self.ws.db()
+        self.addCleanup(conn.close)
+        corpus = Corpus(conn)
+        article = corpus.prov[f"{CC}#b1/art-1775"]
+
+        def last(*parts):
+            ctx = ArticleContext(corpus, dict(article, text="\n".join(parts)))
+            first, second = ctx.units
+            first.start = first.end = second.start = 0
+            second.end = len(ctx.text)
+            start = 0
+            for part in parts:
+                end = start + len(part)
+                second.children.append(Unit(second.id + "/al-" + part[0], "alinea", part[0], start, end, second, []))
+                start = end + 1
+            return [(t.status, t.target_id) for t, _ in resolve_citation(ctx, len(ctx.citations) - 1)]
+
+        lead = "a) Com as competências previstas nas alíneas a) a c) do número precedente;"
+        tail = "b) Com as competências previstas nas alíneas d) e e) do mesmo preceito."
+        expected = [(M.RESOLVED, article["id"] + "/n-1/al-" + letter) for letter in "de"]
+        self.assertEqual(last(lead, tail), expected)
+        self.assertEqual(last(lead.replace("número precedente", "n.º 1"),
+                              "b) Alínea c) do mesmo número;", "c" + tail[1:]), expected)
+        for owner in ("n.º 2", "n.º 1 do artigo anterior", "n.os 1 e 2", "n.º 1 do mesmo preceito"):
+            with self.subTest(owner=owner):
+                self.assertEqual(last(lead.replace("número precedente", owner), tail), [(M.AMBIGUOUS, None)] * 2)
+        self.assertEqual(last(lead.replace("a) a c)", "x) a z)"), tail), [(M.AMBIGUOUS, None)] * 2)
+        self.assertEqual(last(lead, "b) Alínea z) do mesmo preceito."), [(M.AMBIGUOUS, None)])
+
     def test_numeros_kept_in_force_by_another_provision(self):
         # DL 54/2024, art. 27.º, using the fixture's live n.º 2 and repealed n.º 3.
         conn = self.ws.db()

@@ -1,0 +1,17 @@
+{
+ "finding": "F-8d77848d71",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Leitura sobre o artigo 15.º, n.º 1, do Decreto-Lei n.º 139-B/2023: as EPERP fazem o concurso de contratação de escola «nos termos do disposto no artigo 40.º do Decreto-Lei n.º 32-A/2023». O Decreto-Lei n.º 209/2026 (publicado a 3 de novembro, em vigor a 4 de novembro, artigo 29.º) revoga o Decreto-Lei n.º 32-A/2023 no artigo 28.º, com ressalva dos artigos 39.º e 40.º só quanto a técnicos especializados, do artigo 44.º e do anexo II; o artigo 27.º, n.º 2, mantém aplicável o decreto de 2023 aos procedimentos de 2026/2027 e aos atos, contratos e colocações deles decorrentes, e o novo regime só produz efeitos a partir de 2027/2028 (n.º 1). O novo regime vale para estabelecimentos públicos do continente (artigo 1.º), não altera o Decreto-Lei n.º 139-B/2023 nem tem cláusula de equiparação de remissões. A consolidação da DRE já mostra o alvo revogado desde 4 de novembro. No dia 10 de dezembro e hoje a revogação está em vigor, mas o decreto de 2023 continua aplicável aos procedimentos de 2026/2027. O artigo 40.º só se mantém quanto às disposições relativas à contratação de técnicos especializados, e o n.º 9 (docentes com habilitação própria) não está nessa ressalva; a consolidação da DRE mostra o artigo como revogado. Duas leituras plausíveis: remissão para norma revogada quanto aos docentes; ou remissão ainda aplicável por via da ressalva e do artigo 27.º, n.º 2. Não abri retificações do Decreto-Lei n.º 209/2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-b-2023-835994078",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-a-2023-212770101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2026-1190370816"
+ ]
+}

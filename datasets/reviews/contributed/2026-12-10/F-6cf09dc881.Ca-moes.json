@@ -1,0 +1,17 @@
+{
+ "finding": "F-6cf09dc881",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 84/2022, artigo 48.º, n.º 1, alínea a), pune a falta ou falsidade de informação «no âmbito do disposto nas alíneas a), b) e c) do n.º 1 do artigo 9.º». O artigo 9.º, como publicado, é uma frase seguida das alíneas a), b) e c) (deveres de informação à ENSE), sem números; o Decreto-Lei n.º 23/2023, artigo 4.º, deu-lhe nova redação também sem n.º 1 e o seu artigo 8.º revogou apenas a alínea b) do n.º 1 do artigo 48.º, mantendo a alínea a). Na data da fotografia (2026-12-10) o texto estava em vigor com este lapso. O Decreto-Lei n.º 219-A/2026, publicado a 3 de dezembro de 2026, revoga todo o Decreto-Lei n.º 84/2022 (artigo 65.º, alínea c)) e entra em vigor no décimo dia seguinte ao da publicação (artigo 68.º), isto é, depois da fotografia e antes de hoje; o seu regime transitório (artigo 66.º) não mantém o artigo 48.º. Não pesquisei declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2023-211443515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-a-2026-1202480792"
+ ]
+}

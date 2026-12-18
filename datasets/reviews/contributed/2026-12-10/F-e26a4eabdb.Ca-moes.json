@@ -1,0 +1,18 @@
+{
+ "finding": "F-e26a4eabdb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Leitura sobre o artigo 6.º, n.º 10, do Decreto-Lei n.º 241/2007 (bombeiros): o montante máximo para os benefícios do n.º 7 é «50 % do valor referido no número anterior», isto é, o n.º 9, que o Decreto-Lei n.º 64/2019 (artigo 2.º) fixou em «um salário mínimo nacional»; a Lei n.º 19/2025 manteve-o («9 - [...]»). A Lei n.º 39/2026, publicada a 3 de agosto de 2026, revoga os n.os 4 e 9 (artigo 4.º) e imprime «9 - [Revogado.]» e «10 - [...]» (artigo 2.º), mas o artigo 5.º só a faz entrar em vigor «com a lei do Orçamento do Estado posterior à sua publicação», sem data própria. A consolidação da DRE no dia da recolha já mostra o n.º 9 revogado, mas sem data de entrada em vigor (versão de 2026-08-03). Pelo calendário legal, a 10 de dezembro a revogação está publicada e ainda não se aplica: o n.º 9 vigora até à entrada em vigor dessa lei orçamental futura, e só então o n.º 10 passa a citar um número revogado, salvo nova redação do n.º 10, que a lei não dá. Esta leitura não depende do estado de nenhuma lei orçamental posterior, que não abri. Duas leituras plausíveis: remissão que ficará sem alvo; ou remissão ainda válida até àquela entrada em vigor. Não abri retificações da Lei n.º 39/2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/241-2007-639318",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2019-122317423",
+  "https://diariodarepublica.pt/dr/detalhe/lei/19-2025-908906754",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2026-1153918000"
+ ]
+}

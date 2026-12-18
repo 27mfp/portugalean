@@ -1,0 +1,16 @@
+{
+ "finding": "F-ddbad320b6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 1.º, n.º 3, do DL 274/88 só admite aos concursos as entidades que se comprometam a cumprir os requisitos dos n.os 2 e 4 do artigo 2.º e «do artigo 5.º do presente diploma». O decreto-lei é um regime de um só momento: fixa os requisitos do concurso público para as novas concessões das zonas de jogo de Espinho e da Póvoa de Varzim com início em 1 de janeiro de 1989 (artigo 1.º, n.º 1). O DL 41/95 revogou o artigo 5.º (artigo 1.º) com efeitos à data da entrada em vigor do DL 10/95 (artigo 2.º), justamente por já não haver fundamento para os limites de participação no capital das concessionárias. A remissão pertence a um procedimento concursal já concluído, pelo que não é um defeito atual. Li o DL 274/88 e o DL 41/95; não verifiquei retificações nem se o DL 274/88 foi alterado depois de 1995.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-1988-378092",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1995-187111"
+ ]
+}

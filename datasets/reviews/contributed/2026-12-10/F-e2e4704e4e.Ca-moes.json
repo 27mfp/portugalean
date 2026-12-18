@@ -1,0 +1,19 @@
+{
+ "finding": "F-e2e4704e4e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º, n.º 4, alínea a), da Lei do Cinema pune a não entrega «no prazo referido no artigo 42.º do Decreto-Lei n.º 25/2018» dos montantes das taxas do artigo 10.º. O artigo 42.º (pagamento até ao dia 10 do mês seguinte ou até ao fim do mês da liquidação) foi revogado pelo Decreto-Lei n.º 74/2021 (artigo 42.º, com efeitos desde 1 de janeiro de 2022), que fixa os prazos de liquidação no seu artigo 10.º e não tem cláusula de remissões. A norma transitória só mantém os artigos 41.º a 43.º para a taxa de exibição de dezembro de 2021. A Declaração de Retificação n.º 2-A/2021 corrige nesta alínea só as remissões internas (n.º 8 do artigo 14.º-B, n.º 6 dos artigos 15.º e 16.º), mantém a remissão para o artigo 42.º e não a corrige. A Lei n.º 55/2012 não foi alterada neste número depois de 2020. Verifiquei as Leis n.º 55/2012 e n.º 74/2020, os Decretos-Leis n.º 25/2018 e n.º 74/2021 e a declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2018-115172414",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243"
+ ]
+}

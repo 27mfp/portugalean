@@ -1,0 +1,17 @@
+{
+ "finding": "F-c0f0318049",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 16.º, n.º 3, da Portaria n.º 195-A/2015 refere a comercialização «notificada nos termos do artigo 17.º do Decreto-Lei n.º 97/2015». O Decreto-Lei n.º 118/2026 revoga o Decreto-Lei n.º 97/2015 (artigo 61.º) e o artigo 62.º manda considerar as referências feitas às correspondentes disposições do novo diploma; o artigo 17.º (comunicação do início, suspensão e cessação da comercialização) corresponde ao artigo 43.º, n.os 2 e 3, do Decreto-Lei n.º 118/2026. A remissão está redirecionada por cláusula expressa e não é defeito. Verifiquei a Portaria n.º 195-A/2015 e os Decretos-Leis n.º 97/2015 e n.º 118/2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/195-a-2015-67644324",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780"
+ ]
+}

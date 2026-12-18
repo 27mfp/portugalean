@@ -1,0 +1,18 @@
+{
+  "finding": "F-f581e85471",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 67.º, n.º 2, alínea b), do Decreto-Lei n.º 11/98 (reorganização do sistema médico-legal), que manda integrar «as escalas de disponibilidade para a prática dos actos urgentes referidas no artigo 47.º». A Lei n.º 45/2004 revogou os artigos 40.º a 54.º do decreto-lei (artigo 33.º, alínea a), em vigor no dia seguinte à publicação, e regula agora as perícias urgentes e o serviço de escala nos seus artigos 13.º e seguintes; não altera o artigo 67.º nem redireciona as remissões ao artigo 47.º. Os artigos que passaram a regular a matéria não são citados. O artigo 67.º sobreviveu às reorganizações posteriores: o Decreto-Lei n.º 96/2001 (artigo 6.º) revogou os capítulos I, II e VII do decreto-lei de 1998, com exceção do artigo 90.º, e manteve em vigor, com adaptações, as matérias de pessoal, exames e perícias e autópsias; e o Decreto-Lei n.º 166/2012, que reorganizou o instituto, só revoga o decreto-lei de 2007 que o regia e não toca no de 1998. Não abri outras alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1998-222631",
+    "https://diariodarepublica.pt/dr/detalhe/lei/45-2004-480519",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2001-345281",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2012-179288"
+  ]
+}

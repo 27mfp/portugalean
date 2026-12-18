@@ -1,0 +1,19 @@
+{
+ "finding": "F-4d16f4add6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º-B, n.º 1, da Lei do Cinema (Lei n.º 55/2012, aditado pela Lei n.º 74/2020) remete para o «n.º 3 do artigo 41.º do Decreto-Lei n.º 25/2018», que fixava a autoliquidação da taxa anual do artigo 10.º, n.º 2. O Decreto-Lei n.º 74/2021 revoga os artigos 41.º a 47.º do Decreto-Lei n.º 25/2018 (artigo 42.º), com efeitos desde 1 de janeiro de 2022, e passa a regular a liquidação no seu artigo 10.º, n.º 2, sem cláusula de remissões. A norma transitória (artigo 41.º) mantém os artigos 41.º a 43.º só para a taxa de exibição de dezembro de 2021, que não é a taxa anual desta remissão. A Lei n.º 55/2012 não foi alterada neste artigo depois de 2020 e a Declaração de Retificação n.º 2-A/2021, da Lei n.º 74/2020, não toca no artigo 10.º-B; não encontrei declaração de retificação do Decreto-Lei n.º 74/2021. A remissão aponta para número revogado com sucessor identificável. Verifiquei as Leis n.º 55/2012 e n.º 74/2020, os Decretos-Leis n.º 25/2018 e n.º 74/2021 e a declaração de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/55-2012-174871",
+  "https://diariodarepublica.pt/dr/detalhe/lei/74-2020-148963298",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2018-115172414",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2021-170175411",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/2-a-2021-154513243"
+ ]
+}

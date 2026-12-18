@@ -1,0 +1,16 @@
+{
+ "finding": "F-bd2034e89c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 5.º, n.º 3, alínea a), da Lei 58/2012 (regime extraordinário de proteção de devedores de crédito à habitação) remete para a participação qualificada «tal como é definida no artigo 13.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras». O DL 157/2014 revogou o artigo 13.º do RGICSF (artigo 24.º, alínea a)), mas o seu artigo 22.º («Remissões») manda considerar as remissões feitas noutros diplomas para artigos específicos do RGICSF como feitas, com as necessárias adaptações, às disposições correspondentes ou às novas disposições aplicáveis do Regime Geral na redação do decreto-lei. Há, portanto, uma cláusula de remissões que cobre esta remissão de outro diploma, e a Lei 58/2014 (agosto de 2014) é anterior ao DL 157/2014, pelo que não reimprimiu a remissão depois da revogação. Li a Lei 58/2012, a Lei 58/2014 e o DL 157/2014; não identifiquei retificações do DL 157/2014 nem a disposição do RGICSF que hoje define participação qualificada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2012-191990",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556"
+ ]
+}

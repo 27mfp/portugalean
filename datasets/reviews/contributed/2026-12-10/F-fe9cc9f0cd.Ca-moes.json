@@ -1,0 +1,17 @@
+{
+  "finding": "F-fe9cc9f0cd",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 58.º da Lei Eleitoral do Presidente da República (Decreto-Lei n.º 319-A/76) impede de inserir propaganda as publicações «referidas no n.º 1 do artigo 54.º» que não tenham feito a comunicação ali prevista. A Lei n.º 72-A/2015 revogou o artigo 54.º (artigo 14.º, alínea b), em vigor desde 24 de julho de 2015) e criou o novo regime da cobertura jornalística em período eleitoral, que não tem comunicação prévia à Comissão Nacional de Eleições nem cláusula de remissões. O artigo 58.º não foi alterado e continua a citar o artigo 54.º, n.º 1, revogado, sem sucessor identificável. A Lei n.º 143/85 deu ao artigo 58.º a redação atual, com a mesma remissão para o artigo 54.º, n.º 1. Verifiquei o Decreto-Lei n.º 319-A/76 e as Leis n.º 143/85 e n.º 72-A/2015.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-a-1976-655916",
+    "https://diariodarepublica.pt/dr/detalhe/lei/72-a-2015-69866640",
+    "https://diariodarepublica.pt/dr/detalhe/lei/143-1985-564260"
+  ]
+}

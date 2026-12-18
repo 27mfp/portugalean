@@ -1,0 +1,18 @@
+{
+ "finding": "F-c9c34aeae5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 237.º, n.º 3, do Código dos Valores Mobiliários manda aplicar o «artigo 148.º», mas o próprio artigo 237.º foi revogado pelo Decreto-Lei n.º 52/2006 (artigo 12.º, alínea a), em vigor desde 30 de março de 2006) e é reimpresso como «(Revogado.)» no Decreto-Lei n.º 357-A/2007. O artigo 148.º, sobre cooperação com autoridades estrangeiras, só foi revogado pela Lei n.º 99-A/2021, que também não repõe o artigo 237.º. A citação consta de um artigo sem vigência, e a consolidação mantém o texto antigo; não há remissão viva a avaliar. Verifiquei o Decreto-Lei n.º 486/99, os Decretos-Leis n.º 52/2006 e n.º 357-A/2007 e a Lei n.º 99-A/2021.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222",
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512"
+ ]
+}

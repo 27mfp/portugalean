@@ -1,0 +1,17 @@
+{
+ "finding": "F-6fd8fc33b5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 130.º da Lei Eleitoral do Presidente da República (Decreto-Lei n.º 319-A/76) pune quem infringir o «artigo 50.º», que proibia a divulgação de sondagens desde o início da campanha até ao dia seguinte à eleição. A Lei n.º 31/91 revogou o artigo 50.º (artigo 16.º, em vigor desde 25 de julho de 1991) e criou regime próprio de sondagens, sem alterar o artigo 130.º nem prever cláusula de remissões. A Lei n.º 10/2000 revogou a Lei n.º 31/91 (artigo 20.º) e regula a matéria de outro modo (proibição do fim da campanha ao encerramento das urnas no artigo 10.º, com coimas no artigo 17.º), sem mencionar o Decreto-Lei n.º 319-A/76 nem repor o artigo 50.º. O artigo 130.º continua a remeter para artigo revogado, sem sucessor com a mesma sanção penal. Verifiquei o Decreto-Lei n.º 319-A/76 e as Leis n.º 31/91 e n.º 10/2000.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-a-1976-655916",
+  "https://diariodarepublica.pt/dr/detalhe/lei/31-1991-662558",
+  "https://diariodarepublica.pt/dr/detalhe/lei/10-2000-303580"
+ ]
+}

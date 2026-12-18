@@ -1,0 +1,18 @@
+{
+ "finding": "F-0ab1308402",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 44.º-A, n.º 2, do Decreto-Lei n.º 11/2008 (aditado pela Lei n.º 47/2019) diz que o n.º 1 «não obsta ao caráter de gratuitidade plasmado no artigo 44.º». O Decreto-Lei n.º 139/2019 revogou o artigo 44.º e todo o Decreto-Lei n.º 11/2008 «com exceção do n.º 1 do artigo 44.º-A e dos n.os 1 e 3 do artigo 44.º-B» (artigo 39.º, em vigor desde 1 de dezembro de 2019), e a Lei n.º 13/2023 revogou ainda os n.os 1 e 3 do artigo 44.º-B. O n.º 2 do artigo 44.º-A, que contém a remissão, está ele próprio revogado desde 1 de dezembro de 2019; só subsiste o n.º 1, sem remissões. Não há remissão em vigor que avaliar. Verifiquei os Decretos-Leis n.º 11/2008 e n.º 139/2019 e as Leis n.º 47/2019 e n.º 13/2023.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2008-248483",
+  "https://diariodarepublica.pt/dr/detalhe/lei/47-2019-122996203",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2019-124716448",
+  "https://diariodarepublica.pt/dr/detalhe/lei/13-2023-211340863"
+ ]
+}

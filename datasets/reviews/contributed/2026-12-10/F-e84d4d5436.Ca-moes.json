@@ -1,0 +1,16 @@
+{
+  "finding": "F-e84d4d5436",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 16.º, n.º 1, alínea c), da Lei n.º 12/2009 (tecidos e células de origem humana), que remete para a regulamentação «aprovada nos termos previstos na alínea c) do artigo 33.º». A Lei n.º 99/2017 revogou o artigo 33.º (artigo 15.º), em vigor 30 dias após a publicação, e alterou outros artigos da lei de 2009 sem tocar no artigo 16.º; a competência regulamentar passou a constar do artigo 4.º, n.º 5, que a alínea c) não cita. Não há norma que redirecione as remissões. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2009-603264",
+    "https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-f3dddfecb0",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 7.º do Decreto-Lei n.º 202/2004 (recursos cinegéticos), segundo o qual nas áreas classificadas se aplicam as adaptações previstas «nos artigos 116.º e seguintes». O Decreto-Lei n.º 201/2005 revogou o artigo 116.º (artigo 2.º) e, no mesmo ato, republicou o diploma com o artigo 7.º inalterado e o artigo 116.º como «(Revogado.)», sem norma que redirecione a remissão. A remissão de intervalo («e seguintes») começa num artigo revogado pelo próprio ato que reproduziu a remissão; os artigos 117.º e seguintes subsistem, mas o ponto de partida do intervalo desapareceu, pelo que a remissão fica defeituosa. O Decreto-Lei n.º 2/2011, que alterou outros artigos do decreto-lei de 2004 e o republicou em anexo (artigo 10.º), imprime de novo o artigo 7.º com a mesma remissão e o artigo 116.º como «(Revogado.)», sem redirecionamento. Não abri as alterações posteriores a 2011 (uma pesquisa pública indica alterações entre 2015 e 2024, nenhuma mostrada como tocando no artigo 7.º) nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605"
+  ]
+}

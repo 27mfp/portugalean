@@ -1,0 +1,15 @@
+{
+ "finding": "F-de03c5b226",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 83.º, n.º 1, da Lei 49/86 (Orçamento do Estado para 1987) dispõe que «durante o ano de 1987» o imposto para o serviço de incêndios é cobrado nos termos dos §§ 1.º a 5.º do artigo 708.º do Código Administrativo, sem prejuízo da Lei 10/79. É uma norma orçamental de vigência limitada ao ano de 1987, há muito esgotada, pelo que a remissão para o artigo 708.º do Código Administrativo, mesmo que este esteja hoje revogado, não é um defeito atual. Li a Lei 49/86 (artigo 83.º); não abri o Código Administrativo nem o ato que revogou o artigo 708.º, e a rejeição assenta só na natureza anual da norma citante.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-1986-627050"
+ ]
+}

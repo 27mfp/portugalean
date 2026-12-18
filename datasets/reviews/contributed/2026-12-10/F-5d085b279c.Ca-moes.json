@@ -1,0 +1,17 @@
+{
+  "finding": "F-5d085b279c",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 76.º, n.º 1, da Orgânica da Secretaria Regional da Habitação e Equipamentos (Decreto Regulamentar Regional n.º 12/98/A), que trata da transição dos funcionários que, após o concurso de regularização «cuja abertura foi determinada por força do disposto nos artigos 37.º e seguintes do Decreto-Lei n.º 427/89», ingressaram em categoria não correspondente às funções. A Lei n.º 12-A/2008 revogou o Decreto-Lei n.º 427/89 (artigo 116.º, alínea x), em vigor no primeiro dia do mês seguinte à publicação de 27 de fevereiro de 2008. A remissão apenas identifica o facto histórico que originou o concurso já realizado, e a regra de transição é uma norma esgotada de 1998; a revogação do decreto-lei de 1989 não a deixa sem sentido. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-1998-516914",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/427-1989-550586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-93fb8244b7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 10.º, n.º 3, do DRR 11/2001/A (autoridade de saúde nos Açores), na redação do DRR 6/2010/A, diz que «no caso previsto no número anterior» a definição do âmbito de atuação de cada delegado de saúde cabe à autoridade de saúde regional, por despacho. O mesmo DRR 6/2010/A escreveu o artigo 10.º com «2 - (Revogado.)» e revogou os n.os 2 e 5 (artigo 4.º), e só o n.º 1 descreve o caso de nomeação de mais de um delegado de saúde no mesmo concelho. A remissão «número anterior» foi escrita no próprio ato que revogou o número intermédio, e lê-se, pelo contexto, como feita ao n.º 1; a letra do «número anterior» é um efeito da renumeração, não um defeito de citação nem uma remissão que tenha ficado sem objeto. O decreto não tem cláusula de remissões. Li o DRR 11/2001/A e o DRR 6/2010/A; não abri alterações posteriores ao artigo 10.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2001-644159",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2010-612248"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-368fa67ca0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º do Decreto-Lei n.º 102/85 (p. 975) manda emitir o diploma de encarte aos sargentos que, à entrada em vigor do decreto-lei, já pertenciam aos quadros permanentes e estavam no ativo. O artigo 4.º, n.º 1, ressalva este caso e o artigo 7.º exige o averbamento das promoções anteriores. O modelo constava então do artigo 3.º, n.º 1. O artigo 2.º do Decreto-Lei n.º 203/92 substituiu esse artigo por um parágrafo sem numeração. A remissão respeita à emissão inicial para aquele grupo. A emissão para novos ingressos segue a regra do artigo 2.º do Decreto-Lei n.º 102/85 e do artigo 115.º, n.os 1 e 2, alínea b), do EMFAR, republicado pelo Decreto-Lei n.º 77/2023.",
+ "reviewer": {
+  "github": "manel1874",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1985-325511",
+  "https://files.diariodarepublica.pt/1s/1985/04/08300/09750981.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-1992-233309",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2023-221225698"
+ ]
+}

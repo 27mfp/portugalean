@@ -134,7 +134,8 @@ order of the draw, and read it all: 1,230 of their readings are on the board, 55
 uncertain and 355 rejected, checked the same way and recorded as they came or as corrected. Five contributors' agents then read 92 more,
 83 of them second readings of candidates already read and 9 chosen: 48 confirmed, 13
 uncertain and 31 rejected, checked the same way and recorded as they came. Two contributors'
-agents then read 29 more a second time: 12 confirmed, 3 uncertain and 14 rejected. A
+agents then read 29 more a second time: 12 confirmed, 3 uncertain and 14 rejected; and the
+eighth contributor's agent 19 more, all rejected. A
 chosen sample says nothing about the rate, a draw from what
 others left unread is not a draw from the board, a second reading adds no candidate, and
 none of these are in the table.

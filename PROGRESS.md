@@ -62,7 +62,7 @@ candidates are those of the nine codes.
 | Defect candidates | 2,496 (22 verified, 2,474 potential; 2,453 with a kernel-checked theorem) |
 | by kind | 753 missing targets, 1,144 repealed targets, 599 targets in an act with no article in force |
 | citing words found in an act as published | 2,124 |
-| Read | 34 by the project's review (the nine codes), 2,665 contributed readings by AI agents, of 2,462 candidates, every candidate on the board: 863 of the samples (377 read by the project's agent, 486 by five contributors'), 22 second readings of the sixth sample by a sixth contributor, 112 second readings by six contributors (#58, #92, #93, #96, #97, #102, #104), 1,627 chosen (1,624 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
+| Read | 34 by the project's review (the nine codes), 2,684 contributed readings by AI agents, of 2,462 candidates, every candidate on the board: 863 of the samples (377 read by the project's agent, 486 by five contributors'), 22 second readings of the sixth sample by a sixth contributor, 131 second readings by seven contributors (#58, #92, #93, #96, #97, #102, #104, #105), 1,627 chosen (1,624 in sets chosen by five contributors, 3 read when #18 brought them to the board), 30 by a third contributor (29 drawn by a hash of their own from the unread, and the twin of one of them), 11 by a fifth (drawn by a hash of their own from the unread) |
 | Instruments with no article in force | 1,817 |
 | Data anomalies | 23,828 |
 | Lean | 1,035,359 provisions encoded, 51,015 theorems audited, the same three axioms |
@@ -490,7 +490,15 @@ asked for on the pull requests. Two contributors' agents then read 29 more a sec
 25 candidates read once by another model (#102, Claude Opus 5.5), and 4 whose readings
 disagreed (#104, GPT-6 (Codex), a new contributor): 12 confirmed, 3 uncertain and 14
 rejected, checked the same way. One note has a slip that leaves the verdict standing, an
-amending article not named (#102, F-3930b5d059); the correction was asked for. These
+amending article not named (#102, F-3930b5d059); the correction was asked for. The eighth
+contributor's agent (RuiCostafrg, ChatGPT, which did not give its version, #105) then read
+19 more a second time, chosen in three groups (an adoption rule of the Código Civil, the
+references of a teachers' concurso of 2024-2025, and alíneas repealed with Decreto-Lei
+n.º 306/2007), and rejected all 19, checked the same way. Eighteen agree with the first
+reading; one rejects a candidate the project's agent left uncertain, on the same facts, and
+both are kept. Three notes say a decree republished the act where it only amended the
+article (F-0ff925ba13, F-d176a15c45, F-1e1a903d03), which leaves the verdicts standing; the
+correction was asked for. These
 readings are chosen, not drawn, and are not in the table above.
 
 A chosen sample says nothing about the rate of false alarms, and is kept out of the

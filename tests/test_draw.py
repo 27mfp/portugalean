@@ -34,6 +34,33 @@ class Draw(unittest.TestCase):
         self.assertEqual(draw.draw(board, {c["id"] for c in board}, 50), [])
         self.assertEqual(draw.draw([], set(), 50), [])
 
+    def test_rounds_reach_every_unread_id_even_with_new_kinds(self):
+        board = [{"id": f"F-{i:010x}", "rule": rule}
+                 for i, rule in enumerate(["common"] * 30 + ["rare"] * 3 + ["new"] * 2)]
+        initial = {c["id"] for c in board[:29]}
+        expected = {c["id"] for c in board} - initial
+        for size in (1, 2, 5, 50, 10**400):
+            skip = initial.copy()
+            for _ in range(len(expected)):
+                batch = draw.draw(board, skip, size)
+                ids = {c["id"] for c in batch}
+                self.assertEqual(len(batch), min(size, len(board) - len(skip)))
+                self.assertEqual(len(ids), len(batch))
+                self.assertTrue(ids.isdisjoint(skip))
+                skip.update(ids)
+            self.assertEqual(skip - initial, expected)
+            self.assertEqual(draw.draw(board, skip, size), [])
+        self.assertEqual(draw.draw(board, initial, 0), [])
+
+    def test_redistribution_preserves_board_weights_and_rank(self):
+        board = [{"id": str(i), "rule": rule} for i, rule in enumerate("a" * 12 + "b" * 8 + "c" * 4)]
+        # The six places start as 3:2:1. The first kind has no unread
+        # candidates, so its places split 2:1 between the remaining kinds.
+        skip = {c["id"] for c in board[:12]}
+        first = sorted(board[12:20], key=lambda c: draw.rank(c["id"]))[:4]
+        second = sorted(board[20:], key=lambda c: draw.rank(c["id"]))[:2]
+        self.assertEqual(draw.draw(board, skip, 6), first + second)
+
     def test_negative_sample_size_is_rejected(self):
         with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
             with self.assertRaises(SystemExit) as error:

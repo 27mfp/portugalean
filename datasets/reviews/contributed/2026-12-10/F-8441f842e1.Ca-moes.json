@@ -1,0 +1,20 @@
+{
+ "finding": "F-8441f842e1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 9.º, n.º 3, alínea e), do anexo ao Decreto-Lei n.º 36/2023 (orgânica das CCDR) fala nas «áreas de política pública referidas na alínea a) do n.º 1 do artigo 3.º». O artigo 3.º («Missão») é de corpo único com alíneas, sem n.º 1, e a alínea a) é a das estratégias de desenvolvimento regional; as áreas de política pública estão na alínea b). Os Decretos-Leis n.os 103/2024, 117/2025 e 131/2025 só acrescentam e renumeram alíneas do artigo 3.º, sem lhe dar números e sem tocar no artigo 9.º; a Declaração de Retificação n.º 15-A/2023 e a n.º 1/2026/1 não respeitam a estes artigos. O destino reconhece-se (alínea b)), mas a remissão escrita não existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2023-213558633",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2024-899204480",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2025-944410938",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2025-992627243",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/15-a-2023-216187412",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/1-2026-1005948604"
+ ]
+}

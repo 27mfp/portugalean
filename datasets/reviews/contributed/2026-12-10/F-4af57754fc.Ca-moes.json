@@ -1,0 +1,18 @@
+{
+  "finding": "F-4af57754fc",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 34.º, n.º 5 da Lei n.º 66-B/2012 (Orçamento do Estado para 2013), que aplica os «n.os 8, 9 e 10 do artigo 32.º da Lei n.º 53/2006» às «licenças extraordinárias vigentes». A Lei n.º 64-B/2011 revogou o artigo 32.º (artigo 38.º) mas manteve, no n.º 6, o regime para quem já tinha licença extraordinária, sem prorrogação, e a Lei n.º 80/2013 revoga a Lei n.º 53/2006 (artigo 45.º, alínea a)) e repete essa ressalva no artigo 47.º, n.º 6. A norma orçamental visa precisamente as licenças já concedidas, pelo que a referência não está quebrada. Confirmei o texto dos três atos; o resultado coincide com o de outro leitor para a mesma norma (F-410c38617e). A consolidação do DRE não liga retificações ao artigo 34.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575",
+    "https://diariodarepublica.pt/dr/detalhe/lei/80-2013-484160"
+  ]
+}

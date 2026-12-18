@@ -1,0 +1,18 @@
+{
+ "finding": "F-61d833dd1a",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 22.º, alínea f), dos estatutos da ENMC (anexo ao Decreto-Lei n.º 339-D/2001, republicados pelo Decreto-Lei n.º 165/2013) remete para «o n.º 4 do artigo 24.º». O ponto 12 da Declaração de Retificação n.º 9-A/2014 substituiu a referência pelo n.º 4 do artigo 20.º, relativo ao fundo estatutário, apenas no anexo de republicação. O artigo 4.º do Decreto-Lei n.º 165/2013 manteve a citação do artigo 24.º e a republicação pelo Decreto-Lei n.º 69/2018 voltou a imprimi-la. O artigo 24.º termina no n.º 3, revogado. O lapso subsiste no texto publicado apesar de se identificar o destino pretendido.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/339-d-2001-421437",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-a-2014-585223",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764"
+ ]
+}

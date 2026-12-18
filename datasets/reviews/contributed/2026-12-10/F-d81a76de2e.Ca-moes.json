@@ -1,0 +1,18 @@
+{
+  "finding": "F-d81a76de2e",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 3 da Portaria n.º 229-A/2014 (regime excecional para a remoção dos resíduos das escombreiras de São Pedro da Cova), segundo o qual a transferência da ANR para a IGAMAOT decorre «nos termos do artigo 12.º da Portaria n.º 72/2010». A Portaria n.º 278/2015 revoga a Portaria n.º 72/2010 (artigo 14.º), sem cláusula de remissão; o seu artigo 13.º só trata da liquidação de 2015. Mas a Portaria n.º 229-A/2014 diz no artigo 7.º que o regime «vigora até à conclusão dos trabalhos de remoção», e nenhum ato aberto diz se estão concluídos. A Portaria n.º 308-A/2020 reescreveu os artigos 3.º e 4.º da Portaria n.º 229-A/2014 sem alterar o artigo 5.º, n.º 3. O regime ainda era aplicado em 2020, cinco anos após a revogação. A remissão ficou sem destino, mas não apurei se entretanto se esgotou a medida.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2014-58801098",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/72-2010-617107",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/278-2015-70262479",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/308-a-2020-152531791"
+  ]
+}

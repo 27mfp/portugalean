@@ -1,0 +1,16 @@
+{
+ "finding": "F-5f3a0caac7",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 32.º, n.º 2, do DLR 9/99/A (observação de cetáceos), «direito transitório», manda as empresas já existentes cumprir o «n.º 2 do artigo 5.º», salvo a alínea f), para a qual têm um ano a contar da entrada em vigor do diploma (1999), sob pena de caducidade da licença. O DLR 10/2003/A reescreveu o art. 5.º, com «2 - (Revogado.)» e passando os requisitos de licenciamento (incluindo a alínea f), quadro técnico mínimo) para o n.º 3, sem tocar no art. 32.º. A regra do art. 32.º é uma norma transitória de prazos de 30 dias e de um ano contados de 1999, há muito esgotados; a remissão para o n.º 2 do art. 5.º descreve um regime que já não se pode aplicar, pelo que não é defeito de norma operante. A consolidação liga só os DLR 10/2003/A e 13/2004/A e nenhuma retificação; o DLR 13/2004/A não foi aberto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-1999-150515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2003-217369"
+ ]
+}

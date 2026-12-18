@@ -1,0 +1,16 @@
+{
+ "finding": "F-52df6b3aa4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 2.º, n.º 5, do DL 33/2020 (acesso ao ensino superior de estudantes de sistemas estrangeiros em 2020-2021) diz que «o disposto no n.º 2» se aplica à mudança de par instituição/curso. O art. 3.º do DL 70-C/2021 revogou o DL 33/2020 «com exceção do n.º 5 do artigo 2.º», pelo que o n.º 2 foi revogado e o n.º 5 mantido de propósito (o art. 3.º, n.º 2, do DL 33/2020 já dizia que os efeitos subsistem quanto ao n.º 5 do art. 2.º). Duas leituras plausíveis: remissão para n.º 2 revogado; ou remissão incorporadora que se mantém, lendo-se o n.º 2 tal como estava (regra de dispensa de provas, que o art. 2.º, n.º 2, do DL 70-C/2021 repete para 2021-2022, com o seu n.º 6 igual ao n.º 5 de 2020). Não há cláusula de remissão. Por isso uncertain. A consolidação só liga o DL 70-C/2021 e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2020-136990468",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-c-2021-169269297"
+ ]
+}

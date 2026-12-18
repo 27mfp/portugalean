@@ -1,0 +1,17 @@
+{
+  "finding": "F-3f1b27e615",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 19.º, n.º 1 do Decreto-Lei n.º 146/2014 (estacionamento com taxa em vias municipais) obriga ao sigilo profissional «de acordo com o disposto no artigo 17.º da Lei n.º 67/98, de 26 de outubro». O artigo 66.º, n.º 1 da Lei n.º 58/2019 revoga a Lei n.º 67/98 sem cláusula de remissão (não encontrei nenhuma), e o artigo 62.º, n.º 1 só mantém normas de legislação especial. O contexto não é de tratamento de dados para fins penais ou de segurança pública. O artigo não foi alterado depois (consolidação de 2014-10-09); não vi retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2014-58228086",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982"
+  ]
+}

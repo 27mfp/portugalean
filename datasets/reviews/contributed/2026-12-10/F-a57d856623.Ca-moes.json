@@ -1,0 +1,16 @@
+{
+ "finding": "F-a57d856623",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 117.º-D, n.º 4, do Código do Registo Predial, na redação do art. 2.º do DL 125/2013 (em vigor desde 2013-09-01), manda aplicar o n.º 3 do art. 66.º à «causa de rejeição a que se refere o número anterior». O número anterior é o n.º 3, que o DL 116/2008 já tinha revogado («3 - (Revogado.)»; o DL 125/2013 reimprime-o como «[...]» e a republicação como «[Revogado]»). A causa de rejeição, a falta de pagamento de preparo, consta do n.º 2, mas o texto escrito aponta para um número revogado. Não há norma transitória nem cláusula de remissão. Li o DL 125/2013 (art. 2.º, art. 8.º e a republicação) e o DL 116/2008; a consolidação do Código não liga retificação do DL 125/2013 e as demais alterações do art. 117.º-D não mexem no n.º 4.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492"
+ ]
+}

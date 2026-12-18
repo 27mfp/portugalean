@@ -1,0 +1,18 @@
+{
+ "finding": "F-ceab5600f5",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 519-F2/79, artigo 34.º, n.º 3 (as worded by Decreto-Lei n.º 300/93, artigo 1.º) applies to the appointment of conservadores auxiliares 'o disposto no n.º 1 do artigo 30.º do presente diploma'. Decreto-Lei n.º 115/2018, artigo 48.º, alínea a), repeals 'os artigos 21.º, 23.º a 33.º, 35.º, ... do Decreto-Lei n.º 519-F2/79' (artigo 30.º whole, effects from 1 January 2018), and artigo 34.º is not in the list, so the citing sentence survives. Neither Decreto-Lei n.º 115/2018 nor Decreto-Lei n.º 145/2019 has a clause on references or keeps the old appointment rule alive; the transitional articles 39.º to 46.º of Decreto-Lei n.º 115/2018 deal with career transition, not with this rule.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1993-633943",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2019-124917021"
+ ]
+}

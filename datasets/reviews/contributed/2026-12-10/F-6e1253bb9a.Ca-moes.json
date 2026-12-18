@@ -1,0 +1,18 @@
+{
+  "finding": "F-6e1253bb9a",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 1, da Portaria n.º 175/2023, na redação da Portaria n.º 426/2025/1, que remete para as reduções e exclusões previstas no «n.º 4 do artigo 63.º da Portaria n.º 54-A/2023». A Portaria n.º 482-B/2025/1, publicada a 31 de dezembro de 2025, alterou o artigo 63.º da Portaria n.º 54-A/2023 e imprime o n.º 4 como «(Revogado.)», com produção de efeitos a 1 de janeiro de 2025 (artigo 10.º, n.º 2, alínea a)), mas não alterou a Portaria n.º 175/2023 nem redirecionou a remissão. Só esta das quatro remissões do n.º 1 é afetada, e as outras três continuam a funcionar, pelo que a citação pode ler-se como parcialmente quebrada ou como ainda útil para as restantes, e o texto não permite escolher. Abri também o texto de 2023 das Portarias n.os 54-A/2023 e 175/2023, em que o n.º 4 do artigo 63.º remetia para o diploma de avaliação dos incumprimentos. Não abri alterações posteriores à Portaria n.º 482-B/2025/1 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/426-2025-955747734",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/482-b-2025-993315591",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/54-a-2023-207942895",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/175-2023-214724645"
+  ]
+}

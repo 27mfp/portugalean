@@ -1,0 +1,15 @@
+{
+ "finding": "F-a69fb9cb37",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 5.º, n.º 3, do Anexo XII do Decreto-Lei n.º 79/2011 (doença de Newcastle) manda o proprietário ou criador cumprir as medidas oficiais do número anterior, «com excepção da alínea anterior». Leitura literal: o n.º 3 não tem alíneas, pelo que nenhuma «alínea anterior» existe dentro dele e a unidade citada não existe. Leitura pretendida: a última alínea do n.º 2, a alínea h) (inquérito epidemiológico, que cabe à DGV e não ao criador), que é um destino único e claro. Trata-se de um lapso de unidade (alínea em vez de «alínea h) do número anterior») com destino identificável. O artigo não foi alterado depois (consolidação sem alterações ao artigo 5.º do anexo).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2011-670027"
+ ]
+}

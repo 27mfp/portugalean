@@ -1,0 +1,18 @@
+{
+  "finding": "F-e4aba4800a",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 1.º, n.º 2 do Decreto-Lei n.º 164/92 (emolumentos no crédito jovem bonificado), que torna a redução «cumulável com a isenção prevista no n.º 5 do artigo 23.º do Decreto-Lei n.º 328-B/86». O artigo 34.º, n.º 1, alínea a) do Decreto-Lei n.º 349/98 revoga o Decreto-Lei n.º 328-B/86, mas o n.º 2 do mesmo artigo diz que as disposições de outros diplomas que remetam para os decretos-leis revogados «consideram-se feitas para as disposições correspondentes do presente diploma»; e o artigo 23.º, n.º 5 do Decreto-Lei n.º 349/98 reproduz o texto («a hipoteca … poderá ser registada pelo montante máximo … sendo o registo gratuito na parte que exceder o capital mutuado»). A remissão tem destino. A Declaração de Retificação n.º 130/92 (aberta) só corrige o n.º 1 do artigo 1.º. Não verifiquei o estado atual do Decreto-Lei n.º 349/98.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-1992-274444",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-b-1986-148780",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/130-1992-423393"
+  ]
+}

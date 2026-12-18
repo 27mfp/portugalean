@@ -1,0 +1,17 @@
+{
+ "finding": "F-d511437630",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Disposição que já cumpriu a sua função. A Lei n.º 47/2008, artigo 3.º, regulou a operação única de carregamento inicial de eleitores na base de dados do recenseamento, em 2008, com prazos próprios (n.os 5 a 7); o n.º 4, que cita a alínea b) do n.º 1 do artigo 8.º da Lei n.º 7/2007, é uma regra dessa operação. A inscrição corrente dos titulares de cartão de cidadão rege-se pelo artigo 9.º da Lei n.º 13/99, que tem a sua própria remissão. A alínea b) só foi revogada pela Lei n.º 61/2021, artigo 5.º, treze anos depois. O texto imprime ainda mal a data da lei citada («8 de Fevereiro» em vez de 5), lapso que a Declaração de Rectificação n.º 54/2008 não corrigiu.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-2021-169832468",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/54-2008-452960"
+ ]
+}

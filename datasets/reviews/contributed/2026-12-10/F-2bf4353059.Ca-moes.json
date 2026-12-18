@@ -1,0 +1,17 @@
+{
+ "finding": "F-2bf4353059",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 74.º, n.º 1, do Decreto-Lei n.º 82/2021 foi publicado com «alínea a) do n.º 2» sem indicar o artigo; a Declaração de Retificação n.º 39-A/2021 corrigiu para «alínea a) do n.º 2 do artigo 72.º», que é o texto atual. O artigo 72.º, n.º 2, alínea a), existe, mesmo depois da Lei n.º 18/2026, que reescreveu o n.º 2 e revogou os n.os 4, 6 e 7 do artigo 72.º: a alínea a) continua a tratar das contraordenações qualificadas como leves. A remissão é, por isso, válida; não há destino em falta.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2021-172745163",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-a-2021-175780056",
+  "https://diariodarepublica.pt/dr/detalhe/lei/18-2026-1103945165"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-5109c3647c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 17.º, n.º 2, do DL 183/2008 (ULS do Alto Minho) refere os funcionários que «nos termos do número anterior» mantenham o regime de proteção social da função pública; o n.º 1 era o regime geral da segurança social, ressalvado o regime de opção. A alínea e) do art. 8.º do DL 12/2015 revogou o n.º 1 do art. 17.º (e os arts. 4.º a 12.º, 14.º a 16.º e 18.º a 20.º), mas deixou o n.º 2 e o n.º 3, em vigor desde 2015-01-31, sem cláusula que redirecione a remissão. Duas leituras plausíveis: o n.º 2 remete para número revogado; ou o próprio DL 12/2015 transferiu o regime das ULS para o DL 233/2005 (arts. 1.º, 2.º e 6.º, estatutos do anexo III, adaptação em 120 dias), e o regime de proteção social dos hospitais, E. P. E. (art. 19.º do DL 233/2005, republicado no anexo III do DL 12/2015) tem o mesmo conteúdo, de modo que o n.º 2 é resquício do regime anterior. Por isso uncertain. O DL 52/2022 (Estatuto do SNS) e o DL 102/2023 (reestruturação das ULS), lidos, não mencionam nem revogam o DL 183/2008 (o DL 102/2023 só cita o DL 12/2015 a propósito da ULS de Castelo Branco). A consolidação do DL 183/2008 não liga retificações e não encontrei retificação do DL 12/2015.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2008-453991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2015-66325236",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2023-223906278"
+ ]
+}

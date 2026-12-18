@@ -1,0 +1,25 @@
+{
+ "finding": "F-5e5a000e6f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Leitura sobre o artigo 5.º, n.º 2, alínea a), do Código do IUC (anexo II à Lei n.º 22-A/2007): a isenção das pessoas com deficiência vale «nas condições previstas nos n.os 5 e 6». A redação do n.º 6 aqui relevante consta da Lei n.º 83-C/2013 (artigo 201.º), pois o n.º 6 do texto de 2007 era outro (reconhecimento da isenção das instituições particulares de solidariedade social): «A isenção nos termos do número anterior não prejudica a liquidação nos termos gerais, caso o contribuinte venha a optar por usufruir do benefício relativamente a outro veículo no mesmo ano». As alterações posteriores do artigo 5.º que reproduzem o n.º 6 (Leis n.os 82-B/2014, 42/2016, 114/2017, 71/2018, 2/2020 e 75-B/2020, e Decreto-Lei n.º 41/2016) imprimem «6 - ...», isto é, sem o alterar; a Lei n.º 21/2021 não lhe toca (só revoga a alínea a) do n.º 8). O Decreto-Lei n.º 161/2026 reescreve o n.º 5 (um veículo por ano, limite de 240 €), imprime «6 - [Revogado.]» e revoga os n.os 4 e 6 (artigo 5.º), com efeitos a 1 de janeiro de 2027 (artigo 7.º), ao centralizar a liquidação anual por sujeito passivo. Imprime o n.º 2 como «[...]», não o altera, não tem cláusula de remissões, e o artigo 6.º só traz regras transitórias de pagamento para 2027. A 10 de dezembro o n.º 6 está em vigor: a revogação está publicada e ainda não se aplica (a consolidação da DRE já a mostra, com produção de efeitos a 2027-01-01). Duas leituras plausíveis: a partir de 2027 a alínea a) remete para um número revogado; ou a remissão fica só para o n.º 5, cujo novo texto já traz a regra de um veículo por ano. Não abri retificações do decreto-lei de 2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/161-2026-1154275218",
+  "https://diariodarepublica.pt/dr/detalhe/lei/21-2021-161766414",
+  "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527",
+  "https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825"
+ ]
+}

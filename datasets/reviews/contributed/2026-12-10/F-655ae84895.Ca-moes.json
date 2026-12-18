@@ -1,0 +1,16 @@
+{
+ "finding": "F-655ae84895",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º do Decreto-Lei n.º 368-A/83, na redação do artigo 2.º do Decreto-Lei n.º 3/86, tem alíneas a) a c) e diz, na alínea b), «os valores mínimo e máximo referidos no número anterior». Não há número anterior: os valores mínimo e máximo estão na alínea a), que é o destino único. O Decreto-Lei n.º 3/86 imprime o texto assim e a consolidação não regista alteração posterior (os Decretos-Leis n.os 9/84 e 157/84 são anteriores e não foram abertos).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/368-a-1983-319155",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1986-616468"
+ ]
+}

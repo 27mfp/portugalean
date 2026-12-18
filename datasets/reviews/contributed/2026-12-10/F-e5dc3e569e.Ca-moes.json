@@ -1,0 +1,19 @@
+{
+ "finding": "F-e5dc3e569e",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 133.º, n.º 2, alínea a), do Regulamento dos Meios de Salvação (anexo ao Decreto-Lei n.º 191/98) manda incluir o equipamento das «alíneas a), b), c), d), e), f), h), i) e n) do n.º 2 do artigo 114.º». O n.º 2 do artigo 114.º trata da marcação «Pack A» e não tem alíneas; as alíneas indicadas são as do n.º 1 (a alínea b é a navalha). A formulação está no texto original e o Decreto-Lei n.º 9/2011 reimprime-a sem a corrigir; a Declaração de Retificação n.º 11-R/98 e os Decretos-Leis n.º 271/2001 e 138/2002 não tocam nos artigos 114.º e 133.º. Esta leitura cobre a alínea b citada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/191-1998-485046",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2011-280895",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-r-1998-182255",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2001-621555",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2002-159691"
+ ]
+}

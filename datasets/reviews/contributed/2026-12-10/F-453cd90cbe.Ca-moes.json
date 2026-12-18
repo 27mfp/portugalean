@@ -1,0 +1,21 @@
+{
+ "finding": "F-453cd90cbe",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 10.º, n.º 20, do regulamento anexo ao Despacho 7702-C/2012 (transporte não urgente de doentes) manda comprovar por recibos o limite máximo mensal de pagamento pelo utente «previsto no n.º 5 do artigo 4.º da Portaria n.º 142-B/2012, de 15 de maio». O artigo 3.º da Portaria 83/2016 revogou os n.os 5 e 6 do artigo 4.º (em vigor em 1 de maio de 2016) e a Portaria 275/2016 reproduziu-os como «(Revogado.)». Os Despachos 7980-B/2022 e 8150-B/2022 alteraram o artigo 10.º e mantiveram o n.º 20 como «[...]», isto é, inalterado, seis anos depois, sem rever a remissão; nenhum ato tem cláusula de remissões ou norma transitória para o n.º 20. A Portaria 165/2022 reproduz os n.os 5 e 6 como «[...]», mas «[...]» num ato alterador significa texto inalterado, que era «(Revogado.)», pelo que não os repristina. Que a obrigação de comprovar o pagamento esteja esgotada, por o SNS assumir os encargos sem quota do utente, é inferência minha: nenhum texto declara caducado o n.º 20, que continua publicado. Li o Despacho 7702-C/2012 (artigo 10.º, n.º 20), as Portarias 142-B/2012 (artigo 4.º), 83/2016, 275/2016, 194/2017 e 165/2022 e os Despachos 7980-B/2022 e 8150-B/2022; não verifiquei retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/despacho/7702-c-2012-3560104",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/142-b-2012-572591",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/83-2016-74115577",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/275-2016-75542156",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/165-2022-185390585",
+  "https://diariodarepublica.pt/dr/detalhe/despacho/7980-b-2022-185390578",
+  "https://diariodarepublica.pt/dr/detalhe/despacho/8150-b-2022-185715788"
+ ]
+}

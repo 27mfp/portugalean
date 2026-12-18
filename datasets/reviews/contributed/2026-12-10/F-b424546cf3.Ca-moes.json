@@ -1,0 +1,15 @@
+{
+ "finding": "F-b424546cf3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 70.º, n.º 2, da Lei Eleitoral para a Assembleia Legislativa dos Açores, na republicação em anexo à Lei Orgânica n.º 5/2006, remete para as emissões previstas «no n.º 2 do artigo 63.º» (direito de antena, com os tempos reservados aos partidos); o artigo 62.º (propaganda eleitoral) só tem um corpo. A consolidação da DRE ficou com a numeração antiga («artigo 62.º»); o texto publicado está correto. A consolidação não regista alteração posterior do artigo 70.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392"
+ ]
+}

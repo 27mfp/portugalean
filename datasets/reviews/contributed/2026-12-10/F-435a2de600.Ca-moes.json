@@ -1,0 +1,16 @@
+{
+ "finding": "F-435a2de600",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 18.º, n.º 4, do Decreto Legislativo Regional n.º 19/2008/A manda ter em conta, entre outras, as «alíneas c), e), g) e h) do n.º 3 do artigo 17.º». O n.º 3 do artigo 17.º só tem as alíneas a) a g) (campismo, reabilitação, linhas de água, atividades motorizadas, parques eólicos, cortes, viveiros); a alínea h) não existe. A mesma fórmula repete-se noutros artigos do diploma. O Decreto Legislativo Regional n.º 7/2025/A, primeira alteração, republica o diploma e imprime o artigo 17.º, n.º 3, ainda com as alíneas a) a g) e o artigo 18.º, n.º 4, com as mesmas palavras. Não verifiquei outros atos posteriores a 2025.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676"
+ ]
+}

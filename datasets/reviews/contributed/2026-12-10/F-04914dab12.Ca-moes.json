@@ -1,0 +1,22 @@
+{
+ "finding": "F-04914dab12",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 4.º da Portaria n.º 302-B/2016 remete para o «artigo 4.º-I do Decreto-Lei n.º 61/2013» (conversão de moeda). O artigo 4.º-I existe: o Decreto-Lei n.º 64/2016 (artigo 5.º) aditou os artigos 4.º-A a 4.º-I e a Lei n.º 98/2017 e a Lei n.º 36/2023 imprimem-no com o mesmo texto. A Lei n.º 26/2026 não altera nem revoga o artigo 4.º-I. A consolidação da DRE salta do 4.º-H para o 4.º-J: é erro da consolidação. As Declarações de Retificação n.º 23/2016 e 24/2016 respeitam às Portarias n.º 302-C/2016 e 302-A/2016. Uma pesquisa na web não encontrou retificação da Portaria n.º 302-B/2016 nem do Decreto-Lei n.º 64/2016.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/302-b-2016-105300339",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2016-75504609",
+  "https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2023-216188321",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/282-2018-116734770",
+  "https://diariodarepublica.pt/dr/detalhe/lei/26-2026-1129390702",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2016-105643543",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-2016-105643544"
+ ]
+}

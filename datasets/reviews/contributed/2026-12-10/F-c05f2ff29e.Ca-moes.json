@@ -1,0 +1,16 @@
+{
+ "finding": "F-c05f2ff29e",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 207.º da Lei 24-D/2022 (Orçamento do Estado para 2023) mantém «em vigor, para 2023» um procedimento simplificado de instrução de pedidos de autorização de residência, e o n.º 2 descreve as diligências desse procedimento por remissão para o n.º 2 do artigo 89.º da Lei 23/2007. O DL 37-A/2024 (artigo 2.º) revogou o n.º 2 do artigo 89.º, mas o regime orçamental era limitado a 2023 e já esgotou o seu prazo; além disso, o artigo 3.º, n.º 2, do DL 37-A/2024 manda continuar a aplicar a redação anterior aos procedimentos iniciados antes de 4 de junho de 2024. A remissão descreve uma norma de vigência anual já cumprida, não um defeito atual.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979"
+ ]
+}

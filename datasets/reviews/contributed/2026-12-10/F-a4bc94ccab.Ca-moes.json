@@ -1,0 +1,17 @@
+{
+ "finding": "F-a4bc94ccab",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Leitura sobre o artigo 53.º, n.º 1, do Decreto-Lei n.º 91/2009 («A condição de recursos prevista na alínea b) do artigo 51.º…»), cujas palavras vêm do Decreto-Lei n.º 70/2010, artigo 21.º. O Decreto-Lei n.º 166/2026, artigo 62.º, alínea k), revoga o «capítulo iii» do Decreto-Lei n.º 91/2009, que contém tanto o artigo 53.º (citante) como o artigo 51.º (alvo), com efeitos a 31 de dezembro de 2026 (artigo 63.º). Até essa data (10 de dezembro e hoje, 17 de dezembro) os dois artigos estão em vigor e a alínea b) do artigo 51.º existe; a partir dela desaparecem juntos. Não há nenhum período em que o artigo 53.º vigore a citar um alvo já revogado. O artigo 61.º, n.º 2, do decreto de 2026 garante aos titulares dos subsídios sociais de parentalidade a continuidade do direito até ao fim do período de concessão; se esse regime transitório mantiver o capítulo, mantém os dois artigos em conjunto, sem deixar o artigo 53.º sozinho. O artigo 58.º só reinterpreta referências às prestações convertidas. Não abri retificações do decreto-lei de 2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2009-603961",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2026-1156670556"
+ ]
+}

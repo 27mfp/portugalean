@@ -1,0 +1,17 @@
+{
+ "finding": "F-79d1814756",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 3.º-D, n.º 1, do decreto-lei manda contar o prazo da «remessa do processo a que se refere o n.º 5 do artigo anterior». O artigo anterior é o 3.º-C, cujo n.º 5 existe e é exatamente essa remessa do processo ao diretor-geral. O programa procurou o n.º 5 no artigo 3.º-B porque o Diário da República rotula o fragmento do artigo 3.º-C como «Capítulo 3.º-C». É a redação do Decreto-Lei n.º 260/2012. A Resolução da Assembleia da República n.º 138/2019 fez cessar a vigência do Decreto-Lei n.º 20/2019, que tinha alterado os artigos 3.º-B, 3.º-C e 3.º-D.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847",
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984"
+ ]
+}

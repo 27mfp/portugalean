@@ -1,0 +1,18 @@
+{
+  "finding": "F-5d0ba8b2cb",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 1 do artigo 5.º da Portaria n.º 275-B/2011: as comunicações entre operadores e as auditorias definem-se nos regulamentos da ERSE «tendo em consideração o estabelecido nos artigos 7.º e 8.º do Decreto-Lei n.º 102/2011»; este achado é o do artigo 7.º (transferências trimestrais). A frase está impressa no texto aberto da portaria. O Decreto-Lei n.º 102/2011, que criou o ASECE, foi revogado pelo artigo 215.º, n.º 1, alínea l), da Lei n.º 7-A/2016 (entrada em vigor no dia seguinte ao da publicação); o artigo 201.º, n.º 2, só financia, em 2016, os apoios já atribuídos até à revogação. A portaria foi feita para executar esse regime e a sua remissão pertence ao regime do seu tempo: o apoio acabou com o diploma que a justifica. Não encontrei revogação expressa da portaria no texto aberto; A Portaria n.º 278-B/2014 (aberta) altera apenas os artigos 2.º, 3.º e 4.º da Portaria n.º 275-B/2011, e a consolidação do DRE, que consultei sem a incluir nas fontes, mantém o artigo 5.º na redação de 2011. Retificações da Portaria n.º 275-B/2011 e da Lei n.º 7-A/2016 não foram abertas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/275-b-2011-149199",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2011-671201",
+    "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/278-b-2014-66006093"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-96fe7e8138",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 3.º, n.º 3, da Lei 9/79 (bases do ensino particular e cooperativo) isenta de imposto profissional as remunerações docentes «nas escolas referidas no n.º 2», isto é, as escolas particulares e cooperativas a quem o n.º 2 reconhecia as prerrogativas das pessoas coletivas de utilidade pública. A alínea a) do art. 19.º da Lei 36/2021 (lei-quadro do estatuto de utilidade pública, em vigor desde 2021-07-01) revogou o n.º 2 sem alterar o n.º 3. Por outro lado, o art. 3.º, n.º 1, do DL 442-A/88, que aprovou o Código do IRS (em vigor em 1989-01-01, art. 2.º), aboliu o imposto profissional, relativamente aos sujeitos passivos de IRS, na data de entrada em vigor do Código, «sem prejuízo de continuar a aplicar-se o correspondente regime aos rendimentos auferidos até àquela data e às respetivas infrações»; o DL não converte nem transfere para o IRS as isenções do imposto profissional. Duas leituras: (1) o n.º 3 deixou de ter objeto em 1989, regra esgotada muito antes da revogação do n.º 2 em 2021, e a remissão ao n.º 2 já não produz efeitos; (2) o n.º 3 mantém, pela ressalva do art. 3.º, n.º 1, um alcance formal quanto aos rendimentos auferidos até 1988 e às infrações, e a remissão ao n.º 2, revogado em 2021, fica a apontar para um número revogado, sem que o estatuto de utilidade pública das escolas tenha passado a ser regulado pela Lei 36/2021 de forma a preservar a isenção. Nenhum ato revoga ou altera expressamente o n.º 3, e não há cláusula de remissão. Por isso uncertain. Li a Lei 9/79 (art. 3.º), a Lei 36/2021 (arts. 19.º e 20.º) e o DL 442-A/88 (arts. 2.º, 3.º, 4.º a 9.º); a consolidação da Lei 9/79 só liga a Lei 33/2012 e a Lei 36/2021.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/9-1979-383221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/442-a-1988-518992"
+ ]
+}

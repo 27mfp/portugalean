@@ -1,0 +1,15 @@
+{
+ "finding": "F-87f7f11939",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 4.º, n.º 1, do Decreto-Lei n.º 147/99 diz «dentro do limite estabelecido no número anterior», mas o artigo 4.º abre com o n.º 1 e não tem número anterior; o limite de emissão (515 000 000$00) está no artigo 3.º, que é de corpo único. O destino reconhece-se (o artigo anterior) e o lapso é de unidade. A consolidação da DRE não mostra alterações nem retificações do artigo 4.º. O decreto-lei é de ocasião única (moeda comemorativa), mas o lapso é interno do próprio ato.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-1999-334368"
+ ]
+}

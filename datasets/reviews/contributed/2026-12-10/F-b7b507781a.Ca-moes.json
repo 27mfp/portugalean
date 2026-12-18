@@ -1,0 +1,16 @@
+{
+  "finding": "F-b7b507781a",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 4.º, n.º 2, do regulamento da pesca na baía de São Martinho do Porto (portaria de 1990), que fixa as artes autorizadas ao abrigo do «n.º 4 do artigo 53.º» do decreto regulamentar de 1987 sobre a pesca. O decreto-lei de setembro de 2020 revoga esse decreto regulamentar (artigo 52.º, alínea c)), com entrada em vigor a 1 de janeiro de 2021 (artigo 53.º), mas o seu artigo 49.º, n.º 4, mantém em vigor, até à revisão, a regulamentação aprovada ao abrigo dele, e não tem cláusula de equiparação de remissões; a versão consolidada oficial mostra o artigo 4.º da portaria sem alterações. Duas leituras plausíveis: remissão para norma revogada, ou regulamentação mantida em vigor com a remissão ao regime ao abrigo do qual foi aprovada. Não abri os atos posteriores à entrada em vigor do decreto-lei de 2020 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/566-1990-572898",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2020-143527213"
+  ]
+}

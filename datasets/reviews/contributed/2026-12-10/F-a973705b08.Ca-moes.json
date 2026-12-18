@@ -1,0 +1,16 @@
+{
+ "finding": "F-a973705b08",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 9.º, n.º 2, do regulamento do sorteio «Fatura da Sorte» (Portaria n.º 44-A/2014) diz «sem prejuízo do disposto no n.º 7 do artigo seguinte». Na versão original o artigo seguinte era o 10.º, que tem n.º 7. A Portaria n.º 62/2016 aditou o artigo 9.º-A (quatro números) entre o 9.º e o 10.º e reimprimiu o n.º 2 do artigo 9.º como «2 - ...», sem alterar a remissão. Lida à letra, a remissão aponta para o artigo 9.º-A, que não tem n.º 7. A leitura pelo sentido (artigo 10.º, n.º 7) é a que a letra afasta. Não encontrei retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/44-a-2014-244726",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/62-2016-73958561"
+ ]
+}

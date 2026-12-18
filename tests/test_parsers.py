@@ -146,6 +146,8 @@ class Citations(unittest.TestCase):
         text = "quaisquer sinais abrangidos pelo artigo 6.º-ter da Convenção da União de Paris para a Proteção da Propriedade Industrial, salvo autorização;"
         (citation,) = build_citations(text, tokenize(text))
         self.assertEqual(text[citation.start : citation.end], "artigo 6.º-ter da Convenção da União de Paris para a Proteção da Propriedade Industrial")
+        (item,) = citation.artigo.items
+        self.assertEqual((text[item.start:item.end], item.value), ("6.º-ter", "6-TER"))
 
     def test_digit_after_the_letter_belongs_to_the_act_number(self):
         # Decreto-Lei n.º 116/2008, artigo 27.º. The article and the act both have a suffix.
@@ -156,6 +158,23 @@ class Citations(unittest.TestCase):
         act = first.inst.inst
         self.assertEqual((act["type"], act["number"], act["year"]), ("dec-lei", "519-f2", 1979))
         self.assertEqual(text[second.start : second.end], "artigo 18.º deste decreto-lei")
+
+    def test_damaged_eu_link_stops_before_the_next_citation(self):
+        # DL 152/2009, art. 4.º. The first opening tag has no '>'. A later
+        # intact link must not consume the text between the two numbers.
+        first = ('artigo 4.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" '
+                 'title="Link para Regulamento da Comunidade Europeia!\ufffd853/2004</`\ufffd')
+        middle = "artigos 5.º e 6.º do presente decreto-lei"
+        last = 'Artigo 2.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0882">882/2004</a>'
+        text = f"{first}, nos termos dos {middle}; {last}"
+        citations = build_citations(text, tokenize(text))
+        self.assertEqual([text[c.start:c.end] for c in citations], [first, middle, last])
+        self.assertEqual([citations[i].inst.inst["number"] for i in (0, 2)], ["853/2004", "882/2004"])
+        self.assertEqual(citations[0].inst.inst["text"], "Regulamento (CE) n.º 853/2004")
+        # A damaged title without a delimited label gives no reliable number.
+        text = first.split("!")[0] + " 1069/2009, nos termos dos " + middle + "; " + last
+        self.assertEqual([t.inst["number"] for t in tokenize(text) if t.kind == "inst" and t.inst["class"] == "eu"],
+                         ["882/2004"])
 
     def test_partial_act_numbers_are_not_citations(self):
         # A list of acts can start with a compound number (Decreto-Lei n.º 32/2018, artigo 12.º).

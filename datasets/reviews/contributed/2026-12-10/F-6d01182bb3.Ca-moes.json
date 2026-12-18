@@ -1,0 +1,16 @@
+{
+ "finding": "F-6d01182bb3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 2.º, n.º 2, alínea a), do Decreto-Lei n.º 31-B/2026 (moratória, tempestade «Kristin»), como alterado pelo Decreto-Lei n.º 98/2026, tem as alíneas a) e b); a alínea b) («Tenham sido abrangidas pelo regime de lay-off em empresas sediadas…nos municípios abrangidos pela alínea anterior») remete para a alínea a), que existe. A consolidação da DRE perdeu a letra «b)» no início do texto e mostra-o como parágrafo solto: é erro da consolidação, e a remissão está certa no diploma publicado. A consolidação da DRE não lista retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2026-1124570658",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-b-2026-1039107604"
+ ]
+}

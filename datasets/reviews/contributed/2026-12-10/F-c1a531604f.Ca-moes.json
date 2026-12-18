@@ -1,0 +1,16 @@
+{
+ "finding": "F-c1a531604f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 167.º, alínea d), do Código do Notariado exige que a certidão contenha «a menção da sua gratuitidade, se for extraída nos termos do n.º 3 do artigo 164.º»; esse n.º 3 previa uma certidão gratuita pela celebração de testamento ou escritura. O DL 194/2003 revogou o n.º 3 do artigo 164.º do Código do Notariado (artigo 1.º, que dá nova redação ao artigo 2.º, n.º 1, alínea j), do DL 322-A/2001) e não alterou o artigo 167.º; as isenções gerais do Regulamento Emolumentar (artigo 12.º, n.º 2: certidões que decorram de obrigações legais) não substituem expressamente aquele n.º 3, e o decreto-lei não tem cláusula de remissões nem regra transitória, pelo que ler a remissão como feita ao regime geral seria corrigir o texto. Li o Código do Notariado (DL 207/95) e o DL 194/2003; não abri declarações de retificação do DL 194/2003 nem alterações posteriores ao artigo 167.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-1995-478043",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966"
+ ]
+}

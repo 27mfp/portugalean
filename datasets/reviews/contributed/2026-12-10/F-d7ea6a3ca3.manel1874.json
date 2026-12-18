@@ -1,0 +1,20 @@
+{
+ "finding": "F-d7ea6a3ca3",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 18.º do Decreto-Lei n.º 3/74 remete para a parte final do artigo 3.º, n.º 1. Na redação dada pelo artigo 1.º do Decreto-Lei n.º 58/84 (p. 573), o registo cabia aos organismos vinícolas para os produtos vínicos e à AGA para os não vínicos. O artigo 26.º do Decreto-Lei n.º 117/92 transferiu as competências da AGA no setor do álcool e das bebidas espirituosas. O artigo 9.º, alínea h), do Decreto-Lei n.º 178/99 (p. 2738) só revogou o n.º 1 «para os produtos do sector vitivinícola». A consolidação marca todo o número como revogado, embora a remissão ainda identifique o ramo não vínico.",
+ "reviewer": {
+  "github": "manel1874",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1974-303114",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-1984-661498",
+  "https://files.diariodarepublica.pt/1s/1984/02/04400/05730574.pdf",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-1992-437210",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-1999-321573",
+  "https://files.diariodarepublica.pt/1s/1999/05/118a00/27362738.pdf"
+ ]
+}

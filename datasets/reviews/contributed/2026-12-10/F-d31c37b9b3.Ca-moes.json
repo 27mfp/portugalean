@@ -1,0 +1,16 @@
+{
+ "finding": "F-d31c37b9b3",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 5.º, n.º 3, da Portaria n.º 156-A/2021 diz «Aplica-se o critério estabelecido na alínea anterior» para a captura de camarão na zona 3M NAFO. A unidade anterior é o n.º 2 (a rotação anual por ordem alfabética dos restantes navios), não uma alínea; mas o n.º 1 tem alíneas a) e b), e a alínea a) (alternância anual) também pode ser o critério visado. Duas leituras plausíveis. A Portaria n.º 79/2025/1, que a alterou, não mexe no artigo 5.º; não foram encontradas declarações de retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/156-a-2021-167904904",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/79-2025-909476477"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-5749e78750",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 214/2019, artigo 11.º, n.º 4, inserted by Portaria n.º 23/2021 (artigo 2.º), begins \"No caso previsto na alínea d) do número anterior\". The número anterior is n.º 3, which has no alíneas; alínea d) (encerramento da atividade profissional) is in n.º 2. The wording is printed in Portaria n.º 23/2021 and again in the republication annexed to Portaria n.º 114/2023; Portaria n.º 114/2023 leaves n.º 4 as \"[...]\", and Portaria n.º 333/2025/1 amends only artigos 3.º, 4.º, 8.º and 14.º. The transitional rule in artigo 3.º of Portaria n.º 23/2021 speaks of \"alíneas a), b) e d) do n.º 2\" and does not redirect this reference.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/23-2021-155601285",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/114-2023-212447684",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/214-2019-122960401",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/333-2025-938398658"
+ ]
+}

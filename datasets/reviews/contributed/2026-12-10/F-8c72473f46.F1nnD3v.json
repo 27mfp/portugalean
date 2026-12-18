@@ -1,0 +1,20 @@
+{
+ "finding": "F-8c72473f46",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem. A Lei n.º 16/2022 (Lei das Comunicações Eletrónicas, em anexo), artigo 178.º, n.º 3, alínea a), pune o incumprimento das decisões da ARN nos processos de resolução de litígios previstos «no n.º 1 do artigo 12.º e no n.º 2 do artigo 130.º». O artigo 130.º foi publicado com um corpo único, sem números, e trata das discrepâncias de desempenho dos serviços, não de litígios decididos pela ARN; confirmado também no PDF do Diário da República. O que se quis citar é provavelmente o artigo 14.º, n.º 2 (litígios transfronteiriços). A Declaração de Retificação n.º 25/2022 só corrige o artigo 10.º, n.º 3, da lei e o artigo 138.º, n.º 5, do anexo. Os Decretos-Leis n.os 114/2024, 125/2025 e 5/2026 não alteram esta alínea a) nem o artigo 130.º; o segundo revoga apenas as alíneas m) a t) do mesmo n.º 3.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2024-900840740",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2026-1006464119",
+  "https://files.diariodarepublica.pt/1s/2022/08/15700/0000200137.pdf"
+ ]
+}

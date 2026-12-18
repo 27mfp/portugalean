@@ -1,0 +1,19 @@
+{
+  "finding": "F-73edd49d05",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 1 da Portaria n.º 3-A/2014 (receitas dos leilões de licenças de emissão), que usa o valor da «subalínea iv) da alínea a) do n.º 3 do artigo 17.º do Decreto-Lei n.º 38/2013» para o ajustamento entre 2013-2016 e 2017-2020, com datas até 30 de abril de 2017 e 2021. O artigo 20.º do Decreto-Lei n.º 42-A/2016 manteve a alínea a) do n.º 3 como «...». O artigo 2.º do Decreto-Lei n.º 10/2019 reescreveu-a sem subalíneas, com efeitos desde 1 de janeiro de 2019 (artigo 4.º), eliminando assim a subalínea iv). O Decreto-Lei n.º 12/2020 revoga o Decreto-Lei n.º 38/2013 (artigo 47.º, alínea a)), «sem prejuízo» do artigo 46.º; este mantém em vigor certas normas do Decreto-Lei n.º 38/2013 (n.º 1: artigos 10.º a 14.º e 18.º, entre outros; não o 17.º nem o 31.º) e, no n.º 5, aplica as portarias emitidas ao seu abrigo «até à entrada em vigor das portarias previstas» no novo decreto-lei. Não encontrei cláusula de remissão nem retificação do Decreto-Lei n.º 12/2020 entre as declarações que consultei. A repartição das receitas passou para o artigo 23.º, n.º 3 do Decreto-Lei n.º 12/2020 (60 % das receitas para as renováveis, na alínea a)). Duas leituras plausíveis: referência sem destino, ou portaria mantida pelo n.º 5 do artigo 46.º cujo ajustamento já se esgotou com o período 2017-2020. A consolidação do DRE não liga retificações ao artigo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234"
+  ]
+}

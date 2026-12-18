@@ -358,7 +358,7 @@ full-offline: ### Runs the whole-corpus pipeline from FULL_SNAPSHOT or SNAPSHOT_
 	$(call RUN,snap="$(FULL_SNAPSHOT)"; if [ "$${snap#/}" = "$$snap" ]; then snap="$$PWD/$$snap"; fi; mkdir -p "$(FULL)" && rsync -a --delete --exclude /.git --exclude /.env --exclude /data --exclude /build --exclude .lake --exclude __pycache__ ./ "$(FULL)/" && (cd "$(FULL)" && $(PY) -m ptlaw import --as-of $(AS_OF) --dir "$$snap" $(if $(SNAPSHOT_URL),--url "$(SNAPSHOT_URL)")))
 	$(MAKE) full-pipeline FULL="$(FULL)" AS_OF="$(AS_OF)" PY="$(PY)" USE_CONTAINER="$(USE_CONTAINER)"
 
-test: ### Runs unit and end-to-end tests on the fixture (no network; builds Lean if lake is installed)
+test: ### Checks citations in the saved codes and runs fixture tests offline (includes Lean if lake is installed)
 	$(call RUN,$(PY) -m unittest discover -s tests -t .)
 
 clean: ### Removes generated build artifacts (build/, .lake/)

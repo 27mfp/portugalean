@@ -1,0 +1,17 @@
+{
+  "finding": "F-59bad54409",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O art. 6.º, n.º 3, do DL n.º 129/98 é uma regra de transição: dispensa os técnicos não colocados no primeiro concurso do RNPC das provas de aptidão do art. 3.º, n.º 1, al. a), do DL n.º 206/97. O DL n.º 115/2018, art. 48.º, revogou o DL n.º 206/97 e, com ele, as provas de que se dispensava. A citação está numa norma transitória esgotada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-1997-202586",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+  ]
+}

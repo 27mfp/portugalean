@@ -1,0 +1,17 @@
+{
+ "finding": "F-b7fa8c9e2c",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Leitura sobre o artigo 14.º, n.º 1, do Decreto Legislativo Regional n.º 11/2020/M, que remete o plano individual de intervenção precoce para o «n.º 5 do artigo 24.º do Decreto-Lei n.º 54/2018, de 6 de julho, na sua redação atual». O n.º 5 do artigo 24.º (programa educativo individual) diz que este e o plano individual de intervenção precoce são complementares. O Decreto-Lei n.º 208/2026, artigo 6.º, revoga o artigo 24.º, e o artigo 8.º dá-lhe entrada em vigor no dia seguinte à publicação (3 de novembro) mas efeitos só a 1 de janeiro de 2027. No dia 10 de dezembro e hoje (17 de dezembro) o n.º 5 ainda se aplica: a revogação está publicada e não se aplica. O diploma substitui o programa educativo individual pelo Plano de Desenvolvimento Integral e o artigo 4.º, n.os 5 e 6, mantém os documentos anteriores até ao fim de 2026/2027 e prevê a sua integração progressiva; não há cláusula que redirecione remissões para o artigo 24.º e o decreto regional não foi alterado. Duas leituras plausíveis: remissão que ficará sem alvo a partir de 2027; ou remissão cujo alvo é o plano de intervenção precoce, que o novo regime mantém (artigo 4.º, n.º 1, e artigo 16.º). Não abri retificações do Decreto-Lei n.º 208/2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/208-2026-1190370815"
+ ]
+}

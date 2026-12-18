@@ -1,0 +1,17 @@
+{
+ "finding": "F-a6bb3ef8b4",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O facto estrutural verifica-se: o Decreto-Lei n.º 312/84, artigo 5.º, n.º 2, na redação do Decreto-Lei n.º 294/85, substitui a avaliação prevista na alínea a) do n.º 1 do artigo 12.º do Estatuto da Carreira Docente Universitária, e o Decreto-Lei n.º 205/2009, artigo 20.º, n.º 1, revogou esse artigo 12.º (e os artigos 53.º a 60.º, que o mesmo n.º 2 também cita). Mas o regime transitório do Decreto-Lei n.º 205/2009 conserva a regra antiga para alguns casos: o artigo 11.º, n.º 1, mantém a categoria enquanto houver pessoal nela provido e o n.º 5 mantém aplicável aos assistentes estagiários com contrato em vigor em 1 de setembro de 2009 o n.º 2 do anterior artigo 12.º, que depende das condições da alínea a) do n.º 1. O universo é residual e está provavelmente esgotado, mas a lei não o diz.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485"
+ ]
+}

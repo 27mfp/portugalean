@@ -1,0 +1,20 @@
+{
+  "finding": "F-611d2a8d14",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 11 do artigo 90.º do Código dos Impostos Especiais de Consumo, tal como foi redigido pela Lei n.º 75-B/2020, que remete a noção de «biocombustíveis avançados» para a alínea c) do n.º 1 do artigo 2.º do Decreto-Lei n.º 117/2010. No texto original do Decreto-Lei n.º 117/2010 (2010), que abri, essa alínea c) definia «biolíquidos»; a definição de «biocombustíveis avançados» ocupa a alínea c) desde o Decreto-Lei n.º 152-C/2017 e mantém-se na republicação do Decreto-Lei n.º 8/2021, pelo que a remissão do Código corresponde à redação então em vigor. O Decreto-Lei n.º 84/2022 revogou todo o Decreto-Lei n.º 117/2010 (artigo 57.º, alínea a)); o artigo 58.º só mantém em vigor os seus anexos até serem publicadas as portarias previstas, o que não abrange o artigo 2.º, e não há cláusula geral de remissão. O novo decreto-lei tem uma definição própria de biocombustíveis avançados, mas o Código continua a citar o artigo revogado. A Lei n.º 24-E/2022, publicada depois do Decreto-Lei n.º 84/2022, imprime o n.º 11 do artigo 90.º como «[...]», o que só assinala texto inalterado. Não vi retificações ao artigo 2.º do Decreto-Lei n.º 117/2010 nem ao artigo 90.º do Código.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2021-154483167",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2010-307650",
+    "https://diariodarepublica.pt/dr/detalhe/lei/24-e-2022-205557185"
+  ]
+}

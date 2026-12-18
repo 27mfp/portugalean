@@ -1,0 +1,16 @@
+{
+ "finding": "F-c2a8f7bde6",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º, n.º 2, do Decreto-Lei n.º 66/2017 (reconhecimento das entidades de gestão florestal) refere o requisito da «alínea f) do n.º 1 do artigo anterior». A Lei n.º 111/2017 aditou o artigo 6.º-A (requisitos das UGF), que passou a ser o artigo anterior ao artigo 7.º, mas a republicação que anexa imprime o n.º 2 como «alínea f) do n.º 1 do artigo 6.º», que existe (requisitos das EGF, com a alínea f). A remissão está assim corrigida no texto oficial; a versão consolidada que ainda mostra «artigo anterior» está desatualizada. Não verifiquei atos posteriores à Lei n.º 111/2017.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2017-107507171",
+  "https://diariodarepublica.pt/dr/detalhe/lei/111-2017-114380262"
+ ]
+}

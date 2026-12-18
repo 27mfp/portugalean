@@ -1,0 +1,18 @@
+{
+  "finding": "F-f9c0a7499f",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 8.º, n.º 6 do Decreto-Lei n.º 140/99 (Rede Natura 2000), na redação do Decreto-Lei n.º 49/2005, segundo o qual as formas de adaptação dos planos existentes são definidas no plano sectorial «nos termos do n.º 1 do artigo 25.º do Decreto-Lei n.º 380/99». O artigo 205.º, alínea a) do Decreto-Lei n.º 80/2015 revoga o Decreto-Lei n.º 380/99 (ressalvado o n.º 4 do artigo 199.º, que não toca no artigo 25.º); o artigo 202.º, n.º 4 só mantém as contraordenações dos artigos 104.º e 113.º; o artigo 200.º trata da recondução dos planos setoriais mas sem remissão. Não encontrei no Decreto-Lei n.º 80/2015 cláusula de remissão nem artigo com o conteúdo do artigo 25.º, n.º 1. O artigo 8.º foi alterado só em 2005. Retificações: a consolidação do DRE não liga nenhuma ao artigo 8.º; não consultei as do ato revogatório.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-1999-531828",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2005-608175",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/380-1999-559019",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2015-67212743"
+  ]
+}

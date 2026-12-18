@@ -1,0 +1,18 @@
+{
+ "finding": "F-3fd2003c98",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O n.º 2 do artigo 14.º da Lei 22/2012 equipara a ausência de pronúncia a deliberação da assembleia municipal que não agregue freguesias, «com exceção dos casos previstos no n.º 3 do artigo 6.º» (reorganização não obrigatória em municípios com quatro ou menos freguesias). A Lei 39/2021 (artigo 29.º, alínea a)) revogou os artigos 4.º a 10.º, entre eles o artigo 6.º, em vigor 180 dias após a publicação, mas deixou os artigos 11.º a 15.º, que regulam o procedimento único de 2012 (pronúncia no prazo de 90 dias do artigo 12.º, pareceres da Unidade Técnica em 20 dias, n.º 3 do artigo 14.º). A Lei 11-A/2013 (artigo 1.º, n.º 1) declara dar cumprimento a essa obrigação de reorganização e foi, por sua vez, revogada pela Lei 39/2021 (artigo 29.º, alínea b)). A remissão aponta para artigo revogado, mas a regra pertence a um procedimento esgotado, que não pode voltar a ser executado, pelo que não há remissão partida a corrigir.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-2012-177812",
+  "https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-a-2013-373798",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2012-177811"
+ ]
+}

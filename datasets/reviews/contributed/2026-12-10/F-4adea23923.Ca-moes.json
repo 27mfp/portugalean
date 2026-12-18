@@ -1,0 +1,16 @@
+{
+ "finding": "F-4adea23923",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 115.º da Lei 5/2006 (secção de regime transitório) concede um prazo de 120 dias, contado da entrada em vigor da lei, para o manifesto voluntário das armas de fogo não manifestadas, seguido de 180 dias de detenção domiciliária provisória; o n.º 4 manda aplicar o n.º 7 do artigo 18.º (180 dias para transmitir as armas, sob pena de perda a favor do Estado) às armas depositadas na PSP. A Lei 50/2019 revogou o artigo 18.º (artigo 9.º, alínea b)), mas a norma citante pertence a um regime transitório de 2006 cujos prazos esgotaram há muito, pelo que a remissão já não tem aplicação a casos futuros. Não encontrei na Lei 50/2019 cláusula de remissões para o artigo 18.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-2006-676608",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957"
+ ]
+}

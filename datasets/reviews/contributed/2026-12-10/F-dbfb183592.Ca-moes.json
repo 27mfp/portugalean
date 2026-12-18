@@ -1,0 +1,17 @@
+{
+ "finding": "F-dbfb183592",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 13.º, n.º 3, do DL 81/2008 (PROMAR) manda aplicar «os n.os 1 e 2» também aos casos de alteração do contrato. O art. 5.º, n.º 1, al. f), do DL 16/2013 revoga os n.os 1 e 2 do art. 13.º, mas só «na parte em que contrariem o disposto no presente decreto-lei», que fixa juros de mora à taxa legal desde o termo do prazo da notificação para reembolso (art. 2.º). A revogação é por isso condicional, não total, e o DL 168/2014 (art. 3.º) voltou a alterar o art. 13.º reimprimindo os n.os 1, 2 e 3 como «[...]», isto é, tratando-os como texto existente. Duas leituras plausíveis: os n.os são nomes de normas revogadas e a remissão ficou vazia, ou subsistem na parte que não contraria o DL 16/2013 e a remissão do n.º 3 ainda tem objeto. Quanto ao n.º 2: os juros à taxa das dívidas ao Estado desde o fim do prazo colidem com o art. 2.º do DL 16/2013, pelo que é a norma com mais probabilidade de estar integralmente substituída, mas o texto não o diz. Procurou-se retificação do DL 168/2014: o texto publicado e a consolidação do DL 81/2008 não indicam nenhuma.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2008-249263",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2013-257010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2014-58763442"
+ ]
+}

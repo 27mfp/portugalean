@@ -1,0 +1,21 @@
+{
+  "finding": "F-c00ae2be27",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 61.º da Lei n.º 56/79 (Serviço Nacional de Saúde) diz que «O regime de carreira previsto no n.º 1 do artigo 44.º será regulado por decreto-lei». No texto publicado, o artigo 44.º é um artigo de um só parágrafo, sem números (função social do pessoal do SNS e qualidade de funcionário ou agente); o regime de carreira está no n.º 1 do artigo 45.º («é assegurado o regime de carreira»). A remissão aponta assim para um n.º 1 que o artigo 44.º não tem; nenhum ato que li corrige a remissão. O artigo 17.º do Decreto-Lei n.º 254/82 revogou os artigos 18.º a 61.º, mas o Acórdão n.º 39/84 declarou essa revogação inconstitucional, com força obrigatória geral, na parte em que atingiu os artigos 18.º a 61.º, 64.º e 65.º; o Decreto-Lei n.º 361/93 só revoga o n.º 1 do artigo 36.º da Lei n.º 56/79. Li também a Lei n.º 48/90 (Lei de Bases da Saúde), o Decreto-Lei n.º 11/93 (aprova o Estatuto do SNS e, no artigo 9.º, revoga os Decretos-Leis n.º 254/82, n.º 57/86 e n.º 267/90) e a Lei n.º 95/2019 (Lei de Bases da Saúde, que revoga a Lei n.º 48/90 e outro diploma sobre a gestão dos estabelecimentos do SNS): nenhum menciona a Lei n.º 56/79 nem o seu artigo 61.º, mas não verifiquei revogação tácita pelo regime que criaram. Li a Lei n.º 56/79, o Decreto-Lei n.º 254/82, o Acórdão n.º 39/84 e o Decreto-Lei n.º 361/93; não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/56-1979-369864",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-1982-395514",
+    "https://diariodarepublica.pt/dr/detalhe/acordao/39-1984-384993",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/361-1993-668520",
+    "https://diariodarepublica.pt/dr/detalhe/lei/48-1990-574127",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1993-586006",
+    "https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108"
+  ]
+}

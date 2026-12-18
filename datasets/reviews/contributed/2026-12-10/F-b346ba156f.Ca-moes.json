@@ -1,0 +1,17 @@
+{
+ "finding": "F-b346ba156f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 3 do artigo 20.º do Regulamento anexo à Portaria 54-L/2023, na redação da Portaria 308/2023, manda reduzir os apoios «previstos no n.º 2 do artigo 19.º, com exceção do apoio previsto na alínea h)» quando o beneficiário não declare no PU todas as parcelas. A Portaria 482/2025/1 revogou o n.º 2 do artigo 19.º (lista dos pedidos incluídos no PU) com efeitos desde 1 de janeiro de 2026 e passou a dizer, no n.º 1 do mesmo artigo, que o PU inclui as intervenções do SIGC a definir anualmente por deliberação do conselho diretivo do IFAP. Não alterou o artigo 20.º, que alterou apenas no anexo referido no n.º 4. Duas leituras plausíveis: remissão a lista revogada deixada por lapso, que deveria apontar às intervenções definidas anualmente; ou remissão que o legislador aceitou manter, lendo-se «apoios previstos no n.º 2 do artigo 19.º» como os apoios do PU em cada ano. Os textos lidos não permitem decidir, e a referência à alínea h) ficou sem a lista a que se referia.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/54-l-2023-207942906",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/308-2023-222779384",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/482-2025-993270163"
+ ]
+}

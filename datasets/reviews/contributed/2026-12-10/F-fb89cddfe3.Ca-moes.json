@@ -1,0 +1,18 @@
+{
+  "finding": "F-fb89cddfe3",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 30.º, n.º 4 do Decreto Legislativo Regional n.º 17/2007/M, na redação do Decreto Legislativo Regional n.º 24/2012/M: a base de dados dos trabalhadores regionais funciona «nos termos do artigo 7.º da Lei n.º 57/2011» (SIOE, carregamento de dados da administração regional autónoma). A Lei n.º 104/2019 revoga a Lei n.º 57/2011 (artigo 23.º, alínea a)), mas «reformula e amplia» o mesmo sistema e aplica-se às entidades das regiões autónomas (artigo 2.º, n.º 1). Não tem artigo equivalente específico nem cláusula de remissão. Duas leituras plausíveis: citação sem destino, ou referência que passa ao SIOE reformulado. A consolidação do DRE não liga retificações ao artigo 30.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2007-629387",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/24-2012-174815",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-2011-146185",
+    "https://diariodarepublica.pt/dr/detalhe/lei/104-2019-124500718"
+  ]
+}

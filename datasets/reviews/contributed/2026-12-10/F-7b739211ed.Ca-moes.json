@@ -1,0 +1,18 @@
+{
+ "finding": "F-7b739211ed",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "No Regime Geral das Instituições de Crédito e Sociedades Financeiras (versão de 2022-12-09), a alínea p) do artigo 145.º-AB manda solicitar às autoridades de resolução de outros Estados-Membros que auxiliem na obtenção do que está «previsto no n.º 1 do artigo 145.º-AP». O artigo 145.º-AP não tem números: é um corpo único com as alíneas a) a d) (esclarecimentos, informações, assistência ao transmissário e serviços), tal como foi aditado pela Lei n.º 23-A/2015 e republicado pela Lei n.º 23-A/2022. A palavra «n.º 1» está na alínea p) desde o texto de 2015 e a Lei n.º 23-A/2022 reimprime-a sem a corrigir. As Declarações de Retificação n.º 4/2023 e 6-A/2023 não alteram o artigo 145.º-AP nem esta alínea. O texto do RGICSF em vigor (consolidação do Diário da República) imprime as mesmas palavras, e nenhuma versão posterior a fevereiro de 2023 republica o diploma nem altera os artigos 145.º-AB e 145.º-AP.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823"
+ ]
+}

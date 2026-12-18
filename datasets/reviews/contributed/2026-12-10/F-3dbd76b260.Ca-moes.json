@@ -1,0 +1,18 @@
+{
+ "finding": "F-3dbd76b260",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 28.º, n.º 1, da Lei do Orçamento do Estado para 2012 (Lei 64-B/2011) proíbe as pessoas coletivas de direito público com funções de regulação, supervisão ou controlo, «designadamente aquelas a que se referem as alíneas e) e f) do n.º 1 e o n.º 3 do artigo 48.º da Lei n.º 3/2004» (lei-quadro dos institutos públicos), de recrutar trabalhadores. Na versão de 2004 do art. 48.º, n.º 1, a al. e) era o Banco de Portugal e a al. f) as entidades administrativas independentes. O DL 5/2012, art. 5.º, revogou as als. d) e e) do n.º 1 e, pelo art. 7.º, as alterações à Lei 3/2004 produzem efeitos com a entrada em vigor do Orçamento do Estado para 2012; a al. f) e o n.º 3 continuaram a existir na republicação do DL 5/2012 (a al. f) só foi revogada pelo DL 40/2015, art. 8.º, al. a), com entrada em vigor no 1.º dia do mês seguinte ao da publicação). Assim, a alínea e) deixou de existir ao mesmo tempo que o orçamento começou a aplicar-se, mas a lista é meramente exemplificativa («designadamente»), a al. f) e o n.º 3 estavam em vigor, e o artigo só regula o ano orçamental de 2012. Há duas leituras plausíveis: remissão defeituosa desde o início de vigência do orçamento, ou remissão ilustrativa de uma norma de um só ano que ainda funciona com as outras referências. Incerto. Li o DL 40/2015 (art. 8.º e 9.º), a Lei 64-B/2011 (arts. 1.º e 28.º), a Lei 3/2004 (art. 48.º, versão publicada) e o DL 5/2012 (arts. 2.º, 5.º, 7.º e 8.º e republicação do art. 48.º).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+  "https://diariodarepublica.pt/dr/detalhe/lei/3-2004-603478",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2012-544395",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2015-66761450"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "finding": "F-e86d827244",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 20.º, n.º 2, do Estatuto da Ordem dos Enfermeiros, segundo o qual o conselho nacional reúne para exercer as competências previstas nas «alíneas e), f), i), j) e k) do n.º 1 do artigo anterior». A segunda alteração ao estatuto (Lei n.º 156/2015) previa, no mesmo n.º 2, as alíneas f), g), j), k) e l) do artigo 19.º. A Lei n.º 8/2024 revogou a antiga alínea e) do artigo 19.º e, no mesmo ato, reescreveu o n.º 1 com renumeração («e) [Anterior alínea f).]», «i) [Anterior alínea j).]», etc.) e reproduziu o artigo 20.º, n.º 2, com as letras novas, que correspondem às antigas f), g), j), k) e l). A remissão aponta assim para alíneas que existem no texto atual; a «alínea e)» revogada é a antiga, não a atual. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/8-2024-837135328",
+    "https://diariodarepublica.pt/dr/detalhe/lei/156-2015-70309896"
+  ]
+}

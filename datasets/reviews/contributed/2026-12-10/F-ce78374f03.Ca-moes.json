@@ -1,0 +1,16 @@
+{
+ "finding": "F-ce78374f03",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 241.º, n.º 3, do CPPT remete para os «n.os 2, 3 e 4 do artigo 80.º». O n.º 4 do artigo 80.º existe: foi escrito pela Lei n.º 109-B/2001 (artigo 50.º, «Da citação referida no n.º 1 deverá constar o número de identificação fiscal do executado») e a Lei n.º 100/2017 (artigo 3.º) reimprime o artigo 80.º com os n.os 2, 3 e 4 mantidos. A consolidação da DRE do artigo 80.º pára no n.º 3: é erro da consolidação. Pesquisas na web não encontraram retificação da Lei n.º 109-B/2001 sobre este artigo nem da Lei n.º 100/2017.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157",
+  "https://diariodarepublica.pt/dr/detalhe/lei/100-2017-108063581"
+ ]
+}

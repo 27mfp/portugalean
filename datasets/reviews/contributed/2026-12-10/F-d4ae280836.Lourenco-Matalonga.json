@@ -1,0 +1,17 @@
+{
+ "finding": "F-d4ae280836",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Código da Execução das Penas e Medidas Privativas da Liberdade (anexo à Lei n.º 115/2009), artigo 195.º, n.º 1, as published: 'O incidente de incumprimento inicia-se com a autuação da comunicação referida no número anterior'. It is the first número of the article, so no número comes before it. The communication is that of artigo 194.º ('Comunicação de incumprimento'), a single paragraph: a slip for 'artigo anterior'. Lei n.º 33/2010 and Lei n.º 40/2010 change neither article. Two readers differed (confirmed, uncertain); the número cited does not exist, and the code is in force, so confirmed.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690",
+  "https://diariodarepublica.pt/dr/detalhe/lei/33-2010-344262",
+  "https://diariodarepublica.pt/dr/detalhe/lei/40-2010-344379"
+ ]
+}

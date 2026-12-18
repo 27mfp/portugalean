@@ -28,7 +28,7 @@ DRE ──fetch──▶ data/raw ──normalize──▶ build/ptlaw.sqlite �
 | Path | What it holds | In Git |
 |---|---|---|
 | `ptlaw/ingestion/` | DRE client, raw cache, normalizer, dataset export and import | yes |
-| `ptlaw/parsers/` | article structure parser, reference grammar | yes |
+| `ptlaw/parsers/` | article structure, reference grammar and EUR-Lex link formats shared with the portal | yes |
 | `ptlaw/analysis/` | resolver, classification, graph queries, cross-check | yes |
 | `ptlaw/verification/leangen.py` | Lean data generator | yes |
 | `ptlaw/reports/` | report builder | yes |
@@ -37,7 +37,7 @@ DRE ──fetch──▶ data/raw ──normalize──▶ build/ptlaw.sqlite �
 | `schemas/` | JSON Schemas of every record | yes |
 | `datasets/manifests/` | per snapshot: hashes, counts, bodies, issues | yes |
 | `datasets/reviews/` | verdicts of the manual cross-check | yes |
-| `datasets/fixtures/` | seventeen real articles, used by the tests | yes |
+| `datasets/fixtures/` | twenty real articles for the end-to-end tests | yes |
 | `datasets/snapshots/` | the normalized dataset with full text, and the catalog of the diplomas DRE lists (4 MB) | yes, see docs/limitations.md |
 | `datasets/crosscheck/` | what the acts as published print for each defect candidate: the evidence behind the verdicts | yes |
 | `reports/<as-of>/` | `report.md`, `report.json`, `findings.jsonl.gz` | yes |
@@ -162,8 +162,15 @@ the steps below as a scheduled job. A local pipeline and CI are what runs. The i
    renumbered article can be told from a new one.
 4. **Re-resolve.** Run the reference stage for the changed instruments and for every
    instrument with references into them (the incoming edges of the graph).
-5. **Compare findings.** Reference uids are stable while the citing text is, so new,
-   resolved and persisting findings come from a set difference of uids.
+5. **Compare findings.** `ptlaw diff` lists candidates that appear or disappear by
+   citing article and words. Its separate `references.regressions` list pairs a previously
+   resolved citation with the same words, citing unit and target coordinates. Offsets may
+   move if the pairing is unique. Repeated matches require an unchanged uid. The old
+   target must have disappeared from an instrument still present, or itself changed
+   from in force to repealed or suspended. New citations, rewordings and changes in
+   corpus coverage do not suffice. Use the same resolver on both snapshots.
+   `--fail-on-regression` exits with code 3 after writing the output if this list is
+   nonempty. These are structural alerts for review, not legal verdicts.
 6. **Prove and report.** Regenerate the Lean data, run the check, write a dated report and
    an alert listing only what changed. New defect candidates enter as potential defects
    until someone cross-checks them.

@@ -1,0 +1,18 @@
+{
+ "finding": "F-630f559d08",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 363/78, artigo 35.º, n.º 1, alínea b) says the clarifications \"previstos no número anterior\" are given free of charge, but alínea b) sits in n.º 1, which has no número anterior; the sentence is printed this way in the act as published. The intended target is evidently alínea a) (\"esclarecimentos verbais e telefónicos\"), i.e. the slip is a drafting error that no later act corrects. Decreto-Lei n.º 408/93 (artigo 57.º) repeals other articles of the act but not artigo 35.º, Decreto-Lei n.º 132/2019 (artigo 50.º) repeals only its artigo 32.º and Lei n.º 50/2005 only its artigo 34.º, and none contains a clause on references. The text could be read as meaning \"alínea anterior\", so confidence is medium.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/363-1978-326736",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/408-1993-533376",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332"
+ ]
+}

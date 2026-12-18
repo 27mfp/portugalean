@@ -1,0 +1,18 @@
+{
+ "finding": "F-dc70a0ab0f",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 35.º-D, alínea b), do Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico (DL 185/81), na redação do DL 207/2009, ressalva a «dispensa de serviço obrigatória a que se refere o n.º 6 do artigo 36.º». O artigo 16.º do DL 207/2009 revogou esse n.º 6, mas o seu artigo 7.º, n.º 5, alínea b), mantém para os «assistentes a que se refere o n.º 2» (os que tinham contrato em vigor em 2009) o benefício dos «n.os 5 e 6 do artigo 36.º e do artigo 37.º do Estatuto, na redacção anterior à do presente decreto-lei». A Lei 7/2010 (artigo 3.º) reescreveu os artigos 6.º a 9.º e 14.º do DL 207/2009 sem alterar esse n.º 5 e disse, no n.º 1 do artigo 7.º, que a categoria de assistente subsiste enquanto existirem trabalhadores que para ela tenham transitado. O DL 45/2016 (artigo 2.º) prorrogou até 31 de agosto de 2018 o prazo para o grau de doutor e os contratos a termo dos assistentes e equiparados que reunissem as condições aí previstas (não todos os contratos), e o seu artigo 5.º, n.º 1, alínea a), na redação de 2016, fazia transitar os assistentes «transitoriamente, para a categoria de assistente». A Lei 65/2017 substituiu essa alínea a): os assistentes e equiparados passam diretamente para a categoria de professor adjunto, com período experimental de cinco anos, sem ficarem na categoria de assistente, com efeitos retroativos à entrada em vigor do DL 45/2016 (artigo 4.º, que abrange os artigos 2.º, 5.º e 6.º na nova redação); manteve a data de 31 de agosto de 2018 e acrescentou, no artigo 2.º, prorrogações limitadas (um ano excecional para quem esteja em fase adiantada do doutoramento, e até às provas quando já requeridas). A revogação, pelo artigo 3.º da Lei 65/2017, do artigo 7.º do DL 45/2016 («Regime remuneratório») e do n.º 3 do seu artigo 8.º é outra norma e não toca no artigo 7.º do DL 207/2009 (regime de transição dos assistentes), onde está o n.º 5 b). Assim, depois de 2017 a transição não deixa novos assistentes na categoria e os contratos a termo prorrogados cessam o mais tardar nesses prazos, o que enfraquece a leitura de que a remissão ainda tem destinatários. Subsistem, porém, duas leituras plausíveis: lapso do mesmo ato que reimprimiu uma remissão para o número que revogou, ou remissão ainda com conteúdo para assistentes que tenham ficado na categoria; o benefício do n.º 5 b) não tem prazo expresso. Não verifiquei se existe hoje algum assistente nessa situação nem alterações posteriores ao artigo 35.º-D do Estatuto. Não há cláusula de remissões.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2010-615030",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2016-75150257",
+  "https://diariodarepublica.pt/dr/detalhe/lei/65-2017-107981648"
+ ]
+}

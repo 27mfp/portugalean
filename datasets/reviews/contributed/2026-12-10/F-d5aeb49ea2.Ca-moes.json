@@ -1,0 +1,18 @@
+{
+ "finding": "F-d5aeb49ea2",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "No CVM original (DL 486/99) o artigo 115.º, n.º 1, trazia na alínea h) «Relatório ou parecer de auditor elaborado nos termos dos artigos 8.º e 9.º». O DL 52/2006 só renumera (impresso «g) [Anterior alínea h).]»), e a Lei 99-A/2021 imprime «g) [...]»: em nenhum dos dois as palavras são reimpressas, só mantidas por reticências, pelo que a origem textual é o texto de 1999. No CVM original, o artigo 8.º («Informação auditada») impõe o relatório ou parecer de auditor registado e o artigo 9.º («Registo de auditores») define quem pode ser auditor. A Lei 148/2015 revoga o n.º 3 do artigo 8.º e os artigos 9.º e 9.º-A, mas reimprime o artigo 8.º (n.os 1 e 2: relatório de auditoria por ROC ou SROC), pelo que a alínea g) continua a ter um destino vivo (artigo 8.º) e um destino revogado (artigo 9.º); o regime de auditores passou para o regime de supervisão de auditoria no mesmo ato, e não encontrei cláusula de remissões. Intervalo com membro vivo e membro revogado: incerto.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/99-a-2021-176907512",
+  "https://diariodarepublica.pt/dr/detalhe/lei/148-2015-70237676",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337"
+ ]
+}

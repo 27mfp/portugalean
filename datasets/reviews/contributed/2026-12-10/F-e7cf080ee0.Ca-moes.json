@@ -1,0 +1,17 @@
+{
+ "finding": "F-e7cf080ee0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 77.º do Regulamento de licenças para instalações eléctricas (Decreto-Lei n.º 26852, de 1936) diz que «as plantas parcelares a que se refere a alínea b) do artigo 15.º» devem indicar as linhas telegráficas e telefónicas existentes numa faixa de 15 metros. Na versão de 1936 o artigo 15.º, alínea b), previa precisamente as plantas parcelares. O artigo 1.º do Decreto-Lei n.º 446/76 deu ao artigo 15.º nova redação, sem alíneas, e não alterou o artigo 77.º (não consta da lista do seu artigo 1.º); o decreto-lei não tem cláusula de remissões. A remissão visa uma alínea que já não existe. Li o decreto-lei de 1936, a sua declaração de retificação (que não toca nos artigos 15.º e 77.º) e o Decreto-Lei n.º 446/76; não abri os outros diplomas que alteraram o Regulamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26852-1936-360077",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162",
+  "https://diariodarepublica.pt/dr/detalhe/rectificacao/1936-321751"
+ ]
+}

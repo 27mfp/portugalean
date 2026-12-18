@@ -1,0 +1,19 @@
+{
+  "finding": "F-ef867237d5",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 4.º, n.º 2, do Decreto Legislativo Regional n.º 18/2004/A, segundo o qual os tipos de centro de inspeção não prejudicam a classificação numa das categorias do «artigo 21.º do Decreto-Lei n.º 550/99». O artigo 21.º do decreto-lei de 1999 (aberto) classifica os centros nas categorias A e B. O Decreto-Lei n.º 550/99 (aberto) é revogado pelo artigo 37.º, n.º 1, alínea a), da Lei n.º 11/2011 (aberta), em vigor 90 dias após a publicação (artigo 38.º); o n.º 2 do mesmo artigo só equipara as referências ao decreto-lei constantes das normas que se mantêm em vigor de uma portaria de 2000, pelo que não redireciona a remissão do decreto legislativo regional. O decreto legislativo regional de 2025 (aberto) altera os artigos 9.º e 14.º e os anexos, mas não reedita este artigo, e o de 2006 (aberto) também não o toca. Não encontrei declaração de retificação da Lei n.º 11/2011 nem do decreto legislativo regional de 2025. A Lei n.º 11/2011 tem uma classificação em categorias A e B, mas sem cláusula que equipare a remissão ao seu artigo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2006-546001",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/550-1999-655940",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123"
+  ]
+}

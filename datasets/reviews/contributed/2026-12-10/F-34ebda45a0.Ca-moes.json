@@ -1,0 +1,16 @@
+{
+ "finding": "F-34ebda45a0",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A disposição transitória do Código das Sociedades Comerciais sobre «Publicidade de participações» (artigo 518.º no texto publicado do DL 262/86, que o relatório situa no artigo 539.º; não verifiquei a renumeração) manda efetuar, «nos termos dos artigos 447.º e 448.º», as comunicações de participações existentes à data da entrada em vigor do Código «durante o 1.º semestre seguinte». O artigo 6.º da Lei 15/2017 revogou o artigo 448.º (acionistas titulares de ações ao portador não registadas), mas o artigo 447.º continua em vigor. A norma é transitória e esgotou-se: o prazo de um semestre contado de 1986 há muito terminou e não tem aplicação atual, pelo que a remissão a um artigo entretanto revogado não produz defeito. Li o texto publicado do DL 262/86 (artigos 447.º, 448.º e 518.º) e a Lei 15/2017 (artigos 6.º e 7.º); não verifiquei outras alterações nem retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-1986-220107",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2017-106960758"
+ ]
+}

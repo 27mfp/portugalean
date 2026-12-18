@@ -1,0 +1,18 @@
+{
+ "finding": "F-c2e7bc4128",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Código de Processo nos Tribunais Administrativos, artigo 93.º. Decreto-Lei n.º 214-G/2015 wrote n.º 2 as 'A consulta prevista na alínea b) do número anterior'. Lei n.º 118/2019, artigo 6.º, inserted a new n.º 2 and printed the old one as '3 - (Anterior n.º 2.)', its words unchanged, so that 'número anterior' would be the new n.º 2, which has no alíneas. But the republication of the code in anexo III of the same law (artigo 12.º, n.º 2) prints n.º 3 as 'A consulta prevista na alínea b) do n.º 1', which exists. The two texts of the same law differ, and DRE follows the first. Two readers differed (rejected as an error of DRE's consolidation, confirmed); the law allows both readings.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756",
+  "https://diariodarepublica.pt/dr/detalhe/lei/15-2002-280920",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2026-1154555254"
+ ]
+}

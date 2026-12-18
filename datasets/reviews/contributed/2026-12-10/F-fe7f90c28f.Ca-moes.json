@@ -1,0 +1,23 @@
+{
+ "finding": "F-fe7f90c28f",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 29.º, n.º 2, da Lei 169/99 (competências e funcionamento dos órgãos dos municípios e freguesias) manda marcar novas eleições para a assembleia de freguesia quando se esgote a possibilidade de preencher a vaga de presidente, «sem prejuízo do disposto no artigo 99.º» (impossibilidade de eleições intercalares). A alínea d) do n.º 1 do art. 3.º da Lei 75/2013 revogou os arts. 98.º e 99.º da Lei 169/99 e manteve o art. 29.º; a Lei 75/2013 entrou em vigor no dia seguinte às eleições gerais autárquicas imediatamente subsequentes. Procurei no texto da Lei 75/2013 uma regra sobre eleições intercalares ou comissão administrativa que substituísse o art. 99.º e não encontrei; não há cláusula de remissão. A Lei 5-A/2002 republicou o art. 29.º com a mesma remissão, e a DRect 4/2002 corrige a palavra «à» no n.º 1 do art. 99.º, sem tocar no art. 29.º. Li a Lei 169/99 (art. 29.º), a Lei 5-A/2002, a DRect 4/2002 e a Lei 75/2013 (arts. 3.º e 4.º). A norma transitória do n.º 2 do art. 3.º da Lei 75/2013 respeita a outras leis (Leis 45/2008 e 46/2008). Abri as alterações ligadas à consolidação: a Lei Orgânica 1/2011 (art. 11.º) altera os arts. 11.º, 47.º e 59.º; a Lei 67/2007 revoga os arts. 96.º e 97.º; as Leis 7-A/2016, 71/2018 e 69/2021 alteram só o art. 27.º. Nenhuma altera o art. 29.º ou o art. 99.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/169-1999-569886",
+  "https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-2002-272194",
+  "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220",
+  "https://diariodarepublica.pt/dr/detalhe/lei/67-2007-628004",
+  "https://diariodarepublica.pt/dr/detalhe/lei/69-2021-173109813",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583"
+ ]
+}

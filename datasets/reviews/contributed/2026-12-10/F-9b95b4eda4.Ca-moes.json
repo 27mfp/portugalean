@@ -1,0 +1,20 @@
+{
+ "finding": "F-9b95b4eda4",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 53.º, n.º 2, do regulamento do POPNSACV (RCM 11-B/2011) diz que o ICNB promove o turismo de natureza, «compreendendo as actividades definidas no n.º 1 do artigo 24.º do Decreto-Lei n.º 108/2009». No texto original do DL 108/2009 esse n.º 1 continha a lista fechada, alíneas a) a r) (até «Mergulho»), das atividades reservadas nas áreas protegidas. O DL 95/2013 (em vigor 15 dias após 19 de julho de 2013) fez do n.º 1 apenas a regra de exclusividade e passou a lista para o n.º 2; o DL 186/2015 revogou depois os artigos 21.º a 24.º (artigo 9.º, alínea b)), e a sua republicação imprime «Artigo 24.º [Revogado]». Não há cláusula de remissões, e o artigo 8.º, n.º 2, do DL 186/2015 só mantém os critérios do projeto de conservação, as condições de validade do reconhecimento e o dever de informação sobre colaboradores, não a lista do artigo 24.º. O anexo «Lista exemplificativa» (aditado em 2013, ligado ao n.º 1 do artigo 3.º) e o artigo 4.º são outras disposições, exemplificativas e não fechadas; atividades semelhantes nelas não restauram o n.º 1 do artigo 24.º que a RCM identifica. Li o DL 108/2009, o DL 95/2013, o DL 186/2015, a Declaração de Rectificação 10-B/2011 (corrige os artigos 4.º, 5.º, 39.º, 55.º, 56.º, 59.º e 74.º, não o 53.º) e a Declaração 5/2017 (altera só plantas do plano); não abri outras alterações ao artigo 53.º da RCM.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/11-b-2011-337243",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2013-498127",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-b-2011-178561",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao/5-2017-105751208"
+ ]
+}

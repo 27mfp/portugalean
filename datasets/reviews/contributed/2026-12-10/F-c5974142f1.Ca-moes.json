@@ -1,0 +1,17 @@
+{
+ "finding": "F-c5974142f1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 24.º, n.º 1, do DL 39/2018 dispensa o cumprimento de valor limite de emissão (VLE) às fontes de emissão das instalações e atividades das «alíneas c), d) e e) do n.º 1 do artigo 2.º». O DL 11/2023 deu nova redação ao artigo 2.º (artigo 17.º), mantendo a alínea c) (atividades industriais), e revogou as alíneas d) e e) do n.º 1 (artigo 36.º, alínea j)); não alterou o artigo 24.º, e as suas normas transitórias (artigo 35.º) só tratam de procedimentos em curso e de AIA, sem manter aquelas alíneas, nem tem cláusula de remissões. O DL 124/2026 (26 de junho de 2026, em vigor no dia seguinte) altera de novo o artigo 2.º, aditando a alínea f) ao n.º 1 e imprimindo as alíneas d) e e) como «[...]», isto é, sem repor as alíneas revogadas; não altera o artigo 24.º nem o repristina, e a sua norma revogatória (artigo 6.º) não toca nestes preceitos. A remissão mantém por isso duas alíneas revogadas (d) e e)) ao lado da alínea c) em vigor, sem que nenhum ato posterior a corrija. Li o DL 39/2018, o DL 11/2023 e o DL 124/2026; não abri retificações destes diplomas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2023-207272800",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2026-1139191703"
+ ]
+}

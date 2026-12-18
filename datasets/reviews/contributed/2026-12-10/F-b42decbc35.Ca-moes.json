@@ -1,0 +1,19 @@
+{
+  "finding": "F-b42decbc35",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 2.º, n.º 1, alínea d) do anexo da Lei n.º 16/2022 (Lei das Comunicações Eletrónicas), que exclui do âmbito «a rede informática do Governo, gerida pelo Centro de Gestão da Rede Informática do Governo, bem como as redes criadas para prosseguir os fins previstos na alínea g) do n.º 2 do artigo 2.º do Decreto-Lei n.º 16/2012». A alínea g) (projetos de redes de comunicações eletrónicas para integrar e racionalizar as comunicações da rede do Governo) existia em 2022, mas o Decreto-Lei n.º 43-B/2024 revoga o Decreto-Lei n.º 16/2012 (artigo 17.º, n.º 1, alínea a)), com faseamento (anexo IV: CEGER em 1 de novembro de 2024) e funde o CEGER na Secretaria-Geral do Governo, cuja orgânica (anexo I, artigo 3.º, alíneas p) e q)) inclui garantir a gestão da rede informática do Governo. Não encontrei cláusula de remissão. Duas leituras plausíveis: a referência ficou sem destino (confirmed), ou a exclusão acompanha as atribuições transferidas para a Secretaria-Geral (rejected). O Decreto-Lei n.º 38/2022 (aberto) alterou o artigo 2.º do Decreto-Lei n.º 16/2012 (aditou uma alínea p)) e deixou a alínea g) como «[...]», isto é, inalterada. A Declaração de Retificação n.º 25/2022 (aberta) corrige o n.º 3 do artigo 10.º e o n.º 5 do artigo 138.º da lei, não o artigo 2.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-2022-187481298",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2012-544426",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2022-184108564",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-b-2024-870757938",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2022-202127496"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-f9910eb051",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 5.º, n.º 3 do Decreto-Lei n.º 89/2021, que limita a renda proposta pelo município ao «valor de referência do preço por renda e alojamento, previsto no artigo 3.º da Portaria n.º 176/2019». A Portaria n.º 454/2026/1 revoga a Portaria n.º 176/2019 (artigo 6.º, alínea b)), com efeitos desde 1 de setembro de 2026, e fixa os novos limites máximos de renda por tipologia e concelho; mas o artigo 14.º, alínea b) do Decreto-Lei n.º 97/2026 diz que as referências aos limites do preço de renda «na Portaria n.º 176/2019 consideram-se reportadas aos limites máximos de renda mensal previstos no artigo 4.º do anexo iii» desse decreto-lei. A remissão tem destino. Abri a Declaração de Retificação n.º 26/2026/1, de 8 de julho de 2026, que corrige o Decreto-Lei n.º 97/2026: não toca no artigo 14.º; no anexo iii só corrige o n.º 2 do artigo 4.º («referidos nos números anteriores» passa a «referidos no número anterior»), o que confirma que os limites de renda estão nesse artigo 4.º. A remissão mantém-se, logo a leitura continua a ser rejeitada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2021-173732851",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/176-2019-122520773",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/454-2026-1179722108",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2026-1124493227",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2026-1146287134"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-d0db6ad427",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 1.º do Decreto Regulamentar Regional 7/2006/M (mapas de horário de trabalho na Madeira) manda elaborar os mapas a que se refere o Código do Trabalho de 2003, «nomeadamente nos seus artigos 170.º a 179.º», e «os artigos 179.º a 182.º da Lei n.º 35/2004, de 29 de Julho, que regulamenta o referido Código». O artigo 12.º, n.º 1, alínea b), da Lei 7/2009 revoga a Lei 35/2004; o n.º 6 só adia a revogação de artigos listados (alíneas a) a s)), entre os quais não estão os artigos 179.º a 182.º, que ficaram revogados com a entrada em vigor da lei em 17 de fevereiro de 2009 (data da consolidação; a lei não tem artigo geral de entrada em vigor e aplica-se a regra geral de cinco dias após a publicação). A Lei 7/2009 aprova um novo Código do Trabalho (que regula a matéria dos mapas de horário), mas não tem cláusula que mande ler as remissões para a Lei 35/2004 como feitas ao novo Código nem reescreve o decreto regulamentar regional, cujo artigo 1.º a consolidação mantém em vigor com o texto de 2006. Li o DRR 7/2006/M (artigos 1.º a 10.º), a Lei 35/2004 (artigos 179.º a 182.º) e a Lei 7/2009 (artigos 12.º e 14.º); não verifiquei retificações nem diplomas regionais posteriores sobre horários de trabalho na Madeira.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2006-345106",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2004-502399",
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073"
+ ]
+}

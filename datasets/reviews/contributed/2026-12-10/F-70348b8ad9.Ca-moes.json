@@ -1,0 +1,16 @@
+{
+ "finding": "F-70348b8ad9",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 244.º, n.º 1, do Regulamento Geral das Capitanias (DL 265/72) remete para vários números da alínea ss) do n.º 1 do artigo 10.º (licenças da autoridade marítima), entre eles o n.º 1) (lastrar e deslastrar). O artigo 23.º, n.º 1, do DL 44/2002 revoga o artigo 10.º do DL 265/72. O n.º 2 do mesmo artigo mantém em vigor as disposições legais correspondentes até à regulamentação do novo diploma, e a competência para licenciar passa para o regime da autoridade marítima nacional, pelo que a remissão pode ler-se como apontando para o regime sucessor. Duas leituras plausíveis, sem texto que decida entre elas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1972-408513",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2002-251979"
+ ]
+}

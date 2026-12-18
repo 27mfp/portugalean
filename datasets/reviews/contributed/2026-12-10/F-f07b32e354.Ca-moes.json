@@ -1,0 +1,16 @@
+{
+  "finding": "F-f07b32e354",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 11.º, n.º 3, do Regulamento do Sistema de Indemnização aos Investidores (Portaria n.º 1266/2001), que manda apurar «os factos referidos na alínea g) do artigo 6.º». A Portaria n.º 1426-A/2009 revogou os artigos 5.º, 6.º e 16.º do regulamento (n.º 2.º), com efeitos a partir do dia seguinte à publicação (n.º 3.º), e reescreveu apenas os artigos 2.º, 7.º e 8.º, sem tocar no artigo 11.º. Não há norma que redirecione as remissões para o artigo 6.º; o preâmbulo limita-se a dizer que a matéria passou a constar do decreto-lei que cria o Sistema. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1266-2001-595103",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/1426-a-2009-324138"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-1a1bc85163",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation. The cited artigo 11.º was indeed repealed by Decreto-Lei n.º 262/2002, artigo 18.º, but the citing provision itself, artigo 5.º, n.º 5 of Decreto-Lei n.º 360/99, is no longer in force: Decreto-Lei n.º 82/2007, artigo 12.º, al. a), repeals Decreto-Lei n.º 360/99 as a whole, with the sole exception of n.os 1 and 2 of its artigo 22.º, and entered into force on the first day of the month after publication (artigo 13.º). DRE still shows artigo 5.º as active. A dead provision citing another dead provision of the same repealed act is not a defect of the law in force.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2002-448153",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-1999-570293"
+ ]
+}

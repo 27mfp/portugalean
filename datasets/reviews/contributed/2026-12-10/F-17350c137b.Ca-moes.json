@@ -1,0 +1,17 @@
+{
+  "finding": "F-17350c137b",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 56.º do Código Administrativo (redação do Decreto-Lei n.º 37340, artigo 2.º, de 1949) começa por «Além das referidas nos artigos 44.º e seguintes». O artigo 44.º foi revogado pelo artigo 3.º, n.º 1, alínea a), da Lei n.º 75/2013, que não tem cláusula de remissões. Mas a expressão abrange também os artigos 45.º e seguintes, que o texto do Código na versão publicada ainda contém (por exemplo o artigo 45.º, atribuições de administração dos bens, e o artigo 46.º, atribuições de fomento). Como a remissão é para um intervalo que só em parte foi revogado, não é claro que aponte para uma norma inexistente. Li o Código Administrativo e a Lei n.º 75/2013; a lista de alterações do artigo 56.º não mostra alteração posterior a 1949, mas não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-2013-500023",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37340-1949-387288"
+  ]
+}

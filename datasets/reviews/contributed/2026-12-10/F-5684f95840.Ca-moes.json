@@ -1,0 +1,17 @@
+{
+  "finding": "F-5684f95840",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 63.º-B, n.º 7, da Lei Geral Tributária, que sujeita as entidades em relação de domínio com o contribuinte aos regimes de acesso à informação bancária dos «n.os 1, 2 e 3». A Lei n.º 94/2009 revoga o n.º 3 do artigo 63.º-B (artigo 4.º) e, no seu artigo 2.º, reimprime o artigo 63.º-B com o n.º 3 como «(Revogado.)» e o n.º 7 apenas como «...», isto é, mantendo-o; não há cláusula de equiparação de remissões. As leis posteriores (de 2010, 2014 e 2017) e o decreto-lei de 2013 reimprimem o n.º 7 com «...» ou «[...]», e a versão consolidada oficial da lei geral tributária (a norma de 1998 não tem o artigo 63.º-B, aditado depois) mostra o n.º 7 ainda com a referência aos n.os 1, 2 e 3 e o n.º 3 como «(Revogado.)». O texto das «n.os 1, 2 e 3» do n.º 7 vem da lei de 2004 que o aditou, que abri. Não abri retificações da Lei n.º 94/2009 nem atos posteriores a 2017.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/94-2009-488505",
+    "https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586",
+    "https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "finding": "F-793a5c3823",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 5.º, n.º 2, do Decreto-Lei n.º 312/84, na redação do Decreto-Lei n.º 294/85, ressalva a prova de aptidão pedagógica «prevista nos artigos 53.º a 60.º do mesmo Estatuto», isto é, do Estatuto da Carreira Docente Universitária (Decreto-Lei n.º 448/79). O artigo 20.º, n.º 1, do Decreto-Lei n.º 205/2009 revogou esses artigos 53.º a 60.º (e o artigo 12.º) do Estatuto, sem cláusula de remissões. Mas o artigo 11.º, n.os 5 e 6, do mesmo decreto-lei manda que os assistentes estagiários com contrato em vigor continuem a beneficiar do n.º 2 do artigo 12.º do Estatuto «na redação anterior», em contrato de duração limitada e sem prorrogação, e a redação de 1979 do artigo 12.º, n.º 1, alínea c), remetia para as provas dos artigos 53.º a 60.º; o artigo 11.º foi ainda alterado pela Lei n.º 8/2010. Pode ler-se a remissão como dirigida a normas revogadas ou como ainda aplicável a esse regime transitório; o texto não decide. Não encontrei declaração de retificação do Decreto-Lei n.º 205/2009. Verifiquei os Decretos-Leis n.º 312/84, n.º 294/85, n.º 448/79 e n.º 205/2009 e a Lei n.º 8/2010.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485",
+    "https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031"
+  ]
+}

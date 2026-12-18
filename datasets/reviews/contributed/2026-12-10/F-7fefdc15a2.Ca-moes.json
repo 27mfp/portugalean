@@ -1,0 +1,18 @@
+{
+ "finding": "F-7fefdc15a2",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A frase está no anexo da Lei n.º 23-A/2022, que republica o RGICSF (aprovado por decreto-lei de 31 de dezembro de 1992): o artigo 16.º, n.º 1, diz que o RGICSF é republicado «em anexo à presente lei e da qual faz parte integrante», e o artigo 145.º-AB, n.º 1, alínea p), do anexo remete para o «n.º 1 do artigo 145.º-AP». Esse artigo, no mesmo anexo, não tem números (corpo único com alíneas a) a d)), pelo que a remissão não encontra n.º 1. Mas o artigo é do RGICSF e não da Lei n.º 23-A/2022, que não tem artigos 145.º-AB nem 145.º-AP próprios: o programa atribui à lei o texto de uma republicação anexa, e a questão de saber se a remissão é defeito decide-se no diploma republicado, onde a mesma frase é candidato autónomo. Não aprecio aqui esse defeito. Verifiquei a republicação e a origem das palavras: a Lei n.º 23-A/2015, que aditou os artigos 145.º-AB e 145.º-AP, já imprime a alínea p) com «n.º 1 do artigo 145.º-AP» e o artigo 145.º-AP sem números; as Declarações de Retificação n.º 4/2023 e n.º 6-A/2023 retificam a Lei n.º 23-A/2022 e a sua republicação, mas nenhuma toca no artigo 145.º-AP nem na alínea p) do n.º 1 do artigo 145.º-AB (a n.º 6-A/2023 corrige apenas o n.º 29). O artigo 14.º da Lei n.º 23-A/2022 (referências a artigos do RGICSF) não redireciona esta remissão. Não abri o texto consolidado do próprio RGICSF.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823"
+ ]
+}

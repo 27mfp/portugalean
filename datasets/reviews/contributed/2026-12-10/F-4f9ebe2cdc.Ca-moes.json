@@ -1,0 +1,18 @@
+{
+ "finding": "F-4f9ebe2cdc",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 17.º, n.º 2, do DL 95/2006 (redação do DL 317/2009) manda prevalecer o art. 53.º do regime de serviços de pagamento. O artigo é o último da enumeração relativa ao regime anexo ao DL 317/2009. O art. 3.º, n.º 1, do DL 91/2018 revogou esse regime, mas o art. 2.º, n.º 1, manda considerar as referências a ele, em qualquer diploma em vigor, feitas às normas correspondentes do novo regime. Há cláusula de redirecionamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2006-286078",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932"
+ ]
+}

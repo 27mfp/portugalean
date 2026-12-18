@@ -1,0 +1,16 @@
+{
+  "finding": "F-89ebe930df",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 47.º, n.º 5, do Decreto Legislativo Regional n.º 19/2010/A, na redação do Decreto Legislativo Regional n.º 12/2019/A, segundo o qual a proposta de agendamento deve ser enviada «até dois dias antes dos prazos estabelecidos no número anterior». O mesmo ato escreveu o artigo 47.º com «4 - (Revogado.)» e revogou o n.º 4 (artigo 3.º). Na redação de 2010 esse n.º 4 só fixava a ordem de trabalhos, sem prazos, e na nova redação os prazos de envio da agenda constam apenas do n.º 3 (oito e quatro dias de antecedência), ao passo que o n.º 2 trata da convocatória. Só o n.º 3 se ajusta à remissão para «prazos», pelo que é uma remissão relativa escrita no mesmo ato que revogou o número intermédio, e não um defeito subsistente. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2019-122446608",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2010-332688"
+  ]
+}

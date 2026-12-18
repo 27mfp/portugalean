@@ -1,0 +1,18 @@
+{
+ "finding": "F-31329ef28c",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A provision that did its work once. Portaria n.º 195-C/2015, artigo 22.º ('Norma transitória'), n.º 1: 'O regime de preços notificados apenas é aplicável com a entrada em vigor do despacho a que se refere o n.º 7 do artigo 14.º'. It fixed the moment from which the regime of artigo 14.º applied. Portaria n.º 154/2016, artigo 8.º, repeals artigos 14.º and 15.º and sets the regime out again in its own articles; its preamble says it comes 'Após quase um ano de implementação deste regime', so the regime had started. Two readers differed (rejected, uncertain, the second because the despacho itself was not found); the preamble shows the condition was met.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/195-c-2015-67644326",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/154-2016-74534746",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/290-a-2016-75748124",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/51-2024-852762919"
+ ]
+}

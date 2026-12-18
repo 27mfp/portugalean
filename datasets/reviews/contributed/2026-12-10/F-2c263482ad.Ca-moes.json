@@ -1,0 +1,18 @@
+{
+ "finding": "F-2c263482ad",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 3, da lei das bases do financiamento do ensino superior, na redação da Lei n.º 49/2005, remete para o «n.º 7 do artigo 13.º-A» da lei de bases do sistema educativo (LBSE). A Lei n.º 49/2005 aditou o artigo 13.º-A à LBSE (artigo 2.º) e, no artigo 4.º, republicou a LBSE «renumerada na sua totalidade»: o antigo artigo 13.º-A é agora o artigo 14.º (Graus académicos), cujo n.º 7 tem o mesmo texto (grau de mestre em ciclo integrado). A lei não tem cláusula que atualize as remissões, e a consolidação da DRE da LBSE não tem artigo 13.º-A. O texto original da Lei n.º 37/2003 não tem o artigo 13.º-A nem este n.º 3 (o artigo 16.º tinha quatro números), e a Lei n.º 85/2009, que altera a LBSE, não menciona o artigo 13.º-A. A Lei n.º 68/2017 e as consolidações da DRE não mostram alteração ou retificação posterior desta remissão. A remissão fica a apontar para um artigo que já não existe.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107",
+  "https://diariodarepublica.pt/dr/detalhe/lei/85-2009-488826"
+ ]
+}

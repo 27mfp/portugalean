@@ -1,0 +1,17 @@
+{
+ "finding": "F-ef659f84bf",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O n.º 1 do artigo 45.º do DL 145/2009 proíbe a publicidade de dispositivos médicos sem avaliação da conformidade «nos termos dos artigos 8.º a 10.º». O DL 29/2024 revogou todo o DL 145/2009 (artigo 53.º), exceto o que o artigo 52.º mantém: o capítulo XIII (publicidade, onde está o artigo 45.º) até haver novo ato sobre publicidade (n.º 5) e, a título apenas condicional, os artigos 9.º, 10.º e os n.os 1, 2, 3 e 5 do artigo 11.º para fabricante e mandatário (n.º 2, alínea a)), «até à implementação e respetiva operacionalização da EUDAMED» (n.º 1). O artigo 8.º não é mantido. O DL 118/2025, que alterou o DL 29/2024 mas não o artigo 52.º, não diz o que significa essa operacionalização nem se um arranque parcial dos módulos basta, por isso a manutenção dos artigos 9.º e 10.º pode já ter cessado ou ser só parcial. O intervalo «artigos 8.º a 10.º» é uma referência operativa a um conjunto que inclui um membro revogado (artigo 8.º) e dois membros preservados só condicionalmente. Duas leituras plausíveis: remissão partida, porque o procedimento de avaliação da conformidade passou a ser o do Regulamento (UE) 2017/745 e o intervalo nunca foi ajustado; ou leitura funcional em que a remissão só tem utilidade quanto aos artigos 9.º e 10.º, enquanto a condição do artigo 52.º se mantiver, e o artigo 8.º é simples resíduo do intervalo. Os textos lidos não decidem qual a intenção, nem se a condição ainda se verifica.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2025-945966852"
+ ]
+}

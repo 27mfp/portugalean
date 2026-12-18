@@ -1,0 +1,16 @@
+{
+ "finding": "F-8173c57765",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 7.º, n.º 2, do DL 97/84 («Para cumprimento do disposto no número anterior, os embaladores … podem exigir … documento oficial comprovativo de que o material é próprio») remete para o n.º 1, que exige embalagens de origem, vedadas, de vidro ou material inerte e, neste último caso, a aprovação do Instituto da Qualidade Alimentar. O art. 9.º, n.º 2, al. c), do DL 193/88 (em vigor desde 1988-06-04) revogou «o n.º 1 do artigo 7.º do Decreto-Lei n.º 97/84», mas o proémio do n.º 2 limita a revogação às «disposições relativas à obrigatoriedade de aprovação ou autorização, por determinadas entidades, de embalagens ou outros materiais». Duas leituras plausíveis: o n.º 1 foi revogado por inteiro (como mostra a consolidação da DRE) e o n.º 2 remete para número revogado; ou só foi revogada a exigência de aprovação e a exigência de embalagens de origem vedadas continua em vigor, de modo que o n.º 2 ainda tem objeto. Não há cláusula de remissão. Por isso uncertain. A consolidação liga só o DL 193/88 e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1984-661899",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-1988-374375"
+ ]
+}

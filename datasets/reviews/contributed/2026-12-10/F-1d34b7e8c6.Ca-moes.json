@@ -1,0 +1,16 @@
+{
+  "finding": "F-1d34b7e8c6",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 89.º, n.º 8, do Código dos Impostos Especiais de Consumo, que sujeita a reconhecimento prévio da autoridade aduaneira as isenções das «alíneas a), c), d), e), f), i) e j) do n.º 1» (e as das alíneas a), c) e e) do n.º 2). A Lei n.º 20/2023 só reescreve, no artigo 7.º, o artigo 93.º do código; o seu artigo 13.º, alínea d), revoga a alínea j) do n.º 1 do artigo 89.º, em vigor no dia seguinte ao da publicação, com efeitos a 1 de julho de 2023 (artigos 14.º e 15.º), sem reescrever o n.º 8 nem prever equiparação de remissões. A versão consolidada oficial imprime a alínea j) como «(Revogada.)» e o n.º 8 com a lista inalterada, incluindo j); as leis de 2022 que reimprimem o número com «[...]» não o alteram, e a consolidação não regista alteração posterior do artigo 89.º à de 2023. Uma leitura é que a menção a j) ficou sem objeto e o n.º 8 continua a funcionar para as isenções vivas da lista (a), c), d), e), f) e i) do n.º 1), sem efeito sobre a isenção revogada, caso em que a remissão estaria quebrada apenas quanto a um dos sete elementos. A outra é que o legislador de 2023 revogou a alínea sem rever o n.º 8, que continua a citá-la, e o que ficou foi uma lista que remete para uma alínea inexistente e não uma remissão com destino. Os dois textos permitem ambas as leituras. Não abri atos posteriores a 2023 nem retificações da Lei n.º 20/2023.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2010-335474",
+    "https://diariodarepublica.pt/dr/detalhe/lei/20-2023-213132930"
+  ]
+}

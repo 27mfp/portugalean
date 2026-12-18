@@ -1,0 +1,23 @@
+{
+ "finding": "F-b2b3bdcb25",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 114.º do RGICSF, na redação do art. 1.º do DL 201/2002, permite exceder «os limites previstos nos artigos 100.º e 101.º» em aquisições em reembolso de crédito próprio. O art. 24.º, al. a), do DL 157/2014 revogou o art. 100.º (limite de participações em relação aos fundos próprios). As republicações de 2014 e 2015 conservaram a referência, mas o anexo V da Lei 35/2018 e a republicação pela Lei 23-A/2022 só mencionam os limites do art. 101.º. Não identifiquei um artigo de alteração que explique a diferença. Nos dois textos republicados mais recentes já não consta a referência ao art. 100.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1992-448953",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-1997-261287",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2023-206800916",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-a-2023-207177823",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/3-2026-1017369015",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2022-204552612"
+ ]
+}

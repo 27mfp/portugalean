@@ -1,0 +1,18 @@
+{
+ "finding": "F-353744d337",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 26.º, n.º 4, do regulamento geral do FEAC (Portaria 190-B/2015) ressalva da obrigação de reposição por inteiro pela entidade coordenadora «as situações previstas nos artigos 59.º-A e 73.º-A» da regulamentação específica do POAPMC. A Portaria 217/2019, art. 3.º, revogou ambos os artigos, com efeitos, por força do art. 4.º, n.º 2, desde a produção de efeitos do art. 276.º, ponto 4, al. b), do Regulamento (UE, Euratom) 2018/1046 (não li o regulamento). A Portaria 42/2022 voltou a alterar o art. 26.º já depois disso e deixou o n.º 4 como [...], com a remissão intacta, e o texto republicado mostra os arts. 59.º-A e 73.º-A como «(Revogado.)». Não há cláusula de remissão nem norma transitória que mantenha as ressalvas; as duas normas citadas desapareceram. Confirmo. Li a Portaria 190-B/2015, a Portaria 217/2019 (arts. 1.º a 5.º) e a Portaria 42/2022 (arts. 1.º e 2.º e republicação).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/190-b-2015-67618691",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/42-2022-177847670",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/27-2021-156547110"
+ ]
+}

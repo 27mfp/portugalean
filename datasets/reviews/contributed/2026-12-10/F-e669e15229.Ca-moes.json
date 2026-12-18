@@ -1,0 +1,17 @@
+{
+ "finding": "F-e669e15229",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 2, alínea b), do Regime de Inspeções Técnicas de Veículos (Decreto-Lei n.º 144/2012) pune a utilização de veículo em infração ao disposto «nos n.os 2 e 3 do artigo anterior». Na redação original o artigo anterior era o 13.º (reprovação do veículo), cujos n.os 2 e 3 proíbem a circulação com deficiências dos tipos 2 e 3. O Decreto-Lei n.º 144/2017 aditou os artigos 13.º-A a 13.º-D entre o 13.º e o 14.º, sem alterar o artigo 14.º nem prever remissões; o «artigo anterior» passou a ser o 13.º-D, que não tem números. O destino pretendido (artigo 13.º) é identificável. A Declaração de Retificação n.º 44/2012 não toca no artigo 14.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2012-174866"
+ ]
+}

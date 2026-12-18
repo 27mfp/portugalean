@@ -1,0 +1,15 @@
+{
+ "finding": "F-a4923f2d9c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 8.º, n.º 1, alínea a), subalínea iv), fala de edifícios «não incluídos no número anterior», mas está no primeiro número do artigo. O sentido é o da subalínea anterior, a iii). O texto consolidado não regista alterações ao artigo 8.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2002-391196"
+ ]
+}

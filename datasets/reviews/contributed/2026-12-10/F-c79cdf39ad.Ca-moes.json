@@ -1,0 +1,16 @@
+{
+ "finding": "F-c79cdf39ad",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 1.º, n.º 2, da Portaria n.º 298/2016, tal como publicada em 2016, citava o «n.º 2 do artigo 65.º do Decreto-Lei n.º 53/2007, de 31 de agosto» (e o «Decreto-Lei n.º 63/2007»), quando o preâmbulo e o n.º 1 do mesmo artigo citam a Lei n.º 53/2007 (orgânica da PSP) e a Lei n.º 63/2007 (orgânica da GNR). A Portaria n.º 64/2026/1, artigos 1.º e 4.º, republicou a portaria, em vigor 15 dias após 2026-02-10, e a redação republicada do artigo 1.º, n.º 2, diz «Lei n.º 63/2007» e «Lei n.º 53/2007». A referência está corrigida; a consolidação da DRE ainda mostra o texto de 2016.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/298-2016-105276963",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/64-2026-1043405190"
+ ]
+}

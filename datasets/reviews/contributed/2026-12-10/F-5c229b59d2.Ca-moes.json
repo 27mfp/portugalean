@@ -1,0 +1,17 @@
+{
+ "finding": "F-5c229b59d2",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 13.º, n.º 4, da Portaria 87/2024/1 (laboratórios de anatomia patológica) exige a presença do diretor clínico ou, «no caso previsto no número anterior», do diretor de serviço; o n.º 3 original dizia que cada valência deve dispor de um diretor de serviço. O art. 2.º da Portaria 325/2025/1 (em vigor desde 2025-10-07) revogou o n.º 3 e reescreveu o n.º 2, que passou a prever a responsabilidade técnica do laboratório assumida por um diretor de serviço quando a unidade esteja integrada num estabelecimento com outras atividades; o n.º 4 ficou «[...]», sem alteração. É a situação do precedente F-cf65f300da (DL 69/2023 art. 61.º, n.º 5, «número anterior» após revogação do n.º 4): o ato que revoga o número deixa, no texto publicado, uma remissão relativa para esse número. Ler «número anterior» como n.º 2, para onde o ato deslocou o caso do diretor de serviço, seria um argumento de regime sucessor; o texto diz «número anterior», não há cláusula de remissão e o n.º 4 não foi reescrito. A Portaria 175/2025 (outra alteração ligada à consolidação) não toca no art. 13.º; não encontrei retificação da Portaria 325/2025/1.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/87-2024-854635717",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-2025-938108820",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/175-2025-914713269"
+ ]
+}

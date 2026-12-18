@@ -1,0 +1,19 @@
+{
+  "finding": "F-9307c04f10",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 5.º, n.º 3, do Decreto-Lei n.º 312/84 (na redação do Decreto-Lei n.º 294/85) condiciona o recrutamento de assistentes «ao abrigo do disposto na alínea b) do n.º 1 do artigo 12.º do Estatuto da Carreira Docente Universitária» à aprovação nas provas de acesso ao internato complementar. O artigo 12.º do Estatuto (recrutamento de assistentes) foi revogado pelo artigo 20.º, n.º 1, do Decreto-Lei n.º 205/2009, sem cláusula de remissões. Mas os artigos 10.º e 11.º desse decreto-lei (alterados pela Lei n.º 8/2010) mantêm a categoria de assistente e de assistente estagiário e, em certos casos, a redação anterior do Estatuto para os contratos em vigor, incluindo o n.º 2 do artigo 12.º. Pode ler-se a remissão como dirigida a norma revogada ou como ainda aplicável a esse pessoal transitório; o texto não decide quanto à alínea b) do n.º 1. A Lei n.º 8/2010 (primeira alteração, por apreciação parlamentar, do Decreto-Lei n.º 205/2009) só altera os artigos 10.º e 11.º transitórios e alguns artigos do Estatuto, não os que aqui interessam; não encontrei declaração de retificação do Decreto-Lei n.º 205/2009. Verifiquei a Lei n.º 8/2010 e os Decretos-Leis n.º 312/84, n.º 294/85, n.º 448/79 e n.º 205/2009; não verifiquei o conteúdo da alínea b) na redação de 1984.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/312-1984-399665",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-1985-183262",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/448-1979-367673",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485",
+    "https://diariodarepublica.pt/dr/detalhe/lei/8-2010-615031"
+  ]
+}

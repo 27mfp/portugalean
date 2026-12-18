@@ -1,0 +1,19 @@
+{
+ "finding": "F-2e200510be",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 28.º, n.º 2, do Regulamento anexo à Portaria 229-B/2008 (transição entre programas) manda os beneficiários da medida de sementeira directa ou mobilização na linha, que transitem do regime da Portaria 1212/2003, subscrever o compromisso complementar «previsto no artigo 10.º do presente Regulamento». O artigo 7.º, n.º 2, da Portaria 427-A/2009 revoga o artigo 10.º (em vigor no dia seguinte ao da publicação de 23 de abril de 2009), sem reescrever o artigo 28.º nem ter cláusula de remissões; o artigo 6.º da mesma portaria faz transitar para a acção 2.2.4, «Conservação do solo», os beneficiários do compromisso complementar do artigo 10.º, e cria a acção 2.2.4, «Conservação do solo», para as mesmas práticas. A remissão está, em qualquer caso, sem objeto: o artigo 28.º só permite a transição de quem tinha um período de ajuda da Portaria 1212/2003 por terminar (n.º 1), e essas ajudas são concedidas por cinco anos (artigo 6.º da Portaria 1212/2003), tendo a Portaria 52/2006 deixado de admitir candidaturas a partir de 12 de janeiro de 2006. Por cálculo meu, todos os períodos acabaram o mais tardar por volta de 2011, muito antes do snapshot, pelo que a regra de transição está esgotada, e a leitura pela acção 2.2.4 também não lhe devolve aplicação. A Declaração de Retificação 24-B/2008 não toca nos artigos 10.º nem 28.º. Li a Portaria 229-B/2008 (artigos 10.º, 28.º e 29.º), a Portaria 427-A/2009 (artigos 1.º a 8.º), a Portaria 1212/2003 (artigo 6.º), a Portaria 52/2006 e a Declaração de Retificação 24-B/2008; não abri as Portarias 1348/2008, 814/2010 e 47/2013, que também alteram o regulamento, nem verifiquei se o regulamento foi revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/229-b-2008-226244",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/24-b-2008-218515",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1212-2003-476278",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/52-2006-169053"
+ ]
+}

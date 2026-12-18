@@ -1,0 +1,17 @@
+{
+ "finding": "F-49c013f587",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 2.º, n.º 4, do DL 24/2014, escrito por extenso pelo DL 109-G/2021 (10 de dezembro de 2021), manda aplicar às viagens organizadas «os artigos 9.º-A e 9.º-D da Lei n.º 24/96». O DL 59/2021 revogou o artigo 9.º-D da Lei 24/96 (artigo 10.º) com entrada em vigor a 1 de novembro de 2021 (artigo 11.º, n.º 1), pelo que a remissão foi escrita depois de a revogação produzir efeitos. O DL 59/2021 reproduz a matéria num regime próprio de linhas telefónicas (artigos 2.º a 4.º), mas não tem cláusula de remissões e o DL 109-G/2021 não redireciona a remissão; o artigo 9.º-A não foi revogado. A referência ao artigo 9.º-D é a norma revogada. Li o DL 109-G/2021 e o DL 59/2021; não abri declarações de retificação de nenhum dos dois nem atos posteriores a dezembro de 2021.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-g-2021-175744207",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2021-167281002",
+  "https://diariodarepublica.pt/dr/detalhe/lei/24-1996-406882"
+ ]
+}

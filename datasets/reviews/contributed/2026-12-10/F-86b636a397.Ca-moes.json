@@ -1,0 +1,16 @@
+{
+ "finding": "F-86b636a397",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 103.º do Estatuto do Notariado (DL 26/2004), «Produção de efeitos das penas», diz que a pena produz efeitos 15 dias após a publicação de aviso «nos termos do n.º 3 do artigo 82.º». O art. 7.º, al. a), da Lei 155/2015 revogou, no mesmo ato, o art. 103.º (com os arts. 91.º a 105.º) e os n.os 2 e 3 do art. 82.º, em vigor desde 2015-10-15, e o art. 6.º, n.º 1, da mesma lei aplica as alterações apenas aos processos disciplinares instaurados depois dessa data, pelo que o regime antigo (art. 103.º com o n.º 3 do art. 82.º) continua a reger os processos anteriores, em que a remissão ainda é coerente. O texto citante está revogado e a remissão não é defeito de norma em vigor. A consolidação da DRE mostra o art. 103.º pelo texto anterior à revogação; li o texto publicado da Lei 155/2015 e o DL 26/2004. A consolidação só liga atos modificativos e nenhuma retificação.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2004-592339",
+  "https://diariodarepublica.pt/dr/detalhe/lei/155-2015-70297420"
+ ]
+}

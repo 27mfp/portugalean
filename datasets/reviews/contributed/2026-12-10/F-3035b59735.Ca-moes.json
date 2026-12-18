@@ -1,0 +1,18 @@
+{
+  "finding": "F-3035b59735",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 23.º, n.º 5, da Lei n.º 12/2009 (qualidade e segurança de tecidos e células de origem humana): os direitos de acesso e oposição dos titulares exercem-se nos termos «dos artigos 10.º a 13.º da Lei n.º 67/98». A frase está impressa no texto aberto da Lei n.º 12/2009, de 2009, que a consolidação do DRE (consultada sem a incluir nas fontes) mostra sem alterações do artigo 23.º. O artigo 66.º, n.º 1, da Lei n.º 58/2019 (aberta) revoga a Lei n.º 67/98 sem cláusula geral de remissões. O artigo 67.º, n.º 3, da Lei n.º 59/2019 (aberta) só reencaminha as referências à lei antiga quando respeitem ao tratamento para fins penais, e os registos de dádivas e dadores não o são. O artigo 62.º, n.º 1, da Lei n.º 58/2019 mantém a legislação especial, mas não a remissão para artigos sem texto. Na Lei n.º 67/98 (aberta) os artigos 10.º a 13.º são os dos direitos de informação, acesso, oposição e decisões individuais automatizadas, pelo que a letra correspondia. Não abri o RGPD.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2009-603264",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857"
+  ]
+}

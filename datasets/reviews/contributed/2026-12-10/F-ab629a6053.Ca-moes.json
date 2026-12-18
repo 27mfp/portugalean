@@ -1,0 +1,18 @@
+{
+  "finding": "F-ab629a6053",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 12.º, n.º 3, do decreto regulamentar regional de 2015 (orgânica da Secretaria Regional do Ambiente e Recursos Naturais), que manda afetar trabalhadores «nos termos do artigo 5.º-A» do Decreto Legislativo Regional n.º 1/2009/M. O artigo 12.º é a norma do sistema centralizado de gestão de recursos humanos da própria secretaria. O Decreto Regulamentar Regional n.º 5/2020/M (artigo 23.º), em vigor no dia seguinte ao da publicação (artigo 24.º), revoga o decreto regulamentar de 2015 e a sua alteração de 2017, exceto as normas das atribuições do setor do mar, que não abrangem o pessoal. A norma que contém a remissão já não está em vigor, pelo que não há remissão viva a avaliar. Não abri retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2009-397327",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537"
+  ]
+}

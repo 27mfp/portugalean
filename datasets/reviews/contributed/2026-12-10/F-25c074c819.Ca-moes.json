@@ -1,0 +1,18 @@
+{
+ "finding": "F-25c074c819",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 2.º da Portaria n.º 140/2012 (com a Portaria n.º 325-A/2012) fixa a tarifa de referência a que se refere a «alínea b) do n.º 3 do artigo 4.º do Decreto-Lei n.º 23/2010». O Decreto-Lei n.º 68-A/2015, artigo 25.º, deu ao artigo 4.º do Decreto-Lei n.º 23/2010 nova redação: o n.º 3 passou a ser uma norma de prazo para a portaria e não tem alíneas. Mas o artigo 37.º do Decreto-Lei n.º 68-A/2015 mantém o regime remuneratório das cogerações existentes (n.º 4: artigo 10.º da portaria; n.º 7: tarifa de referência e prémio das renováveis). Duas leituras plausíveis (remissão para texto substituído, ou remissão que continua a valer para o regime preservado).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/325-a-2012-316477",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272"
+ ]
+}

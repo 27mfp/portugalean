@@ -1,0 +1,16 @@
+{
+ "finding": "F-bfd219502a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Não é uma remissão: é uma regra de redação que manda descodificar os termos de uma fórmula «em número seguinte àquele em que a fórmula foi empregue».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-b-2019-126869983",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-b-2020-133064188"
+ ]
+}

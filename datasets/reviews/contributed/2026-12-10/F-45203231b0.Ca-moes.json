@@ -1,0 +1,18 @@
+{
+ "finding": "F-45203231b0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º, n.º 1, do Decreto Legislativo Regional n.º 7/2020/M define «vinagre de maçã» e remete para a «alínea b) do n.º 1 do artigo 2.º do Decreto-Lei n.º 174/2007». O artigo 2.º desse decreto-lei tem um n.º 1 sem alíneas (a definição geral de vinagre); as alíneas estão no n.º 2, onde a alínea b) é o vinagre de fruta. A Primeira alteração ao decreto legislativo regional (Decreto Legislativo Regional n.º 26/2023/M) só mexe no artigo 5.º, e o Decreto-Lei n.º 9/2021 não altera o artigo 2.º do Decreto-Lei n.º 174/2007. A remissão aponta para uma alínea que não existe e nada posterior a corrige.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2007-520833",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2020-137126901",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2023-215874587",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595"
+ ]
+}

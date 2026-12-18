@@ -1,0 +1,17 @@
+{
+ "finding": "F-a5e2646f21",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 7.º, n.º 1, do Decreto-Lei n.º 204/95 (planos de poupança em ações) cita o «n.º 4 do artigo 21.º-A do Estatuto dos Benefícios Fiscais, aditado pelo presente diploma». O artigo 13.º do decreto-lei aditou esse artigo 21.º-A. O Decreto-Lei n.º 108/2008, artigo 3.º, renumerou o Estatuto e o seu n.º 3 dispõe que todas as remissões para preceitos da redação anterior se consideram feitas para as disposições correspondentes. Porém, na republicação de 2008 o artigo 26.º, relativo aos planos de poupança em ações, só tem os n.os 1 e 2. Não há aí um n.º 4 correspondente à ressalva sobre o reembolso. Além disso, o artigo 4.º da Lei n.º 43/2018 revogou o artigo 26.º. A renumeração não resolve a referência.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1995-478414",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221",
+  "https://diariodarepublica.pt/dr/detalhe/lei/43-2018-115946548"
+ ]
+}

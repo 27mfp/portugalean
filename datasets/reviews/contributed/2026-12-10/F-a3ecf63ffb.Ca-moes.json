@@ -1,0 +1,18 @@
+{
+ "finding": "F-a3ecf63ffb",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 60.º, n.º 1, do DL 15/93 permite pedir informações sobre bens de suspeitos de crimes dos «artigos 21.º a 23.º, 25.º e 28.º»; esta redação resulta da DR 20/93 (que substituiu «22.º, 23.º, 24.º, 26.º e 28.º») e a Lei 45/96 manteve o n.º 1 («1 - ...»). O art. 23.º do DL 15/93 (conversão, transferência ou dissimulação de bens) foi revogado pelo art. 55.º, n.º 1, al. a), da Lei 11/2004, que no mesmo ato aditou o art. 368.º-A ao Código Penal (art. 53.º), com atenuações próprias nos seus n.os 7 a 10. O art. 55.º, n.º 2, dessa lei dispõe que «as remissões feitas por outros diplomas para as normas revogadas entendem-se feitas, doravante, para a presente lei»; a referência aqui está no próprio DL 15/93, e não em «outros diplomas», pelo que a cláusula não a cobre literalmente. Duas leituras plausíveis: a referência ao art. 23.º ficou vazia; ou, pela cláusula do art. 55.º, n.º 2, lida por analogia, passa a visar o branqueamento. O intervalo «21.º a 23.º» contém os arts. 21.º e 22.º vivos, apreciados à parte; o art. 23.º é o único revogado.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-1993-585178",
+  "https://diariodarepublica.pt/dr/detalhe/lei/11-2004-210422",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-1993-551823",
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-1996-241229"
+ ]
+}

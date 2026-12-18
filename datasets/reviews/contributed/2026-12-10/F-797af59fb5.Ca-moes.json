@@ -1,0 +1,16 @@
+{
+ "finding": "F-797af59fb5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O art. 5.º, n.º 2, al. a), do DRR 10/2013/M diz que o registo compete «a cada serviço utilizador, nos casos das alíneas a), b) e c)». O programa leu estas alíneas como alíneas do próprio n.º 2 e achou a al. b) revogada pelo art. 43.º, al. d), do DLR 11/2018/M. Mas o contexto mostra que se trata das alíneas do n.º 1: as outras alíneas do n.º 2 dizem «no caso da alínea e)», «no caso das alíneas f) e h)» e «nos casos previstos na alínea g)», e o n.º 2 abre com «a informação prevista no número anterior». As alíneas a), b) e c) do n.º 1 estão em vigor. Não há defeito: erro de leitura do programa.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2013-497474",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134"
+ ]
+}

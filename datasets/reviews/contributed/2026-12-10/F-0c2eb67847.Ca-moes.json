@@ -1,0 +1,19 @@
+{
+ "finding": "F-0c2eb67847",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 98.º, n.º 2, do RJUE (DL 555/99) pune com coima agravada «a contraordenação prevista nas alíneas a) e r) do número anterior». Estas palavras foram impressas pelo DL 136/2014, art. 2.º, na redação então dada ao art. 98.º. O DL 10/2024, art. 24.º, revogou a alínea a) do n.º 1 do art. 98.º (operações sujeitas a licenciamento sem alvará); entrou em vigor em 4 de março de 2024 e o seu art. 23.º aplica as alterações aos procedimentos pendentes. O DL 108/2026, art. 3.º, voltou a imprimir o art. 98.º já depois disso, com a al. a) como «[Revogada.]» e o n.º 2 como [...], isto é, sem corrigir a remissão (entra em vigor no primeiro dia útil do terceiro mês seguinte à publicação de 29 de maio de 2026, art. 13.º, n.º 1). A al. r) está em vigor (agora cobre as operações sujeitas a licença, comunicação ou informação prévia sem título), por isso a remissão fica parcialmente válida, mas a parte que visa a al. a) aponta para norma revogada pelo ato que republicou o artigo. Não encontrei norma transitória que mantenha a al. a) nem cláusula de remissões; a Declaração de Retificação 29-A/2026/1 não toca no n.º 2. Confirmo. Li o RJUE, o DL 136/2014 (art. 2.º), o DL 10/2024 (arts. 23.º e 24.º e entrada em vigor), o DL 108/2026 (arts. 3.º e 13.º) e a Declaração de Retificação 29-A/2026/1.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2024-836222484",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2026-1128002421",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-a-2026-1152696606"
+ ]
+}

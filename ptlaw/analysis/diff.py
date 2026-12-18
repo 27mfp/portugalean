@@ -48,6 +48,41 @@ def diff(old_path: Path, new_path: Path) -> dict:
         (row["was"], row["is"])
         for row in conn.execute("SELECT o.status AS was, n.status AS \"is\" FROM main.reference o JOIN new.reference n ON n.uid = o.uid WHERE o.status != n.status")
     )
+    # A new candidate can be a new citation or a change in the resolver. Alert
+    # only when the old target itself changed, in an act present on both days.
+    # Offsets can move. Match the same words, citing unit and target coordinates
+    # and decline to pair repeated occurrences when the match is not unique.
+    regressions = rows(
+        """
+        WITH candidates AS (
+            SELECT * FROM new.reference WHERE status IN (?2, ?3, ?4)
+        ), pairs AS (
+            SELECT n.uid, n.source_id, n.source_article_id, n.quote, n.status, n.target_id,
+                   o.uid AS previous_uid, o.target_id AS previous_target_id,
+                   count(*) OVER (PARTITION BY n.uid) AS old_matches,
+                   count(*) OVER (PARTITION BY o.uid) AS new_matches
+            FROM candidates n
+            CROSS JOIN main.reference o ON o.source_article_id = n.source_article_id
+                AND o.source_id = n.source_id AND o.quote = n.quote
+                AND o.target_instrument = n.target_instrument AND o.target_body IS n.target_body
+                AND o.target_article IS n.target_article AND o.target_numero IS n.target_numero
+                AND o.target_alinea IS n.target_alinea AND o.target_sub IS n.target_sub
+                AND o.target_sub_kind IS n.target_sub_kind
+            JOIN main.provision before ON before.id = o.target_id
+            JOIN new.instrument i ON i.id = before.instrument_id
+            LEFT JOIN new.provision after ON after.id = before.id
+            WHERE o.status = ?1 AND before.status = 'in_force' AND (
+                (n.status = ?2 AND after.id IS NULL) OR
+                (n.status = ?3 AND after.status = 'revoked' AND n.target_id = before.id) OR
+                (n.status = ?4 AND after.status = 'suspended' AND n.target_id = before.id)
+            )
+        )
+        SELECT uid, source_id, source_article_id, quote, status, target_id, previous_uid, previous_target_id
+        FROM pairs WHERE uid = previous_uid OR (old_matches = 1 AND new_matches = 1)
+        ORDER BY source_article_id, uid
+        """,
+        M.RESOLVED, M.TARGET_MISSING, M.RESOLVED_REVOKED, M.RESOLVED_SUSPENDED,
+    )
     result = {
         "from": as_of("main"),
         "to": as_of("new"),
@@ -68,6 +103,7 @@ def diff(old_path: Path, new_path: Path) -> dict:
             "from": conn.execute("SELECT count(*) FROM main.reference").fetchone()[0],
             "to": conn.execute("SELECT count(*) FROM new.reference").fetchone()[0],
             "status_changed": [{"was": was, "is": now, "count": count} for (was, now), count in moved.most_common()],
+            "regressions": regressions,
             "candidates_new": [r for key, r in candidates["new"].items() if key not in candidates["main"]],
             "candidates_gone": [r for key, r in candidates["main"].items() if key not in candidates["new"]],
         },
@@ -98,6 +134,7 @@ def text(result: dict, *, limit: int = 40) -> str:
         *listing(f"  removed ({len(provisions['removed']):,} units), articles", articles(provisions["removed"]), lambda p: f"{p['id']}  {p['status']}"),
         f"references: {references['from']:,} -> {references['to']:,}",
         *[f"  {move['was']} -> {move['is']}: {move['count']:,}" for move in references["status_changed"]],
+        *listing("  previously resolved citations with changed targets", references["regressions"], lambda r: f"F-{r['uid']}  {r['status']}  {r['source_id']} -> {r['previous_target_id']}"),
         *listing("  candidates that appeared", references["candidates_new"], lambda r: f"F-{r['uid']}  {r['status']}  {r['source_article_id']}  \"{' '.join(r['quote'].split())[:90]}\""),
         *listing("  candidates that went away", references["candidates_gone"], lambda r: f"F-{r['uid']}  {r['status']}  {r['source_article_id']}  \"{' '.join(r['quote'].split())[:90]}\""),
     ]  # fmt: skip

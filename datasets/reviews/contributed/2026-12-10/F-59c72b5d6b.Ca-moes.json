@@ -1,0 +1,18 @@
+{
+  "finding": "F-59c72b5d6b",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 23.º, n.º 1, do anexo A do Decreto Regulamentar Regional n.º 7/2018/M (orgânica da Vice-Presidência do Governo Regional), que sujeita a gestão de pessoal ao sistema centralizado «estabelecido no artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M». A frase está impressa no texto aberto do decreto regulamentar, de maio de 2018. O artigo 32.º do Decreto Regulamentar Regional n.º 6/2020/M revoga o anexo A do Decreto Regulamentar Regional n.º 7/2018/M, pelo que a norma citante já não está em vigor, ainda que a consolidação do próprio anexo possa continuar a mostrá-la. O artigo 43.º, alínea a), do Decreto Legislativo Regional n.º 11/2018/M (aberto), de agosto de 2018, revogou o Decreto Legislativo Regional n.º 1/2009/M e regula o sistema centralizado nos seus artigos 6.º a 9.º. O artigo 32.º do Decreto Regulamentar Regional n.º 6/2020/M (aberto) confirma a revogação do anexo A. O texto aberto do Decreto Legislativo Regional n.º 1/2009/M é o original e não tem o artigo 5.º-A, que vem de alteração posterior, não aberta.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2018-115288238",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2020-128114253",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2009-397327"
+  ]
+}

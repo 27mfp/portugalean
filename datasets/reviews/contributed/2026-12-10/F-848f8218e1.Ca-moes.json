@@ -1,0 +1,15 @@
+{
+ "finding": "F-848f8218e1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 1, alínea b), refere a instalação prevista «no número anterior», mas está no primeiro número do artigo. A instalação é a da alínea a): deveria dizer alínea anterior. O texto consolidado não regista alterações ao artigo 14.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/42-2015-66536462"
+ ]
+}

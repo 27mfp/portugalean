@@ -1,0 +1,19 @@
+{
+ "finding": "F-e1b5cbc277",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 23/2010, artigo 20.º, na redação do Decreto-Lei n.º 68-A/2015, artigo 25.º, manda aplicar à produção em cogeração doze artigos do Decreto-Lei n.º 172/2006, entre eles o 23.º (extinção da licença de produção). O Decreto-Lei n.º 15/2022, artigo 305.º, alínea d), revogou todo o Decreto-Lei n.º 172/2006, sem cláusula que redirecione as remissões para ele. O novo regime também não supre a falta: o artigo 2.º, n.º 2, alínea a), exclui do seu âmbito a cogeração «regulada pelo Decreto-Lei n.º 23/2010». O artigo 306.º mantém apenas a regulamentação dos diplomas revogados, não os próprios diplomas, e o artigo 276.º manda aplicar o regime novo aos processos pendentes. A Declaração de Retificação n.º 11-A/2022 não altera o artigo 305.º. O Decreto-Lei n.º 64/2020, última alteração registada ao Decreto-Lei n.º 23/2010, só toca nos anexos V e VII.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-a-2022-180477579",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330"
+ ]
+}

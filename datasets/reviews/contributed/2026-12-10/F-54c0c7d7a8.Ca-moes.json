@@ -1,0 +1,17 @@
+{
+  "finding": "F-54c0c7d7a8",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 142.º, § 2.º, do Código Administrativo (redação do artigo 1.º do Decreto-Lei n.º 48678, de 1968, onde o texto vem impresso) diz que o proposto só passa a exercer a gerência da tesouraria depois de prestar caução nos termos do artigo 494.º. O artigo 494.º foi revogado pelo artigo 65.º, alínea d), do Decreto-Lei n.º 247/87, em vigor no dia seguinte ao da publicação (artigo 66.º). Esse decreto-lei não tem cláusula que mande ler a remissão como feita para outro artigo; regula a caução do tesoureiro no seu artigo 16.º e o substituto do tesoureiro no artigo 18.º, mas não nomeia o artigo 142.º nem o proposto de tesoureiro (o termo não aparece no decreto-lei). A remissão visa um artigo revogado. Considerei se o regime do Decreto-Lei n.º 247/87 (artigos 16.º e 18.º sobre a caução e a substituição do tesoureiro) substituiu tacitamente o artigo 142.º, § 2.º, e não encontrei nele disposição que o diga, mas não pesquisei leis posteriores. Li o Código Administrativo e o Decreto-Lei n.º 247/87; a lista de alterações do artigo 142.º na consolidação não mostra alteração posterior a 1968; não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/31095-1940-158453",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-1987-419013",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48678-1968-263553"
+  ]
+}

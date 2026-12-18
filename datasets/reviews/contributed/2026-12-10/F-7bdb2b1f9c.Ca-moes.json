@@ -1,0 +1,17 @@
+{
+ "finding": "F-7bdb2b1f9c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O n.º 3 do artigo 84.º do Regulamento de Apoio à Habitação de Braga (residência partilhada), no texto publicado com a Terceira Alteração (Regulamento 1128/2024), manda apreciar os pedidos «à luz dos critérios de hierarquização e ponderação previstos nos n.os 2 e 3 do artigo 12.º do presente Regulamento». No mesmo texto, o n.º 3 do artigo 12.º está impresso como «3 - (Revogado.)», e só o n.º 2 contém os critérios gerais de apreciação. A remissão a «n.os 2 e 3» repete-se noutros artigos do mesmo regulamento (por exemplo no n.º 5 dos artigos de RADA e RADE). A norma revogatória da Terceira Alteração (artigo 3.º) revoga outros artigos e não repõe nem corrige este, e não vi norma de remissões nem transitória sobre o artigo 12.º, n.º 3. O n.º 3 do artigo 12.º foi revogado pela 2.ª Alteração (Regulamento 77/2024, artigo 1.º, n.º 2), que o republicou integralmente e manteve a mesma remissão a «n.os 2 e 3 do artigo 12.º» no artigo então numerado 70.º, n.º 3 (hoje 84.º, n.º 3); a 2.ª Alteração não alterou esse artigo, e a 3.ª Alteração repetiu a remissão. Li a Declaração de Retificação 877/2024/2, que retifica o Regulamento 1128/2024 apenas republicando o anexo II (matriz de ponderação) e não toca nos artigos 12.º nem 84.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/1128-2024-890219460",
+  "https://diariodarepublica.pt/dr/detalhe/regulamento/77-2024-838325436",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/877-2024-892738910"
+ ]
+}

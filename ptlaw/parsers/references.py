@@ -30,13 +30,15 @@ import re
 import unicodedata
 from dataclasses import dataclass, field
 
+from ptlaw.parsers import eurlex
+
 # --------------------------------------------------------------------- atoms
 
 _ORD = r"(?:\.\s?[ºo°]|[º°])"
-# Up to three letters: "nas alíneas a) e b) do artigo 230.º-VVV" (Portaria n.º 268/2025/1, art. 230.º-XXX),
-# and the ordinals of treaties: "artigo 6.º-ter da Convenção da União de Paris" (Código da Propriedade
-# Industrial, art. 231.º), which is not artigo 6.º of the code.
-_SUFFIX = r"(?:-[A-Z]{1,3}(?![A-Za-zÀ-ÿ]))"
+# "artigos 230.º-EEEE a 230.º-IIII" (Portaria 86/2026/1, art. 2.º).
+# Short suffixes include the Latin ordinals of treaties, as in "artigo
+# 6.º-ter da Convenção da União de Paris" (Código da Propriedade Industrial, art. 231.º).
+_SUFFIX = r"(?:-(?:[A-Za-z]{1,3}|(?-i:[A-Z]{4}))(?![A-Za-zÀ-ÿ]))"
 # "artigo 3.º -B" (Lei n.º 77/2017, annex, art. 3.º-A) and "artigo 121.º- L"
 # (Lei n.º 23/2007, art. 121.º-I). A heading can also start "Artigo 5.º - A presente lei".
 # Require capitals and a citation boundary for the spaced spelling.
@@ -47,12 +49,37 @@ _SPACED_SUFFIX = (
 )
 _ARTNUM = rf"\d{{1,4}}{_ORD}(?:{_SUFFIX}|{_SPACED_SUFFIX})?"
 _SPACED_ARTICLE = rf"\d{{1,4}}{_ORD}{_SPACED_SUFFIX}"
+# "referido artigo 67.º" (CIRC 75.º-A) and "citado artigo 11 .º" (DL 121/2002,
+# art. 24.º). A bare digit can start the next paragraph, or a decimal label.
+_PRINTED_ORDINAL = (
+    rf"\d{{1,4}}(?:[^\S\r\n]*\.(?:[^\S\r\n]?[º°]|(?-i:o))|[º°])"
+    rf"(?:{_SUFFIX}|{_SPACED_SUFFIX})?(?![\w/-]|\.\d)"
+)
+_PRINTED_ARTICLE = re.compile(rf"[^\S\r\n]+(?P<number>{_PRINTED_ORDINAL})", re.IGNORECASE)
 # In a list every further element must carry the ordinal mark, or a bare number
 # after "e" would be swallowed ("artigo 5.º e 30 dias").
 _LIST_SEP = r"(?:\s*,\s*(?:e\s+|ou\s+)?|\s+e\s+|\s+ou\s+|\s+a\s+|\s+até\s+(?:ao\s+)?)"
+_ARTICLE_CONTINUATION = re.compile(
+    rf"{_LIST_SEP}(?:\d{{1,4}}[^\S\r\n]*{_ORD}|seg(?:uintes\b|s?\.))"
+    r"|\s*\((?-i:[A-Z]{2,})\)"
+    r"|\s+d[ao]s?\s+(?:referid|citad|mesm)[oa]s?\s+(?-i:[A-Z]{2,})\b",
+    re.IGNORECASE,
+)
+_DASH = r"[-\u2010-\u2015\u2212]"
+# Detect a long suffix left outside the match. With a space or a different
+# dash require an ordinal and capitals or an isolated label.
+# "Artigo 4 - XVII, XXI" (DL 375/1974, art. 18.º) and "Artigo 5.º - Objetivos"
+# are headings.
+_UNREAD_SUFFIX = re.compile(
+    rf"-[A-Za-z]{{4}}|(?<=[º°oO])[^\S\r\n]*{_DASH}[^\S\r\n]*(?:[A-Z]{{4}}|[a-z]{{4}}(?=$|[,.;:)»]))"
+)
+_ORDINAL_ITEM = re.compile(
+    rf"(?<!\d){_PRINTED_ORDINAL}(?![^\S\r\n]*/\d|\s*{_DASH}\s*[a-z]|\s+(?:bis|ter|quater)\b)",
+    re.IGNORECASE,
+)
 
 _ART = re.compile(
-    rf"\b(?P<head>artigos?|arts?\.(?:\s?[ºo°]s?)?)\s+(?P<list>(?:{_ARTNUM}|\d{{1,4}}{_SUFFIX}?)(?:{_LIST_SEP}{_ARTNUM})*)"
+    rf"\b(?P<head>artigos?|arts?\.(?:\s?[ºo°]s?)?)\s+(?P<list>(?:{_ARTNUM}|\d{{1,4}}(?!\d){_SUFFIX}?)(?:{_LIST_SEP}{_ARTNUM})*)"
     rf"(?P<open>\s+e\s+seguintes)?",
     re.IGNORECASE,
 )
@@ -138,11 +165,14 @@ _SAME_PROVISION = re.compile(r"(?:\s*,\s*|\s+)(?:(?:amb[oa]s|tod[oa]s)\s+)?do\s+
 # Portaria 57/2015, art. 4.º: "n.os 2, 3 e 3-A do mesmo preceito".
 # Only this explicit owner distinguishes 3-A here from the start of an act number.
 _QUALIFIED_NUM = r"\d{1,3}(?:-[A-Za-z])?"
+# Portaria 218/2014, art. 9.º: "nº 2 do mesmo artigo 5º". A bare nº
+# can also number an act or an address. Require the article in this form.
+_SHORT_NUM = rf"nº(?=\s+\d{{1,3}}\s+do\s+(?:mesmo|referido)\s+artigo[^\S\r\n]+{_PRINTED_ORDINAL})"
 # DRE places the space inside the superscript (Decreto-Lei n.º 108/2026, annex,
 # art. 6.º), after it or in a second tag (Lei n.º 41/2024, annex, art. 7.º).
 # Match the abbreviation in place so offsets still refer to the original text.
 _NUM = re.compile(
-    r"(?<![A-Za-zÀ-ÿ])(?:(?P<head>n\.\s?[ºo°]s?|números?)\s+"
+    rf"(?<![A-Za-zÀ-ÿ])(?:(?P<head>n\.\s?[ºo°]s?|números?|{_SHORT_NUM})\s+"
     r"|(?P<sup>n\.\s?<sup>\s*[ºo°]s\s*</sup>(?:\s*<sup>\s+</sup>)?)\s*)"
     rf"(?:(?P<qualified>{_QUALIFIED_NUM}(?:{_LIST_SEP}{_QUALIFIED_NUM})*)(?={_SAME_PROVISION.pattern})|"
     rf"(?P<list>{_NUMVAL}(?:{_LIST_SEP}{_NUMVAL})*))(?P<open>\s+e\s+seguintes)?",
@@ -226,11 +256,13 @@ _ACT = re.compile(
     re.IGNORECASE,
 )
 
+# A broken opening tag must never run into the next tag (DL 152/2009, art. 4.º).
 _EU = re.compile(
     r"\b(?P<type>Regulamento(?:\s+Delegado|\s+de\s+Execução)?|Diretiva|Directiva|Decisão-Quadro|Decisão(?:\s+de\s+Execução)?)"
     r"(?:\s+do\s+(?:Conselho|Parlamento\s+Europeu(?:\s+e\s+do\s+Conselho)?))?"
     r"\s*(?:\((?P<domain>CE|UE|CEE|Euratom|UE,\s*Euratom|CE,\s*Euratom|CECA)\))?\s*(?:n\.\s?[ºo°]\s*)?"
-    r"(?:<a\b[^>]*>\s*)?(?P<number>(?:(?:CE|UE|CEE)/)?\d{1,4}/\d{1,4}(?:/(?:CE|UE|CEE|JAI|Euratom))?)(?:\s*</a>)?",
+    rf"(?:<a\b[^<>]*>\s*|(?P<damaged>{eurlex.DAMAGED_OPEN}))?"
+    rf"(?P<number>{eurlex.NUMBER})(?(damaged){eurlex.CLOSE}|(?:\s*</a>)?)",
     re.IGNORECASE,
 )
 
@@ -290,14 +322,29 @@ class Token:
     end: int
     items: list[Item] = field(default_factory=list)
     level: str = ""  # rel: artigo | numero | alinea
-    which: str = ""  # rel: anterior | seguinte | presente | anafora ; plural flag in `plural`
+    which: str = ""  # anterior | seguinte | presente | anafora (also on "mesmo artigo 5.º")
     plural: bool = False
     open_ended: bool = False  # "e seguintes"
     inst: dict | None = None  # inst: {"class": ..., ...}
 
 
+def complete_article_numbers(text: str, token: Token) -> bool:
+    """Is each number complete enough to supply the owner of another citation?
+
+    An item cut short before "-ter" cannot stand for the unsuffixed article.
+    A singular "mesmo artigo 5.º" may also hide a list ending in another law.
+    """
+    if token.open_ended or _ARTICLE_CONTINUATION.match(text, token.end):
+        return False
+    for item in token.items:
+        match = _ORDINAL_ITEM.match(text, item.start)
+        if not match or match.end() != item.end:
+            return False
+    return True
+
+
 def _article_value(raw: str) -> str:
-    match = re.match(r"(\d+)\D*?(?:-\s*([A-Z]{1,3}))?$", raw.strip())
+    match = re.match(r"(\d+)\D*?(?:-\s*([A-Z]{1,4}))?$", raw.strip().upper())
     return match.group(1) + (f"-{match.group(2)}" if match and match.group(2) else "")
 
 
@@ -380,15 +427,25 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
     found: list[Token] = []
 
     if known is not None:
-        for match in known.finditer(text):
+        # "artigos 118.º-CC a 118.º-HH" (Portaria 268/2025/1, art. 2.º):
+        # a code name inside a complete suffix would suppress the entire range.
+        names = list(known.finditer(text))
+        suffixes = {m.end() for m in _ORDINAL_ITEM.finditer(text) if "-" in m[0]} if names and "-" in text else set()
+        for match in names:
+            if match.end() in suffixes:
+                continue
             found.append(Token("inst", match.start(), match.end(), inst={"class": "known", "text": match.group(0)}))
 
     for match in _ACT.finditer(text):
         found.append(Token("inst", match.start(), match.end(), inst=_act_info(match)))
     for match in _EU.finditer(text):
+        if match["damaged"]:
+            name = text[match.start():match.start("damaged")] + match["number"]
+        else:
+            name = re.sub(r"<[^>]+>", "", match.group(0))
         found.append(Token("inst", match.start(), match.end(), inst={
             "class": "eu", "type": fold(match.group("type")), "number": match.group("number"),
-            "text": re.sub(r"<[^>]+>", "", match.group(0)),
+            "text": name,
         }))  # fmt: skip
     for match in _NAMED.finditer(text):
         name = match.group("name")
@@ -486,7 +543,13 @@ def tokenize(text: str, known: re.Pattern | None = None) -> list[Token]:
         level = _level_of(match.group("level") or match.group("level2"))
         word = fold(match.group("dem") or match.group("prep"))
         here = word in ("presente", "deste", "neste", "este", "desta", "nesta", "esta")
-        found.append(Token("rel", match.start(), match.end(), level=level, which="presente" if here else "anafora"))
+        token = Token("rel", match.start(), match.end(), level=level, which="presente" if here else "anafora")
+        if level == "artigo" and (number := _PRINTED_ARTICLE.match(text, match.end())):
+            token.end = number.end()
+            token.items = [Item(_article_value(number["number"]), number.start("number"), token.end)]
+            if not here:  # "deste artigo 5.º" still refers to the citing article.
+                token.kind = "artigo"
+        found.append(token)
 
     # Resolve overlaps: instruments first (their "n.º 35/2014" is not a número), then
     # by position; a token wholly inside an accepted one is dropped.
@@ -825,4 +888,4 @@ def _glue_is_of(between: str, nxt: Token) -> bool:
     if _OF.fullmatch(between):
         return True
     # "n.º 2 deste artigo": the demonstrative is part of the next token.
-    return nxt.kind == "rel" and nxt.which in ("presente", "anafora") and bool(_SPACE.fullmatch(between))
+    return nxt.which in ("presente", "anafora") and bool(_SPACE.fullmatch(between))

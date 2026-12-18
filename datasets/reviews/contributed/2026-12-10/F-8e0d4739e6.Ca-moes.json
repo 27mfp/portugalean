@@ -1,0 +1,16 @@
+{
+ "finding": "F-8e0d4739e6",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 43.º, n.º 1, do Estatuto da Ordem dos Médicos Dentistas (Lei 124/2015) admite voto por correspondência no que respeita à eleição dos órgãos e «o disposto no n.º 3», que previa o voto por correspondência dos médicos residentes nas regiões autónomas em assembleias gerais extraordinárias. O art. 6.º da Lei 73/2023 (em vigor desde 2024-03-01, primeiro dia do terceiro mês posterior à publicação) revogou o n.º 3 do art. 43.º e não alterou o n.º 1; a Lei não tem outro preceito sobre o art. 43.º nem cláusula de remissão ou norma transitória que o preserve. O n.º 1 mantém, por isso, a remissão a um número revogado. Li a Lei 124/2015 (texto de base) e a Lei 73/2023; a consolidação não liga retificações nem outras alterações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/124-2015-70171989",
+  "https://diariodarepublica.pt/dr/detalhe/lei/73-2023-229915929"
+ ]
+}

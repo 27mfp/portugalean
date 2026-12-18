@@ -1,0 +1,18 @@
+{
+ "finding": "F-5809915875",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 11.º, n.º 2, do Decreto-Lei n.º 79/2023 (Museus e Monumentos de Portugal, E. P. E.) aplica o regulamento interno aos trabalhadores «identificados no n.º 1 e na alínea b) do n.º 3 do artigo seguinte». Na versão de 2023 o artigo seguinte era o 12.º (regime transitório), que tem n.º 3, alínea b). O Decreto-Lei n.º 174/2026 aditou o artigo 11.º-A, com dois números e sem n.º 3, entre o 11.º e o 12.º, sem mexer no n.º 2 do artigo 11.º; os Decretos-Leis n.os 17/2024 e 62/2025 alteram os artigos 16.º, 17.º e anexos. Lida à letra, a remissão aponta para o artigo 11.º-A, que não tem n.º 3. A consolidação da DRE não lista retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2023-221225700",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-2026-1166155907",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2024-839477381",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2025-913816379"
+ ]
+}

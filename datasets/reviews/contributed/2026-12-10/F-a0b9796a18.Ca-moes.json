@@ -1,0 +1,17 @@
+{
+ "finding": "F-a0b9796a18",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 28.º da Portaria 278/2013 fixa em 1/2 UC a taxa suplementar prevista no «n.º 4 do artigo 47.º da Lei n.º 23/2013» (regime do inventário em anexo) para quem falte à conferência preparatória. Esse regime foi revogado pela Lei 117/2019 (artigo 10.º), em vigor desde 1 de janeiro de 2020, e o novo regime do inventário notarial em anexo à mesma lei não tem taxa suplementar equivalente (não encontrei a expressão no texto). Mas o artigo 11.º, n.º 2, da Lei 117/2019 mantém o regime da Lei 23/2013 para os inventários pendentes nos cartórios notariais que aí prossigam, e o artigo 47.º não foi alterado pelo artigo 8.º dessa lei. Duas leituras plausíveis: remissão a norma revogada, que deixou o artigo 28.º sem objeto; ou regra ainda aplicável aos inventários notariais pendentes em 2020, por força da norma transitória. Os textos lidos não dizem se ainda há tais processos em dezembro de 2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2013-499512",
+  "https://diariodarepublica.pt/dr/detalhe/lei/23-2013-259267",
+  "https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589"
+ ]
+}

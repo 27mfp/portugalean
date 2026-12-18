@@ -1,0 +1,16 @@
+{
+ "finding": "F-f97a261e01",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O art. 21.º do DL 106/2002 (estatuto dos bombeiros profissionais da administração local) só permite a acumulação de funções autorizada nos termos do DL 427/89 se for assegurada a disponibilidade permanente «nos termos do artigo 25.º do presente diploma». A alínea a) do art. 8.º do DL 51/2025 (em vigor desde 2025-03-28, com efeitos a 2025-01-01) revogou o art. 25.º e os n.os 3 a 6 do art. 29.º e não alterou o art. 21.º; o mesmo DL altera outros artigos (1.º, 3.º, 18.º, 29.º e 30.º) e acrescenta o art. 29.º-A, sem norma que substitua o art. 25.º nem cláusula de remissão. Li o DL 106/2002 (art. 21.º) e o DL 51/2025 (arts. 2.º, 8.º e 9.º); a consolidação não liga retificações e não encontrei retificação do DL 51/2025.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2002-303237",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2025-912653928"
+ ]
+}

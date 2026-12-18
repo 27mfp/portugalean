@@ -1,0 +1,16 @@
+{
+ "finding": "F-a1608254eb",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 21.º, n.º 1, alínea i), remete para a alínea m) do n.º 2 do artigo 16.º, sobre instruções vinculativas. Essa alínea está no n.º 3, tanto no texto original como na redação da Lei n.º 4/2026; o n.º 2 não tem alíneas. A Lei n.º 4/2026 não reimprime a remissão da alínea i).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2020-145102352",
+  "https://diariodarepublica.pt/dr/detalhe/lei/4-2026-998488160"
+ ]
+}

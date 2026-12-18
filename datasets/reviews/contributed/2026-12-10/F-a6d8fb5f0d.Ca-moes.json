@@ -1,0 +1,17 @@
+{
+  "finding": "F-a6d8fb5f0d",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O Decreto-Lei n.º 41/2025 revoga o n.º 5 do artigo 11.º do Decreto-Lei n.º 98/2007 (artigo 4.º), não altera mais nada nesse artigo e, na republicação, imprime o n.º 6 como «as entidades titulares das publicações referidas no número anterior». O n.º 5 revogado, na redação do Decreto-Lei n.º 22/2015, era o que definia essas entidades («as entidades titulares das publicações cujos assinantes beneficiem do presente regime»). O n.º 4, o único número anterior que subsiste, trata da transmissão da propriedade de uma publicação e não delimita nenhuma classe de publicações, por isso não corrige a remissão. O mesmo ato revogou o destino e republicou a remissão, e nada posterior a corrige. Verifiquei o texto original do Decreto-Lei n.º 98/2007 e os Decretos-Leis n.º 22/2015 e n.º 41/2025.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2007-520203",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2015-66443110",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2025-912444913"
+  ]
+}

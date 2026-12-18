@@ -1,0 +1,17 @@
+{
+  "finding": "F-8613829904",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 86.º, n.º 3, da Lei Eleitoral para a Assembleia Legislativa da Madeira (Lei Orgânica n.º 1/2006), na redação da Lei Orgânica n.º 1-A/2025, manda notificar as listas «para cumprimento dos fins previstos no n.º 4 do artigo 84.º», isto é, da fiscalização do voto antecipado por delegados. No texto original de 2006 a remissão era para o n.º 4, mas a Lei Orgânica n.º 1/2009 renumerou o artigo 84.º e corrigiu a remissão para o n.º 6, que continua a ser a regra dos delegados. A Lei Orgânica n.º 1-A/2025 volta a imprimir «n.º 4» no artigo 86.º, n.º 3 (no articulado e na republicação), e o seu artigo 4.º revoga os n.os 4 e 5 do artigo 84.º; não há cláusula de remissões. O destinatário provável é o n.º 6, mas a remissão tal como publicada aponta para norma revogada. Verifiquei as Leis Orgânicas n.º 1/2006, n.º 1/2009 e n.º 1-A/2025; não procurei declarações de retificação além das ligações da página.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2006-684261",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2009-602689",
+    "https://diariodarepublica.pt/dr/detalhe/lei-organica/1-a-2025-905120000"
+  ]
+}

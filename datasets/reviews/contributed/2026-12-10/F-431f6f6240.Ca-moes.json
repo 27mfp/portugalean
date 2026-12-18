@@ -1,0 +1,18 @@
+{
+ "finding": "F-431f6f6240",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O artigo 4.º, n.º 2, da Portaria 478/99 diz que as ONGA que preencham as condições do «artigo 4.º da Lei n.º 35/98» têm direito à declaração de utilidade pública «nos termos do Decreto-Lei n.º 460/77». A Lei 36/2021 revoga o artigo 4.º da Lei 35/98 (artigo 19.º, alínea c)) e o DL 460/77 (alínea p)), mas aprova a lei-quadro do estatuto de utilidade pública, que substitui o regime, e o seu artigo 18.º manda considerar feitas à lei-quadro as referências legais ao DL 460/77. Na redação publicada da Lei 35/98, o artigo 4.º reconhece às ONGA o direito à utilidade pública se preencherem os requisitos do artigo 2.º do DL 460/77, pelo que a matéria remete para o regime que o artigo 18.º da Lei 36/2021 redireciona; a cláusula, porém, não menciona o artigo 4.º da Lei 35/98, e a remissão pode ler-se como redirecionada para o novo regime de utilidade pública (na parte do DL 460/77, e por analogia nas condições das ONGA) ou como remissão para norma revogada sem sucessora expressa.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/478-1999-392582",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-1998-424492",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/460-1977-277832"
+ ]
+}

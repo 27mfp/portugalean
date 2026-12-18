@@ -1,0 +1,21 @@
+{
+  "finding": "F-9f2f860225",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 4 do artigo 2.º do Decreto Legislativo Regional n.º 26/2008/A (que adapta aos Açores a Lei n.º 12-A/2008), aditado em 2009 e reimpresso em 2018 pelo Decreto Legislativo Regional n.º 12/2018/A. A norma manda criar no mapa de pessoal da Assembleia Legislativa os postos de trabalho para integrar os trabalhadores a que se refere o artigo 57.º do Decreto Legislativo Regional n.º 54/2006/A. O Decreto Legislativo Regional n.º 36/2021/A revogou o n.º 54/2006/A (artigo 50.º, alínea a)), não tem cláusula de remissão e regula de novo, no seu artigo 48.º, a integração de secretários dos grupos parlamentares. O artigo 57.º revogado, que abri, reconhecia o direito de integração como supranumerários dos secretários e auxiliares dos gabinetes dos grupos parlamentares dispensados com a diminuição do número de deputados, e o artigo 48.º do Decreto Legislativo Regional n.º 36/2021/A reproduz quase todo esse regime. O artigo 2.º, n.º 2, do Decreto Legislativo Regional n.º 19/2022/A manda entender as referências a normas revogadas no Decreto Legislativo Regional n.º 26/2008/A como feitas à legislação vigente correspondente. A remissão alcança assim o artigo 48.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2021-175129349",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2008-454496",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/54-2006-552289",
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051"
+  ]
+}

@@ -2,11 +2,11 @@
   "finding": "F-1226f521b5",
   "snapshot": "2026-12-10",
   "verdict": "confirmed",
-  "note": "O art. 2.º, n.º 1, al. c), do DL n.º 14/2009 fixa taxas pela presença em atos de prestamista «nos termos dos artigos 22.º e 23.º do DL n.º 365/99»; este achado é o art. 22.º (abertura de propostas). O DL n.º 160/2015, art. 41.º, revogou o DL n.º 365/99, sem cláusula sobre remissões; o regime novo não prevê a presença de representante do Governo nestes atos (só comunicação à ASAE, art. 27.º, n.º 7). O art. 2.º do DL n.º 14/2009 ficou com esta redação pelo art. 25.º do DL n.º 114/2011, que deixa a al. c) inalterada («...») e a republica em anexo com a mesma citação; o DL n.º 98/2018 só alterou depois os arts. 3.º a 5.º. O art. 38.º do DL n.º 114/2011 só transfere atribuições dos governos civis, sem manter os arts. 22.º e 23.º do DL n.º 365/99. Retificações não foram pesquisadas de forma exaustiva.",
+  "note": "O art. 2.º, n.º 1, al. c), do DL n.º 14/2009 fixa taxas pela presença em atos de prestamista «nos termos dos artigos 22.º e 23.º do DL n.º 365/99»; este achado é o art. 22.º (abertura de propostas). O DL n.º 160/2015, art. 41.º, revogou o DL n.º 365/99, sem cláusula sobre remissões. Além da comunicação à ASAE (art. 27.º, n.º 7), o art. 28.º, n.º 2, exige a presença da ASAE na venda em leilão. Há assim um sucessor com presença do Estado para o antigo art. 23.º, sem disposição que atualize a referência usada para fixar as taxas. O art. 2.º do DL n.º 14/2009 ficou com esta redação pelo art. 25.º do DL n.º 114/2011, que deixa a al. c) inalterada («...») e a republica em anexo com a mesma citação; o DL n.º 98/2018 só alterou depois os arts. 3.º a 5.º. O art. 38.º do DL n.º 114/2011 só transfere atribuições dos governos civis, sem manter os arts. 22.º e 23.º do DL n.º 365/99. Retificações não foram pesquisadas de forma exaustiva.",
   "reviewer": {
     "github": "Ca-moes",
     "kind": "ai_agent",
-    "model": "claude-sonnet-5-5"
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
   },
   "date": "2026-12-17",
   "checked_against": [

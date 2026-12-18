@@ -1,0 +1,17 @@
+{
+ "finding": "F-9917b24880",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 12.º, n.º 1, do Decreto-Lei n.º 217/2015 diz «sem prejuízo do disposto no n.º 2 do artigo anterior». Na versão original o artigo anterior era o 11.º, que tem n.º 2. O Decreto-Lei n.º 124-A/2018, artigo 7.º, aditou os artigos 11.º-A e 11.º-B (este de corpo único, sem n.º 2) antes do 12.º, e não reimprimiu o artigo 12.º; o Decreto-Lei n.º 215/2026 só altera os artigos 2.º, 21.º, 24.º, 54.º e 56.º. Lida à letra, a remissão aponta para o artigo 11.º-B, que não tem n.º 2. A consolidação da DRE não lista retificações.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2026-1194495725"
+ ]
+}

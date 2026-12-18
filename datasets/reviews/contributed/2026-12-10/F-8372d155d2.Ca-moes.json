@@ -1,0 +1,17 @@
+{
+  "finding": "F-8372d155d2",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 53.º, alínea p), do Orçamento do Estado para 2005 na redação da Lei n.º 39-A/2005, que autoriza a regularização de responsabilidades do crédito à habitação bonificado nas Regiões Autónomas «nos termos do n.º 2 do artigo 26.º do Decreto-Lei n.º 349/98». O artigo 99.º, n.º 2, da Lei n.º 60-A/2005 (Orçamento do Estado para 2006) revogou esse n.º 2 do artigo 26.º, que previa a transferência para as Regiões Autónomas das importâncias das bonificações. A norma que cita é, porém, uma autorização de lei orçamental limitada ao ano de 2005, já esgotada, de modo que a remissão para um número revogado em 2006 não é um defeito do ordenamento em vigor. Não abri alterações posteriores ao Decreto-Lei n.º 349/98 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459",
+    "https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1998-234318"
+  ]
+}

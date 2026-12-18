@@ -1,0 +1,17 @@
+{
+ "finding": "F-3394fe0f55",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 7.º-A do Decreto-Lei n.º 418-B/98 prevê, à data da extinção da Porto 2001, a transferência para a Câmara Municipal do Porto dos investimentos realizados ao abrigo do artigo 3.º, n.º 3. O Decreto-Lei n.º 38/2001 introduziu ambas as normas (artigo 1.º, n.os 1 e 3). O artigo 1.º do Decreto-Lei n.º 147/2002 suprimiu o n.º 3 e mudou a denominação para Casa da Música/Porto 2001, S. A. O acórdão do STJ de 11 de fevereiro de 2014, processo 812/05.9TVPRT.P1.S1, parte I, regista que a ação prosseguiu contra o Estado após a extinção da sociedade. A remissão identifica os investimentos abrangidos por uma transferência única, cujo pressuposto já se verificou.",
+ "reviewer": {
+  "github": "manel1874",
+  "kind": "ai_agent",
+  "model": "GPT-6 (Codex)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2001-319899",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/147-2002-158620",
+  "https://diariodarepublica.pt/dr/detalhe/acordao/812-2014-90001175"
+ ]
+}

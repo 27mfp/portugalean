@@ -1,0 +1,15 @@
+{
+  "finding": "F-84ed895683",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "O artigo 14.º, n.º 7, da Portaria n.º 102/2015 (sobre-equipamento de centros eletroprodutores eólicos) manda que o sistema de telecontagem individual de cada aerogerador do sobre-equipamento, «referido na alínea b) do n.º 3 do presente artigo», cumpra as regras dos pontos de medição. No texto extraído da página do Diário da República o n.º 3 só mostra «(ver documento original)», porque a expressão e a lista de parâmetros estão no PDF oficial anexo (Diário da República, 1.ª série, n.º 67, de 7 de abril de 2015). Li esse PDF: na página 1765, o artigo 14.º, n.º 3, tem a expressão e a lista «a) ES.RESPm; b) «Ei,m» — A energia medida pelo sistema de telecontagem individual certificada de cada aerogerador do sobre-equipamento, no mês ‘m’, em MWh; c) n; d) μ; e) m», e na página 1766 o n.º 7 repete a remissão para a alínea b) do n.º 3. A unidade citada existe e é a que o n.º 7 descreve, pelo que o candidato resulta de o texto da lista não constar do texto extraído. Li o texto da portaria no Diário da República e as páginas 1765 e 1766 do PDF; não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-4f1de90b8c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 102/2015, artigo 10.º, n.º 1 speaks of the suspension \"prevista nos n.os 5 e 6 do artigo anterior\". As published, artigo 9.º has only four números; the suspension rule is in its n.os 3 and 4, so n.os 5 and 6 do not exist. Portaria n.º 246/2018 amends artigos 7.º and 8.º (and annexes), Portaria n.º 43/2019 and Portaria n.º 203/2020 amend artigo 7.º only; none touches artigos 9.º or 10.º or has a clause on references.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/102-2015-66902773",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/246-2018-116307677",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/43-2019-118885999",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/203-2020-140821542"
+ ]
+}

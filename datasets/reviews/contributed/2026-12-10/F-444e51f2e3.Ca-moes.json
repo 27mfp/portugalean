@@ -1,0 +1,19 @@
+{
+  "finding": "F-444e51f2e3",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 6.º, n.º 2, do Decreto Regulamentar n.º 3/2009 (base de dados de procurações) manda aplicar o art. 10.º da Lei n.º 67/98 (direito de informação). A Lei n.º 58/2019, art. 66.º, n.º 1, revogou a Lei n.º 67/98 sem cláusula geral sobre remissões; o art. 62.º, n.º 1, só mantém as normas de legislação especial. O art. 67.º, n.º 3, da Lei n.º 59/2019 só redireciona remissões sobre tratamentos para fins penais, o que este registo não é. O DL n.º 209/2012 alterou o decreto regulamentar sem mudar esta norma.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2009-601699",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+  ]
+}

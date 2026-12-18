@@ -1,0 +1,17 @@
+{
+ "finding": "F-1d47530353",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Portaria n.º 596-B/2008 (PRODER, ação 2.4.1), artigo 10.º, n.º 3 says \"Os pedidos de apoio referidos no número anterior revestem a forma de um PEA\". Portaria n.º 1327/2010, artigo 1.º, rewrote n.º 1, revoked n.os 2 and 5 of artigo 10.º, and left n.º 3 untouched (\"3 - ...\"). \"Número anterior\" now points to the revoked n.º 2, which in the original provided for the plurianual-plan application period. Portaria n.º 228/2011 amends only artigos 15.º, 17.º and 18.º of this regulation, and there is no redirect or transitional clause. The reference is left pointing at a repealed provision.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/596-b-2008-408478",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1327-2010-306631",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/228-2011-670056"
+ ]
+}

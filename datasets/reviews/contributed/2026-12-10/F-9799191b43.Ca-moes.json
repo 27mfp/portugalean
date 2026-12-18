@@ -1,0 +1,22 @@
+{
+  "finding": "F-9799191b43",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 104.º, n.º 3 da Lei n.º 75-B/2020 (Orçamento do Estado para 2021), que destina o montante do FSM a competências da educação, incluindo os transportes escolares do 3.º ciclo «conforme previsto no n.º 3 do artigo 9.º do Decreto-Lei n.º 144/2008», e que se aplica aos «casos abrangidos pelo n.º 1 do artigo 71.º do Decreto-Lei n.º 21/2019». O artigo 70.º, alínea d) do Decreto-Lei n.º 21/2019 revoga o Decreto-Lei n.º 144/2008, mas o artigo 71.º, n.º 1 mantém os contratos de execução celebrados com os municípios «até à plena produção de efeitos» do novo decreto-lei, e o n.º 2 caduca-os quando cada município passa a exercer as novas competências; não há cláusula de remissão. Como o próprio número cita esse artigo 71.º, a remissão para o artigo 9.º, n.º 3 descreve o regime dos casos mantidos. Duas leituras plausíveis: referência sem destino (confirmed), ou remissão dentro de um regime transitório conservado (rejected). As leis orçamentais de 2012 a 2014 (abertas) alteraram o artigo 9.º do Decreto-Lei n.º 144/2008 sem retirar a regra do n.º 3 (na Lei n.º 83-C/2013, «a partir de 2015» as transferências incluem-se no FSM). A Declaração de Retificação n.º 6/2021 (aberta) corrige os artigos 69.º, 74.º, 150.º, 250.º, 385.º, 391.º e 439.º da Lei n.º 75-B/2020, não o 104.º; a n.º 10/2019 (aberta) só corrige o n.º 2 do artigo 76.º do Decreto-Lei n.º 21/2019.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/75-b-2020-152639825",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848",
+    "https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+    "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2021-158238384",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2019-121403441"
+  ]
+}

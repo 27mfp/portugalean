@@ -1,0 +1,16 @@
+{
+  "finding": "F-bf0762124e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 15.º, n.º 1, do regime jurídico da reorganização administrativa territorial autárquica de 2012, que manda a Unidade Técnica elaborar um projeto de reorganização em caso de parecer de desconformidade com o disposto nos «artigos 6.º e 7.º da presente lei». A Lei n.º 39/2021 revoga os artigos 4.º a 10.º da lei de 2012 (artigo 29.º, alínea a)), com entrada em vigor 180 dias após a publicação (artigo 30.º). O artigo 15.º é um passo de um procedimento que decorreu uma só vez: a pronúncia das assembleias municipais tinha o prazo de 90 dias após a entrada em vigor da lei (artigo 12.º), a Unidade Técnica foi criada para o acompanhar (artigos 13.º e 14.º) e a lei de 2021 (artigo 25.º) trata a agregação de freguesias decorrente da lei de 2012 como concluída, só admitindo uma correção transitória. A norma citante está esgotada, pelo que a revogação do alvo não é um defeito vivo. Não abri retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/22-2012-177812",
+    "https://diariodarepublica.pt/dr/detalhe/lei/39-2021-165723198"
+  ]
+}

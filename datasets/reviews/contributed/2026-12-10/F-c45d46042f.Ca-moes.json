@@ -1,0 +1,18 @@
+{
+  "finding": "F-c45d46042f",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Erro da consolidação do DRE. O art. 5.º da Lei n.º 103/2015 deu nova redação ao art. 4.º da Lei n.º 113/2009: o antigo n.º 3, que citava o art. 11.º, n.º 2, da Lei n.º 57/98, foi substituído (o texto passou ao n.º 4, já com a Lei n.º 37/2015). O texto consolidado mostra ao mesmo tempo o n.º 3 antigo e o novo n.º 3. A remissão já não consta da lei publicada.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/113-2009-490258",
+    "https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+    "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147"
+  ]
+}

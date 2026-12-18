@@ -1,0 +1,19 @@
+{
+  "finding": "F-edcff60498",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 2.º, n.º 1, do Decreto-Lei n.º 159/2005, que aplica aos militares da GNR o regime geral da aposentação «com as adaptações decorrentes da idade mínima de reforma definida no artigo 85.º do Estatuto dos Militares da Guarda Nacional Republicana». No estatuto de 1993, o artigo 85.º, reescrito pelo artigo 1.º do próprio decreto-lei de 2005, fixava as condições de passagem à reforma: a alínea a) previa várias vias (incapacidade, colocação compulsiva, opção, limite de idade fixado por lei e, na redação de 2005, atingir 60 anos de idade com cinco anos na reserva) e a alínea b) a passagem a requerimento depois dos 60 anos de idade. Esse estatuto foi revogado pelo Decreto-Lei n.º 297/2009 (artigo 303.º, em vigor em 1 de janeiro de 2010), que não ressalvou o artigo 85.º, e este foi revogado pelo Decreto-Lei n.º 30/2017 (artigo 262.º), que aprovou novo estatuto sem norma que redirecione as remissões. O artigo 85.º do estatuto de 2009 tratava da passagem à reserva e o do de 2017 trata do regresso à efetividade de serviço; as condições de reforma constam agora do artigo 89.º, n.º 1, alíneas a) a c), do estatuto de 2017, que remete para a idade normal do regime geral de segurança social e para a idade fixada em lei especial, sem fixar ele próprio uma idade. Nenhum artigo 85.º atual corresponde, pelo que a remissão fica quebrada. A Lei n.º 66-B/2012 (artigo 81.º) revogou apenas o n.º 2 do artigo 3.º do decreto-lei de 2005 (transição) e deixou o artigo 2.º como está. Não abri outras alterações nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1993-345093",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2017-106642828",
+    "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448"
+  ]
+}

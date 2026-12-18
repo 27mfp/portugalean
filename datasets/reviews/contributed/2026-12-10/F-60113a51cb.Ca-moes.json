@@ -1,0 +1,18 @@
+{
+  "finding": "F-60113a51cb",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "O artigo 11.º-C da Portaria n.º 985/2009 foi aditado pela Portaria n.º 58/2011 (artigo 2.º), com um só parágrafo sobre apoio técnico, e reescrito pela Portaria n.º 95/2012, que lhe deu as alíneas a) a d). O artigo não tem números. A alínea b) fixa o apoio técnico num montante máximo de 50 % do IAS, «sem prejuízo do estabelecido no número seguinte». O «número seguinte» não existe: a norma que se segue e pode ressalvar a alínea b) é a alínea c) (apoio prévio à aprovação do crédito, também com máximo de 50 % do IAS), mas a alínea d) limita a soma dos dois apoios a um IAS e também condiciona a alínea b). Há duas leituras plausíveis (alínea c) ou alíneas c) e d)). Há ainda uma terceira: a frase repete palavra por palavra o artigo 11.º, n.º 3, e a alínea b) cita o «n.º 5 do artigo 11.º», pelo que o «número seguinte» pode ser um número desse artigo; mas o n.º 5 é o último do artigo 11.º e não fixa montante, e o n.º 4 (regulamento do IEFP) não ressalva um limite de 50 % do IAS, pelo que essa leitura também não é clara. A Portaria n.º 157/2015 revogou o artigo 11.º (artigo 14.º, n.º 1), mandou considerar as remissões feitas para as normas revogadas como feitas para a própria portaria, com as devidas adaptações (n.º 2), e manteve os contratos de apoio técnico em curso (artigo 15.º); não revogou o artigo 11.º-C. Li o texto da Portaria n.º 58/2011 (redação original do artigo) e o da Portaria n.º 95/2012; não encontrei outra alteração do artigo nem retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/985-2009-489507",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/95-2012-554385",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/58-2011-280186",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/157-2015-67332418"
+  ]
+}

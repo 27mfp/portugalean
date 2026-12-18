@@ -1,0 +1,19 @@
+{
+  "finding": "F-24149ceebf",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 3.º do Decreto Legislativo Regional n.º 18/2004/A (adaptação à Região Autónoma dos Açores do regime da inspeção técnica de veículos), que admite diretor técnico com o perfil ali descrito «sem prejuízo do disposto no n.º 2 do artigo 8.º do Decreto-Lei n.º 550/99». O n.º 2 do artigo 8.º do decreto-lei de 1999 fixa as habilitações do diretor técnico. O Decreto-Lei n.º 550/99 (aberto) é revogado pelo artigo 37.º, n.º 1, alínea a), da Lei n.º 11/2011 (aberta), em vigor 90 dias após a publicação (artigo 38.º); o n.º 2 do mesmo artigo só equipara as referências ao decreto-lei constantes das normas que se mantêm em vigor de uma portaria de 2000, pelo que não redireciona a remissão do decreto legislativo regional. O decreto legislativo regional de 2025 (aberto) altera os artigos 9.º e 14.º e os anexos, mas não reedita este artigo, e o de 2006 (aberto) também não o toca. Não encontrei declaração de retificação da Lei n.º 11/2011 nem do decreto legislativo regional de 2025. A Lei n.º 11/2011 refere o diretor técnico (artigos sobre capacidade técnica e aprovação dos centros), mas não manda ler o n.º 2 do artigo 8.º como feito a nenhum artigo seu.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2004-268646",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2006-546001",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2025-912066250",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/550-1999-655940",
+    "https://diariodarepublica.pt/dr/detalhe/lei/11-2011-287123"
+  ]
+}

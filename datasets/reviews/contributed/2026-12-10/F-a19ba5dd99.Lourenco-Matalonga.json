@@ -1,0 +1,16 @@
+{
+ "finding": "F-a19ba5dd99",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 349/93, artigo 6.º, as published, is one opening sentence ('Constitui obrigação do empregador:') followed by alíneas a) to d), with no números. Alínea b) reads 'Tomar, com base na avaliação referida no número anterior, as medidas necessárias'. There is no número for the words to point at; they are a slip for 'alínea anterior', the evaluation of alínea a). Lei n.º 113/99 changed another article only. Two readers differed (confirmed, uncertain); settled as confirmed, as the same slip was in Decreto Legislativo Regional n.º 23/2010/A, artigo 43.º (F-c9c53c28e6).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1993-646299",
+  "https://diariodarepublica.pt/dr/detalhe/lei/113-1999-345124"
+ ]
+}

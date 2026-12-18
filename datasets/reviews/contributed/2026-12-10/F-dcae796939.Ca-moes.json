@@ -2,16 +2,17 @@
  "finding": "F-dcae796939",
  "snapshot": "2026-12-10",
  "verdict": "uncertain",
- "note": "O artigo 9.º do DLR 2/2005/A (estatuto do pessoal dirigente dos Açores) adapta à região as referências às entidades das «alíneas a) e b) do n.º 3 do artigo 16.º da Lei n.º 2/2004»: na versão original, as exceções à exclusividade para atividades exercidas por inerência ou em representação de departamentos ministeriais e para comissões criadas pelo Conselho de Ministros. A Lei 64/2011 (artigo 3.º) revogou os n.os 3, 4 e 6 do artigo 16.º e, no mesmo artigo, o n.º 2 passou a remeter para os artigos 27.º a 29.º da Lei 12-A/2008; o DLR não foi alterado. Duas leituras plausíveis: cláusula de adaptação cuja remissão ficou sem objeto por revogação das alíneas; ou cláusula que continua a servir para a aplicação regional das exceções à exclusividade, agora previstas noutro diploma.",
+ "note": "O artigo 9.º do DLR 2/2005/A (estatuto do pessoal dirigente dos Açores) adapta à região as referências às entidades das «alíneas a) e b) do n.º 3 do artigo 16.º da Lei n.º 2/2004»: na versão original, as exceções à exclusividade para atividades exercidas por inerência ou em representação de departamentos ministeriais e para comissões criadas pelo Conselho de Ministros. A Lei 64/2011 (artigo 3.º) revogou os n.os 3, 4 e 6 do artigo 16.º e, no mesmo artigo, o n.º 2 passou a remeter para os artigos 27.º a 29.º da Lei 12-A/2008. O artigo 7.º do DLR 20/2026/A prevê a revogação do próprio artigo 9.º do DLR 2/2005/A. O artigo 11.º faz depender a entrada em vigor do orçamento regional subsequente à aprovação, pelo que a publicação de 20 de novembro não basta para dar a revogação por consumada em 10 de dezembro de 2026. Duas leituras plausíveis: cláusula de adaptação cuja remissão ficou sem objeto por revogação das alíneas; ou cláusula que continua a servir para a aplicação regional das exceções à exclusividade, agora previstas noutro diploma.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2005-534789",
   "https://diariodarepublica.pt/dr/detalhe/lei/64-2011-145045",
-  "https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476"
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2004-603476",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2026-1196863270"
  ]
 }

@@ -1,0 +1,17 @@
+{
+ "finding": "F-7d62c8d9c1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Erro de origem, de forma. No Decreto-Lei n.º 43/98, o artigo 2.º refere-se ao «Regulamento referido no número anterior», mas tem um corpo único, sem números. O Regulamento da Contribuição Especial é aprovado pelo artigo 1.º, pelo que devia dizer «artigo anterior». O PDF do Diário da República imprime o mesmo texto. O Decreto-Lei n.º 472/99 só altera artigos do Regulamento (12.º, 14.º, 23.º, 26.º e 27.º) e não toca no artigo 2.º do decreto-lei. O sentido percebe-se sem dificuldade, mas o número citado não existe.",
+ "reviewer": {
+  "github": "F1nnD3v",
+  "kind": "ai_agent",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-1998-218486",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/472-1999-682986",
+  "https://files.diariodarepublica.pt/1s/1998/03/052a00/08150819.pdf"
+ ]
+}

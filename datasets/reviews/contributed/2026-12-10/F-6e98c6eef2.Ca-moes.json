@@ -1,0 +1,18 @@
+{
+  "finding": "F-6e98c6eef2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 6 do artigo 25.º da Lei n.º 63-A/2008 (medidas de reforço da solidez financeira), na versão republicada pela Lei n.º 23-A/2015: às caixas económicas que beneficiem de garantias do Estado «não se aplica o disposto no artigo 4.º do Decreto-Lei n.º 136/79, de 18 de maio». A frase está impressa no texto aberto da Lei n.º 23-A/2015. O artigo 9.º do Decreto-Lei n.º 190/2015 revoga o Decreto-Lei n.º 136/79 por inteiro (entrada em vigor 30 dias após a publicação, artigo 10.º), sem remissão; o artigo 6.º, só transitório, trata da qualificação e transformação das caixas existentes e não mantém o artigo 4.º do decreto de 1979. A consolidação do DRE, que consultei sem a incluir nas fontes, não regista alteração posterior do artigo 25.º. Segue o sentido de F-75b29e8289 e F-18eb1a88db (a mesma remissão noutras disposições). O artigo 4.º do Decreto-Lei n.º 136/79 (aberto) trata das ações das caixas que são sociedades anónimas. A versão aberta da Lei n.º 63-A/2008 é a anterior à Lei n.º 23-A/2015 e não contém o n.º 6 do artigo 25.º, pelo que a frase assenta no texto da Lei n.º 23-A/2015. Não procurei retificações da Lei n.º 23-A/2015 nem do Decreto-Lei n.º 190/2015.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2015-70241306",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1979-382614",
+    "https://diariodarepublica.pt/dr/detalhe/lei/63-a-2008-444391"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-49b3539c63",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 80.º, n.º 1, do Decreto-Lei n.º 387-C/87 (institutos médico-legais), que exceciona as horas extraordinárias dos «limites impostos pelos n.os 1 dos artigos 12.º e 15.º» de um decreto-lei de 1981. A norma que cita é ela própria revogada: o Decreto-Lei n.º 11/98 revogou todo o Decreto-Lei n.º 387-C/87 (artigo 91.º, n.º 1, alínea d), mantendo em vigor, até novo diploma, apenas os artigos 54.º e 69.º a 73.º (n.º 2), entre os quais não está o artigo 80.º. O capítulo III desse decreto-lei de 1981, onde se situa o artigo 12.º, foi revogado pelo Decreto-Lei n.º 187/88 (artigo 36.º). A consolidação ainda mostra o artigo 80.º em vigor, o que é erro de consolidação. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/387-c-1987-670073",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-1998-222631",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-1988-374243"
+  ]
+}

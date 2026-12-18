@@ -1,0 +1,20 @@
+{
+  "finding": "F-760a6baad3",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 4.º, n.º 3, alínea e), do Decreto-Lei n.º 108/2010 (estratégia marinha), na redação do artigo 2.º do Decreto-Lei n.º 201/2012, manda o IPMA disponibilizar informação «de acordo com o disposto na alínea a) do n.º 2 do artigo 3.º do Decreto-Lei n.º 68/2012». Em 2012 o artigo 3.º, n.º 2, do Decreto-Lei n.º 68/2012 (orgânica do IPMA) era a lista de atribuições e a alínea a) era a investigação nos recursos marinhos e na pesca. O artigo 18.º do Decreto-Lei n.º 236/2015 inseriu um novo n.º 2 no artigo 3.º (funções de autoridade nacional de meteorologia) e passou os antigos n.os 2 e 3 a n.os 3 e 4. Esse decreto-lei só tem cláusula de referências para o GPIAM (artigo 20.º), não para estas remissões, e não alterou o artigo 4.º do Decreto-Lei n.º 108/2010. A remissão aponta agora para um n.º 2 sem alíneas. O Decreto-Lei n.º 75/2024 (artigo 8.º republica o Decreto-Lei n.º 236/2015) mantém, no artigo 18.º, o mesmo n.º 2 novo do artigo 3.º (agora autoridade nacional do clima, da sismologia, do geomagnetismo e da meteorologia) e «3 - (Anterior n.º 2.)», pelo que a numeração de 2015 não foi desfeita. O Decreto-Lei n.º 143/2015 (artigo 2.º) alterou o artigo 4.º do Decreto-Lei n.º 108/2010 sem reescrever a alínea e) do n.º 3. Li os Decretos-Leis n.º 108/2010, n.º 201/2012, n.º 143/2015, n.º 68/2012, n.º 236/2015 e n.º 75/2024; não pesquisei declarações de retificação.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2012-174560",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2012-553639",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2015-70686130",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2015-69920327",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2024-892125865",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2010-344453"
+  ]
+}

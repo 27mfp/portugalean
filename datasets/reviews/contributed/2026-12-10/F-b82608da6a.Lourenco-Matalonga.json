@@ -1,0 +1,17 @@
+{
+ "finding": "F-b82608da6a",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "An error of DRE's consolidation: the citing act is repealed. Decreto-Lei n.º 189/88, artigo 20.º, n.º 2, cites 'n.º 5 do artigo 10.º', and Decreto-Lei n.º 168/99, artigo 3.º, repealed artigo 10.º. But Decreto-Lei n.º 215-B/2012, artigo 15.º, n.º 2, alínea a), repeals 'O Decreto-Lei n.º 189/88, de 27 de maio, republicado pelo Decreto-Lei n.º 168/99' as a whole, keeping only what its following números name (n.º 7 keeps 'o n.º 27 do anexo ii'). DRE still shows artigo 20.º in force. Two readers differed (rejected, uncertain); the second had not read Decreto-Lei n.º 215-B/2012.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-1988-374244",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861"
+ ]
+}

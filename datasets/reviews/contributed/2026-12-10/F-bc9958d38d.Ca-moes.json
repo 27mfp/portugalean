@@ -1,0 +1,15 @@
+{
+ "finding": "F-bc9958d38d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 9.º, n.º 1, alínea c), remete para a alínea c) do n.º 1 do artigo 3.º, mas esse n.º 1 não tem alíneas. A alínea c), sobre reconhecimento de diplomas, está no n.º 2. O texto consolidado não regista alterações aos artigos 3.º e 9.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/214-2011-673444"
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "finding": "F-9a9cca0c30",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 43.º, n.º 1, refere a norma de qualidade fixada «nos termos do número anterior», mas é o primeiro número do artigo. A fixação das normas está no artigo 42.º. A Declaração de Retificação n.º 22-C/98 não altera o artigo 43.º.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-1998-430457",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-c-1998-406284"
+ ]
+}

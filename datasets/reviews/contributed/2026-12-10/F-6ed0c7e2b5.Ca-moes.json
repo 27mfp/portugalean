@@ -1,0 +1,16 @@
+{
+ "finding": "F-6ed0c7e2b5",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A frase autoriza corrigir a remissão do artigo 177.º-C do CPPT ao artigo 19.º da LGT, «remetendo para o n.º 10 deste artigo»: «deste artigo» é o artigo 19.º da LGT, não o artigo 179.º desta lei. O programa leu mal a frase.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2016-74539104"
+ ]
+}

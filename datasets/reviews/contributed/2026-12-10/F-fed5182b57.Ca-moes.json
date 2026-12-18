@@ -1,0 +1,18 @@
+{
+ "finding": "F-fed5182b57",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria 195-C/2015 (al. a) na redação lida também na Portaria 290-A/2016) remete para os países de referência do art. 11.º, n.º 2, do DL 97/2015. O art. 61.º do DL 118/2026 revoga o DL 97/2015 (salvo o art. 38.º), mas o art. 62.º manda considerar as referências ao diploma revogado efetuadas para as disposições correspondentes do DL 118/2026. Há cláusula de redirecionamento.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/195-c-2015-67644326",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/290-a-2016-75748124"
+ ]
+}

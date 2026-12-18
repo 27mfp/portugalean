@@ -1,0 +1,18 @@
+{
+ "finding": "F-a001bb14bf",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "A Lei Orgânica n.º 4/2004, ao aditar o artigo 36.º, imprime «alínea f) do n.º 2 do artigo 8.º», mas na republicação anexa imprime artigo 9.º, onde estão as competências. A republicação feita pela Lei Orgânica n.º 4/2014 traz «alínea j) do n.º 2 do artigo 9.º», sem alterar expressamente o artigo 36.º. Há duas leituras sobre o texto em vigor.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2004-547652",
+  "https://diariodarepublica.pt/dr/detalhe/lei-organica/4-2014-56057575",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-a-2014-58273512",
+  "https://diariodarepublica.pt/dr/detalhe/lei/30-1984-373663"
+ ]
+}

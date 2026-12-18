@@ -1,0 +1,18 @@
+{
+  "finding": "F-e800e0e596",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 2.º, n.º 5, da Lei n.º 113/2009 (antigo n.º 4, renumerado pela Lei n.º 103/2015) afasta a al. e) do n.º 2 do art. 12.º da Lei n.º 57/98. Esta foi revogada pelo art. 46.º da Lei n.º 37/2015, sem cláusula sobre remissões localizada. A Lei n.º 103/2015, posterior, atualizou outras remissões do artigo para a Lei n.º 37/2015 mas manteve esta por referência («anterior n.º 4»). A Lei n.º 103/2015 foi aberta; a consolidação só regista esta lei como alteração do art. 2.º. Uma pesquisa não encontrou retificação da Lei n.º 103/2015, e a Declaração de Retificação n.º 28/2015 (Lei n.º 37/2015) não foi aberta; a pesquisa não é exaustiva.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/113-2009-490258",
+    "https://diariodarepublica.pt/dr/detalhe/lei/103-2015-70086390",
+    "https://diariodarepublica.pt/dr/detalhe/lei/57-1998-437236",
+    "https://diariodarepublica.pt/dr/detalhe/lei/37-2015-67142147"
+  ]
+}

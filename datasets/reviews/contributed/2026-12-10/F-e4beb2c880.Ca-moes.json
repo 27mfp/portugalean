@@ -1,0 +1,19 @@
+{
+ "finding": "F-e4beb2c880",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 31.º-A, n.º 2, do DR 84/2007 (aditado/redigido pelo DR 4/2022) remete para o «n.º 2 e seguintes» dos arts. 88.º e 89.º da Lei 23/2007. O art. 2.º do DL 37-A/2024 revoga o n.º 2 do art. 88.º e o n.º 2 do art. 89.º, mas o art. 3.º, com a redação das Leis 40/2024 e 61/2025, manda que procedimentos anteriores e certos casos equiparados continuem a reger-se pela redação anterior. Além disso, «e seguintes» abrange números que continuam em vigor, pelo que a remissão fica apenas parcialmente esvaziada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-a-2024-867842979",
+  "https://diariodarepublica.pt/dr/detalhe/lei/40-2024-895836361",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-2025-941547426",
+  "https://diariodarepublica.pt/dr/detalhe/lei/62-2026-1168979170"
+ ]
+}

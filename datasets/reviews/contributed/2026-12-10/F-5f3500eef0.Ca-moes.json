@@ -1,0 +1,19 @@
+{
+ "finding": "F-5f3500eef0",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 9.º do DL 203/2004 exclui do acréscimo de 10% os titulares abrangidos pelo art. 61.º do DL 73/90 (adjuntos do director clínico), revogado pelo art. 36.º, al. a), do DL 177/2009. Como a matéria remuneratória do DL 203/2004 se mantém (art. 36.º, n.º 2, do DL 86/2015; art. 43.º, n.º 5, do DL 13/2018), o preceito sobrevive. A remissão pode ler-se como delimitação do regime então vigente ou como remissão para norma revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2004-480703",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-1990-332425",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2015-67250272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2018-114766032"
+ ]
+}

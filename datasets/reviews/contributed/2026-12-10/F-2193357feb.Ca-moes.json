@@ -1,0 +1,18 @@
+{
+  "finding": "F-2193357feb",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O art. 31.º, n.º 3, do DL n.º 150/2015 permite ao operador invocar os motivos do art. 11.º da Lei n.º 19/2006. A Lei n.º 26/2016, art. 47.º, revogou a Lei n.º 19/2006 e não contém cláusula sobre remissões. O DL n.º 121/2026 alterou o DL n.º 150/2015 sem mudar o art. 31.º.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-2015-69951097",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2026-1135578393",
+    "https://diariodarepublica.pt/dr/detalhe/lei/19-2006-346741",
+    "https://diariodarepublica.pt/dr/detalhe/lei/26-2016-75177807"
+  ]
+}

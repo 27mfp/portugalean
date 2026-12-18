@@ -43,6 +43,8 @@ jobs:
                       row = json.loads(line)
                       schema.check(row, "finding", where=row["id"])
           PY
+      - name: Recount the published report from the committed snapshot
+        run: python scripts/check_counts.py
 
   windows-tests:
     runs-on: windows-latest

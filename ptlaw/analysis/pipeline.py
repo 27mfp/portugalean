@@ -23,6 +23,7 @@ import sqlite3
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 from datetime import date, timedelta
+from pathlib import Path
 
 from ptlaw import paths
 from ptlaw.analysis import model as M
@@ -1543,8 +1544,8 @@ def _relative_unit(ctx: ArticleContext, corpus: Corpus, token: Token, here: Unit
     return siblings[neighbour].id
 
 
-def extract_and_resolve(*, log=print) -> dict:
-    conn = connect(paths.DB_PATH)
+def extract_and_resolve(*, db_path: Path | None = None, log=print) -> dict:
+    conn = connect(db_path or paths.DB_PATH)
     corpus = Corpus(conn)
     rows = []
     stats: Counter = Counter()

@@ -1,0 +1,16 @@
+{
+ "finding": "F-46485791de",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 65.º, n.º 2, do CIMI diz que os peritos regionais constam de listas «observando-se o disposto nos n.os 3 e 4 do artigo 63.º». No texto publicado do DL 287/2003, o art. 63.º tinha o n.º 3 (designação de peritos locais preferencialmente entre engenheiros, arquitetos e técnicos) e o n.º 4 (na falta deles, designação de diplomados com currículo adequado ou técnicos com habilitação adequada). A Lei 64-A/2008, art. 93.º, deu nova redação ao art. 63.º fundindo as duas regras num só n.º 3 («…em diplomados com currículo adequado e em técnicos possuidores de habilitação profissional adequada…») e imprimiu o n.º 4 como «(Revogado.)». A mesma lei não alterou o art. 65.º. Ou seja, o ato que revogou o n.º 4 integrou-lhe o conteúdo no n.º 3 que a remissão também cita, e a remissão pode ler-se como visando ainda esse conteúdo, ou como remissão para um número revogado. Duas leituras plausíveis; fica incerto. Li o DL 287/2003 (art. 63.º e art. 65.º do CIMI, texto publicado) e a Lei 64-A/2008 (art. 93.º, arts. 61.º a 63.º do CIMI).",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325",
+  "https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747"
+ ]
+}

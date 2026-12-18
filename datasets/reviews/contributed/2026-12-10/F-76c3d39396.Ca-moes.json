@@ -1,0 +1,18 @@
+{
+  "finding": "F-76c3d39396",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 129.º do Código das Associações Mutualistas (Decreto-Lei n.º 59/2018, anexo) enumera nas alíneas a) a c) as associações sujeitas a tutela e diz, na alínea c), «modalidades de benefícios não previstas no número anterior». O artigo não tem números; as modalidades «previstas» são as das alíneas a) e b) do mesmo artigo. A referência nomeia a unidade errada (número em vez de alíneas anteriores), mas o destino é único. Li os diplomas posteriores que a consolidação lista: o Decreto-Lei n.º 37/2019 altera só o artigo 6.º do Decreto-Lei n.º 59/2018, a Lei n.º 79/2021 altera outros artigos do Código (por exemplo o 100.º) e a Lei n.º 36/2021 revoga o artigo 26.º do Código; nenhum toca no artigo 129.º. Não há retificações ligadas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2019-121081282",
+    "https://diariodarepublica.pt/dr/detalhe/lei/36-2021-165036155",
+    "https://diariodarepublica.pt/dr/detalhe/lei/79-2021-174824631"
+  ]
+}

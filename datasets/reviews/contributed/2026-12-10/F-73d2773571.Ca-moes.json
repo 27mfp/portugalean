@@ -1,0 +1,17 @@
+{
+  "finding": "F-73d2773571",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 7.º, n.º 1, alínea c), do Decreto-Lei n.º 389/99 exige declaração de que o interessado preenche «os requisitos constantes das alíneas c) e d) do n.º 1 do artigo 6.º». O artigo 6.º, tal como publicado, não tem números: o corpo enuncia os requisitos e as alíneas a) a d) são os requisitos cumulativos. O destino (alíneas c) e d) do artigo 6.º) é único, mas «n.º 1» não existe. O Decreto-Lei n.º 48/2017 (artigo 26.º) revogou o diploma, com efeitos diferidos, segundo o artigo 27.º, n.º 2, para a entrada em vigor de outro diploma de alteração, e o artigo 181.º do Decreto-Lei n.º 33/2018 repristinou-o, sem alterar os artigos 6.º e 7.º; não encontrei retificações dos diplomas citados.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-1999-667920",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2017-107047290"
+  ]
+}

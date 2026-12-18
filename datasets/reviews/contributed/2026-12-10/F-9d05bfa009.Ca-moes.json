@@ -1,0 +1,18 @@
+{
+  "finding": "F-9d05bfa009",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 2 do artigo 2.º da Portaria n.º 71/2016, que abre um regime excecional de apoio às vinhas afetadas pelas intempéries de fevereiro de 2016: são elegíveis as parcelas que tenham sido objeto de ajuda à reestruturação e reconversão «nos termos do disposto na alínea f) do n.º 3 do artigo 3.º da Portaria n.º 357/2013». A frase está impressa no texto aberto. O artigo 21.º da Portaria n.º 320/2016 revoga a Portaria n.º 357/2013 em 17 de dezembro de 2016, e só o seu artigo 14.º, n.º 7, ressalva pedidos de pagamento de candidaturas antigas. Mas a Portaria n.º 71/2016 é um regime de uma só campanha, a de 2016-2017: o artigo 4.º, n.º 2, fixa as candidaturas entre 15 e 30 de abril de 2016, a decidir até 30 de junho de 2016. A remissão descreve a elegibilidade segundo a portaria então em vigor, para essa campanha. A execução prolongou-se além da revogação, pois a Portaria n.º 304/2017 aditou o artigo 4.º-A, com prazo até 30 de junho de 2018 para pedir o pagamento. A medida esgotou-se entretanto. O artigo 3.º, n.º 3, alínea f), da Portaria n.º 357/2013 (aberta) exclui as vinhas com menos de 10 anos, o que corresponde à remissão. Não procurei retificações nem aviso de prorrogação do prazo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/71-2016-74032152",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/320-2016-105371772",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/357-2013-484140",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/304-2017-108301509"
+  ]
+}

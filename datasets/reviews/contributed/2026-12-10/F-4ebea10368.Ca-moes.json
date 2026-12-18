@@ -1,0 +1,17 @@
+{
+ "finding": "F-4ebea10368",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º do DL 87/2013 (Universidade Europeia) manda aplicar os «n.os 1 e 2 do artigo 6.º» da Lei 62/2007 (RJIES). A Lei 32/2026, no artigo 15.º, alínea c), revogou os artigos 6.º e 7.º do RJIES, e a republicação anexa imprime o artigo 6.º como «[Revogado.]»; a lei entra em vigor no primeiro dia do mês seguinte ao da publicação (2026-08-01). A única alteração ao DL 87/2013 (DL 45/2024) toca apenas o artigo 5.º; não há cláusula de remissão nem regime transitório para o artigo 6.º, e a Lei 32/2026 não reproduz noutro artigo a definição de universidades como instituições de alto nível. A remissão aponta para norma revogada.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2013-497402",
+  "https://diariodarepublica.pt/dr/detalhe/lei/32-2026-1149265695",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2024-871763925"
+ ]
+}

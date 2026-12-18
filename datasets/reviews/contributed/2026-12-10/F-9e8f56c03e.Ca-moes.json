@@ -1,0 +1,17 @@
+{
+  "finding": "F-9e8f56c03e",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 54.º do regulamento da Portaria n.º 251/89 (radiotelegrafista prático da classe B): a não renovação do certificado especial determina o cancelamento da inscrição «nos termos da alínea c) do n.º 2 do artigo 9.º do Decreto-Lei n.º 104/89, de 6 de Abril». A frase está impressa no texto aberto da portaria, feita «nos termos do artigo 23.º do Decreto-Lei n.º 104/89» para definir as funções e requisitos de acesso às categorias dos marítimos. O artigo 86.º do Decreto-Lei n.º 280/2001 revoga o Decreto-Lei n.º 104/89 «bem como os diplomas que os regulamentaram», e o artigo 85.º do mesmo diploma passa as disposições regulamentares sobre classificação, categorias, funções e requisitos de acesso aos regulamentos dos seus anexos, que substituem a portaria. A Portaria n.º 251/89 é, pelo seu próprio preâmbulo, um desses diplomas regulamentares, e caiu com o decreto-lei que regulamentava: a norma citante foi revogada com o alvo. A consolidação do DRE, que consultei sem a incluir nas fontes, não regista essa revogação e mostra a portaria em vigor, o que é lacuna da base e não outra leitura do texto aberto. Não vi cláusula transitória que mantenha a portaria; não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/251-1989-615194",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-2001-584020",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-1989-615193"
+  ]
+}

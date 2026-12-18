@@ -1,0 +1,19 @@
+{
+ "finding": "F-e88bbf9989",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "O art. 10.º da Portaria 261/2009 (turismo de natureza) manda aplicar as contraordenações do uso indevido do logótipo e da designação «turismo de natureza» «nos termos do disposto nas alíneas j) e l) do n.º 1 do artigo 67.º do Decreto-Lei n.º 39/2008». Na versão publicada do DL 39/2008, as als. j) e l) do n.º 1 tipificavam a violação do art. 41.º (identificação dos empreendimentos) e a adoção de classificação ou características inexistentes (art. 42.º, n.º 1). O DL 15/2014 passou a anterior alínea j) a k), pelo que j) já identificava outra infração. O DL 186/2015 manteve a portaria com as devidas adaptações (art. 8.º, n.º 1), revogando apenas os seus arts. 4.º e 11.º (art. 9.º, al. d)). O DL 9/2021, art. 86.º, apresenta o n.º 1 como revogado e as infrações em causa no n.º 4, als. d) e e). A letra da remissão perdeu o destino, mas a aplicação com adaptações pode permitir seguir as infrações correspondentes.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/261-2009-605312",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2021-155732595",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2014-571048",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2015-70179162"
+ ]
+}

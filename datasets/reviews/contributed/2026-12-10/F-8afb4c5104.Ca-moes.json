@@ -1,0 +1,19 @@
+{
+  "finding": "F-8afb4c5104",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 5 do artigo 23.º da Lei n.º 12/2009 (qualidade e segurança de tecidos e células): os direitos de acesso e oposição dos titulares exercem-se «nos termos e condições referidas nos artigos 10.º a 13.º da Lei n.º 67/98, de 26 de Outubro»; este achado é o do artigo 10.º (direito de informação). A frase está impressa no texto aberto da Lei n.º 12/2009; o artigo citado existia, e a consolidação do DRE, que consultei sem a incluir nas fontes, mantém o artigo 23.º na redação de 2009. A Lei n.º 58/2019 revoga a Lei n.º 67/98 no artigo 66.º, n.º 1, sem cláusula que reencaminhe as remissões; o artigo 62.º, n.º 1, só mantém as «normas relativas à proteção de dados pessoais previstas em legislação especial» em tudo o que não contrarie o RGPD, o que não torna aplicável a lei revogada. A Lei n.º 59/2019, artigo 67.º, n.º 3, só reencaminha as referências à Lei n.º 67/98 quando respeitem ao tratamento por autoridades competentes para fins penais, o que não é o caso. A Declaração de Retificação n.º 22/98 corrige apenas o artigo 27.º da Lei n.º 67/98. Não procurei retificações da Lei n.º 12/2009.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/12-2009-603264",
+    "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+    "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983",
+    "https://diariodarepublica.pt/dr/detalhe/lei/67-1998-239857",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-1998-210469"
+  ]
+}

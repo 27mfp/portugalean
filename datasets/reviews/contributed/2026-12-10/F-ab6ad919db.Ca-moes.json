@@ -1,0 +1,17 @@
+{
+  "finding": "F-ab6ad919db",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre a alínea c) do n.º 2 do artigo 112.º da Lei n.º 2/2020 (Orçamento do Estado para 2020): autoriza transferências para os «contratos de execução ao abrigo do artigo 12.º do Decreto-Lei n.º 144/2008, de 28 de julho, na sua redação atual, ou outros contratos interadministrativos de delegação de competências». A frase está impressa no texto aberto da lei. O artigo 70.º, alínea d), do Decreto-Lei n.º 21/2019 revoga o Decreto-Lei n.º 144/2008, mas o artigo 71.º, n.º 1, mantém os contratos de execução celebrados com os municípios até à plena produção de efeitos do novo decreto-lei, e o n.º 2 faz caducar esses acordos quando cada município assume as novas competências; não há cláusula geral de remissão. A citação identifica contratos já celebrados, que o artigo 71.º conserva, e não uma regra viva do diploma revogado. Duas leituras plausíveis: referência sem destino (confirmed), ou descrição de contratos mantidos (rejected). Segue o sentido dos casos que o projeto já leu sobre o artigo 71.º. Não procurei retificações da Lei n.º 2/2020.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2008-454796"
+  ]
+}

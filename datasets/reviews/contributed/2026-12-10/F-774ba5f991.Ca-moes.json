@@ -1,0 +1,19 @@
+{
+  "finding": "F-774ba5f991",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o n.º 3 do artigo 1.º do Decreto-Lei n.º 3/94 (agências de câmbios), na redação do Decreto-Lei n.º 298/95: às agências, quanto à compra e venda de ouro e prata, aplica-se o regime definido para os bancos «no n.º 3 do artigo 15.º do Regulamento das Contrastarias, aprovado pelo Decreto-Lei n.º 391/79». A frase está impressa no texto aberto do Decreto-Lei n.º 298/95, e o Decreto-Lei n.º 242/2012, que reescreve o artigo 1.º, imprime o n.º 3 como «3 - ...», isto é, sem o alterar. O artigo 8.º da Lei n.º 98/2015 revoga o Decreto-Lei n.º 391/79 e o regime jurídico da ourivesaria e das contrastarias, em anexo, substitui-o; a lei não tem cláusula que reencaminhe as remissões e o seu artigo 3.º só dá 60 dias às entidades que estavam dispensadas de matrícula e licença nos termos do n.º 3 do artigo 15.º para obterem a licença nova, não mantendo essa dispensa. A lei não menciona as agências de câmbios. O texto original do Decreto-Lei n.º 3/94 (aberto) não tem n.º 3 no artigo 1.º, o que confirma que foi aditado em 1995; o artigo 15.º, n.º 3, do Decreto-Lei n.º 391/79 (aberto) permite aos bancos a compra e venda de barras, medalhas e moedas de metais preciosos com dispensa de matrícula e licença. Não abri os Decretos-Leis n.os 53/2001 e 317/2009, que também alteram o artigo 1.º; não procurei retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1995-691779",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534",
+    "https://diariodarepublica.pt/dr/detalhe/lei/98-2015-70042475",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-1994-532029",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-1979-369812"
+  ]
+}

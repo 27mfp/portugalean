@@ -1,0 +1,20 @@
+{
+ "finding": "F-37242abd3b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "A Portaria 1333/2010 adapta o SIADAP à avaliação dos docentes em funções de direção (ciclo bienal, art. 4.º, n.º 1, ligado ao ECD). O seu art. 9.º, n.º 5, sujeita as menções às percentagens máximas «estabelecidas no n.º 5 do artigo 37.º da Lei n.º 66-B/2007». A Lei 66-B/2012, art. 49.º, n.º 3, revogou os n.os 2 a 5 desse art. 37.º, mas o n.º 6 do mesmo artigo ressalvou os sistemas adaptados, exceto os de ciclo anual (esta portaria é bienal). O DL 12/2024, art. 6.º, n.º 6, só manteve os sistemas adaptados «até à sua revisão», sob pena de caducidade, prazo que o DL 9/2026, art. 2.º, fixou em 30 de junho de 2026. Na consolidação da portaria só consta a alteração da Portaria 278/2011 (art. 14.º), não uma revisão à luz do novo SIADAP; por isso, sem revisão, o sistema adaptado caducou e a remissão deixou de ter texto vivo para a ler, ao contrário de portarias de sistemas revistos em 2026. Entre 2013 e 2026 a remissão era ressalvada pelo art. 49.º, n.º 6; depois da caducidade deixou de se aplicar. Não leio a redação antiga como uma remissão atual: rejeito. Li a Portaria 1333/2010 (arts. 4.º e 9.º), a Portaria 278/2011, a Lei 66-B/2007 (art. 37.º), a Lei 66-B/2012 (art. 49.º), o DL 12/2024 (art. 6.º) e o DL 9/2026.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/1333-2010-306623",
+  "https://diariodarepublica.pt/dr/detalhe/portaria/278-2011-668540",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2007-227271",
+  "https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2024-836437684",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2026-1006464123"
+ ]
+}

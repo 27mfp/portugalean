@@ -1,12 +1,12 @@
 {
  "finding": "F-3cad4a9d23",
  "snapshot": "2026-12-10",
- "verdict": "confirmed",
- "note": "O artigo 44.º, n.º 3, do Código dos Valores Mobiliários manda reproduzir o registo da emissão quanto aos elementos das «alíneas a), b) e c) do número anterior». O número anterior (n.º 2) não tem alíneas; as alíneas a) a g) estão no n.º 1. O texto do artigo 44.º é o do Decreto-Lei n.º 486/99, não foi alterado, e as declarações de retificação do decreto-lei (n.º 23-F/99 e n.º 1-A/2000) e as posteriores que consultei não lhe tocam. A remissão aponta para número sem alíneas e nada a corrige. Verifiquei o Decreto-Lei n.º 486/99 e as Declarações de Retificação n.º 23-F/99, n.º 1-A/2000, n.º 5-C/2003, n.º 21/2006 e n.º 117-A/2007.",
+ "verdict": "rejected",
+ "note": "O artigo 44.º, n.º 3, do Código dos Valores Mobiliários manda reproduzir o registo da emissão quanto aos elementos das «alíneas a), b) e c) do número anterior». O número anterior (n.º 2) não tem alíneas; as alíneas a) a g) estão no n.º 1. Essa é a redação original do Decreto-Lei n.º 486/99. Não encontrei alteração expressa do artigo 44.º na Lei n.º 35/2018, mas a republicação do Código no seu anexo IV indica expressamente as alíneas a), b) e c) do n.º 1. Sigo o texto integral republicado, posterior e coerente com a estrutura do artigo, pelo que não considero atual o lapso da versão inicial.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-17",
  "checked_against": [
@@ -15,6 +15,7 @@
   "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2000-431253",
   "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-c-2003-235918",
   "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-2006-672141",
-  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273"
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273",
+  "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680"
  ]
 }

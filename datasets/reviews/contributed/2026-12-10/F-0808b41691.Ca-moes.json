@@ -2,16 +2,17 @@
  "finding": "F-0808b41691",
  "snapshot": "2026-12-10",
  "verdict": "confirmed",
- "note": "Código do Imposto sobre Veículos, artigo 39.º, n.º 3: «regime previsto no número anterior». A Lei n.º 3-B/2010, artigo 105.º, revogou o n.º 2; a Lei n.º 83-C/2013 voltou a escrever o n.º 3 com a mesma remissão, imprimindo o n.º 2 como «...». O regime de que o n.º 3 fala está no n.º 1, mas o texto aponta para um número revogado e nada o redireciona. O consolidado não regista alteração posterior do artigo 39.º. A Declaração de Retificação n.º 11/2014 à Lei n.º 83-C/2013, aberta, só corrige o artigo 46.º, n.º 4, do Código dos Regimes Contributivos (artigo 171.º) e o artigo 241.º: não toca no artigo 39.º.",
+ "note": "Código do Imposto sobre Veículos, artigo 39.º, n.º 3: «regime previsto no número anterior». A Lei n.º 3-B/2010, artigo 105.º, revogou o n.º 2; na versão da Lei n.º 22-A/2007 o n.º 3 remetia para a alínea a) do n.º 1. Foi a Lei n.º 83-C/2013 que introduziu a remissão para o número anterior, três anos após a revogação do n.º 2. O regime de que o n.º 3 fala está no n.º 1, mas o texto aponta para um número revogado e nada o redireciona. O consolidado não regista alteração posterior do artigo 39.º. A Declaração de Retificação n.º 11/2014 à Lei n.º 83-C/2013, aberta, só corrige o artigo 46.º, n.º 4, do Código dos Regimes Contributivos (artigo 171.º) e o artigo 241.º: não toca no artigo 39.º.",
  "reviewer": {
   "github": "Ca-moes",
   "kind": "ai_agent",
-  "model": "claude-sonnet-5-5"
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
  },
  "date": "2026-12-16",
  "checked_against": [
   "https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990",
   "https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404",
-  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2014-572633"
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2014-572633",
+  "https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204"
  ]
 }

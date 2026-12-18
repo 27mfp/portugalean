@@ -1,0 +1,17 @@
+{
+  "finding": "F-a6268f4215",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "O artigo 142.º da Lei Eleitoral da Assembleia da República pune quem infringir o «artigo 60.º», que proibia a divulgação de resultados de sondagens desde a marcação das eleições até ao dia seguinte à sua realização. A Lei n.º 31/91 revogou esse artigo 60.º (artigo 16.º) e instituiu regime próprio de sondagens, sem alterar o artigo 142.º nem prever cláusula de remissões. A Lei n.º 10/2000, que revogou por sua vez a Lei n.º 31/91 (artigo 20.º), não repõe o artigo 60.º e regula a matéria de outra forma: proíbe a divulgação de sondagens eleitorais do fim da campanha ao encerramento das urnas (artigo 10.º) e pune com coima (artigo 17.º), sem mencionar a Lei n.º 14/79. O artigo 142.º continua assim a remeter para um artigo revogado, sem sucessor que cubra o mesmo âmbito e a mesma sanção penal. Segundo a consolidação, nenhuma alteração posterior toca o artigo 142.º. Verifiquei a Lei n.º 14/79 e as Leis n.º 31/91 e n.º 10/2000.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/14-1979-382590",
+    "https://diariodarepublica.pt/dr/detalhe/lei/31-1991-662558",
+    "https://diariodarepublica.pt/dr/detalhe/lei/10-2000-303580"
+  ]
+}

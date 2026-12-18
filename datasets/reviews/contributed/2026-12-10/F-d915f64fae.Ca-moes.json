@@ -1,0 +1,17 @@
+{
+ "finding": "F-d915f64fae",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "O artigo 37.º, n.º 5, do DLR 41/2008/A (SIADAPRA) manda aplicar à avaliação por informadores o disposto «nos n.os 5 e 6 do artigo 30.º». O DLR 26/2015/A, artigo 3.º, revogou os n.os 4 a 6 do artigo 30.º e também os n.os 4 e 5 do artigo 37.º, ou seja, o próprio número que contém a remissão. A remissão sobrevive apenas no texto de 2008 como norma já revogada, pelo que o artigo citante deixou de estar em vigor no mesmo ato que revogou o alvo. A republicação do DLR 15/2025/A imprime o artigo 37.º, n.os 4 e 5 do DLR 41/2008/A como «(Revogado.)».",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/41-2008-453266",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2015-72963281",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2025-915631953"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "finding": "F-6d5e2c15d2",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 119.º, n.º 4, do Regulamento dos Serviços dos Registos e do Notariado (Decreto Regulamentar n.º 55/80), que permite aos estagiários habilitados com o 7.º ano concorrer a terceiro-ajudante «nas condições previstas no n.º 4 do artigo 108.º». O Decreto-Lei n.º 92/90 revogou o n.º 4 do artigo 108.º (artigo 64.º, alínea b)), sem tocar no artigo 119.º e sem redirecionar a remissão. O artigo 61.º do DL 92/90 ainda previa a aplicação transitória das normas revogadas na falta de candidatos aprovados. Contudo, o artigo 48.º, alíneas b) e d), do DL 115/2018 revogou o DL 92/90 e os artigos 100.º a 111.º do regulamento, incluindo o artigo 108.º inteiro. Não incluiu o artigo 119.º nem deu novo destino à remissão. A ressalva do artigo 61.º deixou de lhe dar suporte.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/55-1980-462214",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-1990-333164",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+  ]
+}

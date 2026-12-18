@@ -1,0 +1,17 @@
+{
+  "finding": "F-64281719b9",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 20.º, n.º 2, da Lei n.º 4/85 (estatuto remuneratório dos titulares de cargos políticos), que aplica o regime fiscal de origem aos deputados que optem «nos termos do artigo anterior», isto é, do artigo 19.º (direito de opção). O artigo 19.º foi revogado pela Lei n.º 16/87 (artigo 3.º), com eficácia a partir do termo da legislatura de então. Mas o artigo 6.º, n.º 1, da Lei n.º 52-A/2005 revogou o próprio n.º 2 do artigo 20.º, e a republicação da Lei n.º 4/85 em anexo a essa lei imprime o artigo 20.º só com o corpo único sobre o regime fiscal. A norma citante está, por isso, revogada desde 2005, e a consolidação do DRE que ainda a mostra não a mantém em vigor. Não abri alterações posteriores da Lei n.º 4/85 nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/4-1985-325545",
+    "https://diariodarepublica.pt/dr/detalhe/lei/16-1987-421861",
+    "https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267"
+  ]
+}

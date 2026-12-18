@@ -1,0 +1,18 @@
+{
+  "finding": "F-70b58f31fd",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 53.º, n.º 1, do Regulamento da CMVM n.º 2/2015, que remete para o «extrato previsto no artigo 323.º-C do Código dos Valores Mobiliários». A Lei n.º 35/2018 revogou o artigo 323.º-C, mas o próprio Regulamento da CMVM n.º 2/2015 foi revogado pelo artigo 6.º do Regulamento da CMVM n.º 7/2023, que regulamenta o regime da gestão de ativos aprovado pelo Decreto-Lei n.º 27/2023, com entrada em vigor a 1 de janeiro de 2024. A norma citante está, por isso, revogada, e a remissão não é um defeito do regime em vigor. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2015-69828456",
+    "https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680",
+    "https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/7-2023-835896543",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2023-212379454"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-a8e95ef717",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 508.º-D, n.º 1, do Código das Sociedades Comerciais (alterado pelo artigo 1.º do DL 328/95 e reimpresso sem alteração do n.º 1 pelo DL 35/2005) manda submeter as contas consolidadas a exame «nos termos dos artigos 451.º a 454.º, com as necessárias adaptações». O DL 76-A/2006 revogou o artigo 454.º («Deliberação do conselho geral») no artigo 61.º, alínea b), e no mesmo ato, artigo 62.º, republicou o Código em anexo, que faz parte integrante do decreto-lei: a republicação imprime o artigo 454.º como «(Revogado.)» e o artigo 508.º-D, n.º 1, com a mesma remissão «artigos 451.º a 454.º». O ato que revogou um dos artigos do intervalo reimprimiu a remissão sem a ajustar, e não há cláusula de remissões nem regra transitória; os artigos 451.º a 453.º continuam em vigor, pelo que a remissão fica a valer só para eles, e a referência ao artigo 454.º é a norma revogada. Li o DL 328/95, o DL 35/2005 e o DL 76-A/2006; não abri declarações de retificação do DL 76-A/2006 nem alterações posteriores ao artigo 508.º-D.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286"
+ ]
+}

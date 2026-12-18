@@ -1,0 +1,17 @@
+{
+  "finding": "F-76592ce032",
+  "snapshot": "2026-12-10",
+  "verdict": "rejected",
+  "note": "Esta leitura incide sobre o artigo 20.º, n.º 2, do Decreto-Lei n.º 90/92 (Conselho Económico e Social), que prevê que, enquanto não se executar o n.º 2 do artigo 14.º da Lei n.º 108/91, os encargos do CES são suportados pelos orçamentos das instituições referidas no «artigo 16.º desse diploma». O artigo 16.º da Lei n.º 108/91 (organismos extintos) foi revogado pelo artigo 5.º da Lei n.º 81/2017, sem norma que redirecione a remissão. Mas o n.º 2 do artigo 20.º é uma regra transitória de arranque do Conselho, esgotada, porque o n.º 2 do artigo 14.º da Lei n.º 108/91 já manda inscrever os meios financeiros do Conselho no Orçamento do Estado, e o artigo 16.º regulava a extinção dos organismos anteriores, também já cumprida. A remissão está, por isso, em norma esgotada e não é um defeito do regime em vigor. Não abri alterações posteriores nem retificações.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-1992-522994",
+    "https://diariodarepublica.pt/dr/detalhe/lei/108-1991-674430",
+    "https://diariodarepublica.pt/dr/detalhe/lei/81-2017-108021176"
+  ]
+}

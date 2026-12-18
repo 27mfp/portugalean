@@ -1,0 +1,16 @@
+{
+  "finding": "F-50af5cc6f0",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 9.º, n.º 2, alínea d), da Portaria n.º 224/2015, que manda indicar na receita materializada a informação prevista no «n.º 4 do artigo 6.º ou n.º 4 do artigo 7.º». A Portaria n.º 286-B/2026/1 revogou o artigo 7.º da Portaria n.º 224/2015 (artigo 3.º) e reescreveu o artigo 6.º, cujo n.º 4 passou a exigir a menção «Reação adversa prévia», mas não alterou o artigo 9.º. A alínea d) continua a funcionar através do n.º 4 do artigo 6.º, que cita na mesma frase, pelo que a remissão pode ler-se como parcialmente quebrada ou como remissão ainda útil, e o texto não permite escolher. Não encontrei norma que redirecione a remissão para o artigo 7.º. Uma pesquisa pública não revelou retificação da Portaria n.º 286-B/2026/1, mas não abri esses resultados nem alterações posteriores.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/224-2015-69879391",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/286-b-2026-1144096118"
+  ]
+}

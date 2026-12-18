@@ -1,0 +1,16 @@
+{
+  "finding": "F-8c27875d13",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "A Lei n.º 22/2026 (em vigor 90 dias após a publicação, a 25 de agosto de 2026) revoga o n.º 12 do artigo 6.º do Decreto-Lei n.º 53/2009 (artigo 6.º, norma revogatória) e passa o conteúdo — elementos do CAN e procedimentos de emissão — para o novo artigo 26.º-A, alínea d). O artigo 19.º, n.º 1, alínea b), impresso na republicação, continua a falar nos «procedimentos a que se refere o n.º 12 do artigo 6.º». A remissão aponta para número revogado com sucessor único. Verifiquei a Lei n.º 22/2026 e o Decreto-Lei n.º 53/2009; a consolidação não indica outra alteração e não encontrei declaração de retificação da Lei n.º 22/2026.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/lei/22-2026-1126675654",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2009-604653"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+ "finding": "F-6824815515",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 14.º, n.º 2, alínea b), do regime de inspeções técnicas de veículos (Decreto-Lei n.º 144/2012) pune a utilização de veículo em infração aos «n.os 2 e 3 do artigo anterior». Na redação original o artigo anterior é o artigo 13.º, cujos n.os 2 e 3 proíbem circular com deficiências do tipo 2 e do tipo 3 fora do permitido. O Decreto-Lei n.º 144/2017 (artigo 22.º) aditou depois os artigos 13.º-A a 13.º-D entre o artigo 13.º e o artigo 14.º e não alterou o artigo 14.º, nem tem cláusula de remissões. O artigo anterior ao 14.º passou assim a ser o 13.º-D («Supervisão dos centros de inspeção»), que é um único parágrafo sem n.os 2 e 3. O artigo 18.º foi alterado por diplomas posteriores (Decretos-Leis n.º 29/2023, n.º 139-E/2023 e n.º 121/2024, Lei n.º 25/2025), mas nenhum toca nos artigos 13.º ou 14.º; a Declaração de Retificação n.º 44/2012 só corrige os artigos 11.º e 18.º. O texto da republicação do anexo VIII do Decreto-Lei n.º 144/2017 não estava disponível no texto aberto, por isso a leitura assenta na consolidação do artigo 14.º, que mantém «artigo anterior». Verifiquei os Decretos-Leis n.º 144/2012, n.º 100/2013, n.º 144/2017, n.º 29/2023, n.º 139-E/2023 e n.º 121/2024, a Lei n.º 25/2025 e a Declaração de Retificação n.º 44/2012.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2012-179784",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2013-498752",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2023-212591472",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-e-2023-835994081",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2024-901661920",
+  "https://diariodarepublica.pt/dr/detalhe/lei/25-2025-910517154",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2012-174866"
+ ]
+}

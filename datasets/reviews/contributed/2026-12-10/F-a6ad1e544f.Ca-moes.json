@@ -1,0 +1,16 @@
+{
+ "finding": "F-a6ad1e544f",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Norma transitória esgotada. O artigo 32.º, n.º 2, do Decreto-Lei n.º 69/2005 mantém o lugar de diretor de serviços no Instituto do Consumidor «para os efeitos previstos na parte final do n.º 2 do artigo 10.º», o apoio ao secretariado da Comissão. O Decreto Regulamentar n.º 57/2007, artigo 11.º, alínea d), revogou esse n.º 2 do artigo 10.º, em vigor desde 1 de maio de 2007. A norma ficou sem objeto, o que não é um defeito de remissão atual. Verifiquei o Decreto-Lei n.º 69/2005 e o Decreto Regulamentar n.º 57/2007.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2005-574566",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/57-2007-520996"
+ ]
+}

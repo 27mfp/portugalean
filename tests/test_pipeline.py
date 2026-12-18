@@ -975,6 +975,11 @@ class Snapshots(unittest.TestCase):
             self.assertEqual([(p["id"], p["was"], p["is"]) for p in result["provisions"]["status_changed"]], [(target, "in_force", "revoked")])
             self.assertEqual([r["uid"] for r in result["references"]["candidates_new"]], [uid])
             self.assertEqual(result["references"]["candidates_gone"], [])
+            regression, = result["references"]["regressions"]
+            self.assertEqual((regression["uid"], regression["previous_target_id"], regression["status"]),
+                             (uid, target, M.RESOLVED_REVOKED))
+            self.assertIn("previously resolved", text(result))
+            self.assertEqual(diff(later, paths.DB_PATH)["references"]["regressions"], [])
             self.assertEqual(result["references"]["status_changed"], [{"was": "resolved", "is": "resolved_revoked", "count": 1}])
             self.assertIn(f"F-{uid}", text(result))
             self.assertEqual(diff(paths.DB_PATH, paths.DB_PATH)["provisions"]["status_changed"], [])
@@ -986,6 +991,64 @@ class Snapshots(unittest.TestCase):
             for old, new in ((old_named, later), (paths.DB_PATH, new_named), (old_named, new_named)):
                 with self.subTest(old=old.name, new=new.name):
                     self.assertEqual(diff(old, new), result)
+
+    def test_diff_rechecks_a_suspension_against_the_new_snapshot(self):
+        from contextlib import closing
+
+        from ptlaw.analysis.diff import diff
+
+        with Workspace() as ws:
+            extract_and_resolve(log=quiet)
+            old = ws.root / "old.sqlite"
+            shutil.copy(paths.DB_PATH, old)
+            target = "pt/dec-lei/47344/1966#b1/art-2192/n-2"
+            with closing(ws.db()) as conn:
+                conn.execute("UPDATE provision SET status='suspended' WHERE id=?", (target,))
+                conn.commit()
+            extract_and_resolve(log=quiet)
+            row, = diff(old, paths.DB_PATH)["references"]["regressions"]
+            self.assertEqual((row["previous_target_id"], row["status"]), (target, M.RESOLVED_SUSPENDED))
+            with closing(ws.db()) as conn:
+                conn.execute("UPDATE reference SET quote='artigo anterior' WHERE uid=?", (row["uid"],))
+                conn.commit()
+            self.assertEqual(diff(old, paths.DB_PATH)["references"]["regressions"], [])
+
+    def test_diff_alerts_on_a_moved_citation_only_if_its_target_disappears(self):
+        from contextlib import closing, redirect_stdout
+        from io import StringIO
+
+        from ptlaw.cli import main
+
+        with Workspace() as ws:
+            extract_and_resolve(log=quiet)
+            later = ws.root / "later.sqlite"
+            shutil.copy(paths.DB_PATH, later)
+            # Código Civil, art. 2195.º, b): "n.º 2 do artigo 2192.º".
+            target = "pt/dec-lei/47344/1966#b1/art-2192/n-2"
+            with closing(sqlite3.connect(later)) as conn:
+                conn.execute("UPDATE reference SET uid='moved', start=start+1, end=end+1, status=?, target_id=? "
+                             "WHERE target_id=?", (M.TARGET_MISSING, target.rsplit('/', 1)[0], target))
+                conn.commit()
+            report = ws.root / "diff.json"
+            args = ["diff", str(paths.DB_PATH), str(later), "--json", str(report)]
+            with redirect_stdout(StringIO()):
+                # A resolver change alone is not evidence that the legislation changed.
+                main(args + ["--fail-on-regression"])
+                with closing(sqlite3.connect(later)) as conn:
+                    conn.execute("DELETE FROM provision WHERE id=?", (target,))
+                    conn.commit()
+                main(args)
+                with self.assertRaises(SystemExit) as stopped:
+                    main(args + ["--fail-on-regression"])
+            self.assertEqual(stopped.exception.code, 3)
+            row, = json.loads(report.read_text(encoding="utf-8"))["references"]["regressions"]
+            self.assertEqual((row["uid"], row["previous_target_id"]), ("moved", target))
+            with closing(sqlite3.connect(later)) as conn:
+                conn.execute("DELETE FROM instrument WHERE id=?", (target.split("#")[0],))
+                conn.commit()
+            with redirect_stdout(StringIO()):
+                main(args + ["--fail-on-regression"])
+            self.assertEqual(json.loads(report.read_text(encoding="utf-8"))["references"]["regressions"], [])
 
 
 class Schema(unittest.TestCase):

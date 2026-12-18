@@ -99,6 +99,8 @@ def cmd_diff(args) -> None:
     if args.json:
         Path(args.json).write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(text(result))
+    if args.fail_on_regression and result["references"]["regressions"]:
+        raise SystemExit(3)
 
 
 def cmd_left_behind(args) -> None:
@@ -193,6 +195,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("old", help="the earlier ptlaw.sqlite")
     p.add_argument("new", help="the later ptlaw.sqlite")
     p.add_argument("--json", metavar="FILE", help="also write the complete list here")
+    p.add_argument("--fail-on-regression", action="store_true", help="exit 3 after reporting previously resolved citations whose targets disappeared, were repealed or suspended")
     p = add("left-behind", cmd_left_behind, "what an amending act changed in a code, and the citations it left behind", net=True)
     p.add_argument("--act", help="the amending act as the amendment notes name it, e.g. 'Lei n.º 29/2026'")
     p.add_argument("--code", nargs="+", metavar="SLUG", help="restrict to these codes; with --before and --after and no --act, the one code to compare")

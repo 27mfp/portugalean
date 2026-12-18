@@ -190,6 +190,7 @@ Looking around:
 python -m ptlaw refs "pt/dec-lei/47344/1966#b1/art-2192" --incoming   # what cites artigo 2192.º
 python -m ptlaw refs "pt/lei/7/2009#b1/art-285/n-14"                  # what this número cites
 python -m ptlaw diff OLD.sqlite NEW.sqlite                            # what changed between two snapshots
+python -m ptlaw diff OLD.sqlite NEW.sqlite --fail-on-regression --json changes.json  # exit 3 on newly broken citations
 python -m ptlaw left-behind --act "Lei n.º 29/2026"                 # what an amending act changed, and the citations it left behind (datasets/amendments/)
 sqlite3 build/ptlaw.sqlite "select status, count(*) from reference group by 1"
 ```

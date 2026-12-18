@@ -1,0 +1,17 @@
+{
+ "finding": "F-86532ca08d",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 3.º, n.º 5, do SINPEDIP (Decreto-Lei n.º 483-D/88, na redação do Decreto-Lei n.º 179/91) remete para as «alíneas a), b) e c) do n.º 5 do artigo 1.º». Na versão de 1988 essas alíneas estavam no n.º 5 do artigo 1.º. O Decreto-Lei n.º 179/91 retirou o n.º 4 (empresas de aplicações informáticas) e as alíneas passaram a n.º 4, passando o tratamento preferencial para o n.º 5. O mesmo diploma atualizou o artigo 3.º, n.º 4, para «n.º 5 do artigo 1.º», mas deixou o n.º 5 do artigo 3.º como «...», com a remissão antiga. O artigo único não tem cláusula de remissões e o Decreto-Lei n.º 439/91 só mexe no artigo 33.º. A consolidação da DRE não mostra outras alterações nem retificações dos artigos 1.º e 3.º. A remissão aponta hoje para o tratamento preferencial, que não tem alíneas.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/483-d-1988-274274",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/179-1991-640950",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/439-1991-316730"
+ ]
+}

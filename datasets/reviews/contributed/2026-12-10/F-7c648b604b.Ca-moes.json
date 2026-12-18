@@ -1,0 +1,17 @@
+{
+  "finding": "F-7c648b604b",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 7.º da Portaria n.º 3-A/2014 (dever de colaboração entre a APA, a ERSE e a DGEG), que vale «sem prejuízo do disposto no artigo 31.º do Decreto-Lei n.º 38/2013» (acesso à informação e divulgação). O Decreto-Lei n.º 12/2020 revoga o Decreto-Lei n.º 38/2013 (artigo 47.º, alínea a)), «sem prejuízo» do artigo 46.º; este mantém em vigor certas normas do Decreto-Lei n.º 38/2013 (n.º 1: artigos 10.º a 14.º e 18.º, entre outros; não o 17.º nem o 31.º) e, no n.º 5, aplica as portarias emitidas ao seu abrigo «até à entrada em vigor das portarias previstas» no novo decreto-lei. Não encontrei cláusula de remissão nem retificação do Decreto-Lei n.º 12/2020 entre as declarações que consultei. O Decreto-Lei n.º 12/2020 tem disposição equivalente, com o n.º 2 quase igual ao do artigo 31.º, mas nenhuma cláusula a indica como destino. Duas leituras plausíveis: referência sem destino, ou portaria mantida pelo n.º 5 do artigo 46.º com referência que se lê para a norma correspondente. A consolidação do DRE não liga retificações ao artigo.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/3-a-2014-401905",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2013-259892",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444"
+  ]
+}

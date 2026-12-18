@@ -1,0 +1,20 @@
+{
+  "finding": "F-2de12d21bc",
+  "snapshot": "2026-12-10",
+  "verdict": "uncertain",
+  "note": "Esta leitura incide sobre o artigo 7.º, n.º 5 da Portaria n.º 295-A/2018 (programas operacionais de frutas e hortícolas), que trata do VPC quando a verificação, na atribuição do reconhecimento, «tenha sido efetuada» com base no valor da produção comercializável, «nos termos do n.º 9 do artigo 10.º e artigo 11.º da Portaria n.º 169/2015». A Portaria n.º 298/2019 revoga a Portaria n.º 169/2015 (artigo 35.º, alínea a)), sem cláusula de remissão; o artigo 34.º só trata de adaptações, controlos e formas jurídicas das organizações reconhecidas e da manutenção das condições de reconhecimento dos agrupamentos. As três alterações da Portaria n.º 295-A/2018 foram abertas: a primeira (Portaria n.º 306/2019) só mudou o artigo 44.º e o anexo II; a segunda (Portaria n.º 166/2023) alterou o n.º 6 e aditou os n.os 7 e 8 ao artigo 7.º, deixando o n.º 5 como «[...]», e não tocou no artigo 25.º; a terceira (Portaria n.º 189/2024/1) só mudou o artigo 10.º. A consolidação do DRE não liga retificações aos artigos citados. O artigo 7.º da Portaria n.º 298/2019 tem a regra atual do valor da produção comercializada. Duas leituras plausíveis: referência sem destino, ou descrição, no passado, de reconhecimentos atribuídos pelas regras antigas.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5 (revisão: GPT-6)"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/portaria/295-a-2018-116877128",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/169-2015-67401244",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/306-2019-124642995",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/166-2023-214618955",
+    "https://diariodarepublica.pt/dr/detalhe/portaria/189-2024-877330564"
+  ]
+}

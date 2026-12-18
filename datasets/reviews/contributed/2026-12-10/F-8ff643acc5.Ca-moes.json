@@ -1,0 +1,21 @@
+{
+  "finding": "F-8ff643acc5",
+  "snapshot": "2026-12-10",
+  "verdict": "confirmed",
+  "note": "Esta leitura incide sobre o artigo 3.º, n.º 3 do Decreto-Lei n.º 49/2015, que sujeita a produção de eletricidade aos regimes simplificados «nos termos da portaria prevista no n.º 3 do artigo 33.º-E do Decreto-Lei n.º 172/2006». O artigo 33.º-E foi aditado ao Decreto-Lei n.º 172/2006 pelo artigo 3.º do Decreto-Lei n.º 215-B/2012 (aberto); no texto publicado, o n.º 3 diz só que a instalação de centros eletroprodutores não sujeitos a licença «depende da realização de comunicação prévia», e a portaria do procedimento consta do artigo 33.º-I, n.º 2. A consolidação do DRE mostra os artigos 33.º-E e 33.º-I só aditados em 2012 e revogados, sem alteração intermédia: artigo 10.º, alínea b) do Decreto-Lei n.º 76/2019 e artigo 305.º, alínea d) do Decreto-Lei n.º 15/2022, que revoga o Decreto-Lei n.º 172/2006; nenhum tem cláusula de remissão. Em qualquer das leituras a citação falha: lida à letra, o n.º 3 nunca previu portaria e está revogado; lida como remissão para o artigo 33.º-I, n.º 2, esse também está revogado. O artigo 306.º do Decreto-Lei n.º 15/2022 mantém a regulamentação (a portaria) «em tudo o que não contrarie» o novo diploma, mas não os artigos revogados, pelo que não repara a remissão. A Declaração de Retificação n.º 36/2019 (aberta) corrige outros artigos do Decreto-Lei n.º 76/2019 e da republicação, não o artigo 10.º nem o 33.º-E; a n.º 11-A/2022 (aberta) só corrige o artigo 49.º do Decreto-Lei n.º 15/2022. A consolidação do DRE só liga ao Decreto-Lei n.º 49/2015 uma retificação do anexo, que não abri.",
+  "reviewer": {
+    "github": "Ca-moes",
+    "kind": "ai_agent",
+    "model": "claude-sonnet-5-5"
+  },
+  "date": "2026-12-17",
+  "checked_against": [
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2015-66953314",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/172-2006-540627",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2022-177634016",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-2019-123578712",
+    "https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-a-2022-180477579"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "finding": "F-ef04c5103c",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "O artigo 16.º, n.º 9, da lei das bases do financiamento do ensino superior, na redação da Lei n.º 68/2017 (artigo 2.º), fala no «n.º 7 do artigo 13.º-A da Lei de Bases do Sistema Educativo», «alterada pelas Leis n.os 115/97, 49/2005 e 85/2009». Esse artigo 13.º-A foi aditado pela Lei n.º 49/2005, que republicou a LBSE renumerada: o conteúdo do antigo 13.º-A, n.º 7, está hoje no artigo 14.º, n.º 7. A Lei n.º 68/2017, 12 anos depois, ainda escreve 13.º-A, com a LBSE «alterada pela Lei n.º 49/2005» na mesma frase, e não tem cláusula de remissões. A Lei n.º 85/2009, citada na mesma frase, não menciona o artigo 13.º-A, e o texto original da lei do financiamento não o cita. A consolidação da LBSE não tem artigo 13.º-A.",
+ "reviewer": {
+  "github": "Ca-moes",
+  "kind": "ai_agent",
+  "model": "claude-sonnet-5-5"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/68-2017-107981651",
+  "https://diariodarepublica.pt/dr/detalhe/lei/49-2005-245336",
+  "https://diariodarepublica.pt/dr/detalhe/lei/37-2003-656107",
+  "https://diariodarepublica.pt/dr/detalhe/lei/85-2009-488826"
+ ]
+}

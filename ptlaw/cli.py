@@ -208,6 +208,8 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--incoming", action="store_true", help="references that point at the provision")
 
     args = parser.parse_args(argv)
+    if args.command == "next" and args.n < 0:
+        parser.error("--n must be non-negative")
     args.func(args)
 
 

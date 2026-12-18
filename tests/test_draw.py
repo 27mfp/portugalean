@@ -1,8 +1,10 @@
 from __future__ import annotations
 
+import contextlib
+import io
 import unittest
 
-from ptlaw import draw
+from ptlaw import cli, draw
 
 AS_OF = "2026-12-10"
 
@@ -19,6 +21,24 @@ class Draw(unittest.TestCase):
         board = [{"id": f"F-000000000{i}", "rule": "repealed_target" if i <= 4 else "repealed_act"} for i in range(1, 9)]
         drawn = [c["id"] for c in draw.draw(board, {"F-0000000002", "F-0000000005"}, 4)]
         self.assertEqual(drawn, ["F-0000000003", "F-0000000001", "F-0000000008", "F-0000000006"])
+
+    def test_exhausted_kinds_give_their_places_to_the_remaining_kinds(self):
+        board = [{"id": str(i), "rule": rule} for i, rule in enumerate("aaaaaabbbcc")]
+        skip = set("0123456")
+        for n in range(1, 13):
+            drawn = draw.draw(board, skip, n)
+            ids = {c["id"] for c in drawn}
+            self.assertEqual(len(ids), min(n, 4))
+            self.assertEqual(len(ids), len(drawn))
+            self.assertFalse(ids & skip)
+        self.assertEqual(draw.draw(board, {c["id"] for c in board}, 50), [])
+        self.assertEqual(draw.draw([], set(), 50), [])
+
+    def test_negative_sample_size_is_rejected(self):
+        with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaises(SystemExit) as error:
+                cli.main(["next", "--offline", "--n", "-1"])
+        self.assertEqual(error.exception.code, 2)
 
     def test_readings_in_a_pull_request_are_skipped(self):
         files = [

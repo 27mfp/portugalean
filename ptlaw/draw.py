@@ -50,10 +50,26 @@ def draw(candidates: list[dict], skip: set[str], n: int) -> list[dict]:
     counts: dict[str, int] = {}
     for candidate in candidates:
         counts[candidate["rule"]] = counts.get(candidate["rule"], 0) + 1
+    unread = {rule: [] for rule in counts}
+    for candidate in candidates:
+        if candidate["id"] not in skip:
+            unread[candidate["rule"]].append(candidate)
+
+    # Keep the board's original allocation. Only redistribute unfilled places,
+    # using the same weights among kinds that still have unread candidates.
+    quotas = dict.fromkeys(counts, 0)
+    remaining = min(n, sum(map(len, unread.values())))
+    while remaining > 0 and counts:
+        for rule, share in shares(counts, remaining).items():
+            take = min(share, len(unread[rule]) - quotas[rule])
+            quotas[rule] += take
+            remaining -= take
+            if quotas[rule] == len(unread[rule]):
+                del counts[rule]
+
     drawn = []
-    for rule, share in shares(counts, n).items():
-        unread = sorted((c for c in candidates if c["rule"] == rule and c["id"] not in skip), key=lambda c: rank(c["id"]))
-        drawn += unread[:share]
+    for rule, quota in quotas.items():
+        drawn += sorted(unread[rule], key=lambda c: rank(c["id"]))[:quota]
     return drawn
 
 

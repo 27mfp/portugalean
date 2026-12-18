@@ -1,0 +1,17 @@
+{
+ "finding": "F-e148182690",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto-Lei n.º 213/2004, artigo 33.º, as published, imposes professional secrecy on users of the wine-sector registers 'nos termos do n.º 1 do artigo 17.º da Lei n.º 67/98'. Lei n.º 58/2019, artigo 66.º, n.º 1, repeals Lei n.º 67/98 whole, with no general redirect clause. Lei n.º 59/2019, artigo 67.º, n.º 3, redirects references to Lei n.º 67/98 to that law where the data are processed by the authorities for the prevention or repression of criminal offences. Decreto-Lei n.º 213/2004, artigos 23.º to 26.º, describe registers whose data serve 'a prevenção ou à repressão de infracções penais ou de contra-ordenações', so the registers are partly criminal-purpose and partly administrative. The text allows both readings, so the reference may partly still work.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/213-2004-479876",
+  "https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982",
+  "https://diariodarepublica.pt/dr/detalhe/lei/59-2019-123815983"
+ ]
+}

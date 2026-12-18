@@ -1,0 +1,16 @@
+{
+ "finding": "F-b922da28a1",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Legislativo Regional n.º 19/2008/A, artigo 24.º, n.º 4, makes acts in the Ferraria protected area subject to prior opinion for those listed in the \"alíneas ... c), e), g) e h) do n.º 3 do artigo 17.º\". As published, artigo 17.º, n.º 3 has only alíneas a) to g), so alínea h) does not exist. The same words are printed again in the republication annexed to Decreto Legislativo Regional n.º 7/2025/A (artigo 24.º, n.º 4), whose artigo 17.º, n.º 3 still ends at alínea g); that act amends only artigos 15.º, 30.º and 46.º and has no clause redirecting references.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2008-456515",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2025-905621676"
+ ]
+}

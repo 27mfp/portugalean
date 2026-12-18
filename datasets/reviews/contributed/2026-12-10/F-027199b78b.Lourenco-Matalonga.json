@@ -1,0 +1,18 @@
+{
+ "finding": "F-027199b78b",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto Regulamentar n.º 84/2007, artigo 17.º, n.º 3 (as worded by Decreto Regulamentar n.º 2/2013) sets the validity of multiple-entry short-stay visas \"para efeitos do n.º 3 do artigo 51.º da Lei n.º 23/2007\". Lei n.º 102/2017, artigo 5.º, expressly revokes \"o n.º 3 do artigo 51.º\" of Lei n.º 23/2007. That act has no clause redirecting references to it. The later amending decrees (Decretos Regulamentares n.os 9/2018 and 4/2022) have no redirect either. The 2022 republication of the Decreto Regulamentar still prints the sentence with \"na sua redação atual\" and was not amended on this point. The cited n.º 3 is therefore repealed, and no transitional rule keeps it alive.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899",
+  "https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2022-201699171",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281"
+ ]
+}

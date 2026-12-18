@@ -1,0 +1,17 @@
+{
+ "finding": "F-a470c30fba",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto Legislativo Regional n.º 10/2005/A, artigo 2.º (Plano Regional Anual para 2005, a one-year act) says the Conselhos de Ilha were heard under \"alínea f) do n.º 1 do artigo 89.º\" of the Estatuto Político-Administrativo dos Açores. The program tested this against the 2009 text (Lei n.º 2/2009), where artigo 89.º is the Governo's regulatory competence. In the Estatuto in force in June 2005, as republished in annex to Lei n.º 61/98, artigo 89.º, n.º 1, alínea f) reads \"Dar parecer sobre o Plano regional\" and belongs to the conselho de ilha's competences. The citation therefore worked when it was made; renumbering by Lei n.º 2/2009 does not make the 2005 act defective.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2005-227672",
+  "https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681",
+  "https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322"
+ ]
+}

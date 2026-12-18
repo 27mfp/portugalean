@@ -1,0 +1,25 @@
+{
+ "finding": "F-5463b5dc45",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Código do Direito de Autor e dos Direitos Conexos, artigo 194.º, n.º 1. The republication annexed to Lei n.º 45/85 prints 'determinam-se nos termos dos artigos 183.º, 186.º e 188.º', and Decreto-Lei n.º 334/97, artigo 4.º, repeals two of them: 'São revogados os artigos 186.º e 188.º do Código do Direito de Autor e dos Direitos Conexos'. But Lei n.º 16/2008, artigo 9.º, republishes the Código 'na redacção actual, com as necessárias correcções materiais', and there artigo 194.º, n.º 1, reads 'A duração da protecção e a contagem do respectivo prazo determinam-se nos termos do artigo 183.º', with artigos 186.º and 188.º printed '(Revogado.)'. Since 2008 the official text cites only artigo 183.º, which stands; the citation of artigos 186.º and 188.º survives only in DRE's consolidated text. An earlier version of this reading said confirmed: it had not read Lei n.º 16/2008. Two readers had differed (confirmed, uncertain).",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/334-1997-406483",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2023-214524782",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-1985-326921",
+  "https://diariodarepublica.pt/dr/detalhe/lei/114-1991-305256",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-1997-406493",
+  "https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605",
+  "https://diariodarepublica.pt/dr/detalhe/lei/82-2013-484122",
+  "https://diariodarepublica.pt/dr/detalhe/lei/36-2017-107458719",
+  "https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105",
+  "https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532"
+ ]
+}

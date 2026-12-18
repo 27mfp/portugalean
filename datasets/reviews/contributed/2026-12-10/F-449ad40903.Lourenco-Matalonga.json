@@ -1,0 +1,20 @@
+{
+ "finding": "F-449ad40903",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 165/2012, artigo 9.º, makes physical access to the IT sectors conditional 'de acordo com o disposto ... no n.º 2 do artigo 11.º do Decreto-Lei n.º 62/99, de 2 de março, alterado pelo Decreto-Lei n.º 288/2009'; the sentence is printed in the act as published and Decreto-Lei n.º 32/2026 only amends its artigo 2.º. Decreto-Lei n.º 171/2015, artigo 38.º, al. b), repeals Decreto-Lei n.º 62/99 as a whole, without exception (it keeps in force only artigos 33.º and 38.º of Decreto-Lei n.º 381/98, not the artigo 29.º cited alongside), and the text read has no clause redirecting references. The repealing clause misdates the act ('de 29 de março' instead of 2 de março), but the number and the amendment by Decreto-Lei n.º 288/2009, which does amend Decreto-Lei n.º 62/99, identify it; Declaração de Rectificação n.º 10-C/99 only corrects artigo 3.º, n.º 2.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2012-179285",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2015-70095697",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1999-152525",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2026-1043405186",
+  "https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-c-1999-654685"
+ ]
+}

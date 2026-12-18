@@ -1,0 +1,17 @@
+{
+ "finding": "F-89a79393cc",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Portaria n.º 140/2012, artigo 12.º, n.º 4, requires the audit report to conclude whether the cogeneration meets 'os requisitos do artigo 3.º do Decreto-Lei n.º 23/2010'. Decreto-Lei n.º 68-A/2015, artigo 42.º, n.º 1, alínea c), repeals 'os artigos 2.º, 3.º' of Decreto-Lei n.º 23/2010 (the classification as cogeração de elevada eficiência or eficiente) and adds definitions in a new artigo 2.º-A, alíneas d) and e). No clause redirects references, but artigo 37.º, n.º 4, of the same decree-law keeps the remuneration regime of artigo 10.º of Portaria n.º 140/2012 applicable for up to 120 months to existing cogenerations 'consideradas eficientes ou de elevada eficiência, nos termos das alíneas d) e e) do artigo 2.º-A'. The Portaria is kept applicable by that clause and the test it cites has a successor, so the reference may still do its job; the text does not settle it.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/140-2012-552018",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "finding": "F-90606af819",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Portaria n.º 195-A/2015, artigo 19.º, n.º 1 (as worded by Portaria n.º 270/2017, artigo 2.º) says the ex officio evaluation follows 'n.os 4 e 5 do artigo 5.º do Decreto-Lei n.º 97/2015'. Decreto-Lei n.º 118/2026, artigo 61.º, repeals Decreto-Lei n.º 97/2015 (except its artigo 38.º) from 1 July 2026, but its artigo 62.º ('Referências legais') provides that 'as referências feitas na legislação ao diploma e regimes revogados ... consideram-se efetuadas para as correspondentes disposições do presente decreto-lei'. The reference is redirected by the repealing act, so it still works.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/portaria/270-2017-108132046",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2026-1133485780",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2015-67356991"
+ ]
+}

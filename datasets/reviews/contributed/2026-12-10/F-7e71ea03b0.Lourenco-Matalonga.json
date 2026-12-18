@@ -1,0 +1,16 @@
+{
+ "finding": "F-7e71ea03b0",
+ "snapshot": "2026-12-10",
+ "verdict": "confirmed",
+ "note": "Decreto-Lei n.º 55/2009, artigo 25.º, n.º 2, as published, says that the accessibility of school transport 'é definida nos termos do n.º 1 do artigo 2.º do Decreto-Lei n.º 299/84, de 5 de Setembro'. Decreto-Lei n.º 21/2019, artigo 70.º, alínea a), repeals Decreto-Lei n.º 299/84 as a whole, and its alínea e) repeals only artigos 8.º, 37.º and 38.º of Decreto-Lei n.º 55/2009, leaving artigo 25.º, n.º 2 untouched. Decreto-Lei n.º 21/2019 has no clause redirecting references to Decreto-Lei n.º 299/84, and its artigo 73.º keeps ação social escolar legislation only 'em tudo o que não for contrário', which does not revive an expressly repealed decree. The new rules on access to school transport (3 km, artigo 20.º) are not stated to replace the citation. No later amendment of Decreto-Lei n.º 55/2009 that was read changes artigo 25.º.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2009-604644",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848"
+ ]
+}

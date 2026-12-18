@@ -1,0 +1,16 @@
+{
+ "finding": "F-ce5130752b",
+ "snapshot": "2026-12-10",
+ "verdict": "rejected",
+ "note": "Decreto-Lei n.º 129/98, artigo 7.º (Dispensa de estágio), counts the service of GEPMJ staff as valid internship for the Regulamento dos Serviços dos Registos e do Notariado, 'aplicável por força do disposto no artigo 61.º do Decreto-Lei n.º 92/90'. It belongs to the transitional provisions (artigos 4.º to 7.º) for the first concursos to be opened within 90 days of the 1998 act, so it did its work once. Decreto-Lei n.º 115/2018, artigo 48.º, alínea b), repeals Decreto-Lei n.º 92/90 as a whole, but the cited rule was itself a transitional article ('Enquanto não houver candidatos aprovados...'). This is a citation of an act replaced as a whole inside a provision that is itself spent, not a live dangling reference.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/129-1998-522842",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256"
+ ]
+}

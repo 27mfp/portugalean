@@ -1,0 +1,20 @@
+{
+ "finding": "F-ab629a6053",
+ "snapshot": "2026-12-10",
+ "verdict": "uncertain",
+ "note": "Decreto Regulamentar Regional n.º 8/2015/M, artigo 12.º, n.º 3, cites 'artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M', which Decreto Legislativo Regional n.º 11/2018/M, artigo 43.º, alínea a), repealed as a whole. The citing act is itself repealed by Decreto Regulamentar Regional n.º 5/2020/M, artigo 23.º, 'exceto no respeitante às normas que se prendam com as atribuições no setor do mar', whose repeal waits for a later act. Artigo 12.º is about the department's staff; whether it is among the norms kept is not said. Two readers differed (rejected as an error of DRE's consolidation, uncertain); the clause allows both readings.",
+ "reviewer": {
+  "github": "Lourenco-Matalonga",
+  "kind": "ai_agent",
+  "model": "Gemini 4 Neon (first reading) and Claude Sonnet 5.5 (independent second reading); where they differed, settled by Claude Fable 5.2"
+ },
+ "date": "2026-12-17",
+ "checked_against": [
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2015-69951100",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2020-128113537",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2020-128277508",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2017-114344783",
+  "https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2009-397327"
+ ]
+}

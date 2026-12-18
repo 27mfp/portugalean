@@ -34,11 +34,12 @@ class Draw(unittest.TestCase):
         self.assertEqual(draw.draw(board, {c["id"] for c in board}, 50), [])
         self.assertEqual(draw.draw([], set(), 50), [])
 
-    def test_rounds_reach_every_unread_id_even_with_new_kinds(self):
+    def test_repeated_rounds_reach_every_unread_id(self):
         board = [{"id": f"F-{i:010x}", "rule": rule}
                  for i, rule in enumerate(["common"] * 30 + ["rare"] * 3 + ["new"] * 2)]
         initial = {c["id"] for c in board[:29]}
         expected = {c["id"] for c in board} - initial
+        # A request larger than any float must be bounded before computing shares.
         for size in (1, 2, 5, 50, 10**400):
             skip = initial.copy()
             for _ in range(len(expected)):
@@ -59,13 +60,24 @@ class Draw(unittest.TestCase):
         skip = {c["id"] for c in board[:12]}
         first = sorted(board[12:20], key=lambda c: draw.rank(c["id"]))[:4]
         second = sorted(board[20:], key=lambda c: draw.rank(c["id"]))[:2]
+        self.assertEqual(draw.draw(board, skip, 1), first[:1])
         self.assertEqual(draw.draw(board, skip, 6), first + second)
 
+    def test_rounding_does_not_award_the_same_remainder_twice(self):
+        board = [{"id": str(i), "rule": rule} for i, rule in enumerate("a" * 10 + "b" * 10 + "c" * 10)]
+        skip = {c["id"] for c in board[:8]}
+        self.assertEqual([c["rule"] for c in draw.draw(board, skip, 8)], list("aabbbccc"))
+        skip.update(c["id"] for c in board[8:10])
+        self.assertEqual([c["rule"] for c in draw.draw(board, skip, 2)], list("bc"))
+
     def test_negative_sample_size_is_rejected(self):
-        with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+        with self.assertRaises(ValueError):
+            draw.draw([], set(), -1)
+        with contextlib.redirect_stderr(io.StringIO()) as stderr, contextlib.redirect_stdout(io.StringIO()):
             with self.assertRaises(SystemExit) as error:
                 cli.main(["next", "--offline", "--n", "-1"])
         self.assertEqual(error.exception.code, 2)
+        self.assertIn("next: error: argument --n", stderr.getvalue())
 
     def test_readings_in_a_pull_request_are_skipped(self):
         files = [

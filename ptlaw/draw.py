@@ -47,29 +47,36 @@ def shares(counts: dict[str, int], n: int) -> dict[str, int]:
 
 
 def draw(candidates: list[dict], skip: set[str], n: int) -> list[dict]:
-    counts: dict[str, int] = {}
+    if n < 0:
+        raise ValueError("sample size must be non-negative")
+    weights: dict[str, int] = {}
+    unread: dict[str, list[dict]] = {}
     for candidate in candidates:
-        counts[candidate["rule"]] = counts.get(candidate["rule"], 0) + 1
-    unread = {rule: [] for rule in counts}
-    for candidate in candidates:
+        rule = candidate["rule"]
+        weights[rule] = weights.get(rule, 0) + 1
+        group = unread.setdefault(rule, [])
         if candidate["id"] not in skip:
-            unread[candidate["rule"]].append(candidate)
+            group.append(candidate)
 
-    # Keep the board's original allocation. Only redistribute unfilled places,
-    # using the same weights among kinds that still have unread candidates.
-    quotas = dict.fromkeys(counts, 0)
+    # Freeze only kinds that cannot fill their share. Recompute the other
+    # quotas together so that the same rounding remainder cannot win twice.
+    quotas = dict.fromkeys(weights, 0)
     remaining = min(n, sum(map(len, unread.values())))
-    while remaining > 0 and counts:
-        for rule, share in shares(counts, remaining).items():
-            take = min(share, len(unread[rule]) - quotas[rule])
-            quotas[rule] += take
-            remaining -= take
-            if quotas[rule] == len(unread[rule]):
-                del counts[rule]
+    while remaining:
+        allocation = shares(weights, remaining)
+        capped = [rule for rule, share in allocation.items() if share > len(unread[rule])]
+        if not capped:
+            quotas.update(allocation)
+            break
+        for rule in capped:
+            quotas[rule] = len(unread[rule])
+            remaining -= quotas[rule]
+            del weights[rule]
 
     drawn = []
     for rule, quota in quotas.items():
-        drawn += sorted(unread[rule], key=lambda c: rank(c["id"]))[:quota]
+        if quota:
+            drawn += sorted(unread[rule], key=lambda c: rank(c["id"]))[:quota]
     return drawn
 
 

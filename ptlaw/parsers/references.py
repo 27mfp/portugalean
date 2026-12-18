@@ -634,6 +634,7 @@ _OWNER = (
     r"(?i:regimes?|lei|decreto|diploma|código|estatutos?|regulamento|tratado|convenção|acordo|anexo|protocolo|diretiva|directiva|"
     r"portaria|despacho|carta|pacto|contrato|convenções)\b|[A-Z]{2,}\b)"
 )
+_SAME_PROVISION = re.compile(r"\s+do\s+mesmo\s+preceito\b", re.IGNORECASE)
 _TAIL = re.compile(rf"\s+(?:(?i:amb[oa]s|tod[oa]s)\s+)?(?i:d[oa]s?)\s+(?P<what>(?:{_OWNER}|[A-ZÀ-Ý][\wÀ-ÿ-]+)[^,;.:()«»\n<]{{0,70}})")
 # After a comma the owner of an article may still follow: "artigo 53.º, n.º 1, da Lei Postal"
 # (Portaria n.º 216/2024/1, art. 3.º), "artigo 82.º-A, da LPCJP", "e no artigo 386.º, ambos do CCP"
@@ -668,6 +669,7 @@ class Citation:
     inst: Token | None = None
     order: str = "ascending"  # or "descending": artigo 2.º, n.º 1, alínea a)
     shares_head_with_next: bool = False  # coordinated with a following chain that names more
+    same_provision: bool = False  # "do mesmo preceito", possibly shared by a list
     coordinated_with_next: bool = False  # joined to the next chain by "e", "ou", ","
     tail: str = ""  # "do regime jurídico ...": what the article belongs to, when not recognised
     tokens: list[Token] = field(default_factory=list)
@@ -763,7 +765,10 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
                 used[last + 1] = True
                 last += 1
 
-        if citation.inst is None and top.kind != "rel":
+        # "DO MESMO PRECEITO" can otherwise look like a capitalised act name.
+        if citation.inst is None and citation.artigo is None and _SAME_PROVISION.match(text, top.end):
+            citation.same_provision = True
+        elif citation.inst is None and top.kind != "rel":
             # "artigo 22.º-A do regime jurídico das obras ...": the provision belongs to
             # something this parser cannot name. It is then not a provision of this law.
             tail = _TAIL.match(text, top.end)
@@ -797,6 +802,14 @@ def build_citations(text: str, tokens: list[Token]) -> list[Citation]:
             starts_low = LEVELS.get(following.lowest(), 3) <= LEVELS.get(current.highest(), 3)
             if (goes_higher and starts_low) or (names_more and LEVELS.get(following.lowest(), 3) <= LEVELS.get(current.highest(), 3)):
                 current.shares_head_with_next = True
+    # "No n.º 2 e no n.º 3 do mesmo preceito": a single qualifier can
+    # govern a whole list. Walk it once, stopping at an explicit owner.
+    for i in reversed(range(len(citations) - 1)):
+        current = citations[i]
+        if current.coordinated_with_next and citations[i + 1].same_provision and not (
+            current.artigo or current.inst or current.tail or any(t.kind == "rel" for t in current.tokens)
+        ):
+            current.same_provision = True
     return citations
 
 
